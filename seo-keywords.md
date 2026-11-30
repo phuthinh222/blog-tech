@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (18 bài)
+## 3. Bài review (19 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -33,6 +33,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | ------------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------- |
 | `logitech-g305-x-superlight`   | logitech g305 x superlight review | g304 x superlight, g305 x superlight vs g305, g305 x superlight 8k, g305 x superlight skates                            | đánh giá logitech g304 x superlight | Trung bình            |
 | `logitech-g502-x-lightspeed`   | logitech g502 x lightspeed review | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed | Trung bình–Cao        |
+| `razer-basilisk-v3`            | razer basilisk v3 review          | basilisk v3 vs basilisk v3 35k, basilisk v3 vs g502 x, basilisk v3 weight, basilisk v3 scroll wheel                     | đánh giá razer basilisk v3          | Trung bình–Cao        |
 | `vxe-r1-se`                    | vxe r1 se review                  | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                  | **Thấp**              |
 | `razer-blackwidow-v4-75`       | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%    | Trung bình–Cao        |
 | `aula-f75-pro`                 | aula f75 pro review               | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro               | **Thấp**              |
