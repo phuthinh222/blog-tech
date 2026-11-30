@@ -1,0 +1,84 @@
+{
+  "slug": "best-75-percent-keyboards-for-coding-and-gaming",
+  "title": "Best 75% Keyboards for Coding and Gaming",
+  "excerpt": "A 75% keyboard keeps the F-row, arrows and a navigation column — the keys coders use all day — while freeing desk space for your mouse in games. We compare three wired 75% boards we've covered: the RK Royal Kludge R75, the Razer BlackWidow V4 75% and the Womier S-K80, and explain which one fits coding, gaming or both.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "The short answer",
+      "content": "All three are wired 75% keyboards with gasket mounts and hot-swap sockets. They differ in price, software and who they suit:\n\n| If you mainly… | Pick | Why |\n|---|---|---|\n| Code, or code and game on a budget | [RK Royal Kludge R75](/reviews/royal-kludge-r75) | About $60, VIA remapping that works on Windows, macOS and Linux, PBT keycaps, volume knob |\n| Game competitively and want a big brand | [Razer BlackWidow V4 75%](/reviews/razer-blackwidow-v4-75) | Up to 8,000 Hz polling, Snap Tap, aluminum top, wrist rest — but $189.99 list |\n| Want a themed board with a screen, on Windows | [Womier S-K80](/reviews/womier-sk80) | About $50–60, small color GIF screen, themed PBT keycaps — Windows-only software |\n\nZero Reviews hasn't used these keyboards. This guide is compiled from manufacturer specs and the sources listed in each review, current as of November 2026."
+    },
+    {
+      "title": "Why a 75% layout works for both coding and gaming",
+      "content": "A 75% keyboard drops the number pad but keeps almost everything else, squeezed tightly together:\n\n- **F1–F12 row**: debugging shortcuts (step over, step into, run), refactoring and IDE commands all live here. 65% and 60% boards hide them behind Fn.\n- **Dedicated arrow keys**: essential for moving through code and for many games.\n- **A navigation column** on the right (Del, PgUp, PgDn and Insert or Home, depending on the model).\n\nFor gaming, losing the numpad moves your mouse hand several centimeters closer to the keyboard, which gives you more room for low-sensitivity aiming and a more natural shoulder position.\n\nThe trade-off: **Home and End usually move to an Fn layer**, and the exact layout of the navigation column differs between brands. If you jump to line start/end constantly, check where those keys sit — or pick a board you can remap."
+    },
+    {
+      "title": "Side-by-side: RK R75 vs Razer BlackWidow V4 75% vs Womier S-K80",
+      "content": "| | RK Royal Kludge R75 (wired) | Razer BlackWidow V4 75% | Womier S-K80 |\n|---|---|---|---|\n| Reference price (Nov 2026) | $59.99 on RK's US store | $189.99 (Black/White), $139.99 Barebones on Razer's US store | About $50–60 depending on color |\n| Connection | Wired USB-C | Wired USB-C | Wired USB-C |\n| Stock switches | Linear: Silver Switch Pro or Cream (45 gf) depending on listing | Razer Orange Tactile Gen-3, 50 g | POM linear, 55 gf (Womier) |\n| Keycaps | Double-shot PBT, MDA profile | Double-shot ABS | Dye-sub PBT, Cherry profile, themed |\n| Case | Plastic, aluminum plate | Aluminum top, plastic bottom | Plastic |\n| Extras | Aluminum volume knob | Media roller, magnetic wrist rest, underglow | Small color GIF screen |\n| Software | QMK/VIA (browser, any OS) | Razer Synapse; Razer's page lists no macOS software | Womier app, Windows-only |\n| Polling rate | Not listed | Up to 8,000 Hz | Not listed |\n| Gaming extras | — | Snap Tap, 5 onboard profiles | — |\n\nAll three support 3-pin and 5-pin hot-swap switches, so you can change the feel later without soldering."
+    },
+    {
+      "title": "Best for coding: RK Royal Kludge R75",
+      "content": "The R75 is the easiest recommendation for programmers, mainly because of **QMK/VIA**. VIA runs in a Chromium-based browser and works the same way on Windows, macOS and Linux, so you can put Home/End, a layer key or macros exactly where you want them — and keep that layout when you switch computers.\n\nOther points in its favor for long typing sessions:\n\n- Double-shot PBT keycaps resist shine and fading better than ABS.\n- A gasket mount with layered foam, marketed by RK for a softer, deeper sound.\n- An aluminum volume knob for music or calls without leaving the keyboard.\n\nCaveats: it's wired only, the case is plastic, and the stock switch differs by listing (Silver Switch Pro on the Amazon US Black listing, Cream on RK's store), so check before ordering. The keycaps print Windows legends, so Mac users need to remember where Command and Option sit. Details in our [Royal Kludge R75 review](/reviews/royal-kludge-r75)."
+    },
+    {
+      "title": "Best for gaming: Razer BlackWidow V4 75%",
+      "content": "If gaming comes first and budget is secondary, the BlackWidow V4 75% is the most complete of the three:\n\n- **Up to 8,000 Hz polling** (1,000 Hz by default). Razer warns that 8,000 Hz may lower frame rates in CPU-bound games.\n- **Snap Tap** via Razer Synapse 4: when you hold two opposing keys, the latest input wins — useful for strafing. Some games and tournaments restrict this kind of feature.\n- N-key rollover, 5 onboard profiles, an aluminum top case and a plush magnetic wrist rest.\n\nIt also works well for coding — Tom's Hardware and KitGuru praised the sound out of the box — but its Orange **tactile** switches (50 g) may feel heavy if you prefer light linears, and the ABS keycaps can shine over time. Razer's product page doesn't list macOS software support. At $189.99 it costs about three times the R75. See our [Razer BlackWidow V4 75% review](/reviews/razer-blackwidow-v4-75)."
+    },
+    {
+      "title": "Best looks on a budget: Womier S-K80",
+      "content": "The Womier S-K80 is the pick if you want your keyboard to be part of the desk's look. Its small color screen (tilted 11°, according to Womier) shows a GIF you upload plus Caps Lock, Win/Mac mode and lighting menus, and the themed dye-sub PBT keycaps come in designs like Kanagawa, Coffee and Pink.\n\nFor coding and gaming it covers the basics — gasket mount, hot-swap, pre-lubed POM linear switches (55 gf per Womier) and macro software — but there are real limits:\n\n- **Womier's software is Windows-only.** On a Mac it types normally, but you can't change the GIF or remap keys.\n- **No VIA/QMK**, so remapping is less flexible than on the R75.\n- Womier doesn't list a polling rate, and there's little independent testing of the wired model.\n\nIf you code on Windows and like its looks, it's a fun alternative to the R75 at a similar price. Details in our [Womier S-K80 review](/reviews/womier-sk80)."
+    },
+    {
+      "title": "What matters for coding vs. gaming",
+      "content": "- **Switch type**: linear switches (R75, S-K80) are smooth and quick, popular for gaming; tactile switches (Razer Orange) give a bump that many typists like. Lighter switches (around 45 g) reduce finger fatigue over a long day; heavier ones (50–55 g) reduce accidental presses. With hot-swap you can change later.\n- **Remapping and OS support**: if you switch between Windows, macOS and Linux, VIA (R75) is the most portable. Synapse and Womier's app are tied to Windows for full control.\n- **Noise**: in a shared office, all three can be loud enough to notice. Our [quiet mechanical keyboard guide](/guides/quiet-mechanical-keyboard-for-office) covers switches and dampening.\n- **Wireless**: none of these three has it. If you code on a laptop on the go, look at the [AULA F75 Pro](/reviews/aula-f75-pro), a gasket 75% with wired, 2.4 GHz and Bluetooth."
+    },
+    {
+      "title": "Common mistakes when buying a 75% keyboard",
+      "content": "- **Buying the wrong model**: the R75 Wired vs R75 Wireless, the S-K80 vs SK80 Pro, and the BlackWidow V4 75% vs V4 Pro 75% are different products with different prices. Read the full listing title.\n- **Assuming every 75% layout is the same**: the navigation column and Fn layers differ between brands. Check where Home, End, Insert and Print Screen sit if you use them.\n- **Ignoring software and OS**: a great board with Windows-only software is frustrating on a Mac.\n- **Paying for 8,000 Hz you won't use**: 1,000 Hz is fine for most players; high polling mainly helps competitive players with high-refresh monitors.\n- **Forgetting keycap material**: ABS keycaps shine faster than PBT. You can swap them later, but it's an extra cost."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "Zero Reviews **has not used** any of these three keyboards. This guide summarizes our compiled reviews, which draw on:\n\n- **RK R75**: RK Gaming's store, RK's Amazon US listing and a user write-up on note.com.\n- **Razer BlackWidow V4 75%**: Razer's product page and press release, plus reviews from Tom's Hardware, PC Gamer, TechRadar and KitGuru.\n- **Womier S-K80**: Womier's product images and software page, Best Buy, Newegg and Micro Center listings, and SK80 Pro reviews from KBD.news and Wccftech.\n\nPrices and specs are current as of November 2026 and can change; check the retailer before buying. Each linked review lists its full sources."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a 75% keyboard good for programming?",
+      "answer": "Yes, for most programmers. It keeps the F1–F12 row and dedicated arrow keys that IDE shortcuts and code navigation rely on, and only drops the numpad. Check where Home and End sit, since many 75% boards put them on an Fn layer."
+    },
+    {
+      "question": "Which is the best 75% keyboard for coding on a Mac?",
+      "answer": "Of these three, the RK Royal Kludge R75, because VIA runs in a browser on macOS. Razer's product page doesn't list macOS software for the BlackWidow V4 75%, and Womier's software is Windows-only, though both still type on a Mac."
+    },
+    {
+      "question": "Do I need 8,000 Hz polling for gaming?",
+      "answer": "Not usually. 1,000 Hz is the long-standing standard and fine for most players. The Razer BlackWidow V4 75% offers 8,000 Hz for competitive players, but Razer warns it can lower frame rates in CPU-bound games."
+    },
+    {
+      "question": "Linear or tactile switches for coding and gaming?",
+      "answer": "It's personal. Linears (stock on the R75 and S-K80) are smooth and popular for gaming; tactiles (Razer Orange on the BlackWidow) have a bump many typists like. All three keyboards are hot-swappable, so you can change switches later."
+    },
+    {
+      "question": "Are any of these 75% keyboards wireless?",
+      "answer": "No. The R75 (wired), BlackWidow V4 75% and Womier S-K80 are all wired USB-C keyboards. Their wireless siblings — R75 Wireless, BlackWidow V4 Pro 75% and SK80 Pro — are separate models, or you can look at the AULA F75 Pro."
+    },
+    {
+      "question": "Is the Razer BlackWidow V4 75% worth three times the price of the RK R75?",
+      "answer": "Only if you'll use what you're paying for: 8,000 Hz polling, Snap Tap, an aluminum top, a wrist rest and Razer's ecosystem. For coding and casual gaming, the R75 covers the essentials — gasket mount, hot-swap, PBT keycaps and VIA — for about $60."
+    }
+  ],
+  "relatedPosts": ["royal-kludge-r75", "razer-blackwidow-v4-75", "womier-sk80"],
+  "seo": {
+    "metaTitle": "Best 75% Keyboards for Coding and Gaming",
+    "metaDescription": "Best 75% keyboards for coding and gaming: RK R75 vs Razer BlackWidow V4 75% vs Womier S-K80 compared on price, switches, software, Mac support and polling.",
+    "keywords": [
+      "best 75% keyboard for coding",
+      "best 75% keyboard for gaming",
+      "75% keyboard for programming",
+      "rk r75 vs razer blackwidow v4 75",
+      "womier s-k80 vs rk r75"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "best-75-percent-keyboards-for-coding-and-gaming",
+  "title": "适合编程和游戏的 75% 键盘推荐",
+  "excerpt": "75% 键盘保留了 F 键行、方向键和导航列——程序员整天都要用到的按键——同时为游戏时的鼠标腾出桌面空间。本文对比我们评测过的三款有线 75% 键盘：RK Royal Kludge R75、Razer BlackWidow V4 75% 和 Womier S-K80，并说明哪款更适合编程、游戏或两者兼顾。",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "简短回答",
+      "content": "三款都是有线 75% 键盘，均采用 Gasket 结构并支持热插拔。区别在于价格、软件和适合的人群：\n\n| 如果你主要… | 选择 | 原因 |\n|---|---|---|\n| 编程，或预算有限时编程兼游戏 | [RK Royal Kludge R75](/reviews/royal-kludge-r75) | 约 60 美元，VIA 改键可在 Windows、macOS、Linux 上使用，PBT 键帽，音量旋钮 |\n| 竞技游戏，想要大品牌 | [Razer BlackWidow V4 75%](/reviews/razer-blackwidow-v4-75) | 最高 8000Hz 回报率、Snap Tap、铝合金上盖、手托——但标价 189.99 美元 |\n| 在 Windows 上使用、想要带屏幕的主题键盘 | [Womier S-K80](/reviews/womier-sk80) | 约 50–60 美元，彩色 GIF 小屏，主题 PBT 键帽——软件仅支持 Windows |\n\nZero Reviews 没有实际使用过这些键盘。本文根据厂商参数和各评测中列出的来源整理，信息截至 2026 年 11 月。"
+    },
+    {
+      "title": "为什么 75% 配列同时适合编程和游戏？",
+      "content": "75% 键盘去掉了数字小键盘，但几乎保留了其他所有按键，并紧凑排列：\n\n- **F1–F12 行**：调试快捷键（单步跳过、单步进入、运行）、重构和 IDE 命令都在这里。65% 和 60% 键盘需要通过 Fn 才能使用。\n- **独立方向键**：在代码中移动和玩很多游戏时都必不可少。\n- 右侧的**导航列**（Del、PgUp、PgDn，以及 Insert 或 Home，视型号而定）。\n\n游戏时，去掉小键盘让持鼠标的手离键盘近几厘米，低灵敏度瞄准有更多空间，肩膀姿势也更自然。\n\n代价是：**Home 和 End 通常要通过 Fn 层使用**，而且各品牌导航列的布局不同。如果你经常跳到行首/行尾，请确认这些键的位置——或者选择可以改键的键盘。"
+    },
+    {
+      "title": "并排对比：RK R75 vs Razer BlackWidow V4 75% vs Womier S-K80",
+      "content": "| | RK Royal Kludge R75（有线） | Razer BlackWidow V4 75% | Womier S-K80 |\n|---|---|---|---|\n| 参考价格（2026 年 11 月） | RK 美国商店 59.99 美元 | Razer 美国商店 189.99 美元（Black/White），Barebones 139.99 美元 | 约 50–60 美元，视配色而定 |\n| 连接 | USB-C 有线 | USB-C 有线 | USB-C 有线 |\n| 默认轴体 | 线性：Silver Switch Pro 或 Cream（45 gf），视商品页而定 | Razer 橙轴 Gen-3 段落轴，50 g | POM 线性轴，55 gf（Womier） |\n| 键帽 | 双色注塑 PBT，MDA 高度 | 双色注塑 ABS | 热升华 PBT，Cherry 高度，主题图案 |\n| 外壳 | 塑料，铝定位板 | 铝合金上盖，塑料底壳 | 塑料 |\n| 额外配置 | 铝合金音量旋钮 | 多媒体滚轮、磁吸手托、侧边灯 | 彩色 GIF 小屏 |\n| 软件 | QMK/VIA（浏览器，任意系统） | Razer Synapse；Razer 页面未列出 macOS 软件 | Womier 软件，仅 Windows |\n| 回报率 | 未公布 | 最高 8000Hz | 未公布 |\n| 游戏功能 | — | Snap Tap，5 个板载配置 | — |\n\n三款都支持 3 针和 5 针热插拔，以后无需焊接即可更换手感。"
+    },
+    {
+      "title": "最适合编程：RK Royal Kludge R75",
+      "content": "R75 是最容易推荐给程序员的一款，主要因为 **QMK/VIA**。VIA 在 Chromium 内核浏览器中运行，在 Windows、macOS 和 Linux 上用法相同，你可以把 Home/End、层切换键或宏放在想要的位置——换电脑时布局也保持不变。\n\n长时间打字的其他优点：\n\n- 双色注塑 PBT 键帽比 ABS 更不易打油、褪字。\n- Gasket 结构和多层消音棉，RK 宣传其声音更柔和低沉。\n- 铝合金音量旋钮，无需离开键盘即可调节音乐或通话音量。\n\n注意：仅有线、塑料外壳，默认轴体因商品页而异（美国亚马逊黑色款写 Silver Switch Pro，RK 商店写 Cream），下单前请确认。键帽印的是 Windows 字符，Mac 用户需要记住 Command 和 Option 的位置。详见我们的 [Royal Kludge R75 评测](/reviews/royal-kludge-r75)。"
+    },
+    {
+      "title": "最适合游戏：Razer BlackWidow V4 75%",
+      "content": "如果游戏优先、预算其次，BlackWidow V4 75% 是三款中功能最全面的：\n\n- **最高 8000Hz 回报率**（默认 1000Hz）。Razer 提醒 8000Hz 可能降低 CPU 密集型游戏的帧率。\n- 通过 Razer Synapse 4 提供 **Snap Tap**：同时按住两个相反方向键时，以最后按下的为准——适合横移。部分游戏和赛事限制此类功能。\n- 全键无冲、5 个板载配置、铝合金上盖和柔软的磁吸手托。\n\n它同样适合编程——Tom's Hardware 和 KitGuru 都称赞其开箱声音——但橙色**段落轴**（50 g）对习惯轻线性轴的人来说可能偏重，ABS 键帽用久了也可能打油。Razer 产品页未列出 macOS 软件支持。189.99 美元的价格约为 R75 的 3 倍。详见我们的 [Razer BlackWidow V4 75% 评测](/reviews/razer-blackwidow-v4-75)。"
+    },
+    {
+      "title": "低预算颜值之选：Womier S-K80",
+      "content": "如果你希望键盘成为桌面装饰的一部分，Womier S-K80 很合适。它的彩色小屏（据 Womier 介绍倾斜 11°）可显示你上传的 GIF，以及 Caps Lock、Win/Mac 模式和灯效菜单；热升华 PBT 键帽有神奈川、Coffee、Pink 等多种主题。\n\n对编程和游戏来说，它具备基本配置——Gasket 结构、热插拔、预润 POM 线性轴（Womier 标称 55 gf）和宏软件——但限制也很明显：\n\n- **Womier 软件仅支持 Windows。** 在 Mac 上可以正常打字，但无法更换 GIF 或改键。\n- **不支持 VIA/QMK**，改键不如 R75 灵活。\n- Womier 未公布回报率，有线版也几乎没有独立评测。\n\n如果你在 Windows 上编程并喜欢它的外观，它是与 R75 同价位的有趣替代品。详见我们的 [Womier S-K80 评测](/reviews/womier-sk80)。"
+    },
+    {
+      "title": "编程和游戏分别要注意什么？",
+      "content": "- **轴体类型**：线性轴（R75、S-K80）顺滑快速，游戏玩家常用；段落轴（Razer 橙轴）有段落感，很多打字用户喜欢。较轻的轴（约 45 g）长时间打字不易疲劳；较重的轴（50–55 g）不易误触。有热插拔，之后也能更换。\n- **改键和系统支持**：如果你在 Windows、macOS 和 Linux 之间切换，VIA（R75）最便携。Synapse 和 Womier 软件需要 Windows 才能完整设置。\n- **噪音**：在共享办公室里，三款的声音都可能被同事听到。我们的[安静机械键盘指南](/guides/quiet-mechanical-keyboard-for-office)介绍了轴体和消音。\n- **无线**：三款都没有。如果你经常带笔记本外出编程，可以看看 [AULA F75 Pro](/reviews/aula-f75-pro)，一款支持有线、2.4GHz 和蓝牙的 Gasket 75% 键盘。"
+    },
+    {
+      "title": "购买 75% 键盘的常见误区",
+      "content": "- **买错型号**：R75 有线版与 R75 无线版、S-K80 与 SK80 Pro、BlackWidow V4 75% 与 V4 Pro 75% 是价格不同的不同产品。请完整阅读商品标题。\n- **以为所有 75% 配列都一样**：各品牌的导航列和 Fn 层不同。如果常用 Home、End、Insert、Print Screen，请确认它们的位置。\n- **忽略软件和系统**：再好的键盘，软件只支持 Windows 的话，在 Mac 上也会很不方便。\n- **为用不上的 8000Hz 付费**：1000Hz 对大多数玩家足够；高回报率主要对使用高刷新率显示器的竞技玩家有帮助。\n- **忽略键帽材质**：ABS 键帽比 PBT 更容易打油。之后可以更换，但要额外花钱。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **没有实际使用过**这三款键盘。本文汇总了我们的综合评测，其来源包括：\n\n- **RK R75**：RK Gaming 商店、RK 美国亚马逊商品页，以及 note.com 上的一篇用户体验文章。\n- **Razer BlackWidow V4 75%**：Razer 产品页和新闻稿，以及 Tom's Hardware、PC Gamer、TechRadar 和 KitGuru 的评测。\n- **Womier S-K80**：Womier 产品图和软件页面，Best Buy、Newegg、Micro Center 商品页，以及 KBD.news 和 Wccftech 的 SK80 Pro 评测。\n\n价格和参数截至 2026 年 11 月，可能会变化；购买前请向卖家确认。每篇链接的评测都列有完整来源。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "75% 键盘适合编程吗？",
+      "answer": "对大多数程序员来说适合。它保留了 IDE 快捷键和代码导航依赖的 F1–F12 行和独立方向键，只去掉了数字小键盘。请确认 Home 和 End 的位置，因为很多 75% 键盘把它们放在 Fn 层。"
+    },
+    {
+      "question": "在 Mac 上编程，哪款 75% 键盘最合适？",
+      "answer": "这三款中是 RK Royal Kludge R75，因为 VIA 可在 macOS 的浏览器中运行。Razer 页面未列出 BlackWidow V4 75% 的 macOS 软件，Womier 软件仅支持 Windows，不过两者在 Mac 上都能正常打字。"
+    },
+    {
+      "question": "玩游戏需要 8000Hz 回报率吗？",
+      "answer": "通常不需要。1000Hz 是长期以来的标准，对大多数玩家足够。Razer BlackWidow V4 75% 为竞技玩家提供 8000Hz，但 Razer 提醒它可能降低 CPU 密集型游戏的帧率。"
+    },
+    {
+      "question": "编程兼游戏选线性轴还是段落轴？",
+      "answer": "看个人喜好。线性轴（R75 和 S-K80 默认）顺滑，游戏常用；段落轴（BlackWidow 的 Razer 橙轴）有段落感，很多打字用户喜欢。三款都支持热插拔，以后可以换轴。"
+    },
+    {
+      "question": "这三款 75% 键盘有无线的吗？",
+      "answer": "没有。R75（有线版）、BlackWidow V4 75% 和 Womier S-K80 都是 USB-C 有线键盘。它们的无线版本——R75 Wireless、BlackWidow V4 Pro 75% 和 SK80 Pro——是独立型号；也可以看看 AULA F75 Pro。"
+    },
+    {
+      "question": "Razer BlackWidow V4 75% 值得 RK R75 三倍的价格吗？",
+      "answer": "只有当你会用到所付费的功能时才值得：8000Hz 回报率、Snap Tap、铝合金上盖、手托和 Razer 生态。对于编程和休闲游戏，R75 以约 60 美元提供了核心配置——Gasket、热插拔、PBT 键帽和 VIA。"
+    }
+  ],
+  "relatedPosts": ["royal-kludge-r75", "razer-blackwidow-v4-75", "womier-sk80"],
+  "seo": {
+    "metaTitle": "适合编程和游戏的 75% 键盘推荐",
+    "metaDescription": "适合编程和游戏的 75% 键盘：对比 RK R75、Razer BlackWidow V4 75% 和 Womier S-K80 的价格、轴体、软件、Mac 支持和回报率。",
+    "keywords": [
+      "75% 键盘 编程",
+      "75% 游戏键盘",
+      "程序员机械键盘",
+      "RK R75 vs Razer BlackWidow V4 75%",
+      "Womier S-K80 vs RK R75"
+    ]
+  }
+}
