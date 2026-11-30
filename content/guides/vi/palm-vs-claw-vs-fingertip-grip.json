@@ -8,7 +8,7 @@
   "sections": [
     {
       "title": "Trả lời nhanh: khác nhau ở điểm tiếp xúc",
-      "content": "Tạm quên tên gọi, hãy nhìn xem tay bạn chạm chuột ở đâu:\n\n| Kiểu cầm | Lòng bàn tay chạm chuột? | Ngón tay | Di chuột chủ yếu bằng | Dáng chuột thường hợp |\n|---|---|---|---|---|\n| Palm | Có — cả lòng bàn tay đặt lên lưng chuột | Duỗi thẳng trên nút | Cánh tay và khuỷu tay | Dài, cao, thường là dáng công thái học |\n| Claw | Chỉ phần gót lòng bàn tay, ở đuôi chuột | Cong lên, đầu ngón bấm nút | Cổ tay và ngón tay | Dài vừa, có gù phía sau |\n| Fingertip | Không — lòng bàn tay lơ lửng | Chỉ đầu ngón, ngón cái và ngón áp út/út kẹp hai bên | Ngón tay và cổ tay | Ngắn, thấp, nhẹ |\n\nCorsair và RTINGS mô tả các kiểu cầm giống nhau: claw nằm giữa hai kiểu còn lại, và chỉ cần nhìn dáng, kích thước chuột là đoán được nó hợp kiểu cầm nào."
+      "content": "Tạm quên tên gọi, hãy nhìn xem tay bạn chạm chuột ở đâu:\n\n| Kiểu cầm | Lòng bàn tay chạm chuột? | Ngón tay | Di chuột chủ yếu bằng | Dáng chuột thường hợp |\n|---|---|---|---|---|\n| Palm | Có — cả lòng bàn tay đặt lên lưng chuột | Duỗi thẳng trên nút | Cánh tay và khuỷu tay | Dài, cao, thường là dáng công thái học |\n| Claw | Chỉ phần gót lòng bàn tay, ở đuôi chuột | Cong lên, đầu ngón bấm nút | Cổ tay và ngón tay | Dài vừa, có gù phía sau |\n| Fingertip | Không — lòng bàn tay lơ lửng | Chỉ đầu ngón, ngón cái và ngón áp út/út kẹp hai bên | Ngón tay và cổ tay | Ngắn, thấp, nhẹ |\n\n![Palm grip: cả lòng bàn tay đặt lên lưng chuột](/images/guides/palm-vs-claw-vs-fingertip-grip/palm-grip.jpg)\n![Claw grip: gót bàn tay tì đuôi chuột, ngón cong](/images/guides/palm-vs-claw-vs-fingertip-grip/claw-grip.jpg)\n![Fingertip grip: lòng bàn tay không chạm chuột](/images/guides/palm-vs-claw-vs-fingertip-grip/fingertip-grip.jpg)\n\nCorsair và RTINGS mô tả các kiểu cầm giống nhau: claw nằm giữa hai kiểu còn lại, và chỉ cần nhìn dáng, kích thước chuột là đoán được nó hợp kiểu cầm nào."
     },
     {
       "title": "Palm grip: cả bàn tay đặt lên chuột",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Tự kiểm tra: biết kiểu cầm của bạn trong một phút",
-      "content": "Dùng chính con chuột bạn đang có:\n\n- **1. Chơi hoặc ngắm như bình thường trong một phút** — vào game, hoặc lia chuột qua lại trên màn hình desktop. Đừng để ý tới tay.\n- **2. Dừng lại và nhìn từ bên cạnh.** Có khe hở giữa lòng bàn tay và lưng chuột không?\n- **3. Kiểm tra ba điểm tiếp xúc:** gót lòng bàn tay (chỗ nối với cổ tay), giữa lòng bàn tay, và các ngón chạm bằng cả bụng ngón hay chỉ đầu ngón.\n- **4. Luồn một tấm thẻ mỏng** (danh thiếp là được) vào giữa lòng bàn tay và chuột. Không luồn được chỗ nào: bạn cầm palm. Luồn được dưới giữa lòng bàn tay nhưng không qua gót: bạn cầm claw. Luồn được dưới cả lòng bàn tay: bạn cầm fingertip.\n- **5. Đo tay** từ nếp gấp ở chân lòng bàn tay tới đầu ngón giữa (cách đo của Logitech).\n\n| Bạn thấy | Kiểu cầm | Bắt đầu tìm |\n|---|---|---|\n| Cả lòng bàn tay chạm, ngón duỗi thẳng | Palm | Chuột dài, cao, bằng hoặc lớn hơn cỡ tay |\n| Chỉ gót bàn tay chạm, ngón cong | Claw | Chuột dài vừa, có gù phía sau |\n| Lòng bàn tay không chạm, chỉ đầu ngón | Fingertip | Chuột ngắn, thấp, nhẹ |\n\nNếu mỗi game cho một kết quả khác nhau, đó là chuyện bình thường — xem mục tiếp theo."
+      "content": "Dùng chính con chuột bạn đang có:\n\n![Tự kiểm tra: di chuột như bình thường rồi xem phần nào của tay chạm vỏ chuột](/images/guides/palm-vs-claw-vs-fingertip-grip/check-your-grip.jpg)\n\n- **1. Chơi hoặc ngắm như bình thường trong một phút** — vào game, hoặc lia chuột qua lại trên màn hình desktop. Đừng để ý tới tay.\n- **2. Dừng lại và nhìn từ bên cạnh.** Có khe hở giữa lòng bàn tay và lưng chuột không?\n- **3. Kiểm tra ba điểm tiếp xúc:** gót lòng bàn tay (chỗ nối với cổ tay), giữa lòng bàn tay, và các ngón chạm bằng cả bụng ngón hay chỉ đầu ngón.\n- **4. Luồn một tấm thẻ mỏng** (danh thiếp là được) vào giữa lòng bàn tay và chuột. Không luồn được chỗ nào: bạn cầm palm. Luồn được dưới giữa lòng bàn tay nhưng không qua gót: bạn cầm claw. Luồn được dưới cả lòng bàn tay: bạn cầm fingertip.\n- **5. Đo tay** từ nếp gấp ở chân lòng bàn tay tới đầu ngón giữa (cách đo của Logitech).\n\n| Bạn thấy | Kiểu cầm | Bắt đầu tìm |\n|---|---|---|\n| Cả lòng bàn tay chạm, ngón duỗi thẳng | Palm | Chuột dài, cao, bằng hoặc lớn hơn cỡ tay |\n| Chỉ gót bàn tay chạm, ngón cong | Claw | Chuột dài vừa, có gù phía sau |\n| Lòng bàn tay không chạm, chỉ đầu ngón | Fingertip | Chuột ngắn, thấp, nhẹ |\n\nNếu mỗi game cho một kết quả khác nhau, đó là chuyện bình thường — xem mục tiếp theo."
     },
     {
       "title": "Kiểu cầm lai và vì sao kiểu cầm có thể thay đổi",
@@ -76,5 +76,6 @@
       "fingertip grip",
       "cách cầm chuột chơi game"
     ]
-  }
+  },
+  "updatedAt": "2026-11-30"
 }

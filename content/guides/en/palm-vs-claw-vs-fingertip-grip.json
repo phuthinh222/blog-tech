@@ -8,7 +8,7 @@
   "sections": [
     {
       "title": "The short answer: it's about contact points",
-      "content": "Forget the names for a moment and look at where your hand touches the mouse:\n\n| Grip | Palm touches the mouse? | Fingers | Movement mostly from | Typical mouse shape |\n|---|---|---|---|---|\n| Palm | Yes — the whole palm rests on the back | Flat along the buttons | Arm and elbow | Long, tall, often ergonomic |\n| Claw | Only the heel of the palm, at the very back | Arched, fingertips on the buttons | Wrist and fingers | Medium length with a rear hump |\n| Fingertip | No — the palm floats above | Fingertips only, plus thumb and ring/little finger on the sides | Fingers and wrist | Short, low and light |\n\nCorsair and RTINGS describe the grips the same way: the claw grip sits between the other two, and the shape and size of a mouse already hint at which grip it suits."
+      "content": "Forget the names for a moment and look at where your hand touches the mouse:\n\n| Grip | Palm touches the mouse? | Fingers | Movement mostly from | Typical mouse shape |\n|---|---|---|---|---|\n| Palm | Yes — the whole palm rests on the back | Flat along the buttons | Arm and elbow | Long, tall, often ergonomic |\n| Claw | Only the heel of the palm, at the very back | Arched, fingertips on the buttons | Wrist and fingers | Medium length with a rear hump |\n| Fingertip | No — the palm floats above | Fingertips only, plus thumb and ring/little finger on the sides | Fingers and wrist | Short, low and light |\n\n![Palm grip: the whole palm rests on the shell](/images/guides/palm-vs-claw-vs-fingertip-grip/palm-grip.jpg)\n![Claw grip: heel of the palm at the back, fingers arched](/images/guides/palm-vs-claw-vs-fingertip-grip/claw-grip.jpg)\n![Fingertip grip: the palm stays off the shell](/images/guides/palm-vs-claw-vs-fingertip-grip/fingertip-grip.jpg)\n\nCorsair and RTINGS describe the grips the same way: the claw grip sits between the other two, and the shape and size of a mouse already hint at which grip it suits."
     },
     {
       "title": "Palm grip: the whole hand rests on the mouse",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Self-test: find your grip in one minute",
-      "content": "Use the mouse you already have:\n\n- **1. Play or aim as usual for a minute** — a game, or quick back-and-forth moves on the desktop. Don't think about your hand.\n- **2. Freeze and look from the side.** Is there a gap between your palm and the back of the mouse?\n- **3. Check three contact points:** the heel of your palm (where it meets the wrist), the middle of your palm, and the pads of your fingers versus only the tips.\n- **4. Slide a thin card** (a business card works) between your palm and the mouse. If it can't slip in anywhere, you palm grip. If it slips under the middle of your palm but not the heel, you claw grip. If it slides under the whole palm, you fingertip grip.\n- **5. Measure your hand** from the crease at the base of your palm to the tip of your middle finger (Logitech's method).\n\n| What you found | Your grip | Start with |\n|---|---|---|\n| Whole palm touches, fingers flat | Palm | A long, tall mouse that matches or exceeds your hand size |\n| Only the heel of the palm touches, fingers arched | Claw | A medium mouse with a rear hump |\n| Palm doesn't touch, fingertips only | Fingertip | A short, low, light mouse |\n\nIf you get a different answer in different games, that's normal — see the next section."
+      "content": "Use the mouse you already have:\n\n![Self-test: move as usual, then notice what touches the shell](/images/guides/palm-vs-claw-vs-fingertip-grip/check-your-grip.jpg)\n\n- **1. Play or aim as usual for a minute** — a game, or quick back-and-forth moves on the desktop. Don't think about your hand.\n- **2. Freeze and look from the side.** Is there a gap between your palm and the back of the mouse?\n- **3. Check three contact points:** the heel of your palm (where it meets the wrist), the middle of your palm, and the pads of your fingers versus only the tips.\n- **4. Slide a thin card** (a business card works) between your palm and the mouse. If it can't slip in anywhere, you palm grip. If it slips under the middle of your palm but not the heel, you claw grip. If it slides under the whole palm, you fingertip grip.\n- **5. Measure your hand** from the crease at the base of your palm to the tip of your middle finger (Logitech's method).\n\n| What you found | Your grip | Start with |\n|---|---|---|\n| Whole palm touches, fingers flat | Palm | A long, tall mouse that matches or exceeds your hand size |\n| Only the heel of the palm touches, fingers arched | Claw | A medium mouse with a rear hump |\n| Palm doesn't touch, fingertips only | Fingertip | A short, low, light mouse |\n\nIf you get a different answer in different games, that's normal — see the next section."
     },
     {
       "title": "Hybrid grips and why your grip can change",
@@ -76,5 +76,6 @@
       "fingertip grip",
       "palm grip mouse"
     ]
-  }
+  },
+  "updatedAt": "2026-11-30"
 }
