@@ -73,6 +73,7 @@ Ghi chú:
 | `how-to-choose-a-gaming-mouse`                    | how to choose a gaming mouse            | cách chọn chuột gaming                  | G305 X SUPERLIGHT, G502 X LIGHTSPEED, VXE R1 SE |
 | `palm-vs-claw-vs-fingertip-grip`                  | palm vs claw vs fingertip grip          | kiểu cầm chuột palm claw fingertip      | G305 X SUPERLIGHT, G502 X LIGHTSPEED, VXE R1 SE |
 | `best-75-percent-keyboards-for-coding-and-gaming` | best 75% keyboard for coding and gaming | bàn phím 75% cho lập trình và chơi game | RK R75, Razer BlackWidow V4 75%, Womier S-K80   |
+| `what-is-mouse-dpi`                               | what is mouse dpi                       | dpi chuột là gì                         | G502 X LIGHTSPEED, VXE R1 SE, Razer Basilisk V3 |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 

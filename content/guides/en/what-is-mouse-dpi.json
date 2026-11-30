@@ -1,0 +1,81 @@
+{
+  "slug": "what-is-mouse-dpi",
+  "title": "What Is Mouse DPI? A Simple Guide for Gaming and Everyday Use",
+  "excerpt": "DPI tells you how far your cursor moves for each inch you move the mouse — not how accurate the mouse is. This guide explains DPI, CPI and eDPI in plain terms, suggests starting settings for gaming and everyday work, and shows how three mice we've covered — the Logitech G502 X LIGHTSPEED, VXE R1 SE and Razer Basilisk V3 — handle DPI.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "The short answer",
+      "content": "**DPI (dots per inch)** is how many \"counts\" your mouse reports for every inch it moves. Higher DPI = the cursor travels farther for the same hand movement.\n\n- **For gaming**, most players use roughly **400–1,600 DPI** and fine-tune with in-game sensitivity.\n- **For everyday use**, **800–1,600 DPI** feels natural on a 1080p or 1440p screen; a 4K screen or several monitors may feel better around **1,600–3,200 DPI**.\n- **Maximum DPI** (18,000, 26,000, 44,000…) is a marketing number. You'll almost never use it, and it doesn't make the mouse more accurate at normal settings.\n\nPick a DPI that lets you move comfortably, then leave it alone long enough to build muscle memory."
+    },
+    {
+      "title": "What DPI actually means (and DPI vs. CPI)",
+      "content": "Technically the correct term is **CPI — counts per inch**: the sensor reports a number of counts for every inch of movement, and your computer turns those counts into cursor or camera movement. Most brands, including Logitech and Razer, simply call it DPI. In practice the two mean the same thing.\n\nExample: at **800 DPI**, moving the mouse 1 inch (2.54 cm) sends 800 counts. On a desktop with default Windows settings, that moves the cursor about 800 pixels. At **1,600 DPI**, the same 1-inch movement moves it about 1,600 pixels — twice as far.\n\nTwo things DPI is **not**:\n\n- **Not accuracy.** A mouse at 26,000 DPI isn't more precise than one at 800 DPI; it's just more sensitive.\n- **Not polling rate.** Polling rate (1,000 Hz, 8,000 Hz…) is how often the mouse reports to the PC per second. DPI is how much movement each report represents."
+    },
+    {
+      "title": "DPI, in-game sensitivity and eDPI",
+      "content": "In games, your final speed depends on two settings:\n\n- **DPI** — set in the mouse (with its software or a DPI button).\n- **In-game sensitivity** — set in the game.\n\nMultiply them and you get **eDPI (effective DPI)**: `eDPI = DPI × in-game sensitivity`. For example, 800 DPI with a sensitivity of 0.35 in Valorant gives an eDPI of 280. Two players with the same eDPI in the same game turn at the same speed, even if one uses 400 DPI and the other 1,600.\n\nThat's why copying a pro's DPI alone doesn't work — you need their in-game sensitivity too. Many FPS players also think in **cm/360**: how many centimeters of mouse movement it takes to turn 360° in game. Lower sensitivity (more cm per 360) gives finer aim but needs a larger mousepad."
+    },
+    {
+      "title": "What DPI should you use?",
+      "content": "Starting points — adjust to taste:\n\n| Use | Starting DPI | Notes |\n|---|---|---|\n| Competitive FPS (Valorant, CS2, Apex) | 400–1,600 | Lower in-game sensitivity, arm aiming, big mousepad |\n| MMO / MOBA / strategy | 800–1,600 | Precise clicks across the screen; macros matter more than DPI |\n| Office work, web, coding on 1080p/1440p | 800–1,600 | Comfortable cursor speed without overshooting |\n| 4K monitor or multi-monitor setups | 1,600–3,200 | Less hand movement to cross large desktops |\n| Photo editing, design | 800–1,600 + a lower \"precision\" step | Use a DPI-shift button for detailed work |\n\nA practical method: set your DPI, then check that you can move the cursor from one edge of your screen to the other in one comfortable sweep without lifting the mouse — and still stop on a small button precisely. If you overshoot, go lower; if you keep lifting the mouse, go higher."
+    },
+    {
+      "title": "DPI on three mice we've covered",
+      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | [VXE R1 SE](/reviews/vxe-r1-se) | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| Type | Wireless multi-button all-rounder | Ultralight wireless FPS mouse | Wired ergonomic mouse |\n| DPI range | 100–25,600 at launch; Logitech now lists HERO 44K after a 2026 firmware update | Up to 18,000 (PAW3395 SE, per retailer listing) | Up to 26,000 (Focus+, Razer) |\n| How to change DPI | G HUB software, onboard DPI buttons, DPI-Shift button under the thumb | DPI button on the mouse, ATK hub web driver | Razer Synapse, DPI buttons, multi-function trigger under the thumb |\n| Best for | Mixed gaming and work, lots of buttons | Competitive FPS on a tight budget | MMO/MOBA, macros, productivity, RGB |\n| Weight | 102 g (black) | About 51–55 g | 101 g |\n\nAll three go far beyond the DPI you'll actually use. The differences that matter are shape, weight, buttons and connection:\n\n- **Logitech G502 X LIGHTSPEED**: the DPI-Shift button temporarily drops DPI while held — handy for sniping in games or precise selections in editing apps.\n- **VXE R1 SE**: at about 51–55 g it suits fast flicks at low DPI; its 18,000 DPI ceiling is lower than the others but irrelevant in practice.\n- **Razer Basilisk V3**: the thumb trigger can act as a sensitivity clutch, and the free-spin HyperScroll wheel helps with long documents.\n\nZero Reviews hasn't used these mice; details come from manufacturer specs and the sources in each review."
+    },
+    {
+      "title": "How to set your DPI correctly",
+      "content": "1. **Set DPI in the mouse software** (Logitech G HUB, Razer Synapse, ATK hub for VXE) or cycle through presets with the DPI button. Most software lets you save several DPI steps, often with onboard memory so they work on any PC.\n2. **Keep Windows pointer speed at the default middle setting** so Windows doesn't scale your movement.\n3. **Turn off \"Enhance pointer precision\" for gaming.** In Windows this option is a form of mouse acceleration: the cursor moves farther when you move the mouse faster, which makes aim less consistent. (Mouse settings → Additional mouse settings → Pointer Options.)\n4. **Adjust in-game sensitivity**, not just DPI, to get the speed you want in each game.\n5. **Stick with it for a week.** Changing DPI every day prevents muscle memory from forming."
+    },
+    {
+      "title": "Common DPI myths and mistakes",
+      "content": "- **\"Higher max DPI = better mouse.\"** Max DPI is mostly a spec-sheet race. Every current sensor from major brands tracks accurately at normal settings.\n- **\"Pros use high DPI.\"** Many competitive FPS players use 400 or 800 DPI with low in-game sensitivity.\n- **Confusing DPI with polling rate.** 8,000 Hz polling and 26,000 DPI are unrelated specs.\n- **Leaving mouse acceleration on.** It makes the same hand movement produce different results depending on speed.\n- **Copying someone's DPI without their in-game sensitivity.** Compare eDPI or cm/360 instead.\n- **Very high DPI with very low sensitivity.** Usually harmless on modern sensors, but there's no benefit — and it can make desktop use twitchy."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "This guide draws on:\n\n- Manufacturer specs for the Logitech G502 X LIGHTSPEED (Logitech), VXE R1 SE (ATK/retailer listings) and Razer Basilisk V3 (Razer), as compiled in our reviews.\n- Logitech's support article on changing DPI in G HUB.\n- Explainers on DPI vs. CPI and eDPI from PC Gamer, Windows Central and ProSettings.net.\n- Explanations of Windows' \"Enhance pointer precision\" as mouse acceleration from How-To Geek and Microsoft Q&A.\n\nZero Reviews hasn't used these mice. Information is current as of November 2026. Suggested DPI ranges are starting points, not rules."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does DPI mean on a mouse?",
+      "answer": "DPI (dots per inch), more accurately CPI (counts per inch), is how many movement counts the mouse reports for each inch you move it. Higher DPI makes the cursor move farther for the same hand movement."
+    },
+    {
+      "question": "Is higher DPI better?",
+      "answer": "No. Higher DPI only means higher sensitivity, not better accuracy. Most gamers use 400–1,600 DPI, and maximum figures like 18,000 or 26,000 DPI are rarely useful."
+    },
+    {
+      "question": "What DPI is best for gaming?",
+      "answer": "For competitive FPS, 400–1,600 DPI combined with a low in-game sensitivity is common. For MMOs, MOBAs and general gaming, 800–1,600 DPI works for most people. Compare settings using eDPI (DPI × in-game sensitivity)."
+    },
+    {
+      "question": "What DPI should I use for everyday work?",
+      "answer": "About 800–1,600 DPI on a 1080p or 1440p monitor. On a 4K screen or a multi-monitor setup, 1,600–3,200 DPI can save hand movement. Keep Windows pointer speed at the default middle setting."
+    },
+    {
+      "question": "What is the difference between DPI and polling rate?",
+      "answer": "DPI is how much movement each report represents; polling rate is how many reports per second the mouse sends (for example 1,000 Hz). They're separate specs."
+    },
+    {
+      "question": "Which mouse should I choose: G502 X LIGHTSPEED, VXE R1 SE or Basilisk V3?",
+      "answer": "Choose by use, not DPI. The VXE R1 SE suits budget competitive FPS thanks to its roughly 51–55 g weight; the Logitech G502 X LIGHTSPEED is a wireless all-rounder with many buttons; the Razer Basilisk V3 is a wired ergonomic mouse for MMO/MOBA, macros and productivity."
+    }
+  ],
+  "relatedPosts": ["logitech-g502-x-lightspeed", "vxe-r1-se", "razer-basilisk-v3"],
+  "seo": {
+    "metaTitle": "What Is Mouse DPI? Gaming and Everyday Use Guide",
+    "metaDescription": "What is mouse DPI? DPI vs CPI and eDPI explained, best DPI for gaming and everyday use, and how the G502 X LIGHTSPEED, VXE R1 SE and Basilisk V3 handle DPI.",
+    "keywords": [
+      "what is mouse dpi",
+      "mouse dpi explained",
+      "best dpi for gaming",
+      "dpi vs cpi",
+      "edpi",
+      "dpi for everyday use"
+    ]
+  }
+}

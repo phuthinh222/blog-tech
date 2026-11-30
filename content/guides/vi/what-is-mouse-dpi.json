@@ -1,0 +1,81 @@
+{
+  "slug": "what-is-mouse-dpi",
+  "title": "DPI Chuột Là Gì? Hướng Dẫn Dễ Hiểu Cho Chơi Game Và Dùng Hằng Ngày",
+  "excerpt": "DPI cho biết con trỏ đi được bao xa khi bạn di chuột một inch — không phải chuột chính xác đến đâu. Bài này giải thích DPI, CPI và eDPI dễ hiểu, gợi ý mức DPI để bắt đầu khi chơi game và làm việc, và so sánh cách ba chuột đã có review — Logitech G502 X LIGHTSPEED, VXE R1 SE và Razer Basilisk V3 — xử lý DPI.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "Trả lời nhanh",
+      "content": "**DPI (dots per inch)** là số \"điểm đếm\" chuột gửi về máy cho mỗi inch bạn di chuyển. DPI càng cao, con trỏ đi càng xa với cùng một chuyển động tay.\n\n- **Khi chơi game**, phần lớn người chơi dùng khoảng **400–1.600 DPI** và chỉnh thêm bằng độ nhạy trong game.\n- **Khi dùng hằng ngày**, **800–1.600 DPI** cho cảm giác tự nhiên trên màn hình 1080p hoặc 1440p; màn hình 4K hoặc nhiều màn hình có thể hợp hơn ở **1.600–3.200 DPI**.\n- **DPI tối đa** (18.000, 26.000, 44.000…) chủ yếu là con số quảng cáo. Bạn gần như không bao giờ dùng tới, và nó không làm chuột chính xác hơn ở mức thường dùng.\n\nHãy chọn mức DPI giúp bạn di chuột thoải mái, rồi giữ nguyên đủ lâu để tay quen."
+    },
+    {
+      "title": "DPI thực ra là gì (và DPI khác CPI thế nào)",
+      "content": "Về kỹ thuật, thuật ngữ đúng là **CPI — counts per inch**: cảm biến gửi một số lượng \"count\" cho mỗi inch di chuyển, và máy tính chuyển số đó thành chuyển động của con trỏ hoặc góc nhìn trong game. Phần lớn hãng, gồm Logitech và Razer, gọi luôn là DPI. Trên thực tế hai khái niệm này là một.\n\nVí dụ: ở **800 DPI**, di chuột 1 inch (2,54 cm) gửi 800 count. Trên desktop với thiết lập Windows mặc định, con trỏ đi khoảng 800 pixel. Ở **1.600 DPI**, cùng chuyển động 1 inch đó đưa con trỏ đi khoảng 1.600 pixel — xa gấp đôi.\n\nDPI **không phải** là:\n\n- **Độ chính xác.** Chuột 26.000 DPI không chính xác hơn chuột 800 DPI; nó chỉ nhạy hơn.\n- **Polling rate.** Polling rate (1000Hz, 8000Hz…) là số lần chuột báo về máy mỗi giây. DPI là mỗi lần báo tương ứng bao nhiêu chuyển động."
+    },
+    {
+      "title": "DPI, độ nhạy trong game và eDPI",
+      "content": "Trong game, tốc độ cuối cùng phụ thuộc hai thiết lập:\n\n- **DPI** — chỉnh trên chuột (bằng phần mềm hoặc nút DPI).\n- **Độ nhạy trong game** — chỉnh trong game.\n\nNhân hai số này được **eDPI (effective DPI)**: `eDPI = DPI × độ nhạy trong game`. Ví dụ 800 DPI với độ nhạy 0,35 trong Valorant cho eDPI 280. Hai người chơi cùng eDPI trong cùng một game sẽ xoay góc nhìn nhanh như nhau, dù một người dùng 400 DPI và người kia 1.600.\n\nVì vậy chỉ chép DPI của tuyển thủ là chưa đủ — bạn cần cả độ nhạy trong game của họ. Nhiều người chơi FPS còn dùng **cm/360**: cần di chuột bao nhiêu centimet để xoay 360° trong game. Độ nhạy thấp (nhiều cm cho một vòng 360) giúp ngắm tinh hơn nhưng cần lót chuột lớn hơn."
+    },
+    {
+      "title": "Nên dùng DPI bao nhiêu?",
+      "content": "Các mức để bắt đầu — chỉnh lại theo cảm nhận:\n\n| Mục đích | DPI gợi ý | Ghi chú |\n|---|---|---|\n| FPS cạnh tranh (Valorant, CS2, Apex) | 400–1.600 | Độ nhạy trong game thấp, ngắm bằng cả cánh tay, lót chuột lớn |\n| MMO / MOBA / chiến thuật | 800–1.600 | Click chính xác khắp màn hình; macro quan trọng hơn DPI |\n| Văn phòng, web, lập trình trên 1080p/1440p | 800–1.600 | Con trỏ vừa nhanh, không bị trượt quá đích |\n| Màn hình 4K hoặc nhiều màn hình | 1.600–3.200 | Bớt phải di tay khi đi qua desktop lớn |\n| Chỉnh ảnh, thiết kế | 800–1.600 + một mức \"chính xác\" thấp hơn | Dùng nút DPI-shift khi làm chi tiết |\n\nCách thử thực tế: đặt DPI, rồi kiểm tra xem bạn có kéo con trỏ từ mép này sang mép kia màn hình trong một lần di thoải mái mà không phải nhấc chuột — và vẫn dừng chính xác trên một nút nhỏ hay không. Nếu hay trượt quá đích, giảm DPI; nếu cứ phải nhấc chuột, tăng DPI."
+    },
+    {
+      "title": "DPI trên ba chuột đã có review",
+      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | [VXE R1 SE](/reviews/vxe-r1-se) | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| Loại | Chuột đa dụng không dây, nhiều nút | Chuột FPS không dây siêu nhẹ | Chuột công thái học có dây |\n| Dải DPI | 100–25.600 lúc ra mắt; Logitech hiện ghi HERO 44K sau bản cập nhật firmware 2026 | Tối đa 18.000 (PAW3395 SE, theo listing nhà bán lẻ) | Tối đa 26.000 (Focus+, theo Razer) |\n| Cách đổi DPI | Phần mềm G HUB, nút DPI trên chuột, nút DPI-Shift dưới ngón cái | Nút DPI trên chuột, web driver ATK hub | Razer Synapse, nút DPI, nút cò đa năng dưới ngón cái |\n| Hợp với | Vừa chơi game vừa làm việc, cần nhiều nút | FPS cạnh tranh với ngân sách thấp | MMO/MOBA, macro, làm việc, RGB |\n| Trọng lượng | 102 g (bản đen) | Khoảng 51–55 g | 101 g |\n\nCả ba đều có DPI tối đa vượt xa mức bạn thực sự dùng. Khác biệt đáng quan tâm là dáng chuột, trọng lượng, số nút và kết nối:\n\n- **Logitech G502 X LIGHTSPEED**: giữ nút DPI-Shift để tạm giảm DPI — tiện khi bắn tỉa trong game hoặc chọn vùng chính xác khi chỉnh ảnh.\n- **VXE R1 SE**: nặng khoảng 51–55 g, hợp vẩy chuột nhanh ở DPI thấp; mức tối đa 18.000 thấp hơn hai mẫu kia nhưng không ảnh hưởng khi dùng thật.\n- **Razer Basilisk V3**: nút cò dưới ngón cái dùng làm nút giảm độ nhạy tạm thời được, và con lăn HyperScroll quay tự do tiện khi đọc tài liệu dài.\n\nZero Reviews chưa trực tiếp dùng ba chuột này; thông tin lấy từ thông số hãng và các nguồn trong từng bài review."
+    },
+    {
+      "title": "Cách chỉnh DPI đúng",
+      "content": "1. **Chỉnh DPI trong phần mềm chuột** (Logitech G HUB, Razer Synapse, ATK hub cho VXE) hoặc bấm nút DPI để đổi giữa các mức. Phần lớn phần mềm cho lưu nhiều mức DPI, thường kèm bộ nhớ onboard để dùng được trên máy khác.\n2. **Để tốc độ con trỏ của Windows ở mức mặc định (giữa)** để Windows không nhân hay chia chuyển động.\n3. **Tắt \"Enhance pointer precision\" khi chơi game.** Tùy chọn này của Windows là một dạng gia tốc chuột: di chuột càng nhanh con trỏ càng đi xa, khiến ngắm kém ổn định. (Mouse settings → Additional mouse settings → Pointer Options.)\n4. **Chỉnh độ nhạy trong game**, không chỉ DPI, để có tốc độ phù hợp từng game.\n5. **Giữ nguyên ít nhất một tuần.** Đổi DPI mỗi ngày khiến tay không quen được."
+    },
+    {
+      "title": "Những hiểu lầm và lỗi hay gặp về DPI",
+      "content": "- **\"DPI tối đa càng cao chuột càng tốt.\"** DPI tối đa chủ yếu là cuộc đua thông số. Cảm biến hiện nay của các hãng lớn đều chính xác ở mức thường dùng.\n- **\"Tuyển thủ dùng DPI cao.\"** Nhiều tuyển thủ FPS dùng 400 hoặc 800 DPI với độ nhạy trong game thấp.\n- **Nhầm DPI với polling rate.** Polling 8000Hz và 26.000 DPI là hai thông số không liên quan.\n- **Để bật gia tốc chuột.** Cùng một chuyển động tay sẽ cho kết quả khác nhau tùy tốc độ.\n- **Chép DPI của người khác mà không chép độ nhạy trong game.** Hãy so bằng eDPI hoặc cm/360.\n- **DPI rất cao kèm độ nhạy rất thấp.** Thường không hại gì với cảm biến hiện đại, nhưng cũng không có lợi — và khiến con trỏ trên desktop bị giật, khó kiểm soát."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Bài viết dựa trên:\n\n- Thông số hãng của Logitech G502 X LIGHTSPEED (Logitech), VXE R1 SE (ATK và listing nhà bán lẻ) và Razer Basilisk V3 (Razer), đã tổng hợp trong các bài review của Zero Reviews.\n- Bài hỗ trợ của Logitech về cách đổi DPI trong G HUB.\n- Các bài giải thích DPI, CPI và eDPI của PC Gamer, Windows Central và ProSettings.net.\n- Giải thích về \"Enhance pointer precision\" là gia tốc chuột của How-To Geek và Microsoft Q&A.\n\nZero Reviews chưa trực tiếp sử dụng ba chuột này. Thông tin cập nhật tháng 11/2026. Các mức DPI gợi ý chỉ để bắt đầu, không phải quy tắc cứng."
+    }
+  ],
+  "faq": [
+    {
+      "question": "DPI trên chuột nghĩa là gì?",
+      "answer": "DPI (dots per inch), chính xác hơn là CPI (counts per inch), là số điểm đếm chuyển động chuột gửi về máy cho mỗi inch bạn di chuyển. DPI càng cao, con trỏ đi càng xa với cùng chuyển động tay."
+    },
+    {
+      "question": "DPI càng cao càng tốt phải không?",
+      "answer": "Không. DPI cao chỉ có nghĩa là nhạy hơn, không phải chính xác hơn. Phần lớn game thủ dùng 400–1.600 DPI, còn các mức tối đa như 18.000 hay 26.000 DPI hầu như không dùng tới."
+    },
+    {
+      "question": "Chơi game nên để DPI bao nhiêu?",
+      "answer": "Với FPS cạnh tranh, 400–1.600 DPI kèm độ nhạy trong game thấp là phổ biến. Với MMO, MOBA và game nói chung, 800–1.600 DPI hợp với đa số. So sánh thiết lập bằng eDPI (DPI × độ nhạy trong game)."
+    },
+    {
+      "question": "Làm việc hằng ngày nên để DPI bao nhiêu?",
+      "answer": "Khoảng 800–1.600 DPI trên màn hình 1080p hoặc 1440p. Với màn hình 4K hoặc nhiều màn hình, 1.600–3.200 DPI giúp bớt di tay. Để tốc độ con trỏ của Windows ở mức mặc định."
+    },
+    {
+      "question": "DPI và polling rate khác nhau thế nào?",
+      "answer": "DPI là mỗi lần báo tương ứng bao nhiêu chuyển động; polling rate là số lần chuột báo về máy mỗi giây (ví dụ 1000Hz). Đây là hai thông số riêng biệt."
+    },
+    {
+      "question": "Nên chọn G502 X LIGHTSPEED, VXE R1 SE hay Basilisk V3?",
+      "answer": "Chọn theo nhu cầu, không theo DPI. VXE R1 SE hợp FPS cạnh tranh giá rẻ nhờ nặng khoảng 51–55 g; Logitech G502 X LIGHTSPEED là chuột đa dụng không dây nhiều nút; Razer Basilisk V3 là chuột công thái học có dây cho MMO/MOBA, macro và làm việc."
+    }
+  ],
+  "relatedPosts": ["logitech-g502-x-lightspeed", "vxe-r1-se", "razer-basilisk-v3"],
+  "seo": {
+    "metaTitle": "DPI Chuột Là Gì? Nên Để DPI Bao Nhiêu Khi Chơi Game?",
+    "metaDescription": "DPI chuột là gì? Giải thích DPI, CPI, eDPI, mức DPI nên dùng khi chơi game và làm việc, và cách G502 X LIGHTSPEED, VXE R1 SE, Basilisk V3 chỉnh DPI.",
+    "keywords": [
+      "dpi chuột là gì",
+      "dpi là gì",
+      "nên để dpi bao nhiêu",
+      "dpi chơi game",
+      "dpi và cpi",
+      "edpi là gì"
+    ]
+  }
+}

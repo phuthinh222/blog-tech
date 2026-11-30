@@ -1,0 +1,74 @@
+{
+  "slug": "what-is-mouse-dpi",
+  "title": "鼠标 DPI 是什么？游戏和日常使用的简明指南",
+  "excerpt": "DPI 表示鼠标每移动一英寸，光标移动多远——而不是鼠标有多精准。本文用通俗的方式解释 DPI、CPI 和 eDPI，给出游戏和日常工作的起始设置建议，并介绍我们评测过的三款鼠标——Logitech G502 X LIGHTSPEED、VXE R1 SE 和 Razer Basilisk V3——在 DPI 方面的表现。",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "简短回答",
+      "content": "**DPI（每英寸点数）**是鼠标每移动一英寸向电脑报告的\"计数\"数量。DPI 越高，同样的手部动作光标移动得越远。\n\n- **玩游戏时**，大多数玩家使用约 **400–1,600 DPI**，再用游戏内灵敏度微调。\n- **日常使用时**，在 1080p 或 1440p 屏幕上 **800–1,600 DPI** 感觉比较自然；4K 屏幕或多屏环境可能更适合 **1,600–3,200 DPI**。\n- **最高 DPI**（18,000、26,000、44,000……）主要是宣传数字。你几乎用不到，而且它不会让鼠标在常用设置下更精准。\n\n选一个移动舒适的 DPI，然后保持足够长的时间，形成肌肉记忆。"
+    },
+    {
+      "title": "DPI 到底是什么（DPI 与 CPI 的区别）",
+      "content": "从技术上讲，准确的说法是 **CPI——每英寸计数**：传感器每移动一英寸报告一定数量的计数，电脑再把这些计数转换成光标或游戏视角的移动。包括 Logitech 和 Razer 在内的大多数品牌都直接称之为 DPI。实际上两者指的是同一件事。\n\n例如：在 **800 DPI** 下，鼠标移动 1 英寸（2.54 cm）会发送 800 个计数。在默认 Windows 设置的桌面上，光标大约移动 800 像素。在 **1,600 DPI** 下，同样移动 1 英寸，光标约移动 1,600 像素——远一倍。\n\nDPI **不是**：\n\n- **精准度。** 26,000 DPI 的鼠标并不比 800 DPI 的更精准，只是更灵敏。\n- **回报率。** 回报率（1000Hz、8000Hz……）是鼠标每秒向电脑报告的次数。DPI 是每次报告代表多少移动量。"
+    },
+    {
+      "title": "DPI、游戏内灵敏度和 eDPI",
+      "content": "在游戏中，最终速度取决于两个设置：\n\n- **DPI**——在鼠标上设置（通过软件或 DPI 键）。\n- **游戏内灵敏度**——在游戏里设置。\n\n两者相乘就是 **eDPI（有效 DPI）**：`eDPI = DPI × 游戏内灵敏度`。例如在 Valorant 中 800 DPI 搭配 0.35 灵敏度，eDPI 为 280。同一款游戏中 eDPI 相同的两名玩家转身速度相同，即使一人用 400 DPI、另一人用 1,600 DPI。\n\n所以只照搬职业选手的 DPI 是不够的——还需要他们的游戏内灵敏度。很多 FPS 玩家还会用 **cm/360**：在游戏中转 360° 需要移动鼠标多少厘米。灵敏度越低（每 360° 需要的厘米越多），瞄准越精细，但需要更大的鼠标垫。"
+    },
+    {
+      "title": "DPI 应该设多少？",
+      "content": "以下是起始建议——按个人感受调整：\n\n| 用途 | 建议 DPI | 说明 |\n|---|---|---|\n| 竞技 FPS（Valorant、CS2、Apex） | 400–1,600 | 较低游戏灵敏度，用手臂瞄准，大鼠标垫 |\n| MMO / MOBA / 策略 | 800–1,600 | 在整个屏幕上精确点击；宏比 DPI 更重要 |\n| 1080p/1440p 上办公、上网、编程 | 800–1,600 | 光标速度舒适，不容易冲过头 |\n| 4K 显示器或多屏 | 1,600–3,200 | 跨越大桌面时减少手部移动 |\n| 修图、设计 | 800–1,600 + 一个更低的\"精细\"档 | 精细操作时使用 DPI 切换键 |\n\n实用方法：设好 DPI 后，检查能否一次舒适地把光标从屏幕一边移到另一边而不用抬起鼠标——同时还能准确停在一个小按钮上。如果经常冲过头就调低；如果总要抬鼠标就调高。"
+    },
+    {
+      "title": "我们评测过的三款鼠标的 DPI",
+      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | [VXE R1 SE](/reviews/vxe-r1-se) | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| 类型 | 多按键无线全能鼠标 | 超轻无线 FPS 鼠标 | 有线人体工学鼠标 |\n| DPI 范围 | 发布时 100–25,600；2026 年固件更新后 Logitech 现标为 HERO 44K | 最高 18,000（PAW3395 SE，据零售商页面） | 最高 26,000（Focus+，据 Razer） |\n| 调整 DPI 的方式 | G HUB 软件、鼠标上的 DPI 键、拇指下方的 DPI-Shift 键 | 鼠标上的 DPI 键、ATK hub 网页驱动 | Razer Synapse、DPI 键、拇指下方的多功能扳机键 |\n| 适合 | 游戏兼办公，需要很多按键 | 预算有限的竞技 FPS | MMO/MOBA、宏、办公、RGB |\n| 重量 | 102 g（黑色） | 约 51–55 g | 101 g |\n\n三款的最高 DPI 都远超实际使用。真正重要的区别是造型、重量、按键和连接方式：\n\n- **Logitech G502 X LIGHTSPEED**：按住 DPI-Shift 键可临时降低 DPI——适合游戏中狙击或修图时精确选区。\n- **VXE R1 SE**：约 51–55 g，适合低 DPI 下快速甩枪；18,000 的上限低于另两款，但实际使用中没有影响。\n- **Razer Basilisk V3**：拇指扳机键可作为临时降灵敏度键，无极 HyperScroll 滚轮方便浏览长文档。\n\nZero Reviews 没有实际使用过这些鼠标；信息来自厂商参数和各评测中的来源。"
+    },
+    {
+      "title": "如何正确设置 DPI",
+      "content": "1. **在鼠标软件中设置 DPI**（Logitech G HUB、Razer Synapse、VXE 的 ATK hub），或用 DPI 键在预设档位间切换。大多数软件可保存多个 DPI 档位，通常带板载内存，换电脑也能用。\n2. **将 Windows 指针速度保持在默认的中间位置**，避免 Windows 缩放你的移动。\n3. **玩游戏时关闭\"提高指针精确度\"（Enhance pointer precision）。** 这个 Windows 选项是一种鼠标加速：移动越快光标走得越远，会让瞄准不稳定。（鼠标设置 → 其他鼠标设置 → 指针选项。）\n4. **调整游戏内灵敏度**，而不只是 DPI，让每款游戏都有合适的速度。\n5. **至少坚持一周。** 每天改 DPI 会让肌肉记忆无法形成。"
+    },
+    {
+      "title": "关于 DPI 的常见误区",
+      "content": "- **\"最高 DPI 越高鼠标越好。\"** 最高 DPI 主要是参数竞赛。主流品牌的现有传感器在常用设置下都很精准。\n- **\"职业选手都用高 DPI。\"** 很多竞技 FPS 选手使用 400 或 800 DPI，搭配较低的游戏内灵敏度。\n- **把 DPI 和回报率混为一谈。** 8000Hz 回报率和 26,000 DPI 是两个无关的参数。\n- **开着鼠标加速。** 同样的手部动作会因速度不同而产生不同结果。\n- **只照搬别人的 DPI，不管游戏内灵敏度。** 应该比较 eDPI 或 cm/360。\n- **极高 DPI 搭配极低灵敏度。** 对现代传感器通常无害，但也没有好处——还会让桌面光标显得过于灵敏、难以控制。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "本文参考了：\n\n- Logitech G502 X LIGHTSPEED（Logitech）、VXE R1 SE（ATK 及零售商页面）和 Razer Basilisk V3（Razer）的厂商参数，已整理在我们的评测中。\n- Logitech 关于在 G HUB 中修改 DPI 的支持文章。\n- PC Gamer、Windows Central 和 ProSettings.net 关于 DPI、CPI 和 eDPI 的解释文章。\n- How-To Geek 和 Microsoft Q&A 关于 Windows\"提高指针精确度\"即鼠标加速的说明。\n\nZero Reviews 没有实际使用过这些鼠标。信息截至 2026 年 11 月。建议的 DPI 范围只是起点，不是硬性规定。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "鼠标的 DPI 是什么意思？",
+      "answer": "DPI（每英寸点数），更准确地说是 CPI（每英寸计数），表示鼠标每移动一英寸报告的移动计数。DPI 越高，同样的手部动作光标移动得越远。"
+    },
+    {
+      "question": "DPI 越高越好吗？",
+      "answer": "不是。DPI 高只代表更灵敏，不代表更精准。大多数玩家使用 400–1,600 DPI，18,000 或 26,000 这样的最高值几乎用不到。"
+    },
+    {
+      "question": "玩游戏 DPI 设多少最好？",
+      "answer": "竞技 FPS 常用 400–1,600 DPI 搭配较低的游戏内灵敏度。MMO、MOBA 和一般游戏，800–1,600 DPI 适合大多数人。比较设置时请用 eDPI（DPI × 游戏内灵敏度）。"
+    },
+    {
+      "question": "日常办公 DPI 设多少？",
+      "answer": "在 1080p 或 1440p 显示器上约 800–1,600 DPI。4K 屏幕或多屏环境下，1,600–3,200 DPI 可以减少手部移动。Windows 指针速度保持默认中间档。"
+    },
+    {
+      "question": "DPI 和回报率有什么区别？",
+      "answer": "DPI 是每次报告代表多少移动量；回报率是鼠标每秒发送多少次报告（例如 1000Hz）。两者是独立的参数。"
+    },
+    {
+      "question": "G502 X LIGHTSPEED、VXE R1 SE 和 Basilisk V3 该选哪款？",
+      "answer": "按用途选，而不是按 DPI。VXE R1 SE 约 51–55 g，适合预算有限的竞技 FPS；Logitech G502 X LIGHTSPEED 是多按键无线全能鼠标；Razer Basilisk V3 是适合 MMO/MOBA、宏和办公的有线人体工学鼠标。"
+    }
+  ],
+  "relatedPosts": ["logitech-g502-x-lightspeed", "vxe-r1-se", "razer-basilisk-v3"],
+  "seo": {
+    "metaTitle": "鼠标 DPI 是什么？游戏和日常使用指南",
+    "metaDescription": "鼠标 DPI 是什么？解释 DPI、CPI 和 eDPI，游戏和日常使用该设多少 DPI，以及 G502 X LIGHTSPEED、VXE R1 SE、Basilisk V3 如何调整 DPI。",
+    "keywords": ["鼠标 DPI 是什么", "DPI 设置多少", "游戏 DPI", "DPI 和 CPI", "eDPI"]
+  }
+}
