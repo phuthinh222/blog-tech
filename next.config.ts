@@ -43,13 +43,6 @@ const nextConfig: NextConfig = {
     ])
 
     return [
-      { source: "/affiliate-disclosure", destination: "/editorial-policy", permanent: true },
-      { source: "/en/affiliate-disclosure", destination: "/editorial-policy", permanent: true },
-      {
-        source: "/:locale(vi|zh)/affiliate-disclosure",
-        destination: "/:locale/editorial-policy",
-        permanent: true,
-      },
       ...bySlug,
       ...guideBySlug,
       ...Object.entries({
