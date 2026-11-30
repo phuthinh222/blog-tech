@@ -1,0 +1,79 @@
+{
+  "slug": "how-to-choose-a-gaming-mouse",
+  "title": "How to Choose a Gaming Mouse: Grip, Weight & Wireless",
+  "excerpt": "Sensor specs are the least useful way to choose a gaming mouse — almost every current sensor is accurate enough. What changes how a mouse feels in a match is how you hold it, how heavy it is, how it connects and what you can spend. This guide walks through those four decisions in order, with a quick-pick table and examples from mice we've covered.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "sections": [
+    {
+      "title": "The short answer: decide in this order",
+      "content": "Make four decisions, in this order. Each one rules out a big part of the market before you compare spec sheets.\n\n| Decision | What to check | Why it comes first |\n|---|---|---|\n| 1. Grip and hand size | Palm, claw or fingertip; hand length in cm | A mouse that doesn't fit your hand stays uncomfortable whatever its sensor |\n| 2. Weight | Under ~65 g, 65–90 g or 100 g+ | Changes how fast you can flick and stop |\n| 3. Connection | Wired, 2.4 GHz wireless, Bluetooth | Affects latency, cable drag and battery care |\n| 4. Budget | Under $30, $30–80, $80+ | Decides brand, software, build and warranty — not basic accuracy |\n\nOnly after these four should you look at sensor numbers, polling rates and extras like RGB."
+    },
+    {
+      "title": "Step 1: Your grip and hand size",
+      "content": "Most people hold a mouse in one of three ways:\n\n- **Palm grip**: your whole hand rests on the mouse. You need a longer, taller body that fills your palm.\n- **Claw grip**: fingers arched, only the heel of your palm touches the back. A shorter mouse with a rear hump works best.\n- **Fingertip grip**: only your fingertips touch the mouse and your palm floats. Small, light, low mice are easiest to control.\n\nNot sure which one you use? Our guide [Palm vs. Claw vs. Fingertip](/guides/palm-vs-claw-vs-fingertip-grip) has a one-minute self-test.\n\nThen measure your hand. Logitech suggests measuring from the crease at the base of your palm to the tip of your middle finger, and RTINGS uses a similar wrist-to-fingertip measurement in its mouse reviews. A common rule of thumb — not a manufacturer standard — is under about 17 cm for small mice, 17–19 cm for medium and over 19 cm for large. A claw or fingertip grip lets you use a smaller mouse than your hand size suggests; a palm grip usually needs one that matches it."
+    },
+    {
+      "title": "Step 2: Weight — ultralight or heavier?",
+      "content": "Weight changes how quickly the mouse starts and stops. There's no \"correct\" weight, but these bands are a useful starting point:\n\n| Weight | Feels like | Usually suits |\n|---|---|---|\n| Under ~65 g | Very quick to flick and stop; little arm fatigue | FPS players, low sensitivity, claw/fingertip grips |\n| ~65–90 g | Balanced; most mainstream mice | Mixed genres, players unsure what they prefer |\n| 100 g and up | Planted and stable, slower to flick | MMO/MOBA, palm grips, players who like resistance |\n\nUltralight mice are not automatically better. If you play at high sensitivity with mostly wrist movements, or you like a mouse that stays where you leave it, a heavier one can feel more controlled. And very light mice often achieve their weight by dropping buttons, RGB or extra battery capacity."
+    },
+    {
+      "title": "Step 3: Wired, 2.4 GHz wireless or Bluetooth?",
+      "content": "- **Wired**: cheapest, never needs charging, but the cable can drag on the desk. A flexible \"paracord\"-style cable or a mouse bungee helps.\n- **2.4 GHz wireless (USB receiver)**: the right choice for gaming. Current 2.4 GHz gaming mice from major brands are designed for gaming latency, and you lose cable drag. You do need to charge it — check the rated battery life and whether it charges over USB-C.\n- **Bluetooth**: convenient for laptops and tablets because it needs no receiver, but it's not meant for competitive gaming. Use it for work and switch to the 2.4 GHz receiver to play.\n\nTri-mode mice (2.4 GHz + Bluetooth + USB-C cable) cover all three. Polling rate is a secondary decision: 1,000 Hz is the long-standing standard, while 4,000–8,000 Hz modes mainly benefit high-refresh-rate monitors and usually cost more battery life — and sometimes a separate receiver."
+    },
+    {
+      "title": "Step 4: Set a budget — what each tier really buys",
+      "content": "| Budget | What you typically get | What you typically give up |\n|---|---|---|\n| Under $30 | Light wireless mice with modern PixArt sensors from brands like VXE/ATK | Polished software, clear warranty terms, consistent specs across listings |\n| $30–80 | Big-brand wireless mice, better software, more reliable support | Top-end polling rates, premium materials |\n| $80+ | Flagship sensors, 4K–8K polling, more buttons, longer battery life, wireless charging on some models | Value — the gains are small for most players |\n\nAccuracy is no longer the main reason to spend more. You're paying for brand support, software, build quality and features like extra buttons or wireless charging."
+    },
+    {
+      "title": "Quick picks: which mouse for which player?",
+      "content": "Here's how the mice we've covered fit the four decisions. Zero Technology hasn't used these mice; the details come from manufacturer specs and the sources in each review.\n\n| You are… | Consider | Why |\n|---|---|---|\n| FPS player on a tight budget, claw or fingertip grip | [VXE R1 SE](/reviews/vxe-r1-se) | About 51–55 g, tri-mode, PAW3395 SE sensor; ATK lists the SE+ at $18.98 (Nov 2026) |\n| FPS player who wants a big brand, small-to-medium hands | [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) | 59 g, LIGHTSPEED + Bluetooth + USB-C, HERO 44K; $79.99 list |\n| MMO/MOBA player or right-handed palm grip, medium-to-large hands | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | 13 programmable controls, 131 × 79 mm body, about 140 h battery; 102 g; $159.99 list |\n\nOn paper, the G305 X SUPERLIGHT (about 117 × 64 × 38 mm) and the VXE R1 SE (about 121 × 64 × 38 mm) are close in size, so if one shape suits you the other probably will too. The G502 X is far larger and heavier — a different tool for a different player."
+    },
+    {
+      "title": "Common mistakes when buying a gaming mouse",
+      "content": "- **Buying on DPI.** 26,000 or 44,000 DPI looks impressive, but most players use 400–1,600 DPI. Every current sensor from major brands tracks accurately at those settings.\n- **Copying a pro player's mouse.** Their hand size and grip may be nothing like yours. Start with your own measurements.\n- **Assuming lighter is always better.** Ultralight helps fast flicks, but heavier mice can feel steadier for tracking and in MMOs.\n- **Gaming over Bluetooth.** Plug in the 2.4 GHz receiver when you play.\n- **Ignoring shape for right- or left-handed use.** Ergonomic mice like the G502 X are right-handed; left-handers need a symmetrical shape.\n- **Forgetting the mousepad.** A worn or too-small pad can make a good mouse feel bad, especially at low sensitivity."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "Zero Technology has not used these mice directly. This guide was compiled in November 2026 from manufacturer specifications, published grip and testing guides, and our own review pages for the Logitech G305 X SUPERLIGHT, Logitech G502 X LIGHTSPEED and VXE R1 SE. Prices change often; warranty varies by region.\n\n- [Logitech — Find the right mouse for your hand size](https://www.logitech.com/en-ca/ergo/mouse-hand-size)\n- [RTINGS — Mouse design and ergonomics tests](https://www.rtings.com/mouse/tests/design/ergonomics)\n- [Corsair — Mouse grips explained: fingertip vs palm vs claw](https://www.corsair.com/us/en/explorer/gamer/mice/mouse-grips-explained-fingertip-vs-palm-vs-claw/)\n- [Glorious — Gaming mouse buying guide](https://www.gloriousgaming.com/blogs/guides-resources/gaming-mouse-buying-guide)\n- [Logitech G — G305 X SUPERLIGHT](https://www.logitechg.com/en-us/shop/p/g305-x-superlight.910-007737)\n- [Tom's Hardware — Logitech G502 X LIGHTSPEED review](https://www.tomshardware.com/peripherals/gaming-mice/logitech-g502-x-lightspeed-review)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the most important thing when choosing a gaming mouse?",
+      "answer": "Fit. Match the mouse's size and shape to your grip (palm, claw or fingertip) and your hand length first. Almost every current gaming sensor is accurate enough, so a mouse that fits will help you more than a higher DPI number."
+    },
+    {
+      "question": "Is a lighter gaming mouse always better?",
+      "answer": "No. Mice under about 65 g are quicker to flick and stop, which helps many FPS players, but heavier mice can feel steadier for tracking and suit MMO, MOBA and palm-grip players. Weight is a preference, not a spec to maximize."
+    },
+    {
+      "question": "Is wireless good enough for competitive gaming?",
+      "answer": "Yes, over a 2.4 GHz receiver. Current 2.4 GHz gaming mice from major brands are built for gaming latency. Bluetooth is different: use it for laptops and work, not for competitive play."
+    },
+    {
+      "question": "How much DPI do I need?",
+      "answer": "Far less than the box suggests. Most players use roughly 400–1,600 DPI and adjust in-game sensitivity. A higher maximum DPI doesn't make a mouse more accurate at the settings you'll actually use."
+    },
+    {
+      "question": "Do I need a 4,000 or 8,000 Hz polling rate?",
+      "answer": "Not for most players. 1,000 Hz is the long-standing standard. Higher polling mainly benefits very high-refresh-rate monitors, drains the battery faster and sometimes needs a separate receiver, like Logitech's PRO LIGHTSPEED receiver for the G305 X SUPERLIGHT."
+    },
+    {
+      "question": "Which mouse suits a palm grip with large hands?",
+      "answer": "Look for a long, tall body around 125–130 mm or more. Among the mice we've covered, the Logitech G502 X LIGHTSPEED (131.4 × 79.2 × 41.1 mm) suits right-handed palm grips with medium to large hands; the G305 X SUPERLIGHT and VXE R1 SE are better for claw and fingertip grips."
+    }
+  ],
+  "relatedPosts": ["logitech-g305-x-superlight", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "seo": {
+    "metaTitle": "How to Choose a Gaming Mouse: Grip, Weight & Wireless",
+    "metaDescription": "How to choose a gaming mouse: match grip and hand size, pick a weight, choose wired, 2.4 GHz or Bluetooth, and set a budget, with quick picks for FPS and MMO players.",
+    "keywords": [
+      "how to choose a gaming mouse",
+      "gaming mouse buying guide",
+      "gaming mouse weight",
+      "wireless gaming mouse",
+      "mouse grip"
+    ]
+  }
+}

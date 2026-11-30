@@ -1,0 +1,73 @@
+{
+  "slug": "how-to-choose-a-gaming-mouse",
+  "title": "游戏鼠标怎么选：握法、重量与无线连接",
+  "excerpt": "传感器参数是挑选游戏鼠标时最没用的依据——如今几乎所有传感器都足够精准。真正影响手感的是你怎么握、鼠标多重、怎么连接，以及你的预算。本文按顺序讲清这四个决定，并附快速选择表和本站已评测鼠标的例子。",
+  "category": "gaming-gear",
+  "publishedAt": "2026-11-30",
+  "sections": [
+    {
+      "title": "简短回答：按这个顺序做决定",
+      "content": "按顺序做四个决定。每一步都会在你对比参数表之前排除掉大部分产品。\n\n| 决定 | 要检查什么 | 为什么先做 |\n|---|---|---|\n| 1. 握法与手长 | 趴握、抓握还是指握；手长（厘米） | 不合手的鼠标，传感器再好也不舒服 |\n| 2. 重量 | 约 65 g 以下、65–90 g、100 g 以上 | 决定甩枪和急停的速度 |\n| 3. 连接方式 | 有线、2.4 GHz 无线、蓝牙 | 影响延迟、线材拖拽和充电 |\n| 4. 预算 | 30 美元以下、30–80 美元、80 美元以上 | 决定品牌、软件、做工和保修——而不是基本精度 |\n\n完成这四步之后，再去看 DPI、回报率和 RGB 等。"
+    },
+    {
+      "title": "第 1 步：握法与手的大小",
+      "content": "大多数人用以下三种方式之一握鼠标：\n\n- **趴握（Palm）**：整个手掌放在鼠标上。需要更长、更高的鼠标来填满手掌。\n- **抓握（Claw）**：手指弓起，只有掌根贴着鼠标尾部。较短、尾部有隆起的鼠标最合适。\n- **指握（Fingertip）**：只有指尖接触鼠标，手掌悬空。小巧、轻、低矮的鼠标最好控制。\n\n不确定自己是哪种？可以看我们的指南 [趴握、抓握还是指握](/guides/palm-vs-claw-vs-fingertip-grip)，里面有一分钟自测方法。\n\n然后量一下手长。Logitech 建议从掌根横纹量到中指指尖，RTINGS 在鼠标评测中也采用类似的手腕到指尖测量。常见的经验值（并非厂商标准）是：约 17 cm 以下适合小鼠标，17–19 cm 适合中等，19 cm 以上适合大鼠标。抓握或指握可以用比手长对应尺寸更小的鼠标；趴握通常需要尺寸匹配的鼠标。"
+    },
+    {
+      "title": "第 2 步：重量——超轻还是更重？",
+      "content": "重量决定鼠标启动和停下的快慢。没有所谓\"正确\"的重量，但下面的区间是不错的起点：\n\n| 重量 | 手感 | 通常适合 |\n|---|---|---|\n| 约 65 g 以下 | 甩动和急停都很快，手臂不易累 | FPS 玩家、低灵敏度、抓握/指握 |\n| 约 65–90 g | 平衡；大多数主流鼠标 | 多类型游戏、还不确定偏好的玩家 |\n| 100 g 以上 | 沉稳，甩动较慢 | MMO/MOBA、趴握、喜欢有阻力的玩家 |\n\n超轻鼠标并不一定更好。如果你用高灵敏度、主要靠手腕，或者喜欢松手后鼠标纹丝不动，较重的鼠标可能更好控制。而且很轻的鼠标往往是靠减少按键、RGB 或电池容量来减重的。"
+    },
+    {
+      "title": "第 3 步：有线、2.4 GHz 无线还是蓝牙？",
+      "content": "- **有线**：最便宜，无需充电，但线可能在桌上拖拽。柔软的伞绳线或理线器可以缓解。\n- **2.4 GHz 无线（USB 接收器）**：玩游戏的正确选择。各大品牌现有的 2.4 GHz 游戏鼠标都是为游戏延迟设计的，而且没有线材拖拽。代价是需要充电——留意官方续航以及是否支持 USB-C 充电。\n- **蓝牙**：连笔记本、平板很方便，无需接收器，但不适合竞技游戏。办公时用蓝牙，玩游戏时换回 2.4 GHz 接收器。\n\n三模鼠标（2.4 GHz + 蓝牙 + USB-C 有线）三者兼备。回报率是次要决定：1,000 Hz 是长期以来的标准，4,000–8,000 Hz 主要对超高刷新率显示器有意义，通常更耗电，有时还需要单独的接收器。"
+    },
+    {
+      "title": "第 4 步：确定预算——每个价位到底买到什么",
+      "content": "| 预算 | 通常能得到 | 通常要放弃 |\n|---|---|---|\n| 30 美元以下 | VXE/ATK 等品牌的轻量无线鼠标，搭载新款 PixArt 传感器 | 完善的软件、清晰的保修条款、各渠道一致的参数 |\n| 30–80 美元 | 大品牌无线鼠标，更好的软件和更可靠的售后 | 最高回报率、高端材质 |\n| 80 美元以上 | 旗舰传感器、4K–8K 回报率、更多按键、更长续航，部分型号支持无线充电 | 性价比——对大多数玩家提升有限 |\n\n精度已经不是多花钱的主要理由。你买的是品牌售后、软件、做工，以及更多按键或无线充电等功能。"
+    },
+    {
+      "title": "快速选择：哪款鼠标适合哪类玩家？",
+      "content": "下面是本站已评测的鼠标与这四个决定的对应关系。Zero Technology 没有亲自使用过这些鼠标；信息来自厂商规格和各评测中引用的来源。\n\n| 你是… | 可以考虑 | 理由 |\n|---|---|---|\n| 预算有限的 FPS 玩家，抓握或指握 | [VXE R1 SE](/reviews/vxe-r1-se) | 约 51–55 g，三模，PAW3395 SE 传感器；ATK 官网 SE+ 标价 18.98 美元（2026 年 11 月） |\n| 想要大品牌的 FPS 玩家，手小到中等 | [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) | 59 g，LIGHTSPEED + 蓝牙 + USB-C，HERO 44K；标价 79.99 美元 |\n| MMO/MOBA 玩家或右手趴握，手中等到偏大 | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | 13 个可编程控件，131 × 79 mm 机身，续航约 140 小时；102 g；标价 159.99 美元 |\n\n从参数看，G305 X SUPERLIGHT（约 117 × 64 × 38 mm）和 VXE R1 SE（约 121 × 64 × 38 mm）尺寸接近，适合其中一款的手型大概率也适合另一款。G502 X 则大得多也重得多——是给另一类玩家的工具。"
+    },
+    {
+      "title": "购买游戏鼠标的常见误区",
+      "content": "- **只看 DPI。** 26,000 或 44,000 DPI 看起来很厉害，但大多数玩家只用 400–1,600 DPI，大品牌的现有传感器在这个范围内都很精准。\n- **照搬职业选手的鼠标。** 他们的手长和握法可能和你完全不同。从你自己的测量开始。\n- **认为越轻越好。** 超轻有利于快速甩枪，但较重的鼠标在跟枪和 MMO 中可能更稳。\n- **用蓝牙打游戏。** 玩游戏时插上 2.4 GHz 接收器。\n- **忽略左右手。** G502 X 这类人体工学鼠标只适合右手；左手用户需要对称造型。\n- **忘了鼠标垫。** 磨损或过小的鼠标垫会让好鼠标也变得难用，低灵敏度时尤其明显。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Technology 没有亲自使用过这些鼠标。本文于 2026 年 11 月根据厂商规格、已发布的握法指南与测试方法，以及本站对 Logitech G305 X SUPERLIGHT、Logitech G502 X LIGHTSPEED 和 VXE R1 SE 的评测整理而成。价格经常变动；保修因地区而异。\n\n- [Logitech — Find the right mouse for your hand size](https://www.logitech.com/en-ca/ergo/mouse-hand-size)\n- [RTINGS — Mouse design and ergonomics tests](https://www.rtings.com/mouse/tests/design/ergonomics)\n- [Corsair — Mouse grips explained: fingertip vs palm vs claw](https://www.corsair.com/us/en/explorer/gamer/mice/mouse-grips-explained-fingertip-vs-palm-vs-claw/)\n- [Glorious — Gaming mouse buying guide](https://www.gloriousgaming.com/blogs/guides-resources/gaming-mouse-buying-guide)\n- [Logitech G — G305 X SUPERLIGHT](https://www.logitechg.com/en-us/shop/p/g305-x-superlight.910-007737)\n- [Tom's Hardware — Logitech G502 X LIGHTSPEED review](https://www.tomshardware.com/peripherals/gaming-mice/logitech-g502-x-lightspeed-review)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "选游戏鼠标最重要的是什么？",
+      "answer": "合手。先根据握法（趴握、抓握或指握）和手长选择鼠标的尺寸和形状。如今几乎所有游戏传感器都足够精准，合手的鼠标比更高的 DPI 数字更有帮助。"
+    },
+    {
+      "question": "游戏鼠标是不是越轻越好？",
+      "answer": "不是。约 65 g 以下的鼠标甩动和急停更快，对很多 FPS 玩家有帮助；但较重的鼠标跟枪时更稳，也更适合 MMO、MOBA 和趴握玩家。重量是偏好，而不是越低越好的参数。"
+    },
+    {
+      "question": "无线鼠标能用于竞技游戏吗？",
+      "answer": "可以，前提是使用 2.4 GHz 接收器。各大品牌现有的 2.4 GHz 游戏鼠标都为游戏延迟而设计。蓝牙则不同：适合笔记本和办公，不适合竞技。"
+    },
+    {
+      "question": "我需要多少 DPI？",
+      "answer": "比包装上写的少得多。大多数玩家使用约 400–1,600 DPI，再调整游戏内灵敏度。更高的最大 DPI 并不会让鼠标在你实际使用的设置下更精准。"
+    },
+    {
+      "question": "需要 4,000 或 8,000 Hz 回报率吗？",
+      "answer": "对大多数玩家来说不需要。1,000 Hz 是长期以来的标准。更高回报率主要对超高刷新率显示器有意义，更耗电，有时还需要单独的接收器，比如 G305 X SUPERLIGHT 需要另购 PRO LIGHTSPEED 接收器。"
+    },
+    {
+      "question": "手大、趴握适合什么鼠标？",
+      "answer": "选择长而高、约 125–130 mm 或以上的鼠标。在本站评测过的鼠标中，Logitech G502 X LIGHTSPEED（131.4 × 79.2 × 41.1 mm）适合手中等到偏大的右手趴握用户；G305 X SUPERLIGHT 和 VXE R1 SE 更适合抓握和指握。"
+    }
+  ],
+  "relatedPosts": ["logitech-g305-x-superlight", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "seo": {
+    "metaTitle": "游戏鼠标怎么选：握法、重量与无线连接",
+    "metaDescription": "游戏鼠标怎么选：按握法和手长、重量、有线/2.4 GHz/蓝牙以及预算来选择，附 FPS 和 MMO 玩家的快速选择表。",
+    "keywords": ["游戏鼠标怎么选", "游戏鼠标选购指南", "鼠标握法", "无线游戏鼠标", "鼠标重量"]
+  }
+}
