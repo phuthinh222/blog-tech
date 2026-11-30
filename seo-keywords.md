@@ -29,24 +29,24 @@ Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitl
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
-| URL `/reviews/…`               | Keyword chính (en)                 | Keyword phụ / câu hỏi (en)                                                                                              | Keyword chính (vi)                   | Cạnh tranh            |
-| ------------------------------ | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | --------------------- |
-| `logitech-g305-x-superlight`   | logitech g305 x superlight review  | g304 x superlight, g305 x superlight vs g305, g305 x superlight 8k, g305 x superlight skates                            | đánh giá logitech g304 x superlight  | Trung bình            |
-| `logitech-g502-x-lightspeed`   | logitech g502 x lightspeed review  | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed  | Trung bình–Cao        |
-| `vxe-r1-se`                    | vxe r1 se review                   | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                   | **Thấp**              |
-| `razer-blackwidow-v4-75`       | razer blackwidow v4 75 review      | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%     | Trung bình–Cao        |
-| `aula-f75-pro`                 | aula f75 pro review                | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro                | **Thấp**              |
-| `hyperx-cloud-stinger-2-core`  | hyperx cloud stinger 2 core review | stinger 2 core vs stinger 2, stinger 2 core mic, ps5/xbox                                                               | đánh giá hyperx cloud stinger 2 core | Trung bình            |
-| `xiaomi-g24i-gaming-monitor`   | xiaomi g24i review                 | xiaomi gaming monitor g24i 180hz, g24i settings, g24i vs g24                                                            | đánh giá xiaomi g24i                 | **Thấp**              |
-| `asus-tuf-gaming-vg249qe5a`    | asus vg249qe5a review              | vg249qe5a 146hz, asus tuf 24 inch monitor, vg249qe5a vs vg249q1a                                                        | đánh giá asus vg249qe5a              | Thấp–TB               |
-| `vsp-ip2705f-27-inch-monitor`  | vsp ip2705f review                 | vsp 27 inch monitor, ip2705f 100hz                                                                                      | đánh giá màn hình vsp ip2705f        | **Thấp** (chủ yếu VN) |
-| `soundpeats-t3-pro`            | soundpeats t3 pro review           | soundpeats t3 pro anc, t3 pro app, t3 pro vs t3                                                                         | đánh giá soundpeats t3 pro           | **Thấp**              |
-| `redmi-buds-6-play`            | redmi buds 6 play review           | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play           | Thấp–TB               |
-| `edifier-mr3`                  | edifier mr3 review                 | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3             | Trung bình            |
-| `microlab-m105`                | microlab m105 review               | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105           | **Thấp** (chủ yếu VN) |
-| `north-bayou-f80-monitor-arm`  | north bayou f80 review             | north bayou f80 weight limit, f80 gas spring monitor arm                                                                | đánh giá giá treo north bayou f80    | Thấp                  |
-| `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)     | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301     | Thấp (brand chỉ ở VN) |
-| `clamp-on-desk-pegboard`       | clamp on desk pegboard             | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                     | Thấp                  |
+| URL `/reviews/…`               | Keyword chính (en)                | Keyword phụ / câu hỏi (en)                                                                                              | Keyword chính (vi)                  | Cạnh tranh            |
+| ------------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------- |
+| `logitech-g305-x-superlight`   | logitech g305 x superlight review | g304 x superlight, g305 x superlight vs g305, g305 x superlight 8k, g305 x superlight skates                            | đánh giá logitech g304 x superlight | Trung bình            |
+| `logitech-g502-x-lightspeed`   | logitech g502 x lightspeed review | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed | Trung bình–Cao        |
+| `vxe-r1-se`                    | vxe r1 se review                  | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                  | **Thấp**              |
+| `razer-blackwidow-v4-75`       | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%    | Trung bình–Cao        |
+| `aula-f75-pro`                 | aula f75 pro review               | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro               | **Thấp**              |
+| `hyperx-cloud-iii`             | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                        | đánh giá hyperx cloud iii           | Trung bình–Cao        |
+| `xiaomi-g24i-gaming-monitor`   | xiaomi g24i review                | xiaomi gaming monitor g24i 180hz, g24i settings, g24i vs g24                                                            | đánh giá xiaomi g24i                | **Thấp**              |
+| `asus-tuf-gaming-vg249qe5a`    | asus vg249qe5a review             | vg249qe5a 146hz, asus tuf 24 inch monitor, vg249qe5a vs vg249q1a                                                        | đánh giá asus vg249qe5a             | Thấp–TB               |
+| `vsp-ip2705f-27-inch-monitor`  | vsp ip2705f review                | vsp 27 inch monitor, ip2705f 100hz                                                                                      | đánh giá màn hình vsp ip2705f       | **Thấp** (chủ yếu VN) |
+| `soundpeats-t3-pro`            | soundpeats t3 pro review          | soundpeats t3 pro anc, t3 pro app, t3 pro vs t3                                                                         | đánh giá soundpeats t3 pro          | **Thấp**              |
+| `redmi-buds-6-play`            | redmi buds 6 play review          | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play          | Thấp–TB               |
+| `edifier-mr3`                  | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
+| `microlab-m105`                | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
+| `north-bayou-f80-monitor-arm`  | north bayou f80 review            | north bayou f80 weight limit, f80 gas spring monitor arm                                                                | đánh giá giá treo north bayou f80   | Thấp                  |
+| `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)    | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301    | Thấp (brand chỉ ở VN) |
+| `clamp-on-desk-pegboard`       | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
 
 Ghi chú:
 
@@ -57,16 +57,16 @@ Ghi chú:
 
 ## 4. Bài hướng dẫn (guides)
 
-| Guide (slug hiện tại)                  | Keyword chính (en)                     | Keyword chính (vi)                | Review liên kết tới                           |
-| -------------------------------------- | -------------------------------------- | --------------------------------- | --------------------------------------------- |
-| `how-to-choose-24-inch-gaming-monitor` | how to choose a 24 inch gaming monitor | cách chọn màn hình gaming 24 inch | Xiaomi G24i, ASUS VG249QE5A                   |
-| `27-inch-monitor-for-coding`           | 27 inch monitor for coding             | màn hình 27 inch cho lập trình    | VSP IP2705F, North Bayou F80                  |
-| `is-a-monitor-arm-worth-it`            | is a monitor arm worth it              | có nên mua giá treo màn hình      | North Bayou F80                               |
-| `best-mouse-for-programmers`           | best mouse for programmers             | chuột cho lập trình viên          | G305 X SUPERLIGHT, VXE R1 SE (nên thêm link)  |
-| `quiet-mechanical-keyboard-for-office` | quiet mechanical keyboard for office   | bàn phím cơ yên tĩnh văn phòng    | AULA F75 Pro (nên thêm link)                  |
-| `mid-range-laptop-for-programming`     | mid-range laptop for programming       | laptop lập trình tầm trung        | (chưa có review laptop)                       |
-| `gaming-gifts`                         | gaming gifts under $80                 | quà tặng gaming                   | G305 X SUPERLIGHT                             |
-| `cyber-monday-budget-desk-gear`        | cyber monday budget desk gear          | đồ setup bàn giá rẻ cyber monday  | AULA F75 Pro, Stinger 2 Core, North Bayou F80 |
+| Guide (slug hiện tại)                  | Keyword chính (en)                     | Keyword chính (vi)                | Review liên kết tới                          |
+| -------------------------------------- | -------------------------------------- | --------------------------------- | -------------------------------------------- |
+| `how-to-choose-24-inch-gaming-monitor` | how to choose a 24 inch gaming monitor | cách chọn màn hình gaming 24 inch | Xiaomi G24i, ASUS VG249QE5A                  |
+| `27-inch-monitor-for-coding`           | 27 inch monitor for coding             | màn hình 27 inch cho lập trình    | VSP IP2705F, North Bayou F80                 |
+| `is-a-monitor-arm-worth-it`            | is a monitor arm worth it              | có nên mua giá treo màn hình      | North Bayou F80                              |
+| `best-mouse-for-programmers`           | best mouse for programmers             | chuột cho lập trình viên          | G305 X SUPERLIGHT, VXE R1 SE (nên thêm link) |
+| `quiet-mechanical-keyboard-for-office` | quiet mechanical keyboard for office   | bàn phím cơ yên tĩnh văn phòng    | AULA F75 Pro (nên thêm link)                 |
+| `mid-range-laptop-for-programming`     | mid-range laptop for programming       | laptop lập trình tầm trung        | (chưa có review laptop)                      |
+| `gaming-gifts`                         | gaming gifts under $80                 | quà tặng gaming                   | G305 X SUPERLIGHT                            |
+| `cyber-monday-budget-desk-gear`        | cyber monday budget desk gear          | đồ setup bàn giá rẻ cyber monday  | AULA F75 Pro, Cloud III, North Bayou F80     |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 

@@ -1,0 +1,151 @@
+{
+  "title": "HyperX Cloud III：铝合金框架的有线游戏耳机，长时间佩戴舒适吗？",
+  "summary": "HyperX Cloud III 是 Cloud II 的有线继任者：铝合金框架、倾斜式 53 mm 单元、带静音指示灯的可拆卸 10 mm 麦克风，并附带用于 PC 和 PS5 的 USB-C 声卡。各家评测对音质和麦克风看法不一，本文整理 HyperX 官方参数、各评测的结论以及适合人群。",
+  "description": "## 适合谁？\n\n- 每天长时间戴耳机玩游戏的玩家。\n- 想用一副耳机同时连接 PC、PS5、Switch 和手机的人。\n- 想从 Cloud II 或入门耳机升级的用户。\n\n## 为什么值得考虑？\n\n- 铝合金框架，厚记忆海绵。\n- 可拆卸麦克风，带静音指示灯。\n- USB-C 声卡加 3.5 mm 接口。",
+  "specs": [
+    {
+      "label": "型号（美国料号）",
+      "value": "727A8AA（黑）、727A9AA（黑红）、BS7C1AA（白）、9W1Q4AA（白粉）、D0SX6AA（黑蓝）、DF7F1AA（白蓝）、DF7F0AA（黑紫）"
+    },
+    {
+      "label": "类型",
+      "value": "有线、头戴包耳式、封闭式（HyperX）"
+    },
+    {
+      "label": "单元",
+      "value": "53 mm 动圈单元，钕磁铁，倾斜设计（HyperX）"
+    },
+    {
+      "label": "频率响应",
+      "value": "10 Hz – 21 kHz（HyperX）"
+    },
+    {
+      "label": "灵敏度 / 失真",
+      "value": "1 kHz 时 100 dBSPL/mW，THD < 2%（HyperX）"
+    },
+    {
+      "label": "阻抗",
+      "value": "64 Ω（Tom's Hardware 参数表；HyperX 官网未标注）"
+    },
+    {
+      "label": "麦克风",
+      "value": "10 mm 驻极体电容麦克风，单指向，降噪，内置防喷网，可拆卸，红色静音指示灯（HyperX）"
+    },
+    {
+      "label": "控制",
+      "value": "左耳罩麦克风静音键，右耳罩音量滚轮"
+    },
+    {
+      "label": "连接",
+      "value": "固定 4 极 3.5 mm 线（约 1.2 m，不可拆卸）；USB 声卡，USB-C 线约 1.3 m，附 USB-C 转 USB-A 转接头；USB 2.0，16/24-bit"
+    },
+    {
+      "label": "兼容性",
+      "value": "PC、PS5、PS4、Xbox Series X|S、Xbox One、Nintendo Switch、Mac、手机（HyperX）；Xbox 仅支持 3.5 mm"
+    },
+    {
+      "label": "空间音频",
+      "value": "通过 USB 声卡在 Windows PC 上使用 DTS Headphone:X（在 HyperX NGENUITY 中开启）"
+    },
+    {
+      "label": "框架与耳垫",
+      "value": "铝合金框架（HyperX）；记忆海绵耳垫和头梁，蛋白皮包覆"
+    },
+    {
+      "label": "重量",
+      "value": "不含麦克风 0.67 磅（约 304 g），含麦克风 0.70 磅（约 318 g）（HyperX）；Tom's Hardware 实测 308 g 和 320 g"
+    },
+    {
+      "label": "包装内容",
+      "value": "耳机、可拆卸麦克风、USB 声卡、USB-C 转 USB-A 转接头、快速入门指南"
+    },
+    {
+      "label": "保修",
+      "value": "美国 HyperX 提供 2 年保修；因地区而异，请向当地零售商确认"
+    },
+    {
+      "label": "参考价格",
+      "value": "HyperX 美国官网标价 99.99 美元；2026 年 11 月多数颜色售价 57.99–69.99 美元"
+    }
+  ],
+  "sections": [
+    {
+      "title": "HyperX Cloud III 是什么耳机？",
+      "content": "HyperX Cloud III 是一款有线游戏耳机，2023 年 5 月推出，接替以舒适和耐用著称的 Cloud II。HyperX（隶属 HP）保留了金属框架和记忆海绵的配方，并改进了三点：重新设计并倾斜放置的 53 mm 单元、更大的麦克风（10 mm，Cloud II 为 6 mm），以及改用 USB-C 的 USB 声卡。\n\nHyperX 美国官网标价 99.99 美元，据 TechRadar，比 Cloud II 发布时便宜约 50 美元。2026 年 11 月，官网多数颜色售价为 57.99–69.99 美元。\n\n注意名称：本文介绍的 **Cloud III** 是有线版。**Cloud III Wireless** 和 **Cloud III S Wireless** 是不同的、价格更高的无线耳机——见下方版本对比表。"
+    },
+    {
+      "title": "设计：铝合金框架，厚记忆海绵",
+      "content": "Cloud III 沿用 Cloud 系列熟悉的外形，但更简洁：头梁去掉了撞色缝线，HX 标志更小更低调。HyperX 标注为**铝合金框架**，头梁和耳垫均为蛋白皮包覆的记忆海绵。Tom's Hardware 认为夹紧力“恰到好处”——仰头时不会掉，又不会压耳朵——海绵也足够柔软，戴眼镜的人不会不适。SoundGuys 也认为可以连续佩戴数小时。\n\n代价是，TechRadar 指出蛋白皮**不太透气**；如果你容易出汗，最好先试戴。与 Cloud II 不同，Cloud III 不附带备用绒布耳垫或收纳袋。\n\nHyperX 标注不含麦克风 0.67 磅（约 304 g），含麦克风 0.70 磅（约 318 g）；Tom's Hardware 实测为 308 g 和 320 g。耳罩可九档调节高度并可倾斜，但**不能旋转放平**，挂在脖子上不太舒服。3.5 mm 线长约 1.2 m，且**不可拆卸**。"
+    },
+    {
+      "title": "音质：低频有力，评测看法不一",
+      "content": "HyperX 采用重新设计、朝向耳朵倾斜的 53 mm 钕磁铁单元，标称频响 10 Hz–21 kHz，灵敏度 100 dBSPL/mW，失真低于 2%。\n\n这是各家评测**意见不一**的地方，主要观点如下：\n\n- **Tom's Hardware：** 低频深沉有力，整体比预期更均衡；中频略靠后，高频略提升，有时接近刺耳，声场略窄。游戏中细节丰富、层次分明。\n- **TechRadar：** 适合游戏，定位清晰，能在 CS:GO 中听出远处敌人；中频靠后让摇滚乐显得单薄。\n- **SoundGuys：** 音质是其最弱的一环——缺少超低频，高频起伏让镲片声发嘶——但玩游戏仍然可以接受。\n\n总之，它是一款合格的游戏耳机，但不适合对音质挑剔的音乐听众。NGENUITY 提供 10 段 EQ，但仅在 Windows PC 上通过 USB 声卡可用。\n\n**DTS Headphone:X** 虚拟环绕声同样需要在 PC 上接 USB 声卡。TechRadar 认为效果轻微，只能开关；Tom's Hardware 在发售前测试时几乎听不出差别，NGENUITY 也常识别不到耳机。不要只为了 DTS 买 Cloud III。"
+    },
+    {
+      "title": "可拆卸 10 mm 麦克风，带静音指示灯",
+      "content": "麦克风为 10 mm 单指向电容单元，带降噪和内置防喷网，据 Tom's Hardware，装在约 7.6 cm 长的可弯曲支臂上。它**可拆卸**（插在左耳罩），在耳机上按静音时，麦克风头旁的**红色 LED** 会亮起。\n\n评测对音质看法分歧：\n\n- **TechRadar** 称其为用过的游戏耳机中最好的麦克风之一，人声清晰，能较好地过滤键盘声。\n- **Tom's Hardware** 认为只是“还行”：声音够饱满，能去除风扇噪音，但即使增益调到最大音量仍偏小，按静音键时还有明显的咔哒声。\n- **SoundGuys** 认为在游戏耳机中表现不错，频响相对平直。\n\n用于游戏、Discord 和视频通话完全够用；如果要直播或做内容，独立麦克风仍是更好的选择。"
+    },
+    {
+      "title": "连接、兼容性与 Cloud III 各版本",
+      "content": "有**两种连接方式**：\n\n- **4 极 3.5 mm 插头** —— 可接 PS5/PS4 和 Xbox 手柄、Switch、笔记本以及有耳机孔的手机。Tom's Hardware 指出 Xbox **只能用 3.5 mm**。\n- **USB 声卡** —— 把耳机的 3.5 mm 插头插入声卡，再将声卡接到 PC、Mac、PS5、PS4 或 Switch 的 USB-C 口（或用附带转接头接 USB-A）。只有这种方式才能使用 DTS Headphone:X 和 NGENUITY 的 EQ（Windows）。\n\n**没有的功能：** 无线、蓝牙、主动降噪（ANC）、RGB 灯效、可拆卸线材。\n\n**认准版本** —— 名称相近，但产品不同：\n\n| 型号 | 连接 | 主要区别 |\n| --- | --- | --- |\n| **Cloud III**（本文） | 有线 3.5 mm + USB 声卡 | 系列中最便宜，颜色多 |\n| Cloud III Wireless | 2.4 GHz 无线（USB-C 接收器） | 内置电池，价格更高 |\n| Cloud III S Wireless | 2.4 GHz + 蓝牙 | 较新的无线款，价格更高 |\n| Cloud II（上一代） | 有线 + USB 声卡 | 旧款 53 mm 单元，6 mm 麦克风，附绒布耳垫 |\n\nHyperX 美国官网列出七种颜色：黑（727A8AA）、黑红（727A9AA）、白（BS7C1AA）、白粉（9W1Q4AA）、黑蓝（D0SX6AA）、白蓝（DF7F1AA）、黑紫（DF7F0AA）。参数相同，价格通常相差几美元。\n\n**与 HyperX Cloud Stinger 2 Core 对比**（约 30 美元）：Stinger 2 Core 更轻（约 272 g），塑料框架、40 mm 单元、固定麦克风，没有 USB 选项。Cloud III 价格是它的 2–3 倍，但多了金属框架、带指示灯的可拆卸麦克风和 USB 声卡——如果要每天用好几年，更值得。"
+    },
+    {
+      "title": "谁该买，谁不该买？",
+      "content": "**适合你，如果你：**\n- 每天长时间玩游戏，最看重舒适度和结实的框架。\n- 想用一副耳机连接 PC、PS5、Switch 和手机。\n- 需要足够好用的麦克风用于 Discord、排位和通话，并希望听音乐时能拆下麦克风。\n- 想从旧 Cloud II 或入门耳机升级，又不想付旗舰价格。\n\n**不适合你，如果你：**\n- 想要无线或蓝牙——请看 Cloud III Wireless 或 Cloud III S Wireless。\n- 对音质很挑剔或主要听音乐——同价位的音乐耳机更均衡。\n- 容易出汗或在闷热房间玩游戏——蛋白皮耳垫容易闷。\n- 需要专业直播——请买独立麦克风。\n- 预算非常有限——Cloud Stinger 2 Core 便宜得多，基本功能够用。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Technology **未亲自使用过** HyperX Cloud III。本文整理自 HyperX 美国官网产品页（参数、包装内容、颜色料号、保修、标价），以及 Tom's Hardware（2023 年 5 月——实测重量、阻抗、夹紧力、音质、麦克风、NGENUITY）、TechRadar（音质、麦克风、DTS、耳垫透气性）和 SoundGuys（2025 年 1 月更新——音质、麦克风、通过声卡使用 DTS）的评测。各评测对音质、麦克风和 DTS 效果的看法不同，文中已分别注明出处。HyperX 标注的重量（由磅换算）与 Tom's Hardware 实测相差几克。文中图片均为 HyperX 国际官网的官方产品图。2026 年 11 月更新。"
+    },
+    {
+      "title": "HyperX Cloud III 值得买吗？",
+      "content": "**值得，如果你想要一副舒适、耐用、能连接多种设备的有线游戏耳机。** 铝合金框架、厚记忆海绵、带静音指示灯的可拆卸麦克风和附带的 USB-C 声卡，在 Cloud III 常见的售价下（2026 年 11 月 HyperX 美国官网 57.99–69.99 美元）并不多见。\n\n需要接受的妥协：音质好但不出众（评测评价从“尚可”到“很适合游戏”），DTS 最多算小加分，线材不可更换，蛋白皮耳垫偏热。需要无线请看 Cloud III Wireless；预算紧张则选更便宜的 Cloud Stinger 2 Core。购买时请确认商品名称是 **Cloud III**（有线版）以及你想要的颜色。"
+    }
+  ],
+  "pros": [
+    "铝合金框架和厚记忆海绵；Tom's Hardware 称其为戴过最舒适的耳机之一。",
+    "可拆卸 10 mm 麦克风，麦克风上有红色静音指示灯。",
+    "静音键和音量滚轮就在耳罩上。",
+    "附带 USB-C 声卡（含 USB-A 转接头）可接 PC、PS5 和 Switch，3.5 mm 可接 Xbox 和手机。",
+    "据评测，低频有力，游戏细节和定位表现不错。",
+    "经常大幅低于 99.99 美元标价销售；美国 HyperX 提供 2 年保修。"
+  ],
+  "cons": [
+    "3.5 mm 线固定在耳机上，线材损坏无法更换。",
+    "蛋白皮耳垫偏热；与 Cloud II 不同，不附带备用绒布耳垫或收纳袋。",
+    "DTS Headphone:X 需要在 Windows PC 上接 USB 声卡，评测认为效果轻微。",
+    "音质不够均衡：中频略靠后，高频有时刺耳；SoundGuys 给音质打分偏低。",
+    "没有无线、蓝牙、主动降噪或 RGB。",
+    "耳罩不能旋转放平，挂脖子或装包不方便。"
+  ],
+  "buying_advice": "舒适耐用的有线全能耳机",
+  "faq": [
+    {
+      "question": "HyperX Cloud III 能用于 PS5、Xbox、Switch 和手机吗？",
+      "answer": "可以。PS5、PS4、Switch 和 PC 可以用 USB 声卡或 3.5 mm 插头。Xbox 需将 3.5 mm 插头插入手柄——Tom's Hardware 指出 Xbox 不支持通过声卡连接。有耳机孔的手机可直接使用；只有 USB-C 的手机可以用附带的声卡。"
+    },
+    {
+      "question": "HyperX Cloud III 的麦克风可以拆卸吗？有静音指示灯吗？",
+      "answer": "可以拆卸，有指示灯。10 mm 麦克风插在左耳罩上，可以取下。按下耳罩上的静音键时，麦克风头旁的红色 LED 会亮起。静音键和音量滚轮在 3.5 mm 和 USB 连接下都可用。"
+    },
+    {
+      "question": "HyperX Cloud III 有 7.1 环绕声吗？",
+      "answer": "没有硬件 7.1。在 Windows PC 上通过 USB 声卡连接并在 NGENUITY 中开启后，支持 DTS Headphone:X 空间音频。评测认为效果轻微，3.5 mm 连接或在主机上无法使用。"
+    },
+    {
+      "question": "HyperX Cloud III 和 Cloud II 有什么区别？",
+      "answer": "Cloud III 采用重新设计的倾斜式 53 mm 单元、更大的 10 mm 麦克风（带静音指示灯）、USB-C 声卡，据 TechRadar，发布价比 Cloud II 低约 50 美元。Cloud II 附带备用绒布耳垫和收纳袋，Cloud III 没有。"
+    },
+    {
+      "question": "HyperX Cloud III 和 Cloud Stinger 2 Core 选哪个？",
+      "answer": "Stinger 2 Core 便宜得多（约 30 美元）且更轻（约 272 g），但为塑料框架、固定麦克风，只有 3.5 mm 接口。Cloud III 价格是它的 2–3 倍，多了铝合金框架、更厚的记忆海绵、带指示灯的可拆卸麦克风和 USB 声卡。预算紧选 Stinger 2 Core；要每天用好几年选 Cloud III。"
+    },
+    {
+      "question": "HyperX Cloud III 是无线或蓝牙耳机吗？",
+      "answer": "不是。Cloud III 是有线耳机，3.5 mm 线固定。HyperX 另外销售 Cloud III Wireless（2.4 GHz）和 Cloud III S Wireless（2.4 GHz + 蓝牙），价格更高，购买前请确认准确名称。"
+    }
+  ],
+  "seo_title": "HyperX Cloud III 评测：有线游戏耳机值得买吗？",
+  "seo_description": "HyperX Cloud III：铝合金框架、53 mm 单元、可拆卸 10 mm 麦克风、USB-C 声卡和 3.5 mm，支持 PC、PS5、Xbox。优缺点、版本区别和适合人群。",
+  "verdict_summary": "舒适耐用的 Cloud II 继任者，铝合金框架、带静音指示灯的可拆卸麦克风和 USB-C 声卡。适合游戏，但音质和 DTS 不会让挑剔的听众惊艳。"
+}
