@@ -1,0 +1,181 @@
+{
+  "title": "Royal Kludge R75: A Budget 75% Gasket Keyboard With a Volume Knob",
+  "summary": "The wired RK Royal Kludge R75 is a 75% gasket-mount mechanical keyboard with hot-swap sockets, MDA-profile PBT keycaps, an aluminum volume knob and QMK/VIA support for about $60. It's wired-only, has a plastic case and very few independent reviews, so here's what RK lists, where listings disagree and who it suits.",
+  "description": "## Who is it for?\n\n- First-time mechanical keyboard buyers on a roughly $60 budget.\n- PC gamers who keep the keyboard on one desk and don't need wireless.\n- Tinkerers who want to swap switches and remap keys in VIA.\n\n## Why consider it?\n\n- Gasket mount, aluminum plate and layered dampening foam.\n- Hot-swap 3/5-pin sockets with 4 spare switches.\n- Aluminum volume knob and QMK/VIA support.",
+  "specs": [
+    { "label": "Layout", "value": "75%, 81 keys plus a volume knob (RK)" },
+    {
+      "label": "Connection",
+      "value": "Wired only, detachable USB-C cable. No 2.4GHz or Bluetooth (the R75 Wireless is a separate model)"
+    },
+    {
+      "label": "Construction",
+      "value": "Gasket mount, aluminum plate; Poron, IXPE and case foam plus space bar foam (RK)"
+    },
+    {
+      "label": "Switches",
+      "value": "Pre-lubed linear. The Amazon US listing for Black (ASIN B0CWGR5KM9) names \"Silver Switch Pro\" with shorter travel; RK's store images show a Cream switch: 45±10 gf, 3.4±0.4 mm travel, 50M keystrokes"
+    },
+    { "label": "Hot-swap", "value": "Yes, 3-pin and 5-pin switches (RK)" },
+    { "label": "Stabilizers", "value": "Factory pre-lubed (RK)" },
+    { "label": "Keycaps", "value": "Double-shot PBT, MDA profile (RK)" },
+    {
+      "label": "Lighting",
+      "value": "RGB: 18 effects, 8 single-color modes, 5 brightness and 5 speed levels (RK)"
+    },
+    {
+      "label": "Software",
+      "value": "QMK/VIA for remapping, macros and lighting (RK); Mac mode indicator on the board"
+    },
+    { "label": "Knob", "value": "CNC aluminum: turn for volume, press to mute (RK)" },
+    { "label": "Feet", "value": "Two-stage feet, three heights (RK)" },
+    {
+      "label": "Size / weight",
+      "value": "12.71 × 5.59 × 1.65 in (about 323 × 142 × 42 mm) and 771 g per the Amazon listing; it's unclear whether that includes packaging"
+    },
+    {
+      "label": "In the box",
+      "value": "USB cable, 4 spare switches, keycap puller, dust cover, manual (Amazon listing)"
+    },
+    {
+      "label": "Versions",
+      "value": "Several colors, each with its own Amazon listing (Black, Pure Black, Purple, Green, Red, Pink…); switch type may differ by color or batch"
+    },
+    {
+      "label": "Warranty",
+      "value": "1 year per the Amazon listing; varies by region and retailer"
+    },
+    {
+      "label": "Reference price",
+      "value": "About $60 — $59.99 list price on RK's US store (Nov 2026)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the Royal Kludge R75?",
+      "content": "The RK Royal Kludge R75 is a 75% mechanical keyboard from Royal Kludge (RK), a Chinese brand known for budget boards. This review covers the **wired** R75, not the R75 Wireless, which adds a battery and wireless connectivity.\n\nAccording to RK, the wired R75 uses a gasket mount, an aluminum plate, layered dampening foam, pre-lubed stabilizers, hot-swap 3/5-pin sockets, double-shot PBT keycaps in MDA profile and a CNC aluminum volume knob in the top-right corner. It supports QMK/VIA for remapping and macros.\n\nThe headline is the price: RK lists the wired R75 at $59.99 (Nov 2026), far below the Razer BlackWidow V4 75% at $189.99, while still offering a gasket mount and hot-swap sockets."
+    },
+    {
+      "title": "Design: 75% layout, aluminum knob and MDA keycaps",
+      "content": "The 75% layout drops the number pad and stacks navigation keys in one right-hand column — Del, Home, PgUp and PgDn — with separate arrow keys. You keep the full F1–F12 row while freeing desk space for your mouse.\n\nThe knob sits next to Del: turn clockwise for volume up, counterclockwise for volume down and press to mute (RK). Three indicator lights beside the arrows show Caps Lock, Win Lock and Mac mode.\n\nMDA keycaps sit a little lower than Cherry profile on the home row, with a clear step between rows. RK says the shape improves accuracy; in practice it's a matter of habit, so expect a few days of adjustment if you're used to Cherry or OEM.\n\nThe case is plastic. The Amazon listing gives a weight of 771 g, but it doesn't say whether that includes packaging."
+    },
+    {
+      "title": "Typing: gasket mount, foam and linear switches",
+      "content": "Royal Kludge markets the R75 as a \"creamy\" keyboard — a deeper, less echoey sound — thanks to the gasket mount, Poron foam, an IXPE pad, case foam and foam under the space bar. The stabilizers come pre-lubed to cut rattle on long keys.\n\nZero Technology hasn't typed on the R75, and we found no lab-style review from outlets such as RTINGS or Tom's Hardware for this model. Blog reviews and Amazon buyers often praise the sound for the price, but those impressions are subjective and hard to compare.\n\nThe most specific long-term account we found is a post by a user named YU on note.com (Aug 2025) after one to two months of use: the light keys made typing faster but also caused more typos; the Enter key felt light and \"unreliable,\" so YU swapped just that switch (about ¥766); and keys next to Enter and Backspace caused accidental presses for the first few days. Because the board is hot-swappable, fixes like that don't require a new keyboard."
+    },
+    {
+      "title": "R75 versions: wired, wireless and switches",
+      "content": "This is where buyers most often pick the wrong model:\n\n- **R75 Wired (this review)**: USB-C only, $59.99 list price on RK's store.\n- **R75 Wireless**: a separate model with a battery and wireless connectivity, listed at about $65.99 on RK's store. Its specs and feel may differ.\n- **Switches**: the Amazon US listing for Black (ASIN B0CWGR5KM9) names \"Silver Switch Pro\" — a short-travel linear switch; RK doesn't publish its force or travel there. RK's store images show a pre-lubed **Linear Cream** switch instead: 45±10 gf, 3.4±0.4 mm travel, rated for 50 million keystrokes. Some retailers, such as JB Hi-Fi in Australia, also sell a Brown-switch version.\n- **Colors**: Amazon lists several colors, each with its own product page (Black, Pure Black, Purple, Green, Red, Pink…). Photos in this review show the black/gray-beige and mint-white versions.\n\nBefore ordering, check the listing title for **Wired** and for the switch you want. Silver switches are usually quicker and suit gaming; Cream has longer travel that many prefer for typing."
+    },
+    {
+      "title": "Royal Kludge R75 vs AULA F75 Pro vs Razer BlackWidow V4 75%",
+      "content": "We've covered two other 75% gasket keyboards:\n\n- **AULA F75 Pro**: also gasket-mounted with hot-swap and PBT keycaps, but it has **three connection modes** (wired, 2.4GHz, Bluetooth) and a 4000 mAh battery. If you want wireless or share the keyboard with a laptop or tablet, the F75 Pro is the better fit.\n- **Razer BlackWidow V4 75%**: wired-only like the R75, but with an aluminum top case, up to 8000Hz polling, Razer Synapse with Snap Tap and a wrist rest. At $189.99 it costs about three times as much.\n\nThe wired R75 makes the most sense if you want gasket mount, hot-swap and VIA for the lowest price and don't mind a cable and plastic case."
+    },
+    {
+      "title": "Who should buy it and who shouldn't?",
+      "content": "**Buy it if:**\n\n- You want a first mechanical keyboard, or an upgrade from membrane, for about $60.\n- You game on a desktop PC and don't need wireless.\n- You like tinkering: swapping switches, remapping keys and building macros in VIA.\n- You want a compact layout that keeps the F-row, arrows and a volume knob.\n\n**Skip it if:**\n\n- You need 2.4GHz or Bluetooth for a laptop, tablet or phone.\n- You want an aluminum case, high polling rates or full gaming software like Razer Synapse.\n- You type a lot of numbers and need a numpad.\n- You want to buy based on independent lab measurements — the R75 has almost none."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Technology **has not used** the Royal Kludge R75. This review is compiled from:\n\n- RK Gaming's official store (rkgamingstore.com): list price, product description and Cream switch specs.\n- RK's Amazon US listing for the wired Black model (ASIN B0CWGR5KM9): specs, box contents, weight, dimensions and warranty.\n- A one-to-two-month user write-up by YU on note.com (Aug 2025).\n- Blog reviews and buyer comments, used only for context because they include no measurements.\n\nInformation current as of November 2026. Photos are official RK Gaming images from the brand's international store."
+    },
+    {
+      "title": "Should you buy the Royal Kludge R75?",
+      "content": "If you want a compact wired mechanical keyboard with a gasket mount, hot-swap sockets, PBT keycaps and VIA for about $60, the R75 packs a lot of hardware for the money. The aluminum knob and detachable USB-C cable are practical extras.\n\nThe trade-offs are no wireless, a plastic case, inconsistent switch information across listings and very little independent testing. Our 7.9/10 score is an editorial judgment based on manufacturer specs and the sources above, not our own measurements.\n\nIf you need wireless, look at the AULA F75 Pro. If you want an aluminum case, better software and higher polling with a bigger budget, look at the Razer BlackWidow V4 75%."
+    }
+  ],
+  "pros": [
+    "Gasket mount, aluminum plate and layered foam — features usually found on pricier boards, for about $60.",
+    "Hot-swap 3/5-pin sockets, with 4 spare switches in the box.",
+    "Double-shot PBT keycaps in MDA profile resist shine and fading better than ABS.",
+    "QMK/VIA support for remapping and macros without proprietary software.",
+    "CNC aluminum volume knob, and the 75% layout keeps the F-row and arrows.",
+    "Detachable USB-C cable makes it easy to replace or use a custom cable."
+  ],
+  "cons": [
+    "Wired only: no 2.4GHz or Bluetooth; for wireless, choose the R75 Wireless or the AULA F75 Pro.",
+    "Inconsistent switch naming: the Amazon Black listing says Silver Switch Pro while RK's store shows Cream, so it's easy to get a different feel than expected.",
+    "Plastic case; RK only mentions aluminum for the plate and knob.",
+    "Almost no reviews from major tech outlets; most coverage is affiliate blogs or RK's own blog.",
+    "RK doesn't list the polling rate or Silver Pro switch specs on the Amazon listing.",
+    "A note.com user found the Enter key light and \"unreliable\" and swapped that switch."
+  ],
+  "buying_advice": "Feature-packed budget wired 75%",
+  "faq": [
+    {
+      "question": "Is the Royal Kludge R75 wireless?",
+      "answer": "The R75 in this review is wired only, over USB-C. RK sells a separate R75 Wireless with a battery and wireless connectivity for a little more. Check for \"Wired\" or \"Wireless\" in the product title before buying."
+    },
+    {
+      "question": "Which switches does the R75 use, Silver or Cream?",
+      "answer": "It depends on the listing. The Amazon US listing for Black (ASIN B0CWGR5KM9) names Silver Switch Pro, a short-travel linear. RK's store images show a Linear Cream switch with 45±10 gf force and 3.4 mm travel. Check the switch name on the listing before you order."
+    },
+    {
+      "question": "Does the R75 work with VIA for remapping and macros?",
+      "answer": "Yes. RK says the R75 supports QMK/VIA for key remapping, macros and RGB settings. VIA runs in a browser, so you don't need to install RK's own software."
+    },
+    {
+      "question": "Can you change the switches on the R75?",
+      "answer": "Yes. The R75 is hot-swappable with 3-pin and 5-pin switches, and the box includes 4 spare switches and a keycap puller. A note.com user swapped only the Enter switch because it felt too light."
+    },
+    {
+      "question": "Royal Kludge R75 vs AULA F75 Pro: which should I get?",
+      "answer": "Both are 75% gasket boards with hot-swap and PBT keycaps. The AULA F75 Pro adds three connection modes (wired, 2.4GHz, Bluetooth) and a 4000 mAh battery; the wired R75 is cable-only but has an aluminum volume knob and VIA support at a lower price."
+    },
+    {
+      "question": "Does the R75 work with a Mac?",
+      "answer": "The keyboard has a Mac mode indicator, and RK's store lists the R75 among its Mac-compatible keyboards. The keycaps are printed with Windows legends (Win, Alt), so you'll need to remember where Command and Option sit."
+    }
+  ],
+  "seo_title": "Royal Kludge R75 Review: Budget 75% Keyboard Worth It?",
+  "seo_description": "RK R75 wired: 75% gasket mount, hot-swap, PBT MDA keycaps, aluminum volume knob and QMK/VIA for about $60. Pros, cons, switch versions and who should buy.",
+  "verdict_summary": "A roughly $60 wired 75% keyboard with a gasket mount, aluminum plate, hot-swap sockets, PBT MDA keycaps, an aluminum knob and VIA. A lot of hardware for the price, but it's wired-only, has a plastic case and few independent reviews.",
+  "extras": {
+    "productName": "RK ROYAL KLUDGE R75 Wired Mechanical Keyboard",
+    "regionalNote": "Sold worldwide as the RK Royal Kludge R75 (sometimes RK R75). The wired and wireless versions are separate models, and the stock switch varies by listing (Silver Switch Pro, Cream or Brown), so check the exact title before buying.",
+    "bestFor": [
+      "First mechanical keyboard on a roughly $60 budget",
+      "Desktop PC gaming without wireless",
+      "Swapping switches and remapping keys in VIA"
+    ],
+    "notFor": [
+      "Anyone who needs 2.4GHz or Bluetooth",
+      "Buyers who want an aluminum case or high polling rates",
+      "Heavy number entry that needs a numpad"
+    ],
+    "alternatives": [
+      {
+        "name": "AULA F75 Pro",
+        "slug": "aula-f75-pro",
+        "note": "Similar gasket, hot-swap design with wired, 2.4GHz and Bluetooth plus a 4000 mAh battery."
+      },
+      {
+        "name": "Razer BlackWidow V4 75%",
+        "slug": "razer-blackwidow-v4-75",
+        "note": "Wired with an aluminum top case, up to 8000Hz polling and Synapse software, at about three times the price."
+      },
+      {
+        "name": "RK Royal Kludge R75 Wireless",
+        "note": "Same family with a battery and wireless connectivity for a few dollars more."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RK Gaming — R75 75% Wired Gaming Keyboard",
+        "url": "https://rkgamingstore.com/products/r75-75-wired-gaming-keyboard"
+      },
+      {
+        "label": "Amazon US — RK Royal Kludge R75 Wired, Black (B0CWGR5KM9)",
+        "url": "https://www.amazon.com/dp/B0CWGR5KM9"
+      },
+      {
+        "label": "note.com — YU: two months with the Royal Kludge R75",
+        "url": "https://note.com/p510hv/n/n02bbc4f8d690"
+      },
+      {
+        "label": "JB Hi-Fi — Royal Kludge R75 Wired (Brown switch)",
+        "url": "https://www.jbhifi.com.au/products/royal-kludge-r75-wired-rgb-hot-swap-mechanical-keyboard-phantom-with-brown-switch"
+      }
+    ]
+  }
+}

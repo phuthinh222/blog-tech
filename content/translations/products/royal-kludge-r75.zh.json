@@ -1,0 +1,127 @@
+{
+  "title": "Royal Kludge R75：带音量旋钮的平价 75% Gasket 机械键盘值得买吗？",
+  "summary": "RK Royal Kludge R75 有线版是一款 75% 配列 Gasket 结构机械键盘，支持热插拔，配 MDA 高度 PBT 键帽、铝合金音量旋钮和 QMK/VIA，售价约 60 美元。不过它只有有线连接、外壳为塑料，独立评测也很少——购买前需要了解这些。",
+  "description": "## 适合谁？\n\n- 预算约 60 美元、第一次买机械键盘的用户。\n- 键盘固定放在桌面、不需要无线的 PC 玩家。\n- 喜欢换轴、用 VIA 改键的折腾玩家。\n\n## 为什么值得考虑？\n\n- Gasket 结构、铝定位板、多层消音棉。\n- 3/5 针热插拔，附 4 颗备用轴。\n- 铝合金音量旋钮，支持 QMK/VIA。",
+  "specs": [
+    { "label": "配列", "value": "75%，81 键 + 音量旋钮（RK）" },
+    {
+      "label": "连接",
+      "value": "仅有线，USB-C 可拆线。无 2.4GHz、无蓝牙（R75 Wireless 为另一型号）"
+    },
+    {
+      "label": "结构",
+      "value": "Gasket 结构，铝定位板；Poron、IXPE、底壳棉三层消音 + 空格键下方消音棉（RK）"
+    },
+    {
+      "label": "轴体",
+      "value": "预润线性轴。Amazon 美国站黑色款（ASIN B0CWGR5KM9）标注 \"Silver Switch Pro\"，键程较短；RK 官方商店图片为 Cream 轴：45±10 gf，键程 3.4±0.4 mm，寿命 5000 万次"
+    },
+    { "label": "热插拔", "value": "支持 3 针与 5 针轴（RK）" },
+    { "label": "卫星轴", "value": "出厂预润（RK）" },
+    { "label": "键帽", "value": "PBT 双色注塑，MDA 高度（RK）" },
+    {
+      "label": "灯光",
+      "value": "RGB：18 种灯效、8 种单色模式、5 档亮度、5 档速度（RK）"
+    },
+    {
+      "label": "软件",
+      "value": "QMK/VIA：改键、宏、灯光设置（RK）；键盘带 Mac 模式指示灯"
+    },
+    { "label": "旋钮", "value": "CNC 铝合金：旋转调音量，按下静音（RK）" },
+    { "label": "脚撑", "value": "两段脚撑，三种高度（RK）" },
+    {
+      "label": "尺寸 / 重量",
+      "value": "12.71 × 5.59 × 1.65 英寸（约 323 × 142 × 42 mm），771 g（Amazon 页面数据，不确定是否含包装）"
+    },
+    {
+      "label": "包装内容",
+      "value": "USB 线、4 颗备用轴、拔键器、防尘罩、说明书（Amazon 页面）"
+    },
+    {
+      "label": "版本",
+      "value": "多种配色，Amazon 上每种颜色单独上架（Black、Pure Black、Purple、Green、Red、Pink 等）；轴体可能因颜色或批次不同"
+    },
+    { "label": "保修", "value": "Amazon 页面标注 1 年；因地区和卖家而异" },
+    { "label": "参考价格", "value": "约 60 美元——RK 美国官方商店标价 59.99 美元（2026 年 11 月）" }
+  ],
+  "sections": [
+    {
+      "title": "Royal Kludge R75 是什么键盘？",
+      "content": "RK Royal Kludge R75 是 Royal Kludge（RK）推出的 75% 机械键盘，RK 是以平价键盘著称的中国品牌。本文介绍的是 **有线版（Wired）**，不是带电池和无线连接的 R75 Wireless。\n\n据 RK 介绍，R75 有线版采用 Gasket 结构、铝定位板、多层消音棉、预润卫星轴、3/5 针热插拔、MDA 高度 PBT 双色键帽，右上角配 CNC 铝合金音量旋钮，并支持 QMK/VIA 改键和宏。\n\n最大亮点是价格：RK 官方商店有线版标价 59.99 美元（2026 年 11 月），远低于 189.99 美元的 Razer BlackWidow V4 75%，却同样具备 Gasket 结构和热插拔。"
+    },
+    {
+      "title": "设计：75% 配列、铝旋钮与 MDA 键帽",
+      "content": "75% 配列去掉了数字小键盘，把 Del、Home、PgUp、PgDn 排成右侧一列，并保留独立方向键。你仍有完整的 F1–F12，同时为鼠标留出更多桌面空间。\n\n旋钮位于 Del 键旁：顺时针调大音量，逆时针调小，按下静音（RK）。方向键旁有 Caps Lock、Win 锁和 Mac 模式三个指示灯。\n\nMDA 键帽在主键区比 Cherry 高度略低，行与行之间台阶明显。RK 称这种造型可提高准确度，但实际更多是习惯问题；习惯 Cherry/OEM 的用户可能需要几天适应。\n\n外壳为塑料。Amazon 页面标注重量 771 g，但没有说明是否含包装。"
+    },
+    {
+      "title": "打字手感：Gasket、消音棉与线性轴",
+      "content": "Royal Kludge 宣传 R75 的声音 \"creamy\"——更低沉、回音更少——依靠 Gasket 结构、Poron 棉、IXPE 垫、底壳棉以及空格键下方的消音棉。卫星轴出厂预润，以减少大键的杂音。\n\nZero Technology 没有亲自使用过 R75，也没有找到 RTINGS、Tom's Hardware 等媒体对该型号的实测评测。博客评测和 Amazon 买家常称其声音在这个价位很好，但这些都是主观感受，难以比较。\n\n我们找到最具体的长期使用记录来自 note.com 用户 YU（2025 年 8 月），使用约一到两个月：按键较轻，打字更快但也更容易打错；Enter 键手感轻、\"不踏实\"，于是只更换了 Enter 的轴（约 766 日元）；起初常误触 Enter 和 Backspace 旁边的键，几天后适应。得益于热插拔，这类问题无需更换整把键盘即可解决。"
+    },
+    {
+      "title": "R75 各版本：有线、无线与轴体",
+      "content": "这是最容易买错的地方：\n\n- **R75 Wired（本文）**：仅 USB-C 有线，RK 官方商店标价 59.99 美元。\n- **R75 Wireless**：另一型号，带电池和无线连接，RK 官方商店标价约 65.99 美元，规格和手感可能不同。\n- **轴体**：Amazon 美国站黑色款（ASIN B0CWGR5KM9）标注 \"Silver Switch Pro\"——短键程线性轴，页面未公布压力和键程。RK 官方商店图片则展示预润 **Linear Cream** 轴：45±10 gf，键程 3.4±0.4 mm，寿命 5000 万次。部分零售商（如澳大利亚 JB Hi-Fi）还销售茶轴版本。\n- **配色**：Amazon 有多种配色，每种单独上架（Black、Pure Black、Purple、Green、Red、Pink 等）。本文图片为黑/灰米配色和薄荷绿白配色。\n\n下单前请确认商品标题中是 **Wired**，以及是你想要的轴体。Silver 轴通常更灵敏，适合游戏；Cream 轴键程更长，很多人更喜欢用来打字。"
+    },
+    {
+      "title": "Royal Kludge R75 对比 AULA F75 Pro 和 Razer BlackWidow V4 75%",
+      "content": "本站已评测过另外两款 75% Gasket 键盘：\n\n- **AULA F75 Pro**：同样是 Gasket、热插拔、PBT 键帽，但支持 **三模连接**（有线、2.4GHz、蓝牙），内置 4000 mAh 电池。如果需要无线或与笔记本、平板共用，F75 Pro 更合适。\n- **Razer BlackWidow V4 75%**：和 R75 一样只有有线，但上盖为铝合金，回报率最高 8000Hz，配 Razer Synapse（含 Snap Tap）和手托。售价 189.99 美元，约为 R75 的三倍。\n\n如果你想以最低价格获得 Gasket + 热插拔 + VIA，并且不介意有线和塑料外壳，R75 有线版最合适。"
+    },
+    {
+      "title": "谁适合买，谁不适合买？",
+      "content": "**适合购买：**\n\n- 预算约 60 美元，想买第一把机械键盘或从薄膜键盘升级。\n- 在台式 PC 上玩游戏，不需要无线。\n- 喜欢折腾：换轴、用 VIA 改键和设置宏。\n- 想要紧凑配列，同时保留 F 行、方向键和音量旋钮。\n\n**不适合购买：**\n\n- 需要 2.4GHz 或蓝牙连接笔记本、平板、手机。\n- 想要铝合金外壳、高回报率或 Razer Synapse 这类完整游戏软件。\n- 经常输入数字，需要数字小键盘。\n- 希望依据独立实验室测试来购买——R75 目前几乎没有。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Technology **没有亲自使用过** Royal Kludge R75。本文综合自：\n\n- RK Gaming 官方商店（rkgamingstore.com）：标价、产品介绍和 Cream 轴参数。\n- RK 在 Amazon 美国站的黑色有线款页面（ASIN B0CWGR5KM9）：规格、包装内容、重量、尺寸和保修。\n- note.com 用户 YU 使用一到两个月的体验文章（2025 年 8 月）。\n- 博客评测和买家评论，仅作参考，因为没有实测数据。\n\n信息更新于 2026 年 11 月。图片为 RK Gaming 官方图片，来自品牌国际官方商店。"
+    },
+    {
+      "title": "Royal Kludge R75 值得买吗？",
+      "content": "如果你想要一把约 60 美元、紧凑的有线机械键盘，并且具备 Gasket 结构、热插拔、PBT 键帽和 VIA，R75 在这个价位的配置非常丰富。铝合金旋钮和可拆 USB-C 线也很实用。\n\n代价是没有无线、塑料外壳、各渠道轴体信息不一致，以及几乎没有独立实测。我们的 7.9/10 评分是基于厂商规格和上述来源的编辑判断，并非我们自己的测量结果。\n\n需要无线，请看 AULA F75 Pro；预算更高、想要铝外壳、更好的软件和更高回报率，请看 Razer BlackWidow V4 75%。"
+    }
+  ],
+  "pros": [
+    "Gasket 结构、铝定位板和多层消音棉——通常是更贵键盘的配置，售价约 60 美元。",
+    "3/5 针热插拔，包装附 4 颗备用轴。",
+    "MDA 高度 PBT 双色键帽，比 ABS 更不易打油、字符不褪色。",
+    "支持 QMK/VIA 改键和宏，无需安装厂商专用软件。",
+    "CNC 铝合金音量旋钮，75% 配列保留 F 行和方向键。",
+    "USB-C 可拆线，便于更换或使用定制线。"
+  ],
+  "cons": [
+    "仅有线：无 2.4GHz、无蓝牙；需要无线请选 R75 Wireless 或 AULA F75 Pro。",
+    "轴体名称不一致：Amazon 黑色款标注 Silver Switch Pro，RK 官方商店展示 Cream 轴，容易买到与预期不同的手感。",
+    "塑料外壳；RK 只提到定位板和旋钮为铝制。",
+    "几乎没有大型科技媒体评测，大多是联盟营销博客或 RK 自家博客内容。",
+    "Amazon 页面未公布回报率和 Silver Pro 轴参数。",
+    "一位 note.com 用户觉得 Enter 键太轻、\"不踏实\"，自行更换了该键的轴。"
+  ],
+  "buying_advice": "配置丰富的平价有线 75% 键盘",
+  "faq": [
+    {
+      "question": "Royal Kludge R75 支持无线吗？",
+      "answer": "本文的 R75 只支持 USB-C 有线。RK 另售带电池和无线连接的 R75 Wireless，价格稍高。购买前请确认商品标题中是 \"Wired\" 还是 \"Wireless\"。"
+    },
+    {
+      "question": "R75 用的是 Silver 轴还是 Cream 轴？",
+      "answer": "取决于具体商品。Amazon 美国站黑色款（ASIN B0CWGR5KM9）标注 Silver Switch Pro，为短键程线性轴；RK 官方商店图片展示 Linear Cream 轴，压力 45±10 gf，键程 3.4 mm。下单前请核对页面上的轴体名称。"
+    },
+    {
+      "question": "R75 能用 VIA 改键和设置宏吗？",
+      "answer": "可以。RK 表示 R75 支持 QMK/VIA，可改键、设置宏和 RGB。VIA 在浏览器中运行，无需安装 RK 自家软件。"
+    },
+    {
+      "question": "R75 可以换轴吗？",
+      "answer": "可以。R75 支持 3 针和 5 针轴热插拔，包装附 4 颗备用轴和拔键器。一位 note.com 用户因觉得 Enter 太轻，只更换了 Enter 的轴。"
+    },
+    {
+      "question": "Royal Kludge R75 和 AULA F75 Pro 怎么选？",
+      "answer": "两者都是 75% Gasket、热插拔、PBT 键帽。AULA F75 Pro 支持三模连接（有线、2.4GHz、蓝牙）和 4000 mAh 电池；R75 有线版只能插线，但有铝合金音量旋钮和 VIA 支持，价格更低。"
+    },
+    {
+      "question": "R75 能在 Mac 上使用吗？",
+      "answer": "键盘带 Mac 模式指示灯，RK 官方商店也把 R75 列入兼容 Mac 的键盘。不过键帽印的是 Windows 字符（Win、Alt），需要记住 Command 和 Option 的位置。"
+    }
+  ],
+  "seo_title": "Royal Kludge R75 评测：平价 75% 机械键盘值得买吗？",
+  "seo_description": "RK R75 有线版：75% Gasket、热插拔、PBT MDA 键帽、铝合金音量旋钮、QMK/VIA，约 60 美元。优缺点、轴体版本以及适合人群。",
+  "verdict_summary": "约 60 美元的有线 75% 键盘，具备 Gasket 结构、铝定位板、热插拔、PBT MDA 键帽、铝旋钮和 VIA——同价位配置丰富，但只有有线、塑料外壳，且独立评测很少。"
+}

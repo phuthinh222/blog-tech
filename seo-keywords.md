@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (16 bài)
+## 3. Bài review (17 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -37,6 +37,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `razer-blackwidow-v4-75`       | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%    | Trung bình–Cao        |
 | `aula-f75-pro`                 | aula f75 pro review               | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro               | **Thấp**              |
 | `hyperx-cloud-iii`             | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                        | đánh giá hyperx cloud iii           | Trung bình–Cao        |
+| `royal-kludge-r75`             | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs aula f75 pro                         | đánh giá royal kludge r75           | **Thấp**              |
 | `xiaomi-g24i-gaming-monitor`   | xiaomi g24i review                | xiaomi gaming monitor g24i 180hz, g24i settings, g24i vs g24                                                            | đánh giá xiaomi g24i                | **Thấp**              |
 | `asus-tuf-gaming-vg249qe5a`    | asus vg249qe5a review             | vg249qe5a 146hz, asus tuf 24 inch monitor, vg249qe5a vs vg249q1a                                                        | đánh giá asus vg249qe5a             | Thấp–TB               |
 | `vsp-ip2705f-27-inch-monitor`  | vsp ip2705f review                | vsp 27 inch monitor, ip2705f 100hz                                                                                      | đánh giá màn hình vsp ip2705f       | **Thấp** (chủ yếu VN) |

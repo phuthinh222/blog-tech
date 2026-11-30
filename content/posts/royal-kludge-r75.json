@@ -1,0 +1,188 @@
+{
+  "slug": "royal-kludge-r75",
+  "title": "Royal Kludge R75: Bàn Phím Cơ 75% Gasket Giá Rẻ Có Núm Volume, Có Nên Mua?",
+  "excerpt": "RK Royal Kludge R75 bản có dây là bàn phím cơ 75% gasket mount, hot-swap, keycap PBT profile MDA, núm volume nhôm và hỗ trợ QMK/VIA, giá niêm yết khoảng 60 USD. Đổi lại, nó chỉ có dây, vỏ nhựa và có rất ít review độc lập — đây là những gì nên biết trước khi mua.",
+  "category": "gaming-gear",
+  "author": "Zero Technology",
+  "publishedAt": "2026-11-30",
+  "coverImage": "/images/products/royal-kludge-r75/cover.jpg",
+  "images": [
+    "/images/products/royal-kludge-r75/mau-black-goc-nghieng.jpg",
+    "/images/products/royal-kludge-r75/nut-xoay-volume-nhom.jpg",
+    "/images/products/royal-kludge-r75/mau-black-tren-ban.jpg",
+    "/images/products/royal-kludge-r75/mau-black-nhin-tu-tren.jpg",
+    "/images/products/royal-kludge-r75/switch-linear-cream.jpg",
+    "/images/products/royal-kludge-r75/hai-mau-black-va-xanh-mint.jpg",
+    "/images/products/royal-kludge-r75/mau-xanh-mint-mat-truoc.jpg",
+    "/images/products/royal-kludge-r75/mau-xanh-mint-nhin-tu-tren.jpg",
+    "/images/products/royal-kludge-r75/mau-xanh-mint-tren-ban.jpg"
+  ],
+  "rating": {
+    "overall": 7.9,
+    "design": 8.2,
+    "performance": 7.7,
+    "battery": 7.6,
+    "value": 8.7
+  },
+  "specs": [
+    { "label": "Layout", "value": "75%, 81 phím + núm xoay volume (RK)" },
+    {
+      "label": "Kết nối",
+      "value": "Chỉ có dây, cổng USB-C với cáp tháo rời. Không có 2.4GHz, không Bluetooth (bản R75 Wireless là model riêng)"
+    },
+    {
+      "label": "Kết cấu",
+      "value": "Gasket mount, plate nhôm; 3 lớp tiêu âm (Poron, IXPE, foam vỏ) + foam dưới phím space (RK)"
+    },
+    {
+      "label": "Switch",
+      "value": "Linear lube sẵn. Listing Amazon bản Black (ASIN B0CWGR5KM9) ghi \"Silver Switch Pro\", hành trình ngắn; ảnh trên store RK ghi switch Cream: lực 45±10 gf, hành trình 3,4±0,4 mm, độ bền 50 triệu lần nhấn"
+    },
+    { "label": "Hot-swap", "value": "Có, nhận switch 3 pin và 5 pin (RK)" },
+    { "label": "Stabilizer", "value": "Lube sẵn từ nhà máy (RK)" },
+    { "label": "Keycap", "value": "PBT doubleshot, profile MDA (RK)" },
+    {
+      "label": "Đèn LED",
+      "value": "RGB: 18 hiệu ứng, 8 chế độ một màu, 5 mức sáng, 5 mức tốc độ (RK)"
+    },
+    {
+      "label": "Phần mềm",
+      "value": "QMK/VIA: đổi phím, macro, chỉnh đèn (RK). Đèn báo chế độ Mac trên bàn phím"
+    },
+    { "label": "Núm xoay", "value": "Nhôm CNC: xoay chỉnh âm lượng, nhấn để tắt/bật tiếng (RK)" },
+    { "label": "Chân kê", "value": "Chân kê 2 nấc, 3 độ cao (RK)" },
+    {
+      "label": "Kích thước / trọng lượng",
+      "value": "12,71 × 5,59 × 1,65 inch (khoảng 323 × 142 × 42 mm), 771 g theo listing Amazon — chưa rõ có tính hộp hay không"
+    },
+    {
+      "label": "Phụ kiện",
+      "value": "Cáp USB, 4 switch dự phòng, dụng cụ nhổ keycap, nắp che bụi, hướng dẫn (listing Amazon)"
+    },
+    {
+      "label": "Phiên bản",
+      "value": "Nhiều màu, mỗi màu một mã riêng trên Amazon (Black, Pure Black, Purple, Green, Red, Pink…); switch có thể khác theo màu/đợt hàng"
+    },
+    { "label": "Bảo hành", "value": "1 năm (listing Amazon); tùy nơi bán" },
+    {
+      "label": "Giá tham khảo",
+      "value": "Khoảng 60 USD — 59,99 USD niêm yết trên store RK (11/2026). Chưa thấy nhà bán lẻ lớn tại Việt Nam niêm yết bản có dây"
+    }
+  ],
+  "pros": [
+    "Gasket mount, plate nhôm và 3 lớp tiêu âm cùng foam dưới space — trang bị thường thấy ở bàn phím đắt hơn, ở mức giá khoảng 60 USD.",
+    "Hot-swap 3/5 pin: thay switch từng phím không cần hàn, hộp có sẵn 4 switch dự phòng.",
+    "Keycap PBT doubleshot profile MDA, ký tự không bị mờ, bề mặt ít bóng dầu như keycap ABS.",
+    "Hỗ trợ QMK/VIA để đổi phím, tạo macro mà không phải cài phần mềm riêng của hãng.",
+    "Núm volume nhôm CNC chỉnh âm lượng và tắt tiếng nhanh, layout 75% vẫn giữ hàng F và phím mũi tên.",
+    "Cáp USB-C tháo rời, dễ thay cáp hoặc dùng cáp custom."
+  ],
+  "cons": [
+    "Chỉ có dây: không 2.4GHz, không Bluetooth; muốn không dây phải chọn R75 Wireless hoặc AULA F75 Pro.",
+    "Tên switch không thống nhất: listing Amazon bản Black ghi Silver Switch Pro, trang RK ghi switch Cream — dễ mua nhầm cảm giác gõ.",
+    "Vỏ nhựa; RK chỉ nhắc chất liệu nhôm ở plate và núm xoay.",
+    "Hầu như chưa có review từ trang công nghệ lớn; phần lớn đánh giá là blog affiliate hoặc nội dung trên blog của RK.",
+    "RK không công bố polling rate và thông số switch Silver Pro trên listing Amazon.",
+    "Người dùng trên note.com thấy phím Enter nhẹ và \"không chắc tay\", phải tự thay riêng switch phím đó."
+  ],
+  "sections": [
+    {
+      "title": "Royal Kludge R75 là bàn phím gì?",
+      "content": "RK Royal Kludge R75 là bàn phím cơ 75% của Royal Kludge (RK), thương hiệu Trung Quốc chuyên bàn phím giá rẻ. Bài này nói về **bản có dây (Wired)**, khác với R75 Wireless có pin và kết nối không dây.\n\nTheo RK, R75 có dây dùng kết cấu gasket mount, plate nhôm, 3 lớp tiêu âm, stabilizer lube sẵn, hot-swap 3/5 pin, keycap PBT doubleshot profile MDA và một núm volume bằng nhôm CNC ở góc phải. Bàn phím hỗ trợ QMK/VIA để đổi phím và tạo macro.\n\nĐiểm đáng chú ý nhất là giá: store RK niêm yết bản có dây 59,99 USD (11/2026), rẻ hơn rõ rệt so với Razer BlackWidow V4 75% (189,99 USD) mà vẫn có gasket mount và hot-swap."
+    },
+    {
+      "title": "Thiết kế: layout 75%, núm volume nhôm, keycap MDA",
+      "content": "Layout 75% bỏ cụm phím số và gom các phím điều hướng thành một cột bên phải: Del, Home, PgUp, PgDn, cùng 4 phím mũi tên tách riêng. Bạn vẫn có đủ hàng F1–F12, chỉ chiếm ít chỗ trên bàn hơn bàn phím full-size, nên chuột có nhiều không gian di chuyển hơn khi chơi game.\n\nNúm xoay nằm cạnh phím Del: xoay theo chiều kim đồng hồ để tăng âm lượng, ngược chiều để giảm, nhấn để tắt/bật tiếng (RK). Cạnh cụm mũi tên có 3 đèn báo Caps Lock, Win Lock và chế độ Mac.\n\nKeycap PBT profile MDA có độ cao thấp hơn Cherry một chút ở hàng giữa và bậc rõ giữa các hàng. RK cho rằng kiểu bậc này giúp gõ chính xác hơn, nhưng cảm nhận về profile là chuyện thói quen — nếu đã quen Cherry/OEM, bạn có thể mất vài ngày để làm quen.\n\nVỏ bàn phím bằng nhựa. Listing Amazon ghi trọng lượng 771 g, nhưng không rõ con số này có tính hộp hay không."
+    },
+    {
+      "title": "Gõ phím: gasket, tiêu âm và switch linear",
+      "content": "Royal Kludge quảng cáo R75 cho âm thanh \"creamy\" — tiếng gõ trầm, ít tiếng vang — nhờ gasket mount, foam Poron, pad IXPE, foam vỏ và một lớp foam dưới phím space. Stabilizer được lube sẵn để giảm tiếng lạch cạch ở các phím dài.\n\nZero Technology chưa trực tiếp gõ thử R75, và cũng chưa có trang đo đạc như RTINGS hay Tom's Hardware review riêng mẫu này. Một số blog review và người dùng trên Amazon khen tiếng gõ êm so với giá, nhưng đây là nhận xét chủ quan, khó so sánh với nhau.\n\nTrải nghiệm dài hạn cụ thể nhất chúng tôi tìm được là bài của người dùng YU trên note.com (8/2025), sau khoảng 1–2 tháng dùng: phím gõ nhẹ giúp gõ nhanh hơn nhưng cũng dễ gõ sai; phím Enter nhẹ và \"không chắc tay\" nên người này thay riêng switch phím Enter (khoảng 766 yên); lúc đầu hay bấm nhầm các phím cạnh Enter và Backspace, sau vài ngày thì quen. Nhờ hot-swap, những điểm chưa vừa ý như vậy có thể sửa mà không cần đổi bàn phím."
+    },
+    {
+      "title": "Các phiên bản R75: có dây, không dây và switch",
+      "content": "Đây là phần dễ mua nhầm nhất:\n\n- **R75 Wired (bài này)**: chỉ có dây USB-C, store RK niêm yết 59,99 USD.\n- **R75 Wireless**: model riêng, có pin và kết nối không dây, store RK niêm yết khoảng 65,99 USD. Thông số và cảm giác có thể khác bản có dây.\n- **Switch**: listing Amazon bản Black (ASIN B0CWGR5KM9) ghi \"Silver Switch Pro\" — switch linear hành trình ngắn, RK không công bố lực nhấn hay hành trình cụ thể trên listing. Ảnh trên store RK lại giới thiệu switch **Linear Cream** lube sẵn: lực 45±10 gf, hành trình 3,4±0,4 mm, độ bền 50 triệu lần nhấn. Một số nhà bán lẻ khác còn bán bản switch Brown.\n- **Màu**: Amazon có nhiều màu với mã riêng (Black, Pure Black, Purple, Green, Red, Pink…). Ảnh trong bài gồm bản Black/xám-be và bản xanh mint-trắng.\n\nTrước khi đặt mua, hãy đọc kỹ tiêu đề listing để chắc chắn đó là bản **Wired** và đúng loại switch bạn muốn. Silver thường nhạy hơn, hợp game; Cream có hành trình dài hơn, êm hơn cho gõ văn bản."
+    },
+    {
+      "title": "So sánh với AULA F75 Pro và Razer BlackWidow V4 75%",
+      "content": "Trên Zero Technology đã có hai bàn phím 75% gasket để so sánh:\n\n- **AULA F75 Pro**: cũng gasket, hot-swap, keycap PBT, nhưng có **3 chế độ kết nối** (có dây, 2.4GHz, Bluetooth) và pin 4000 mAh. Nếu cần không dây hoặc dùng chung với laptop/tablet, F75 Pro đáng cân nhắc hơn.\n- **Razer BlackWidow V4 75%**: chỉ có dây như R75, nhưng có vỏ trên bằng nhôm, polling rate tối đa 8000Hz, phần mềm Razer Synapse với Snap Tap và kê tay đi kèm. Giá 189,99 USD, gấp khoảng 3 lần R75.\n\nR75 có dây hợp nhất khi bạn muốn trải nghiệm gasket + hot-swap + VIA với chi phí thấp nhất, chấp nhận dây cáp và vỏ nhựa."
+    },
+    {
+      "title": "Ai nên mua và ai không nên mua?",
+      "content": "**Nên mua nếu:**\n\n- Bạn muốn bàn phím cơ đầu tiên hoặc nâng cấp từ bàn phím membrane với ngân sách khoảng 60 USD.\n- Bạn chơi game trên PC, để bàn phím cố định và không cần không dây.\n- Bạn thích tùy biến: thay switch, đổi phím, tạo macro bằng VIA.\n- Bạn muốn layout gọn nhưng vẫn đủ hàng F và phím mũi tên, có núm chỉnh âm lượng.\n\n**Không nên mua nếu:**\n\n- Bạn cần kết nối không dây hoặc Bluetooth cho laptop, tablet, điện thoại.\n- Bạn muốn vỏ nhôm, polling rate cao hoặc phần mềm gaming đầy đủ như Razer Synapse.\n- Bạn cần cụm phím số để nhập liệu nhiều.\n- Bạn muốn mua dựa trên review đo đạc độc lập — R75 hiện gần như chưa có."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Technology **chưa trực tiếp sử dụng** Royal Kludge R75. Bài viết tổng hợp từ:\n\n- Store chính thức RK Gaming (rkgamingstore.com): giá niêm yết, mô tả sản phẩm, thông số switch Cream.\n- Listing Amazon của RK cho bản Black có dây (ASIN B0CWGR5KM9): thông số, phụ kiện, trọng lượng, kích thước, bảo hành.\n- Bài trải nghiệm 1–2 tháng của người dùng YU trên note.com (8/2025).\n- Các bài review blog và nhận xét người dùng — chỉ dùng tham khảo vì không có đo đạc.\n\nThông tin cập nhật tháng 11/2026. Ảnh trong bài là ảnh chính thức của RK Gaming, lấy từ store quốc tế của hãng."
+    },
+    {
+      "title": "Có nên mua Royal Kludge R75?",
+      "content": "Nếu bạn cần một bàn phím cơ có dây, gọn, có gasket mount, hot-swap, keycap PBT và VIA với giá khoảng 60 USD, R75 là lựa chọn có trang bị rất tốt so với giá. Núm volume nhôm và cáp USB-C tháo rời là điểm cộng thực tế.\n\nĐiểm trừ là không có không dây, vỏ nhựa, thông tin switch không thống nhất giữa các nơi bán và gần như không có review độc lập. Vì vậy, điểm 7,9/10 là nhận định biên tập dựa trên thông số hãng công bố và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nCần không dây, hãy xem AULA F75 Pro; muốn vỏ nhôm, phần mềm và polling rate cao hơn với ngân sách lớn, hãy xem Razer BlackWidow V4 75%."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Royal Kludge R75 có kết nối không dây không?",
+      "answer": "Bản R75 trong bài này chỉ có dây USB-C. RK bán riêng R75 Wireless có pin và kết nối không dây, giá niêm yết cao hơn một chút. Khi mua, hãy kiểm tra chữ Wired hay Wireless trong tên sản phẩm."
+    },
+    {
+      "question": "R75 dùng switch gì, Silver hay Cream?",
+      "answer": "Tùy bản. Listing Amazon bản Black (ASIN B0CWGR5KM9) ghi Silver Switch Pro — linear, hành trình ngắn. Ảnh trên store RK ghi switch Linear Cream: lực 45±10 gf, hành trình 3,4 mm. Đọc kỹ tên switch trên trang bán trước khi đặt."
+    },
+    {
+      "question": "R75 có dùng được VIA để đổi phím và tạo macro không?",
+      "answer": "Có. RK cho biết R75 hỗ trợ QMK/VIA để đổi phím, tạo macro và chỉnh đèn RGB. VIA chạy trên trình duyệt, không cần cài phần mềm riêng của hãng."
+    },
+    {
+      "question": "R75 có thay switch được không?",
+      "answer": "Có. R75 hỗ trợ hot-swap, nhận switch 3 pin và 5 pin, hộp kèm 4 switch dự phòng và dụng cụ nhổ keycap. Một người dùng trên note.com đã thay riêng switch phím Enter vì thấy quá nhẹ."
+    },
+    {
+      "question": "Royal Kludge R75 khác AULA F75 Pro thế nào?",
+      "answer": "Cả hai đều là bàn phím 75% gasket, hot-swap, keycap PBT. AULA F75 Pro có 3 chế độ kết nối (có dây, 2.4GHz, Bluetooth) và pin 4000 mAh; R75 có dây chỉ dùng cáp nhưng có núm volume nhôm và hỗ trợ VIA, giá thấp hơn."
+    },
+    {
+      "question": "R75 có dùng được với Mac không?",
+      "answer": "Bàn phím có đèn báo chế độ Mac, và store RK xếp R75 vào nhóm bàn phím tương thích Mac. Tuy vậy keycap in ký hiệu Windows (Win, Alt), nên bạn sẽ phải nhớ vị trí phím Command/Option."
+    }
+  ],
+  "verdict": {
+    "summary": "Bàn phím cơ 75% có dây giá khoảng 60 USD với gasket mount, plate nhôm, hot-swap, keycap PBT MDA, núm volume nhôm và VIA — trang bị nhiều so với giá, nhưng chỉ có dây, vỏ nhựa và còn ít review độc lập.",
+    "recommendation": "Đáng mua cho người cần bàn phím cơ gọn, có dây, thích tùy biến với ngân sách thấp; cần không dây chọn AULA F75 Pro, muốn vỏ nhôm và phần mềm gaming đầy đủ chọn Razer BlackWidow V4 75%."
+  },
+  "seo": {
+    "metaTitle": "Bàn Phím Cơ Royal Kludge R75 Có Dây: Có Đáng Mua?",
+    "metaDescription": "Đánh giá RK R75: 75% gasket, hot-swap, keycap PBT MDA, núm volume nhôm, QMK/VIA, giá khoảng 60 USD. Ưu nhược điểm, switch, so với AULA F75 Pro, ai nên mua.",
+    "keywords": [
+      "Royal Kludge R75",
+      "RK R75",
+      "đánh giá Royal Kludge R75",
+      "bàn phím cơ 75% giá rẻ",
+      "bàn phím gasket mount",
+      "RK R75 vs AULA F75 Pro",
+      "bàn phím VIA"
+    ]
+  },
+  "productName": "RK ROYAL KLUDGE R75 Wired Mechanical Keyboard",
+  "contentType": "review",
+  "tags": [
+    "royal-kludge",
+    "mechanical-keyboard",
+    "75-percent",
+    "gasket-mount",
+    "hot-swap",
+    "wired"
+  ],
+  "targetUsers": [
+    "Người mua bàn phím cơ đầu tiên với ngân sách khoảng 60 USD.",
+    "Game thủ PC để bàn phím cố định, không cần không dây.",
+    "Người thích tùy biến: thay switch, đổi phím, tạo macro bằng VIA.",
+    "Người muốn layout 75% gọn nhưng vẫn có hàng F, phím mũi tên và núm volume."
+  ],
+  "buyReasons": [
+    "Gasket mount, plate nhôm, 3 lớp tiêu âm.",
+    "Hot-swap 3/5 pin, kèm 4 switch dự phòng.",
+    "Keycap PBT doubleshot profile MDA.",
+    "Núm volume nhôm CNC.",
+    "Hỗ trợ QMK/VIA, cáp USB-C tháo rời."
+  ]
+}
