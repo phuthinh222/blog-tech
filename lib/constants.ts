@@ -1,4 +1,4 @@
-export const SITE_NAME = "Zero Technology"
+export const SITE_NAME = "Zero Reviews"
 
 export const SITE_URL = "https://www.zerotech-lab.site"
 

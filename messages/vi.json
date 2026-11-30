@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Zero Technology — Đánh Giá Sản Phẩm Công Nghệ",
+    "title": "Zero Reviews — Đánh Giá Sản Phẩm Công Nghệ",
     "description": "Đánh giá trung thực đồ góc làm việc, gaming gear, PC, laptop và thiết bị âm thanh — giúp bạn chọn đúng sản phẩm, không lãng phí tiền bạc."
   },
   "Nav": {
@@ -156,7 +156,7 @@
     "updatedAt": "Cập nhật lần cuối {date}",
     "methodTested": "Đã test thực tế",
     "methodCompiled": "Tổng hợp",
-    "methodTestedHint": "Zero Technology đã trực tiếp dùng thử sản phẩm; ảnh trong bài do chúng tôi tự chụp.",
+    "methodTestedHint": "Zero Reviews đã trực tiếp dùng thử sản phẩm; ảnh trong bài do chúng tôi tự chụp.",
     "methodCompiledHint": "Tổng hợp từ thông số của hãng, nhà bán lẻ và đánh giá của người dùng/báo chí — chúng tôi chưa trực tiếp dùng thử.",
     "byline": "Viết bởi <authorLink>{author}</authorLink> · Duyệt bởi <link>đội ngũ biên tập {site}</link>",
     "bestFor": "Phù hợp với",
@@ -331,7 +331,7 @@
     "intro": "Review & hướng dẫn chọn mua đồ công nghệ: bàn phím, chuột, tai nghe, màn hình, setup bàn làm việc.",
     "latest": "Bài review mới nhất",
     "links": {
-      "home": "Trang chủ Zero Technology",
+      "home": "Trang chủ Zero Reviews",
       "guides": "Hướng dẫn chọn mua",
       "categories": "Tất cả danh mục",
       "method": "Cách chúng tôi đánh giá",

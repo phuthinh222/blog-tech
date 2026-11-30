@@ -8,7 +8,7 @@
   "sections": [
     {
       "title": "简短回答：决策框架",
-      "content": "入门价位的 24 英寸电竞显示器在纸面上几乎一样：1080p、IPS、“1ms”、144–180Hz、FreeSync。真正的差别藏在几个细节里。按以下顺序逐项确认：\n\n- **1. 24 英寸 1080p 适合你吗？** 如果你主要玩射击或 MOBA 游戏，离屏幕 60–80 厘米，使用中端显卡，那就适合。如果你主要玩画面精美、节奏较慢的单机游戏，或工作需要清晰文字，请看 27 英寸 1440p。\n- **2. 按电脑实际能跑到的帧率选择刷新率。** 游戏只有 80 fps 时，180Hz 面板就是浪费。\n- **3. 仔细看响应时间。** 确认“1ms”是 GtG 还是 MPRT，再找同一型号的独立评测。\n- **4. 检查接口。** 哪个接口能跑满最高刷新率：DisplayPort、HDMI 还是两者都可以？你的电脑、笔记本或主机有这个接口吗？\n- **5. 检查支架和 VESA。** 大多数入门型号只能俯仰。如果需要升降，请预留显示器支架的预算并确认 VESA 规格。\n- **6. 想清楚哪些可以不要。** 音箱、USB-C、HDR 和亮度是入门型号最常缩水的地方。\n\nZero Technology 根据厂商规格表和公开的测试方法整理本指南（来源见文末），我们没有亲自测试这些显示器。"
+      "content": "入门价位的 24 英寸电竞显示器在纸面上几乎一样：1080p、IPS、“1ms”、144–180Hz、FreeSync。真正的差别藏在几个细节里。按以下顺序逐项确认：\n\n- **1. 24 英寸 1080p 适合你吗？** 如果你主要玩射击或 MOBA 游戏，离屏幕 60–80 厘米，使用中端显卡，那就适合。如果你主要玩画面精美、节奏较慢的单机游戏，或工作需要清晰文字，请看 27 英寸 1440p。\n- **2. 按电脑实际能跑到的帧率选择刷新率。** 游戏只有 80 fps 时，180Hz 面板就是浪费。\n- **3. 仔细看响应时间。** 确认“1ms”是 GtG 还是 MPRT，再找同一型号的独立评测。\n- **4. 检查接口。** 哪个接口能跑满最高刷新率：DisplayPort、HDMI 还是两者都可以？你的电脑、笔记本或主机有这个接口吗？\n- **5. 检查支架和 VESA。** 大多数入门型号只能俯仰。如果需要升降，请预留显示器支架的预算并确认 VESA 规格。\n- **6. 想清楚哪些可以不要。** 音箱、USB-C、HDR 和亮度是入门型号最常缩水的地方。\n\nZero Reviews 根据厂商规格表和公开的测试方法整理本指南（来源见文末），我们没有亲自测试这些显示器。"
     },
     {
       "title": "为什么 24 英寸 1080p 仍适合竞技游戏",
@@ -40,7 +40,7 @@
     },
     {
       "title": "本指南的信息来源",
-      "content": "Zero Technology 没有直接使用过这些显示器。本指南整理自厂商规格和公开的测试方法，更新于 2026 年 11 月。每帧时间根据刷新率计算。\n\n- [小米国际 — Gaming Monitor G24i 规格](https://www.mi.com/global/product/xiaomi-gaming-monitor-g24i/specs/)\n- [华硕 — TUF Gaming VG249QE5A 技术规格](https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249qe5a/techspec/)\n- [RTINGS — 显示器刷新率有多重要？](https://www.rtings.com/monitor/learn/60hz-vs-144hz-vs-240hz)\n- [RTINGS — 显示器运动测试：响应时间与动态模糊](https://www.rtings.com/monitor/tests/motion/motion-blur-and-response-time)\n- [BenQ Knowledge Center — 电竞显示器响应时间（GtG 与 MPRT）](https://www.benq.com/en-us/knowledge-center/knowledge/gaming-monitor-response-time.html)"
+      "content": "Zero Reviews 没有直接使用过这些显示器。本指南整理自厂商规格和公开的测试方法，更新于 2026 年 11 月。每帧时间根据刷新率计算。\n\n- [小米国际 — Gaming Monitor G24i 规格](https://www.mi.com/global/product/xiaomi-gaming-monitor-g24i/specs/)\n- [华硕 — TUF Gaming VG249QE5A 技术规格](https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249qe5a/techspec/)\n- [RTINGS — 显示器刷新率有多重要？](https://www.rtings.com/monitor/learn/60hz-vs-144hz-vs-240hz)\n- [RTINGS — 显示器运动测试：响应时间与动态模糊](https://www.rtings.com/monitor/tests/motion/motion-blur-and-response-time)\n- [BenQ Knowledge Center — 电竞显示器响应时间（GtG 与 MPRT）](https://www.benq.com/en-us/knowledge-center/knowledge/gaming-monitor-response-time.html)"
     }
   ],
   "faq": [

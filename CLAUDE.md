@@ -1,6 +1,6 @@
-# Zero Technology (zerotech-lab.site) — quy tắc làm việc
+# Zero Reviews (zerotech-lab.site) — quy tắc làm việc
 
-Site review sản phẩm công nghệ + affiliate, hướng tới người đọc quốc tế. Next.js 16 + next-intl: **en mặc định** (URL không tiền tố), `/vi`, `/zh`; nội dung gốc vẫn viết tiếng Việt (`SOURCE_LOCALE`), en/zh là bản dịch. Dữ liệu sản phẩm trên Supabase. Tên thương hiệu duy nhất: **Zero Technology** (`SITE_NAME`) — không dùng "The Zero Tech"/"Zero Tech Lab". Dùng **pnpm** (không npm/package-lock).
+Site review sản phẩm công nghệ + affiliate, hướng tới người đọc quốc tế. Next.js 16 + next-intl: **en mặc định** (URL không tiền tố), `/vi`, `/zh`; nội dung gốc vẫn viết tiếng Việt (`SOURCE_LOCALE`), en/zh là bản dịch. Dữ liệu sản phẩm trên Supabase. Tên thương hiệu duy nhất: **Zero Reviews** (`SITE_NAME`) — chỉ tên miền giữ là `zerotech-lab.site`; mọi chữ hiển thị, nội dung, tác giả, tài liệu đều dùng "Zero Reviews", không dùng "Zero Technology"/"The Zero Tech"/"Zero Tech Lab" (ngoại lệ: ảnh carousel người dùng tự làm có nhãn "ZEROTECH LAB" được giữ nguyên). Dùng **pnpm** (không npm/package-lock).
 
 ## Chung
 
@@ -34,11 +34,11 @@ Site review sản phẩm công nghệ + affiliate, hướng tới người đọ
    - `seo.metaTitle` (≤ ~60 ký tự): mở đầu bằng cụm từ người mua hay tìm (loại sản phẩm), kết bằng câu hỏi kiểu "Có Đáng Mua?". Không giật tít ("tốt nhất", "đỉnh nhất").
    - `seo.metaDescription` ~150 ký tự: thông số chính + "ưu nhược điểm" + "ai nên mua".
    - `category` là một trong: `desk-setup`, `gaming-gear`, `pc-laptop`, `audio-video` (xem `lib/categories.ts`).
-   - `publishedAt` = ngày hôm nay (YYYY-MM-DD), `author` = "Zero Technology".
+   - `publishedAt` = ngày hôm nay (YYYY-MM-DD), `author` = "Zero Reviews".
    - `reviewMethod`: `"compiled"` (tổng hợp — mặc định, mọi bài viết từ nguồn) hoặc `"tested"` (chỉ khi người dùng xác nhận đã tự dùng và có ảnh tự chụp).
    - Khi sửa thông tin bài cũ: đặt `updatedAt` = ngày hôm nay (YYYY-MM-DD) rồi import lại — trang hiện "Cập nhật …" và `dateModified`.
 5. **Nội dung bài** — trung thực, có phân tích riêng:
-   - 6–8 mục `sections`, bắt buộc có: "Ai nên mua và ai không nên mua?", "Nguồn thông tin của bài viết" (ghi rõ Zero Technology **chưa trực tiếp sử dụng**, nguồn nào, tháng/năm cập nhật, ảnh của ai), và mục kết luận "Có nên mua …?".
+   - 6–8 mục `sections`, bắt buộc có: "Ai nên mua và ai không nên mua?", "Nguồn thông tin của bài viết" (ghi rõ Zero Reviews **chưa trực tiếp sử dụng**, nguồn nào, tháng/năm cập nhật, ảnh của ai), và mục kết luận "Có nên mua …?".
    - Nếu sản phẩm có nhiều phiên bản/phân loại: có mục so sánh các bản và nhắc chọn đúng phiên bản.
    - Khi có bài cùng danh mục, so sánh với sản phẩm đó trong bài và FAQ.
    - Không bao giờ viết như đã tự dùng/tự đo. Trích trải nghiệm của bên khác thì ghi tên nguồn.

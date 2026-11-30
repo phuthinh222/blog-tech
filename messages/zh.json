@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Zero Technology — 科技产品真实评测",
+    "title": "Zero Reviews — 科技产品真实评测",
     "description": "真实评测工作区装备、游戏外设、电脑、笔记本和音频设备——帮您选对产品，不浪费每一分钱。"
   },
   "Nav": {
@@ -156,7 +156,7 @@
     "updatedAt": "最后更新 {date}",
     "methodTested": "亲自实测",
     "methodCompiled": "资料汇总",
-    "methodTestedHint": "Zero Technology 亲自试用过该产品，文中图片为我们自行拍摄。",
+    "methodTestedHint": "Zero Reviews 亲自试用过该产品，文中图片为我们自行拍摄。",
     "methodCompiledHint": "根据厂商规格、零售商信息及用户/媒体评测整理而成——我们尚未亲自试用该产品。",
     "byline": "作者 <authorLink>{author}</authorLink> · 由 <link>{site} 编辑团队</link>审核",
     "bestFor": "适合",
@@ -331,7 +331,7 @@
     "intro": "科技产品评测与选购指南：键盘、鼠标、耳机、显示器和桌面布置。",
     "latest": "最新评测",
     "links": {
-      "home": "Zero Technology 首页",
+      "home": "Zero Reviews 首页",
       "guides": "选购指南",
       "categories": "全部分类",
       "method": "我们如何评测",

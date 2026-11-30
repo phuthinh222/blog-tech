@@ -1,4 +1,4 @@
-# Bản đồ keyword SEO — Zero Technology
+# Bản đồ keyword SEO — Zero Reviews
 
 Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý định tìm kiếm), không để 2 trang tranh cùng keyword. Keyword en cho bản gốc (`/`), cột vi cho `/vi`.
 
@@ -9,7 +9,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 - **Thế mạnh của site:** sản phẩm giá rẻ, hãng nhỏ/châu Á (VXE, AULA, SoundPEATS, Redmi, Xiaomi, North Bayou) — site review lớn ít viết, kết quả Google thường chỉ có Reddit/YouTube/Amazon → **long-tail "<sản phẩm> review" dễ lên top nhất**.
 - **Tránh đối đầu trực diện** keyword đầu (VD "best gaming mouse", "best monitor") — để sau khi site có uy tín.
 - **Cụm chủ đề (topic cluster):** mỗi danh mục = 1 trang danh mục (pillar) + guide (ý định "cách chọn") + review (ý định "<sản phẩm> review") + bài so sánh "A vs B" (ý định gần mua). Liên kết qua lại trong cụm.
-- Brand "Zero Technology" chỉ cần ở trang chủ; trang con đặt keyword lên đầu title.
+- Brand "Zero Reviews" chỉ cần ở trang chủ; trang con đặt keyword lên đầu title.
 - Với nội dung nhắm độc giả Amazon US, xác minh listing và đúng model tại amazon.com trước khi ưu tiên bài để kiếm affiliate. Không có listing thì vẫn có thể giữ bài hữu ích cho SEO, nhưng không gắn Amazon link; ưu tiên sản phẩm có sẵn ở thị trường mục tiêu.
 - Bài roundup phải nêu phương pháp tổng hợp và nguồn; không dùng điểm số hay câu khuyên mua khiến người đọc tưởng sản phẩm đã được test. Chỉ gọi là hands-on khi đã trải nghiệm trực tiếp. Tác giả hiển thị là bút danh tiếng Anh của desk biên tập, không tạo nhân thân giả.
 

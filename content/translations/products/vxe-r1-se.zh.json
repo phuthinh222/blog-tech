@@ -57,7 +57,7 @@
     },
     {
       "title": "传感器、延迟与 1000Hz 问题",
-      "content": "PAW3395 SE 是 PixArt PAW3395 的精简版，而 PAW3395 是中高端鼠标中最常见的传感器之一。标称 400 IPS 和 40G 远超人手甩动所需，18,000 DPI 也远高于大多数 FPS 玩家常用的 400–1600 DPI。实际上，“SE” 在 Valorant 或 CS2 中几乎不会让你损失可感知的性能；R1 和 Pro 上的完整版 PAW3395 主要提升的是宣传 DPI。\n\n目前没有大型评测机构公布 SE/SE+ 的点击延迟数据，Zero Technology 也没有测量。正如 RTINGS 自己所说，R1 Pro 的结果不能直接套用。可以确定的是三模鼠标的通用原则：**打游戏用 2.4GHz 接收器**，蓝牙延迟明显更高，适合办公。如果你确实需要高回报率，直接跳过 SE——R1 Pro 和 Pro Max 搭配另售 4K 接收器支持 4000Hz（MaxGaming），G305 X SUPERLIGHT 搭配罗技 PRO 接收器可达 8000Hz。"
+      "content": "PAW3395 SE 是 PixArt PAW3395 的精简版，而 PAW3395 是中高端鼠标中最常见的传感器之一。标称 400 IPS 和 40G 远超人手甩动所需，18,000 DPI 也远高于大多数 FPS 玩家常用的 400–1600 DPI。实际上，“SE” 在 Valorant 或 CS2 中几乎不会让你损失可感知的性能；R1 和 Pro 上的完整版 PAW3395 主要提升的是宣传 DPI。\n\n目前没有大型评测机构公布 SE/SE+ 的点击延迟数据，Zero Reviews 也没有测量。正如 RTINGS 自己所说，R1 Pro 的结果不能直接套用。可以确定的是三模鼠标的通用原则：**打游戏用 2.4GHz 接收器**，蓝牙延迟明显更高，适合办公。如果你确实需要高回报率，直接跳过 SE——R1 Pro 和 Pro Max 搭配另售 4K 接收器支持 4000Hz（MaxGaming），G305 X SUPERLIGHT 搭配罗技 PRO 接收器可达 8000Hz。"
     },
     {
       "title": "三模连接、电池与软件",
@@ -65,7 +65,7 @@
     },
     {
       "title": "R1 SE 与 SE+、其他 R1 型号及罗技鼠标对比",
-      "content": "R1 系列命名混乱，库存也经常变化：\n\n- **R1 SE / R1 SE+**（本文）：PAW3395 SE，入门型号。各页面称 SE+ 为大电池版本；ATK 商店目前在这一档只列出 SE+，所以很多标为 “R1 SE” 的商品实际发的是 SE+。\n- **R1**：完整版 PAW3395，其余相近；MaxGaming 称其同样标称 2000Hz。\n- **R1 Pro / R1 Pro Max**：完整版 PAW3395，搭配另售接收器 4000Hz，Pro 更轻、Pro Max 电池更大，ATK 商店标价约 35–55 美元（2026 年 11 月）。\n- **R1 S / R1 N**：ATK 商店的其他平价版本——购买前请确认传感器型号。\n\n与 Zero Technology 已评测的鼠标相比：\n\n- **罗技 G305 X SUPERLIGHT**（59 克、HERO 44K、标价 79.99 美元）：尺寸几乎相同，同样三模。罗技的重量、电池（130 小时以上）和回报率都有明确标注，G HUB 更强，还可升级到 8000Hz。VXE 轻几克，价格约为四分之一。\n- **罗技 G502 X LIGHTSPEED**（102 克、13 个可编程控件、无蓝牙）：完全不同的工具，面向 MMO/MOBA 玩家和右手趴握。预算有限、以 FPS 为主选 R1 SE；需要宏和大量按键选 G502 X。"
+      "content": "R1 系列命名混乱，库存也经常变化：\n\n- **R1 SE / R1 SE+**（本文）：PAW3395 SE，入门型号。各页面称 SE+ 为大电池版本；ATK 商店目前在这一档只列出 SE+，所以很多标为 “R1 SE” 的商品实际发的是 SE+。\n- **R1**：完整版 PAW3395，其余相近；MaxGaming 称其同样标称 2000Hz。\n- **R1 Pro / R1 Pro Max**：完整版 PAW3395，搭配另售接收器 4000Hz，Pro 更轻、Pro Max 电池更大，ATK 商店标价约 35–55 美元（2026 年 11 月）。\n- **R1 S / R1 N**：ATK 商店的其他平价版本——购买前请确认传感器型号。\n\n与 Zero Reviews 已评测的鼠标相比：\n\n- **罗技 G305 X SUPERLIGHT**（59 克、HERO 44K、标价 79.99 美元）：尺寸几乎相同，同样三模。罗技的重量、电池（130 小时以上）和回报率都有明确标注，G HUB 更强，还可升级到 8000Hz。VXE 轻几克，价格约为四分之一。\n- **罗技 G502 X LIGHTSPEED**（102 克、13 个可编程控件、无蓝牙）：完全不同的工具，面向 MMO/MOBA 玩家和右手趴握。预算有限、以 FPS 为主选 R1 SE；需要宏和大量按键选 G502 X。"
     },
     {
       "title": "谁适合买，谁不适合？",
@@ -73,7 +73,7 @@
     },
     {
       "title": "本文信息来源",
-      "content": "Zero Technology **尚未实际使用** VXE R1 SE 或 SE+。本文整理并分析了：ATK 官方商店 Dragonfly R1 系列页面（型号、价格、传感器、Nordic 主控、涂层）；MaxGaming 的 R1 SE+ 页面（传感器参数、尺寸、51g、35 小时续航、125–2000Hz）；RTINGS 的 R1 Pro 评测及型号表（55g、约 500mAh、关于 SE+ 2000Hz 的说明）；keeb-finder 参数库（55g、520mAh、180 小时、1000Hz）；MeinMMO 的 R1 Pro 评测（做工、涂层、滚轮、网页驱动、续航）。目前没有大型媒体专门评测 SE/SE+；各来源不一致之处，本文同时列出两种数字。更新于 2026 年 11 月。文中图片为 VXE 官方产品图。"
+      "content": "Zero Reviews **尚未实际使用** VXE R1 SE 或 SE+。本文整理并分析了：ATK 官方商店 Dragonfly R1 系列页面（型号、价格、传感器、Nordic 主控、涂层）；MaxGaming 的 R1 SE+ 页面（传感器参数、尺寸、51g、35 小时续航、125–2000Hz）；RTINGS 的 R1 Pro 评测及型号表（55g、约 500mAh、关于 SE+ 2000Hz 的说明）；keeb-finder 参数库（55g、520mAh、180 小时、1000Hz）；MeinMMO 的 R1 Pro 评测（做工、涂层、滚轮、网页驱动、续航）。目前没有大型媒体专门评测 SE/SE+；各来源不一致之处，本文同时列出两种数字。更新于 2026 年 11 月。文中图片为 VXE 官方产品图。"
     },
     {
       "title": "VXE R1 SE / SE+ 值得买吗？",

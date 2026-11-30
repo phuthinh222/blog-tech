@@ -1,6 +1,6 @@
 import type { Locale } from "@/i18n/routing"
 
-// Bút danh của đội ngũ biên tập Zero Technology — mỗi bút danh phụ trách một
+// Bút danh của đội ngũ biên tập Zero Reviews — mỗi bút danh phụ trách một
 // danh mục. Đây KHÔNG phải người thật riêng lẻ: trang tác giả và Editorial
 // Policy nói rõ đây là bút danh, không gắn ảnh, chức danh hay kinh nghiệm bịa.
 // Bài review lấy tác giả theo danh mục (authorForCategory).

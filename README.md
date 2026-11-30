@@ -1,6 +1,6 @@
-# Zero Technology
+# Zero Reviews
 
-Zero Technology is a multilingual consumer technology review site built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, `next-intl`, and Supabase. English is the default locale; Vietnamese and Chinese use `/vi` and `/zh` prefixes. Product content is authored in Vietnamese and translated into `content/translations/products/`.
+Zero Reviews is a multilingual consumer technology review site built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, `next-intl`, and Supabase. English is the default locale; Vietnamese and Chinese use `/vi` and `/zh` prefixes. Product content is authored in Vietnamese and translated into `content/translations/products/`.
 
 ## Project structure
 

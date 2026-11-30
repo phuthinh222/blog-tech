@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Zero Technology — Independent Tech Reviews & Buying Guides",
+    "title": "Zero Reviews — Independent Tech Reviews & Buying Guides",
     "description": "Independent tech reviews, buying guides and comparisons for desk setups, gaming gear, PCs, monitors and audio — with sourced specs and clear pros and cons."
   },
   "Nav": {
@@ -156,7 +156,7 @@
     "updatedAt": "Last updated {date}",
     "methodTested": "Hands-on tested",
     "methodCompiled": "Research roundup",
-    "methodTestedHint": "Zero Technology used this product in person; photos in this review are our own.",
+    "methodTestedHint": "Zero Reviews used this product in person; photos in this review are our own.",
     "methodCompiledHint": "Compiled from manufacturer specs, retailer listings and user/press reviews — we have not used this product in person.",
     "byline": "Written by <authorLink>{author}</authorLink> · Reviewed by the <link>{site} editorial team</link>",
     "bestFor": "Best for",
@@ -242,7 +242,7 @@
   "AboutPage": {
     "metaTitle": "About Us",
     "heroTitle": "We are <highlight>{site}</highlight>",
-    "intro": "Zero Technology publishes independent tech reviews, buying guides and comparisons for desk setups, gaming gear, PCs, monitors and audio — so you can buy the right product the first time.",
+    "intro": "Zero Reviews publishes independent tech reviews, buying guides and comparisons for desk setups, gaming gear, PCs, monitors and audio — so you can buy the right product the first time.",
     "stats": {
       "reviews": "Reviews",
       "criteria": "Scoring criteria",
@@ -331,7 +331,7 @@
     "intro": "Tech reviews & buying guides: keyboards, mice, headphones, monitors and desk setups.",
     "latest": "Latest reviews",
     "links": {
-      "home": "Zero Technology home",
+      "home": "Zero Reviews home",
       "guides": "Buying guides",
       "categories": "All categories",
       "method": "How we review",

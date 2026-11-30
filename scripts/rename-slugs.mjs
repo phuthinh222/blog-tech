@@ -19,7 +19,7 @@ const MAP = JSON.parse(
   readFileSync(path.join(__dirname, "..", "lib", "slug-redirects.json"), "utf8")
 )
 const COMMIT = process.argv.includes("--commit")
-const SITE_NAME = "Zero Technology"
+const SITE_NAME = "Zero Reviews"
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL
 const key = process.env.SUPABASE_SECRET_KEY

@@ -8,7 +8,7 @@
   "sections": [
     {
       "title": "简短回答",
-      "content": "如果你每天在 27 英寸屏幕上写好几个小时代码，分辨率比其他任何参数都重要，因为它决定了文字有多清晰、一屏能显示多少行代码。\n\n- **27 英寸 1080p：** 除非预算是唯一考量，否则不建议用于编程。在正常桌面距离下文字明显发虚。\n- **27 英寸 1440p：** 合理的起点，对大多数 Windows 和 Linux 用户性价比最高。\n- **27 英寸 4K：** Windows 上文字效果最好，也是 Mac 用户更好的选择，代价是价格更高，对笔记本视频输出的要求也更高。\n- **27 英寸 5K：** macOS 的理想选择，但价格昂贵，比较小众。\n\n分辨率之后，请选择哑光 IPS 面板、可升降的支架（或带 VESA 以便安装支架），如果你用笔记本办公，最好有 USB-C。Zero Technology 根据厂商规格、零售商页面和公开的解释文章整理本指南，我们没有亲自测试这些显示器。"
+      "content": "如果你每天在 27 英寸屏幕上写好几个小时代码，分辨率比其他任何参数都重要，因为它决定了文字有多清晰、一屏能显示多少行代码。\n\n- **27 英寸 1080p：** 除非预算是唯一考量，否则不建议用于编程。在正常桌面距离下文字明显发虚。\n- **27 英寸 1440p：** 合理的起点，对大多数 Windows 和 Linux 用户性价比最高。\n- **27 英寸 4K：** Windows 上文字效果最好，也是 Mac 用户更好的选择，代价是价格更高，对笔记本视频输出的要求也更高。\n- **27 英寸 5K：** macOS 的理想选择，但价格昂贵，比较小众。\n\n分辨率之后，请选择哑光 IPS 面板、可升降的支架（或带 VESA 以便安装支架），如果你用笔记本办公，最好有 USB-C。Zero Reviews 根据厂商规格、零售商页面和公开的解释文章整理本指南，我们没有亲自测试这些显示器。"
     },
     {
       "title": "像素密度：27 英寸下 1080p、1440p 和 4K 的真实差别",
@@ -36,7 +36,7 @@
     },
     {
       "title": "本指南的信息来源",
-      "content": "Zero Technology 没有直接使用过这些显示器和配件。本指南整理自厂商规格、零售商页面和公开的解释文章，更新于 2026 年 11 月。像素密度根据屏幕尺寸和分辨率计算。\n\n- [RTINGS — 最适合编程的显示器](https://www.rtings.com/monitor/reviews/best/by-usage/programming-and-coding)\n- [RTINGS — 文字清晰度测试方法](https://www.rtings.com/monitor/tests/picture-quality/text-clarity)\n- [OSHA — 电脑工位指南：显示器](https://www.osha.gov/etools/computer-workstations/components/monitors)\n- [Bytecellar — 新款 Mac 上的“4K 缩放”已不是问题](https://bytecellar.com/2022/11/08/4k-scaling-is-not-a-problem-on-modern-macs/)\n- [FPT Shop — VSP IP2705F 商品页（越南语）](https://fptshop.com.vn/man-hinh/man-hinh-vsp-ip2705f-h27-inchfhd-1920x1080100hz)\n- [Zylax（澳大利亚）— North Bayou F80 商品页](https://zylax.com.au/north-bayou-f80-lcd-led-monitor-holder-mount-arm-full-motion-display-stand-fo)"
+      "content": "Zero Reviews 没有直接使用过这些显示器和配件。本指南整理自厂商规格、零售商页面和公开的解释文章，更新于 2026 年 11 月。像素密度根据屏幕尺寸和分辨率计算。\n\n- [RTINGS — 最适合编程的显示器](https://www.rtings.com/monitor/reviews/best/by-usage/programming-and-coding)\n- [RTINGS — 文字清晰度测试方法](https://www.rtings.com/monitor/tests/picture-quality/text-clarity)\n- [OSHA — 电脑工位指南：显示器](https://www.osha.gov/etools/computer-workstations/components/monitors)\n- [Bytecellar — 新款 Mac 上的“4K 缩放”已不是问题](https://bytecellar.com/2022/11/08/4k-scaling-is-not-a-problem-on-modern-macs/)\n- [FPT Shop — VSP IP2705F 商品页（越南语）](https://fptshop.com.vn/man-hinh/man-hinh-vsp-ip2705f-h27-inchfhd-1920x1080100hz)\n- [Zylax（澳大利亚）— North Bayou F80 商品页](https://zylax.com.au/north-bayou-f80-lcd-led-monitor-holder-mount-arm-full-motion-display-stand-fo)"
     }
   ],
   "faq": [

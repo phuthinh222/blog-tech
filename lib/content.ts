@@ -165,7 +165,7 @@ function mapRowToPost(row: ProductRow, locale: Locale): Post | null {
     excerpt: translation.summary ?? "",
     category: row.categories?.slug ?? "",
     // Tác giả = bút danh biên tập phụ trách danh mục (lib/authors.ts); bỏ qua
-    // cột author trong DB (dữ liệu cũ ghi "The Zero Tech").
+    // cột author trong DB (dữ liệu cũ ghi "The Zero Tech" hoặc "Zero Technology").
     author: authorForCategory(row.categories?.slug ?? "")?.name ?? SITE_NAME,
     authorSlug: authorForCategory(row.categories?.slug ?? "")?.slug ?? "",
     publishedAt: row.created_at,
