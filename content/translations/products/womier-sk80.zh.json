@@ -1,0 +1,208 @@
+{
+  "title": "Womier SK80：带彩色屏幕的平价 75% 机械键盘值得买吗？",
+  "summary": "Womier SK80（很多商品页写作 S-K80）是一款有线 75% 配列机械键盘，配有可显示 GIF 的彩色小屏、Gasket 结构、3/5 针热插拔、预润 POM 线性轴和主题热升华 PBT 键帽，售价约 50–60 美元。不过 Womier 软件仅支持 Windows，不支持 VIA，外壳为塑料。",
+  "description": "## 适合谁？\n\n- 想要带屏幕和主题键帽的 75% 键盘的 Windows 用户。\n- 预算约 50–60 美元、想装饰桌面的用户。\n- 键盘固定放在桌面、不需要无线的 PC 玩家。\n\n## 为什么值得考虑？\n\n- 彩色屏幕可显示自定义 GIF 和键盘状态。\n- Gasket 结构，多层消音。\n- 3/5 针热插拔，预润 POM 线性轴。",
+  "specs": [
+    {
+      "label": "配列",
+      "value": "75%，81 键，美式 ANSI（零售商页面）；右侧 Ins/Del/PgUp/PgDn 一列，无旋钮"
+    },
+    {
+      "label": "连接",
+      "value": "仅有线，USB-C 可拆线。无 2.4GHz、无蓝牙（无线版 SK80 Pro 为另一型号）"
+    },
+    {
+      "label": "屏幕",
+      "value": "右上角彩色小屏，倾斜 11°（Womier）：显示自定义 GIF、Win/Mac、Caps Lock、灯效模式、音量、语言。各来源对 OLED 还是 TFT 说法不一；Womier 未公布尺寸"
+    },
+    {
+      "label": "结构",
+      "value": "Gasket 结构，EVA 定位板 + 底部填充（零售商页面）；多层消音材料、预润卫星轴（Womier）"
+    },
+    {
+      "label": "轴体",
+      "value": "预润 POM 线性轴（Womier）：触发压力 55±5 gf，预行程 2±0.2 mm，总行程 3.8±0.2 mm。部分批次可能使用其他轴体"
+    },
+    { "label": "热插拔", "value": "支持，兼容 3 针和 5 针轴体（零售商页面）" },
+    {
+      "label": "键帽",
+      "value": "PBT 热升华，Cherry 高度，主题图案；侧刻副字符可透光（零售商页面、Womier）"
+    },
+    {
+      "label": "灯光",
+      "value": "1680 万色 RGB（Womier），19 种灯效，可调亮度和速度（零售商页面）；南向 LED"
+    },
+    {
+      "label": "软件",
+      "value": "Womier 自家软件：灯效、宏、改键、上传 GIF、同步时间。Womier 表示驱动目前仅支持 Windows；不支持 VIA/QMK"
+    },
+    { "label": "回报率", "value": "我们找到的页面中 Womier 均未公布" },
+    { "label": "脚撑", "value": "两段式脚撑；多方向走线槽（零售商页面）" },
+    {
+      "label": "尺寸 / 重量",
+      "value": "12.8 × 5.31 × 1.38 英寸（约 325 × 135 × 35 mm），1.96 磅（约 890 g），据 Newegg 黑色神奈川版页面"
+    },
+    {
+      "label": "版本",
+      "value": "多种主题/配色：黑色神奈川、白色神奈川、Coffee、Pink、Green、Black…；无线版 SK80 Pro 为另一型号"
+    },
+    { "label": "保修", "value": "1 年有限保修（Micro Center 页面）；因地区和卖家而异" },
+    {
+      "label": "参考价格",
+      "value": "约 50–60 美元，因配色和促销而异（Best Buy、美国亚马逊，2026 年 11 月）"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Womier SK80 是什么键盘？",
+      "content": "Womier SK80（很多商品页写作 **S-K80**）是 Womier 推出的有线 75% 机械键盘。Womier 是以平价主题键盘著称的中国品牌。它最大的特点是右上角的一块**彩色小屏**，可以显示你选择的 GIF 和键盘状态。\n\n根据 Womier 和零售商页面，SK80 采用 Gasket 结构、多层消音、3/5 针热插拔、预润 POM 线性轴、主题热升华 PBT 键帽和 RGB 灯光，只能通过 USB-C 有线连接。\n\n本文介绍的是**有线版 SK80**。Womier 另有 **SK80 Pro**——三模无线、4000 mAh 电池并附带手托——是价格更高的独立型号。"
+    },
+    {
+      "title": "彩色屏幕：实用还是装饰？",
+      "content": "据 Womier 介绍，屏幕位于 F12 旁边，向用户倾斜 11°。主界面显示 Logo 或 GIF、Win/Mac 模式、Win 键锁定和 Caps Lock。屏幕上的 Config 菜单可调节灯效、颜色、亮度、速度、音量和语言。\n\nGIF 通过 Womier 软件上传。Womier 建议 GIF 约 240×135 像素、少于 255 帧。各来源对屏幕类型说法不一——Wccftech 称为 OLED，KBD.news 称为彩色 TFT——Womier 也未公布屏幕尺寸。\n\n需要注意：Womier 宣传图提到屏幕可显示\"电量\"，但这是与无线版共用的文案，有线版 SK80 没有电池。Newegg 页面也提醒不要自行拆机，因为连接屏幕的排线很细，容易损坏。\n\n总体来说，屏幕主要用于装饰和个性化。它方便查看灯效模式或 Caps Lock，但无法替代 RK R75 或 AULA F75 Pro 上的音量旋钮。"
+    },
+    {
+      "title": "手感：Gasket、POM 线性轴和主题键帽",
+      "content": "Womier 公布的预润 POM 线性轴参数为：触发压力 55±5 gf，预行程 2±0.2 mm，总行程 3.8±0.2 mm。这属于中等压力，比 RK R75 宣传的 45 gf Cream 轴稍重。techtracker.blog 的评测（2026 年 8 月）称部分批次使用的是 Outemu 白轴而非 POM 轴，因此实际到手轴体可能不同。\n\nZero Reviews 没有实际使用过 SK80，也没有找到 RTINGS、Tom's Hardware 等媒体对有线版的实测评测。最详细的评测针对的是设计相同的 **SK80 Pro**：KBD.news（2026 年 2 月）认为敲击声\"比较大\"、偏\"clacky\"，整体塑料感明显；Wccftech（2026 年 1 月）称按键顺滑、有弹性，但部分按键声音不一致。两家的样机均由 Womier 提供。\n\n键帽为 Cherry 高度热升华 PBT，副字符印在侧面以便透光。Wccftech 指出主题图案有时会遮挡字符，如果你打字时习惯看键盘，购买前请仔细查看所选配色的照片。"
+    },
+    {
+      "title": "软件：仅支持 Windows，不支持 VIA",
+      "content": "Womier 软件可设置 19 种灯效、颜色、亮度、宏、改键、同步时间和上传 GIF。不过 Womier 下载页面写明，其驱动目前仅支持 Windows。\n\n在 Mac 上，键盘有 Mac 模式，可以正常打字，但更换 GIF 或改键需要一台 Windows 电脑。SK80 也不支持 VIA/QMK——KBD.news 在 SK80 Pro 上确认了这一点，techtracker 对有线版也有同样说法。这与可在任意系统上通过浏览器 VIA 设置的 RK R75 差别很大。"
+    },
+    {
+      "title": "版本区别：SK80、SK80 Pro 和主题配色",
+      "content": "这是最容易买错的地方：\n\n- **SK80 / S-K80（本文）**：仅 USB-C 有线，81 键，约 50–60 美元。\n- **SK80 Pro**：三模无线（有线、2.4GHz、蓝牙），4000 mAh 电池，83 键，常附手托和鼠标垫，据 KBD.news 和 Wccftech 约 77–79 美元。\n- **Womier K80**：另一款带旋钮的型号，名字相近，注意不要与 SK80 混淆。\n- **主题/配色**：黑色神奈川（文中图片）、白色神奈川、Coffee、Pink、Green、Black 等。每种配色通常是单独的商品页，价格相差几美元。\n\n下单前请仔细看商品标题是 **Wired** 还是 **Pro/Wireless**，以及轴体类型。"
+    },
+    {
+      "title": "Womier SK80 对比 RK R75、AULA F75 Pro 和 Razer BlackWidow V4 75%",
+      "content": "Zero Reviews 已评测过另外三款 75% 键盘：\n\n- **Royal Kludge R75**：价格相近（约 60 美元），同为有线、Gasket、热插拔。R75 有铝合金音量旋钮，在任意系统上支持 VIA；SK80 有彩色屏幕和主题键帽，但软件仅支持 Windows。\n- **AULA F75 Pro**：Gasket、热插拔，支持三种连接方式，4000 mAh 电池。如果需要无线，F75 Pro 比有线 SK80 更合适。\n- **Razer BlackWidow V4 75%**：有线，铝合金上盖，回报率最高 8000Hz，配 Synapse 软件，售价 189.99 美元，约为 SK80 的 3 倍。\n\n如果你想用较少的钱买一把外观出众、带屏幕和漂亮主题的键盘，SK80 最合适。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合购买：**\n\n- 想用约 50–60 美元买一把带屏幕和主题键帽的 75% 键盘来装饰桌面。\n- 使用 Windows PC，键盘固定放在桌上。\n- 想借助热插拔尝试不同轴体，又不想焊接。\n\n**不适合购买：**\n\n- 主要用 Mac，并想自定义按键、灯效或 GIF。\n- 想用 VIA/QMK 改键。\n- 需要为笔记本、平板使用无线连接。\n- 打算深度改装（换卫星轴、拆壳）——外壳没有外露螺丝，屏幕排线也很脆弱。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **没有实际使用过** Womier SK80。本文综合了以下来源：\n\n- Womier 的宣传图和参数：POM 轴、11° 屏幕、软件、RGB。\n- Womier 软件下载页（womierkeyboard.com）：驱动仅支持 Windows。\n- Best Buy、Newegg、Micro Center 商品页：价格、键数、尺寸、重量、保修以及屏幕排线提醒。\n- KBD.news（2026 年 2 月）和 Wccftech（2026 年 1 月）的 SK80 Pro 评测——仅采用共同设计部分，两家样机均由厂商提供。\n- techtracker.blog 的评测（2026 年 8 月），该页面带有亚马逊联盟链接，仅作参考。\n\n信息更新于 2026 年 11 月。文中图片为 Womier 的产品宣传图（黑色神奈川版）。"
+    },
+    {
+      "title": "Womier SK80 值得买吗？",
+      "content": "如果你使用 Windows，想要一把有线 75% 键盘，外观上有彩色屏幕和主题键帽，同时具备 Gasket 和热插拔，预算约 50–60 美元，SK80 值得考虑。\n\n缺点是软件仅支持 Windows、不支持 VIA、没有无线、塑料外壳，且有线版几乎没有独立评测。因此 7.6/10 的评分是基于厂商参数和上述来源的编辑判断，并非我们的实测结果。\n\n同价位想要 VIA 和音量旋钮，可以看 RK R75；需要无线，可以看 AULA F75 Pro 或 SK80 Pro。"
+    }
+  ],
+  "pros": [
+    "彩色小屏可显示自定义 GIF、Caps Lock、Win/Mac 状态和灯效菜单——在约 50–60 美元价位很少见。",
+    "据 Womier 介绍，采用 Gasket 结构、多层消音和预润卫星轴。",
+    "3/5 针热插拔，无需焊接即可更换轴体。",
+    "预润 POM 线性轴参数公开：55 gf，总行程 3.8 mm。",
+    "主题热升华 PBT 键帽（神奈川、Coffee、Pink…），配色比 SK80 Pro 更多。",
+    "75% 配列保留 F 键行、方向键和 Ins/Del/PgUp/PgDn 一列；USB-C 可拆线。"
+  ],
+  "cons": [
+    "软件仅支持 Windows：Mac 可以打字，但无法上传 GIF 或改键。",
+    "不像 RK R75 那样支持 VIA/QMK，只能用 Womier 自家软件。",
+    "仅有线：无 2.4GHz、无蓝牙；需要无线请选 SK80 Pro 或 AULA F75 Pro。",
+    "塑料外壳、板载卫星轴——KBD.news 评价同设计的 SK80 Pro\"塑料感明显\"。",
+    "侧刻字符和主题图案可能遮挡字符，关灯时不易辨认（Wccftech、techtracker）。",
+    "Womier 未公布屏幕尺寸、分辨率和回报率，有线版也没有独立实测评测。"
+  ],
+  "buying_advice": "带彩色屏幕的平价有线 75% 键盘",
+  "faq": [
+    {
+      "question": "Womier SK80 支持无线吗？",
+      "answer": "不支持。SK80（S-K80）仅支持 USB-C 有线连接。无线版是 SK80 Pro，增加了 2.4GHz、蓝牙和 4000 mAh 电池，价格更高。"
+    },
+    {
+      "question": "Womier SK80 的屏幕能显示什么？",
+      "answer": "据 Womier 介绍，屏幕可显示自定义 GIF、Win/Mac 模式、Caps Lock，以及灯效、颜色、亮度、速度、音量、语言等设置菜单。GIF 通过软件上传，Womier 建议约 240×135 像素、少于 255 帧。"
+    },
+    {
+      "question": "Womier SK80 能在 Mac 上用吗？",
+      "answer": "可以正常打字，键盘有 Mac 模式。但 Womier 软件仅支持 Windows，更换 GIF、改键或设置宏需要一台 Windows 电脑。"
+    },
+    {
+      "question": "Womier SK80 支持 VIA 吗？",
+      "answer": "不支持。SK80 使用 Womier 自家软件，不支持 VIA/QMK。如果同价位想要 VIA，RK R75 更合适。"
+    },
+    {
+      "question": "Womier SK80 用的是什么轴？",
+      "answer": "Womier 公布的是预润 POM 线性轴：55±5 gf，预行程 2 mm，总行程 3.8 mm。部分批次可能使用其他轴体；借助 3/5 针热插拔，你可以自行更换。"
+    },
+    {
+      "question": "Womier SK80 和 RK R75 怎么选？",
+      "answer": "两者都是约 50–60 美元的有线 75% Gasket 热插拔键盘。SK80 多了彩色屏幕和主题键帽，但软件仅支持 Windows；R75 有铝合金音量旋钮，并在任意系统上支持 VIA。"
+    }
+  ],
+  "seo_title": "Womier SK80 评测：带屏幕的 75% 键盘值得买吗？",
+  "seo_description": "Womier SK80 有线 75%：彩色 GIF 屏幕、Gasket、热插拔、55gf POM 线性轴，约 50–60 美元。优缺点、SK80 与 SK80 Pro 及 RK R75 对比、适合人群。",
+  "verdict_summary": "一把约 50–60 美元的有线 75% 键盘，配彩色 GIF 屏幕、Gasket 结构、热插拔、POM 线性轴和主题 PBT 键帽。外观在同价位很出众，但软件仅支持 Windows、不支持 VIA、塑料外壳，独立评测也很少。",
+  "extras": {
+    "productName": "Womier S-K80 75% Keyboard with Color Multimedia Display",
+    "regionalNote": "以 Womier SK80 或 S-K80 名称销售，通常带主题名（神奈川、Coffee、Pink…）。无线版 SK80 Pro 和带旋钮的 Womier K80 是不同型号，购买前请核对完整标题。",
+    "bestFor": [
+      "想要带屏幕 75% 键盘的 Windows 用户",
+      "预算约 50–60 美元的主题桌面搭配",
+      "通过热插拔尝试不同轴体"
+    ],
+    "notFor": [
+      "主要用 Mac 且想自定义按键或 GIF 的用户",
+      "需要 VIA/QMK 的用户",
+      "需要 2.4GHz 或蓝牙的用户"
+    ],
+    "alternatives": [
+      {
+        "name": "RK Royal Kludge R75",
+        "slug": "royal-kludge-r75",
+        "note": "价格相近的有线 Gasket 键盘，带铝合金音量旋钮，在任意系统上支持 VIA。"
+      },
+      {
+        "name": "AULA F75 Pro",
+        "slug": "aula-f75-pro",
+        "note": "Gasket、热插拔 75% 键盘，支持有线、2.4GHz 和蓝牙，4000 mAh 电池。"
+      },
+      {
+        "name": "Razer BlackWidow V4 75%",
+        "slug": "razer-blackwidow-v4-75",
+        "note": "有线、铝合金上盖、最高 8000Hz 回报率和 Synapse 软件，价格约为 3 倍。"
+      },
+      {
+        "name": "Womier SK80 Pro",
+        "note": "相同设计，增加三模无线、4000 mAh 电池和手托，约贵 20 美元。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Womier — 软件下载（驱动仅支持 Windows）",
+        "url": "https://womierkeyboard.com/pages/softwares"
+      },
+      {
+        "label": "Womier — SK80 产品页",
+        "url": "https://womierkeyboard.com/products/womier-s-k80"
+      },
+      {
+        "label": "Best Buy — Womier S-K80 75% 有线键盘，Coffee",
+        "url": "https://www.bestbuy.com/product/womier-s-k80-75-wired-mechanical-keyboard-with-color-multimedia-display-gaming-keyboard-coffee/CX9QZT84PJ"
+      },
+      {
+        "label": "Newegg — Womier S-K80，黑色神奈川",
+        "url": "https://www.newegg.com/p/32N-04RU-00077"
+      },
+      {
+        "label": "Micro Center — Womier S-K80，黑色神奈川",
+        "url": "https://www.microcenter.com/quickView/698072/womier-s-k80-75-mechanical-keyboard-black-kanagawa"
+      },
+      {
+        "label": "KBD.news — Womier SK80 Pro Kanagawa 评测（2026 年 2 月）",
+        "url": "https://kbd.news/Womier-SK80-Pro-Kanagawa-review-2812.html"
+      },
+      {
+        "label": "Wccftech — Womier SK80 Pro 评测（2026 年 1 月）",
+        "url": "https://wccftech.com/review/womier-sk80-pro-review/"
+      },
+      {
+        "label": "techtracker.blog — Womier SK80 75% 键盘评测（2026 年 8 月）",
+        "url": "https://techtracker.blog/womier-sk80-75-keyboard-review/"
+      }
+    ]
+  }
+}

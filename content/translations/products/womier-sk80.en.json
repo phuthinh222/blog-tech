@@ -1,0 +1,211 @@
+{
+  "title": "Womier SK80: A Budget 75% Keyboard With a Color Screen, Worth It?",
+  "summary": "The Womier SK80 (often listed as S-K80) is a wired 75% mechanical keyboard with a small color screen for GIFs, a gasket mount, 3/5-pin hot-swap sockets, pre-lubed POM linear switches and themed dye-sub PBT keycaps for about $50–60. The catch: Womier's software is Windows-only, there's no VIA support and the case is plastic.",
+  "description": "## Who is it for?\n\n- Windows users who want a 75% board with a screen and themed keycaps.\n- Buyers decorating a desk setup on a roughly $50–60 budget.\n- PC gamers who keep the keyboard on one desk and don't need wireless.\n\n## Why consider it?\n\n- Color screen for custom GIFs and keyboard status.\n- Gasket mount with layered dampening.\n- Hot-swap 3/5-pin sockets and pre-lubed POM linear switches.",
+  "specs": [
+    {
+      "label": "Layout",
+      "value": "75%, 81 keys, US ANSI (retailer listings); Ins/Del/PgUp/PgDn column on the right, no knob"
+    },
+    {
+      "label": "Connection",
+      "value": "Wired only, detachable USB-C cable. No 2.4GHz or Bluetooth (the wireless SK80 Pro is a separate model)"
+    },
+    {
+      "label": "Screen",
+      "value": "Small color screen in the top-right corner, tilted 11° (Womier): custom GIF, Win/Mac, Caps Lock, lighting mode, volume, language. Sources disagree on OLED vs TFT; Womier doesn't list the size"
+    },
+    {
+      "label": "Construction",
+      "value": "Gasket mount, EVA positioning plate and bottom filling (retailer listings); multilayer dampening and pre-lubed stabilizers (Womier)"
+    },
+    {
+      "label": "Switches",
+      "value": "Pre-lubed POM linear (Womier): 55±5 gf, 2±0.2 mm pre-travel, 3.8±0.2 mm total travel. Some batches may ship with different switches"
+    },
+    { "label": "Hot-swap", "value": "Yes, 3-pin and 5-pin switches (retailer listings)" },
+    {
+      "label": "Keycaps",
+      "value": "Dye-sublimated PBT, Cherry profile, themed artwork; front-printed secondary legends for shine-through (listings, Womier)"
+    },
+    {
+      "label": "Lighting",
+      "value": "16.8 million-color RGB (Womier), 19 effects with brightness and speed control (listings); south-facing LEDs"
+    },
+    {
+      "label": "Software",
+      "value": "Womier's own app: lighting, macros, remapping, GIF upload, time sync. Womier says its drivers are Windows-only; no VIA/QMK"
+    },
+    { "label": "Polling rate", "value": "Not listed by Womier on any page we found" },
+    { "label": "Feet", "value": "Two-stage feet; multi-direction cable channel (listings)" },
+    {
+      "label": "Size / weight",
+      "value": "12.8 × 5.31 × 1.38 in (about 325 × 135 × 35 mm) and 1.96 lb (about 890 g) per Newegg's Black Kanagawa listing"
+    },
+    {
+      "label": "Versions",
+      "value": "Several themes/colors: Black Kanagawa, White Kanagawa, Coffee, Pink, Green, Black…; the wireless SK80 Pro is a different model"
+    },
+    {
+      "label": "Warranty",
+      "value": "1-year limited per Micro Center's listing; varies by region and retailer"
+    },
+    {
+      "label": "Reference price",
+      "value": "About $50–60 depending on color and sales at Best Buy and Amazon US (Nov 2026)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the Womier SK80?",
+      "content": "The Womier SK80 (many listings call it the **S-K80**) is a wired 75% mechanical keyboard from Womier, a Chinese brand known for affordable themed boards. Its standout feature is a **small color screen** in the top-right corner that shows a GIF of your choice plus keyboard status.\n\nAccording to Womier and retailer listings, the SK80 has a gasket mount, layered dampening, 3/5-pin hot-swap sockets, pre-lubed POM linear switches, themed dye-sub PBT keycaps and RGB lighting. It connects over USB-C only.\n\nThis review covers the **wired SK80**. Womier also sells the **SK80 Pro** — a tri-mode wireless version with a 4000 mAh battery and a wrist rest — as a separate, pricier model."
+    },
+    {
+      "title": "The color screen: useful or just decoration?",
+      "content": "The screen sits next to F12 and is tilted 11° toward you, according to Womier. The home screen shows a logo or GIF, Win/Mac mode, Win-key lock and Caps Lock. On-screen Config menus let you change lighting effect, color, brightness, speed, volume and language.\n\nGIFs are uploaded through Womier's software. Womier recommends GIFs of about 240×135 pixels with fewer than 255 frames. Sources disagree on the panel type — Wccftech calls it OLED, KBD.news calls it a color TFT — and Womier doesn't publish the screen size.\n\nOne caveat: Womier's marketing images mention \"battery level\" on the screen, but that copy is shared with the wireless model; the wired SK80 has no battery. Newegg's listing also warns against opening the keyboard because the screen's ribbon wires are very fine and easy to damage.\n\nOverall, the screen is mostly about looks and personalization. It's handy for checking lighting mode or Caps Lock, but it doesn't replace a volume knob like the ones on the RK R75 or AULA F75 Pro."
+    },
+    {
+      "title": "Typing: gasket mount, POM linears and themed keycaps",
+      "content": "Womier lists pre-lubed POM linear switches with 55±5 gf actuation force, 2±0.2 mm pre-travel and 3.8±0.2 mm total travel. That's a medium weight, a bit heavier than the 45 gf Cream switch RK shows for the R75. A techtracker.blog review (Aug 2026) says some batches shipped with Outemu white switches instead of POM, so the switch you get may vary.\n\nZero Reviews hasn't typed on the SK80, and we found no lab-style review of the wired model from outlets such as RTINGS or Tom's Hardware. The most detailed reviews cover the **SK80 Pro**, which shares the design: KBD.news (Feb 2026) found the typing \"relatively loud\" and \"mostly clacky\" with a plastic feel, while Wccftech (Jan 2026) called the keys smooth and bouncy but noted inconsistent acoustics on some keys. Both received their units from Womier.\n\nThe keycaps are dye-sub PBT in Cherry profile, with front-printed secondary legends for shine-through. Wccftech noted that the theme artwork sometimes overlaps legends, so if you look at the keyboard while typing, check photos of the exact colorway first."
+    },
+    {
+      "title": "Software: Windows-only, no VIA",
+      "content": "Womier's app handles 19 lighting effects, color, brightness, macros, key remapping, time sync and GIF uploads. However, Womier's download page says its drivers currently support Windows only.\n\nOn a Mac, the keyboard has a Mac mode and types normally, but you'll need a Windows PC to change the GIF or remap keys. The SK80 also doesn't support VIA/QMK — KBD.news confirmed this for the SK80 Pro, and techtracker says the same of the wired model. That's a big difference from the RK R75, which works with browser-based VIA on any OS."
+    },
+    {
+      "title": "Versions: SK80, SK80 Pro and themes",
+      "content": "This is where buyers most often pick the wrong model:\n\n- **SK80 / S-K80 (this review)**: wired USB-C only, 81 keys, about $50–60.\n- **SK80 Pro**: tri-mode wireless (wired, 2.4GHz, Bluetooth), 4000 mAh battery, 83 keys, often bundled with a wrist rest and mouse pad, about $77–79 per KBD.news and Wccftech.\n- **Womier K80**: a different model with a knob — don't confuse it with the SK80.\n- **Themes/colors**: Black Kanagawa (pictured), White Kanagawa, Coffee, Pink, Green, Black and more. Each usually has its own listing, with prices a few dollars apart.\n\nBefore ordering, check the listing title for **Wired** versus **Pro/Wireless** and for the switch type."
+    },
+    {
+      "title": "Womier SK80 vs RK R75 vs AULA F75 Pro vs Razer BlackWidow V4 75%",
+      "content": "We've covered three other 75% keyboards:\n\n- **Royal Kludge R75**: same price range (about $60), also wired with a gasket mount and hot-swap. The R75 has an aluminum volume knob and VIA support on any OS; the SK80 has a color screen and themed keycaps but Windows-only software.\n- **AULA F75 Pro**: gasket mount, hot-swap, three connection modes and a 4000 mAh battery. If you want wireless, the F75 Pro is a better fit than the wired SK80.\n- **Razer BlackWidow V4 75%**: wired, aluminum top case, up to 8000Hz polling and Synapse software, at $189.99 — about three times the SK80's price.\n\nThe SK80 makes the most sense if you want a keyboard that stands out visually, with a screen and a nice theme, for little money."
+    },
+    {
+      "title": "Who should buy it and who shouldn't?",
+      "content": "**Buy it if:**\n\n- You want a 75% keyboard with a screen and themed keycaps to dress up your desk for about $50–60.\n- You use a Windows PC and keep the keyboard in one place.\n- You want to try different switches thanks to hot-swap, without soldering.\n\n**Skip it if:**\n\n- You mainly use a Mac and want to customize keys, lighting or the GIF.\n- You want to remap keys with VIA/QMK.\n- You need wireless for a laptop or tablet.\n- You plan deep mods (stabilizer swaps, opening the case) — there are no exposed screws and the screen wires are fragile."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews **has not used** the Womier SK80. This review is compiled from:\n\n- Womier's marketing images and specs: POM switch, 11° screen, software, RGB.\n- Womier's software download page (womierkeyboard.com): drivers are Windows-only.\n- Best Buy, Newegg and Micro Center listings: price, key count, dimensions, weight, warranty and the screen-wire warning.\n- SK80 Pro reviews from KBD.news (Feb 2026) and Wccftech (Jan 2026) — used only for the shared design; both received units from Womier.\n- A techtracker.blog review (Aug 2026), which carries Amazon affiliate links — used for context only.\n\nInformation current as of November 2026. Photos are Womier's product marketing images (Black Kanagawa version)."
+    },
+    {
+      "title": "Should you buy the Womier SK80?",
+      "content": "If you're on Windows and want a wired 75% keyboard that stands out with a color screen and themed keycaps, plus a gasket mount and hot-swap for about $50–60, the SK80 is worth a look.\n\nThe trade-offs are Windows-only software, no VIA, no wireless, a plastic case and very little independent testing of the wired model. Our 7.6/10 score is an editorial judgment based on manufacturer specs and the sources above, not our own measurements.\n\nIf you want VIA and a volume knob at the same price, look at the RK R75. If you need wireless, look at the AULA F75 Pro or the SK80 Pro."
+    }
+  ],
+  "pros": [
+    "Small color screen for custom GIFs, Caps Lock, Win/Mac status and lighting menus — rare at about $50–60.",
+    "Gasket mount, layered dampening and pre-lubed stabilizers, according to Womier.",
+    "Hot-swap 3/5-pin sockets let you change switches without soldering.",
+    "Pre-lubed POM linear switches with published specs: 55 gf, 3.8 mm total travel.",
+    "Themed dye-sub PBT keycaps (Kanagawa, Coffee, Pink…), with more colorways than the SK80 Pro.",
+    "The 75% layout keeps the F-row, arrows and an Ins/Del/PgUp/PgDn column; detachable USB-C cable."
+  ],
+  "cons": [
+    "Windows-only software: a Mac can type on it but can't upload GIFs or remap keys.",
+    "No VIA/QMK support like the RK R75; you're tied to Womier's own app.",
+    "Wired only: no 2.4GHz or Bluetooth; for wireless, choose the SK80 Pro or AULA F75 Pro.",
+    "Plastic case and plate-mount stabilizers — KBD.news said the SK80 Pro, which shares the design, \"feels plastic.\"",
+    "Front-printed legends and theme artwork can obscure characters and be hard to read with the lights off (Wccftech, techtracker).",
+    "Womier doesn't list screen size, resolution or polling rate, and there's no independent lab review of the wired model."
+  ],
+  "buying_advice": "Budget wired 75% with a color screen",
+  "faq": [
+    {
+      "question": "Is the Womier SK80 wireless?",
+      "answer": "No. The SK80 (S-K80) is wired only, over USB-C. The wireless version is the SK80 Pro, which adds 2.4GHz, Bluetooth and a 4000 mAh battery for more money."
+    },
+    {
+      "question": "What does the Womier SK80 screen show?",
+      "answer": "According to Womier, it shows a custom GIF, Win/Mac mode, Caps Lock and menus for lighting effect, color, brightness, speed, volume and language. GIFs are uploaded through the software; Womier recommends about 240×135 pixels and fewer than 255 frames."
+    },
+    {
+      "question": "Does the Womier SK80 work with a Mac?",
+      "answer": "It types fine and has a Mac mode. But Womier's software is Windows-only, so you'll need a Windows PC to change the GIF, remap keys or create macros."
+    },
+    {
+      "question": "Does the Womier SK80 support VIA?",
+      "answer": "No. The SK80 uses Womier's own software and doesn't support VIA/QMK. If you want VIA at the same price, the RK R75 is a better fit."
+    },
+    {
+      "question": "Which switches does the Womier SK80 use?",
+      "answer": "Womier lists pre-lubed POM linear switches: 55±5 gf, 2 mm pre-travel and 3.8 mm total travel. Some batches may ship with different switches; with 3/5-pin hot-swap, you can replace them yourself."
+    },
+    {
+      "question": "Womier SK80 vs RK R75: which should I get?",
+      "answer": "Both are wired 75% gasket boards with hot-swap for about $50–60. The SK80 adds a color screen and themed keycaps but has Windows-only software; the R75 has an aluminum volume knob and VIA support on any OS."
+    }
+  ],
+  "seo_title": "Womier SK80 Review: 75% Keyboard With a Screen Worth It?",
+  "seo_description": "Womier SK80 wired 75%: color GIF screen, gasket mount, hot-swap, 55gf POM linears, about $50–60. Pros, cons, SK80 vs SK80 Pro and RK R75, who should buy.",
+  "verdict_summary": "A roughly $50–60 wired 75% keyboard with a color GIF screen, gasket mount, hot-swap sockets, POM linear switches and themed PBT keycaps. It looks great for the price, but the software is Windows-only, there's no VIA, the case is plastic and independent reviews are scarce.",
+  "extras": {
+    "productName": "Womier S-K80 75% Keyboard with Color Multimedia Display",
+    "regionalNote": "Sold as the Womier SK80 or S-K80, usually with a theme name (Kanagawa, Coffee, Pink…). The wireless SK80 Pro and the knob-equipped Womier K80 are different models, so check the exact title before buying.",
+    "bestFor": [
+      "Windows users who want a 75% board with a screen",
+      "Themed desk setups on a roughly $50–60 budget",
+      "Trying different switches via hot-swap"
+    ],
+    "notFor": [
+      "Mac-first users who want to customize keys or the GIF",
+      "Anyone who wants VIA/QMK",
+      "Anyone who needs 2.4GHz or Bluetooth"
+    ],
+    "alternatives": [
+      {
+        "name": "RK Royal Kludge R75",
+        "slug": "royal-kludge-r75",
+        "note": "Similar price and wired gasket design, with an aluminum volume knob and VIA support on any OS."
+      },
+      {
+        "name": "AULA F75 Pro",
+        "slug": "aula-f75-pro",
+        "note": "Gasket, hot-swap 75% with wired, 2.4GHz and Bluetooth plus a 4000 mAh battery."
+      },
+      {
+        "name": "Razer BlackWidow V4 75%",
+        "slug": "razer-blackwidow-v4-75",
+        "note": "Wired with an aluminum top case, up to 8000Hz polling and Synapse software, at about three times the price."
+      },
+      {
+        "name": "Womier SK80 Pro",
+        "note": "Same design with tri-mode wireless, a 4000 mAh battery and a bundled wrist rest for about $20 more."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Womier — software downloads (drivers support Windows only)",
+        "url": "https://womierkeyboard.com/pages/softwares"
+      },
+      {
+        "label": "Womier — SK80 product page",
+        "url": "https://womierkeyboard.com/products/womier-s-k80"
+      },
+      {
+        "label": "Best Buy — Womier S-K80 75% Wired Keyboard, Coffee",
+        "url": "https://www.bestbuy.com/product/womier-s-k80-75-wired-mechanical-keyboard-with-color-multimedia-display-gaming-keyboard-coffee/CX9QZT84PJ"
+      },
+      {
+        "label": "Newegg — Womier S-K80, Black Kanagawa",
+        "url": "https://www.newegg.com/p/32N-04RU-00077"
+      },
+      {
+        "label": "Micro Center — Womier S-K80, Black Kanagawa",
+        "url": "https://www.microcenter.com/quickView/698072/womier-s-k80-75-mechanical-keyboard-black-kanagawa"
+      },
+      {
+        "label": "KBD.news — Womier SK80 Pro Kanagawa review (Feb 2026)",
+        "url": "https://kbd.news/Womier-SK80-Pro-Kanagawa-review-2812.html"
+      },
+      {
+        "label": "Wccftech — Womier SK80 Pro review (Jan 2026)",
+        "url": "https://wccftech.com/review/womier-sk80-pro-review/"
+      },
+      {
+        "label": "techtracker.blog — Womier SK80 75% keyboard review (Aug 2026)",
+        "url": "https://techtracker.blog/womier-sk80-75-keyboard-review/"
+      }
+    ]
+  }
+}

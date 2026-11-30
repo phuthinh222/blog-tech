@@ -1,0 +1,190 @@
+{
+  "slug": "womier-sk80",
+  "title": "Womier SK80: Bàn Phím Cơ 75% Có Màn Hình Màu Giá Rẻ, Có Nên Mua?",
+  "excerpt": "Womier SK80 (S-K80) là bàn phím cơ 75% có dây với màn hình màu nhỏ hiện GIF, gasket mount, hot-swap 3/5 pin, switch POM linear lube sẵn và keycap PBT in nhiệt theo chủ đề, giá khoảng 50–60 USD. Đổi lại, phần mềm chỉ chạy trên Windows, không hỗ trợ VIA và vỏ là nhựa.",
+  "category": "gaming-gear",
+  "author": "Zero Reviews",
+  "publishedAt": "2026-11-30",
+  "reviewMethod": "compiled",
+  "coverImage": "/images/products/womier-sk80/cover.jpg",
+  "images": [
+    "/images/products/womier-sk80/man-hinh-mau-goc-11-do.jpg",
+    "/images/products/womier-sk80/kanagawa-tong-quan-tinh-nang.jpg",
+    "/images/products/womier-sk80/switch-pom-linear-hot-swap.jpg",
+    "/images/products/womier-sk80/phan-mem-den-macro-gif.jpg",
+    "/images/products/womier-sk80/den-rgb-keycap-xuyen-led.jpg"
+  ],
+  "rating": {
+    "overall": 7.6,
+    "design": 8.3,
+    "performance": 7.3,
+    "battery": 7,
+    "value": 8.2
+  },
+  "specs": [
+    {
+      "label": "Layout",
+      "value": "75%, 81 phím, US ANSI (listing nhà bán lẻ); cột Ins/Del/PgUp/PgDn bên phải, không có núm xoay"
+    },
+    {
+      "label": "Kết nối",
+      "value": "Chỉ có dây, cổng USB-C với cáp tháo rời. Không có 2.4GHz, không Bluetooth (bản không dây là SK80 Pro, model riêng)"
+    },
+    {
+      "label": "Màn hình",
+      "value": "Màn hình màu nhỏ góc phải trên, nghiêng 11° (Womier): hiện GIF tự chọn, Win/Mac, Caps Lock, chế độ đèn, âm lượng, ngôn ngữ. Nguồn ghi khác nhau là OLED hay TFT; Womier không công bố kích thước"
+    },
+    {
+      "label": "Kết cấu",
+      "value": "Gasket mount, tấm định vị EVA + lớp lót đáy (listing); nhiều lớp vật liệu tiêu âm, stabilizer lube sẵn (Womier)"
+    },
+    {
+      "label": "Switch",
+      "value": "POM linear lube sẵn (Womier): lực nhấn 55±5 gf, hành trình kích hoạt 2±0,2 mm, tổng hành trình 3,8±0,2 mm. Một số đợt hàng có thể dùng switch khác"
+    },
+    { "label": "Hot-swap", "value": "Có, nhận switch 3 pin và 5 pin (listing nhà bán lẻ)" },
+    {
+      "label": "Keycap",
+      "value": "PBT in nhiệt (dye-sub), profile Cherry theo chủ đề; ký tự phụ in mặt trước cho đèn xuyên qua (listing, Womier)"
+    },
+    {
+      "label": "Đèn LED",
+      "value": "RGB 16,8 triệu màu (Womier), 19 hiệu ứng, chỉnh độ sáng và tốc độ (listing); LED hướng nam"
+    },
+    {
+      "label": "Phần mềm",
+      "value": "Phần mềm riêng của Womier: đèn, macro, đổi phím, tải GIF lên màn hình, đồng bộ giờ. Driver của Womier chỉ chạy trên Windows; không hỗ trợ VIA/QMK"
+    },
+    {
+      "label": "Polling rate",
+      "value": "Womier không công bố trên các listing chúng tôi tìm được"
+    },
+    { "label": "Chân kê", "value": "Chân kê 2 nấc; rãnh đi dây nhiều hướng (listing)" },
+    {
+      "label": "Kích thước / trọng lượng",
+      "value": "12,8 × 5,31 × 1,38 inch (khoảng 325 × 135 × 35 mm), 1,96 lb (khoảng 890 g) theo listing Newegg bản Black Kanagawa"
+    },
+    {
+      "label": "Phiên bản",
+      "value": "Nhiều chủ đề/màu: Black Kanagawa, White Kanagawa, Coffee, Pink, Green, Black…; SK80 Pro không dây là model khác"
+    },
+    { "label": "Bảo hành", "value": "1 năm có giới hạn (listing Micro Center); tùy nơi bán" },
+    {
+      "label": "Giá tham khảo",
+      "value": "Khoảng 50–60 USD tùy màu và đợt giảm giá tại Best Buy, Amazon Mỹ (11/2026). Chưa thấy nhà bán lẻ lớn tại Việt Nam niêm yết"
+    }
+  ],
+  "pros": [
+    "Màn hình màu nhỏ hiện GIF tự chọn, trạng thái Caps Lock, Win/Mac và menu chỉnh đèn — tính năng hiếm ở mức giá khoảng 50–60 USD.",
+    "Gasket mount, nhiều lớp tiêu âm và stabilizer lube sẵn theo mô tả của Womier.",
+    "Hot-swap 3/5 pin, thay switch từng phím không cần hàn.",
+    "Switch POM linear lube sẵn có thông số công bố rõ: 55 gf, tổng hành trình 3,8 mm.",
+    "Keycap PBT in nhiệt theo chủ đề (Kanagawa, Coffee, Pink…), nhiều lựa chọn màu hơn bản SK80 Pro.",
+    "Layout 75% vẫn giữ hàng F, phím mũi tên và cột Ins/Del/PgUp/PgDn; cáp USB-C tháo rời."
+  ],
+  "cons": [
+    "Phần mềm chỉ chạy trên Windows: dùng Mac vẫn gõ được nhưng không tải GIF hay đổi phím được.",
+    "Không hỗ trợ VIA/QMK như RK R75; phải dùng phần mềm riêng của Womier.",
+    "Chỉ có dây: không 2.4GHz, không Bluetooth; muốn không dây phải chọn SK80 Pro hoặc AULA F75 Pro.",
+    "Vỏ nhựa, stabilizer plate-mount — reviewer của KBD.news (với SK80 Pro cùng thiết kế) nhận xét bàn phím \"cảm giác nhựa\".",
+    "Ký tự in mặt trước và họa tiết chủ đề có thể che bớt ký tự, khó đọc khi tắt đèn (Wccftech, techtracker).",
+    "Womier không công bố kích thước, độ phân giải màn hình và polling rate; chưa có review đo đạc độc lập cho bản có dây."
+  ],
+  "sections": [
+    {
+      "title": "Womier SK80 là bàn phím gì?",
+      "content": "Womier SK80 (trên nhiều listing ghi là **S-K80**) là bàn phím cơ 75% có dây của Womier, thương hiệu Trung Quốc chuyên bàn phím giá rẻ theo chủ đề. Điểm khác biệt chính là một **màn hình màu nhỏ** ở góc phải trên, hiện ảnh GIF bạn tự chọn và các trạng thái của bàn phím.\n\nTheo Womier và các listing nhà bán lẻ, SK80 có gasket mount, nhiều lớp vật liệu tiêu âm, hot-swap 3/5 pin, switch POM linear lube sẵn, keycap PBT in nhiệt theo chủ đề và đèn RGB. Kết nối chỉ qua cáp USB-C.\n\nBài này nói về **bản có dây SK80**. Womier còn bán **SK80 Pro** — bản không dây 3 chế độ, pin 4000 mAh, kèm kê tay — là model riêng với giá cao hơn."
+    },
+    {
+      "title": "Màn hình màu: hữu ích hay chỉ để trang trí?",
+      "content": "Màn hình đặt cạnh phím F12, nghiêng 11° để dễ nhìn từ tư thế ngồi (Womier). Màn hình chính hiện logo hoặc GIF, chế độ Win/Mac, khóa phím Win và Caps Lock. Các menu Config trên màn hình cho chỉnh hiệu ứng đèn, màu, độ sáng, tốc độ, âm lượng và ngôn ngữ.\n\nGIF được tải lên qua phần mềm của Womier. Theo trang của hãng, nên dùng GIF khoảng 240×135 pixel và dưới 255 khung hình. Các nguồn mô tả loại màn hình khác nhau — Wccftech gọi là OLED, KBD.news gọi là TFT màu — và Womier không công bố kích thước màn hình.\n\nCần lưu ý: ảnh quảng cáo của Womier nhắc tới \"mức pin\" trên màn hình, nhưng đây là nội dung dùng chung với bản không dây; SK80 có dây không có pin. Listing Newegg cũng khuyên không tự tháo bàn phím vì dây nối màn hình rất mảnh, dễ đứt.\n\nNhìn chung, màn hình chủ yếu mang tính trang trí và cá nhân hóa. Nó tiện để xem nhanh chế độ đèn hay Caps Lock, nhưng không thay thế được núm xoay chỉnh âm lượng như trên RK R75 hay AULA F75 Pro."
+    },
+    {
+      "title": "Gõ phím: gasket, switch POM linear và keycap chủ đề",
+      "content": "Womier công bố switch POM linear lube sẵn: lực nhấn 55±5 gf, hành trình kích hoạt 2±0,2 mm, tổng hành trình 3,8±0,2 mm. Đây là mức lực trung bình, nặng hơn một chút so với switch Cream 45 gf trên RK R75. Bài review trên techtracker.blog (8/2026) cho biết có đợt hàng dùng switch Outemu trắng thay vì POM, nên switch thực tế có thể khác theo lô.\n\nZero Reviews chưa trực tiếp gõ thử SK80, và chưa có trang đo đạc như RTINGS hay Tom's Hardware review bản có dây. Hai bài review chi tiết nhất là về **SK80 Pro**, dùng chung thiết kế: KBD.news (2/2026) thấy tiếng gõ \"khá to\", thiên về \"clacky\" và bàn phím cảm giác nhựa; Wccftech (1/2026) khen phím gõ mượt, nảy nhưng ghi nhận một số phím có âm thanh không đồng đều. Cả hai đều nhận bàn phím từ Womier.\n\nKeycap PBT in nhiệt, profile Cherry, ký tự phụ in mặt trước để đèn xuyên qua. Wccftech nhận xét họa tiết chủ đề đôi khi che bớt ký tự, nên nếu bạn hay nhìn bàn phím khi gõ, hãy xem kỹ ảnh bản màu định mua."
+    },
+    {
+      "title": "Phần mềm: chỉ có trên Windows, không hỗ trợ VIA",
+      "content": "Phần mềm của Womier cho chỉnh 19 hiệu ứng đèn, màu, độ sáng, tạo macro, đổi chức năng phím, đồng bộ giờ và tải GIF lên màn hình. Tuy vậy, trang tải phần mềm của Womier ghi driver hiện chỉ hỗ trợ Windows.\n\nNếu dùng Mac, bàn phím vẫn có chế độ Mac và gõ bình thường, nhưng bạn cần một máy Windows để đổi GIF hoặc đổi phím. SK80 cũng không hỗ trợ VIA/QMK — KBD.news xác nhận điều này với SK80 Pro, và techtracker nói tương tự với bản có dây. Đây là khác biệt lớn so với RK R75, vốn chỉnh được qua VIA trên trình duyệt ở mọi hệ điều hành."
+    },
+    {
+      "title": "Các phiên bản: SK80, SK80 Pro và màu chủ đề",
+      "content": "Đây là phần dễ mua nhầm nhất:\n\n- **SK80 / S-K80 (bài này)**: chỉ có dây USB-C, 81 phím, giá khoảng 50–60 USD.\n- **SK80 Pro**: không dây 3 chế độ (có dây, 2.4GHz, Bluetooth), pin 4000 mAh, 83 phím, thường kèm kê tay và lót chuột, giá khoảng 77–79 USD theo KBD.news và Wccftech.\n- **Womier K80**: một model khác có núm xoay, đừng nhầm với SK80 vì tên gần giống.\n- **Màu/chủ đề**: Black Kanagawa (ảnh trong bài), White Kanagawa, Coffee, Pink, Green, Black… Mỗi màu thường là một listing riêng, giá chênh nhau vài USD.\n\nTrước khi đặt, hãy đọc kỹ tiêu đề listing: có chữ **Wired** hay **Pro/Wireless** không, và switch là loại gì."
+    },
+    {
+      "title": "So sánh với RK R75, AULA F75 Pro và Razer BlackWidow V4 75%",
+      "content": "Trên Zero Reviews đã có ba bàn phím 75% để so sánh:\n\n- **Royal Kludge R75**: cùng tầm giá (khoảng 60 USD), cùng có dây, gasket và hot-swap. R75 có núm volume nhôm và hỗ trợ VIA trên mọi hệ điều hành; SK80 có màn hình màu và keycap chủ đề nhưng phần mềm chỉ chạy trên Windows.\n- **AULA F75 Pro**: gasket, hot-swap, có 3 chế độ kết nối và pin 4000 mAh. Nếu cần không dây, F75 Pro hợp hơn SK80 có dây.\n- **Razer BlackWidow V4 75%**: có dây, vỏ trên bằng nhôm, polling rate tới 8000Hz và phần mềm Synapse, giá 189,99 USD — gấp khoảng 3 lần SK80.\n\nSK80 hợp nhất khi bạn muốn một bàn phím nổi bật về ngoại hình, có màn hình và chủ đề đẹp, với giá thấp."
+    },
+    {
+      "title": "Ai nên mua và ai không nên mua?",
+      "content": "**Nên mua nếu:**\n\n- Bạn muốn bàn phím cơ 75% có màn hình và keycap theo chủ đề để trang trí góc máy, ngân sách khoảng 50–60 USD.\n- Bạn dùng PC Windows và để bàn phím cố định trên bàn.\n- Bạn muốn thử thay switch nhờ hot-swap mà không cần hàn.\n\n**Không nên mua nếu:**\n\n- Bạn dùng Mac là chính và muốn tùy biến phím, đèn, GIF.\n- Bạn muốn chỉnh phím bằng VIA/QMK.\n- Bạn cần kết nối không dây cho laptop, tablet.\n- Bạn muốn mod sâu (thay stabilizer, tháo vỏ) — vỏ không dùng ốc lộ ra và dây màn hình mảnh, dễ đứt khi tháo."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** Womier SK80. Bài viết tổng hợp từ:\n\n- Ảnh và thông số quảng cáo của Womier: switch POM, màn hình nghiêng 11°, phần mềm, RGB.\n- Trang tải phần mềm của Womier (womierkeyboard.com): driver chỉ hỗ trợ Windows.\n- Listing của Best Buy, Newegg, Micro Center: giá, số phím, kích thước, trọng lượng, bảo hành, cảnh báo về dây màn hình.\n- Review SK80 Pro của KBD.news (2/2026) và Wccftech (1/2026) — chỉ dùng phần thiết kế chung, cả hai nhận bàn phím từ hãng.\n- Bài review của techtracker.blog (8/2026), trang có link affiliate Amazon — chỉ dùng tham khảo.\n\nThông tin cập nhật tháng 11/2026. Ảnh trong bài là ảnh quảng cáo sản phẩm của Womier (bản Black Kanagawa)."
+    },
+    {
+      "title": "Có nên mua Womier SK80?",
+      "content": "Nếu bạn dùng Windows và muốn một bàn phím cơ 75% có dây, nổi bật với màn hình màu và keycap chủ đề, có gasket và hot-swap với giá khoảng 50–60 USD, SK80 là lựa chọn đáng cân nhắc.\n\nĐiểm trừ là phần mềm chỉ chạy trên Windows, không có VIA, không có không dây, vỏ nhựa và còn ít review độc lập cho bản có dây. Vì vậy, điểm 7,6/10 là nhận định biên tập dựa trên thông số hãng công bố và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nCần VIA và núm volume ở cùng tầm giá, hãy xem RK R75; cần không dây, hãy xem AULA F75 Pro hoặc SK80 Pro."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Womier SK80 có kết nối không dây không?",
+      "answer": "Không. SK80 (S-K80) chỉ có dây qua cổng USB-C. Bản không dây là SK80 Pro, có 2.4GHz, Bluetooth và pin 4000 mAh, giá cao hơn."
+    },
+    {
+      "question": "Màn hình trên Womier SK80 hiện được gì?",
+      "answer": "Theo Womier, màn hình hiện GIF tự chọn, chế độ Win/Mac, Caps Lock, và menu chỉnh hiệu ứng đèn, màu, độ sáng, tốc độ, âm lượng, ngôn ngữ. GIF tải lên qua phần mềm; hãng khuyên dùng GIF khoảng 240×135 pixel, dưới 255 khung hình."
+    },
+    {
+      "question": "Womier SK80 có dùng được trên Mac không?",
+      "answer": "Gõ được, vì bàn phím có chế độ Mac. Nhưng phần mềm của Womier chỉ chạy trên Windows, nên muốn đổi GIF, đổi phím hay tạo macro bạn cần một máy Windows."
+    },
+    {
+      "question": "Womier SK80 có hỗ trợ VIA không?",
+      "answer": "Không. SK80 dùng phần mềm riêng của Womier, không hỗ trợ VIA/QMK. Nếu cần VIA ở cùng tầm giá, RK R75 là lựa chọn phù hợp hơn."
+    },
+    {
+      "question": "Womier SK80 dùng switch gì?",
+      "answer": "Womier công bố switch POM linear lube sẵn: lực nhấn 55±5 gf, hành trình kích hoạt 2 mm, tổng hành trình 3,8 mm. Một số đợt hàng có thể dùng switch khác; nhờ hot-swap 3/5 pin, bạn có thể tự thay."
+    },
+    {
+      "question": "Womier SK80 khác RK R75 thế nào?",
+      "answer": "Cả hai là bàn phím 75% có dây, gasket, hot-swap, giá khoảng 50–60 USD. SK80 có màn hình màu và keycap chủ đề nhưng phần mềm chỉ chạy trên Windows; R75 có núm volume nhôm và hỗ trợ VIA trên mọi hệ điều hành."
+    }
+  ],
+  "verdict": {
+    "summary": "Bàn phím cơ 75% có dây giá khoảng 50–60 USD với màn hình màu hiện GIF, gasket mount, hot-swap, switch POM linear và keycap PBT theo chủ đề — nổi bật về ngoại hình, nhưng phần mềm chỉ chạy trên Windows, không có VIA, vỏ nhựa và còn ít review độc lập.",
+    "recommendation": "Đáng cân nhắc cho người dùng Windows muốn bàn phím có màn hình và chủ đề đẹp với giá thấp; cần VIA và núm volume chọn RK R75, cần không dây chọn AULA F75 Pro hoặc SK80 Pro."
+  },
+  "seo": {
+    "metaTitle": "Bàn Phím Cơ Womier SK80 Có Màn Hình: Có Đáng Mua?",
+    "metaDescription": "Đánh giá Womier SK80: 75% có dây, màn hình màu hiện GIF, gasket, hot-swap, switch POM 55gf, giá khoảng 50–60 USD. Ưu nhược điểm, so với RK R75, ai nên mua.",
+    "keywords": [
+      "Womier SK80",
+      "Womier S-K80",
+      "đánh giá Womier SK80",
+      "bàn phím cơ có màn hình",
+      "bàn phím cơ 75% giá rẻ",
+      "Womier SK80 vs SK80 Pro",
+      "Womier SK80 vs RK R75"
+    ]
+  },
+  "productName": "Womier S-K80 75% Keyboard with Color Multimedia Display",
+  "contentType": "review",
+  "tags": ["womier", "mechanical-keyboard", "75-percent", "gasket-mount", "hot-swap", "wired"],
+  "targetUsers": [
+    "Người dùng Windows muốn bàn phím cơ 75% có màn hình và keycap chủ đề.",
+    "Người mua bàn phím cơ giá khoảng 50–60 USD để trang trí góc máy.",
+    "Game thủ PC để bàn phím cố định, không cần không dây.",
+    "Người muốn thử thay switch nhờ hot-swap 3/5 pin."
+  ],
+  "buyReasons": [
+    "Màn hình màu hiện GIF và trạng thái bàn phím.",
+    "Gasket mount, nhiều lớp tiêu âm.",
+    "Hot-swap 3/5 pin, switch POM linear lube sẵn.",
+    "Keycap PBT in nhiệt theo chủ đề.",
+    "Cáp USB-C tháo rời, giá khoảng 50–60 USD."
+  ]
+}
