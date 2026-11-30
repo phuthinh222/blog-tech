@@ -24,7 +24,8 @@ export type Offer = {
 // offer theo market thay vì 1 CTA duy nhất.
 // Nơi mua Amazon theo khu vực — link tìm kiếm (gắn tracking ID của đúng
 // marketplace) khi chưa có offer Amazon cụ thể. Không kèm giá: giá đổi liên tục.
-export type AmazonRegion = "US" | "UK" | "DE"
+// Site chỉ nhắm thị trường Mỹ (Amazon Associates US).
+export type AmazonRegion = "US"
 export type RegionalLink = { region: AmazonRegion; url: string }
 
 // Phần bổ sung của bài review (cột product_translations.extras, migration 0006)

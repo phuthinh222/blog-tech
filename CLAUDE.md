@@ -10,9 +10,9 @@ Site review sản phẩm công nghệ + affiliate, hướng tới người đọ
 
 ## Viết bài review sản phẩm
 
-**Affiliate hiện đang tắt**: `AFFILIATE_LINKS_ENABLED = false` trong `lib/constants.ts` ẩn các CTA, bảng Where to buy và disclosure ở cấp bài. Không thêm live affiliate links/offers cho đến khi được chỉ đạo bật lại. Các profile tác giả là **bút danh tiếng Anh** của các desk biên tập theo danh mục; không tạo người, ảnh chân dung, kinh nghiệm hoặc hoạt động thử nghiệm giả. About/Editorial Policy và bio phải nói rõ đây là bút danh.
+**Thị trường mục tiêu: Hoa Kỳ.** **Affiliate đang bật** (chỉ Amazon Associates US/amazon.com, không dùng marketplace khác; tracking ID `reidtruong222-20` qua env `AMAZON_WEB_TAG`): `AFFILIATE_LINKS_ENABLED = true` trong `lib/constants.ts` hiện CTA, bảng Where to buy, disclosure ở cấp bài và câu chuẩn ở footer. Offer Amazon lưu trong `product_offers` (merchant `Amazon`, market `US`, `source_product_id` = ASIN, `price` để trống); chỉ thêm khi người dùng gửi link và đã xác nhận link dẫn tới đúng sản phẩm. Các profile tác giả là **bút danh tiếng Anh** của các desk biên tập theo danh mục; không tạo người, ảnh chân dung, kinh nghiệm hoặc hoạt động thử nghiệm giả. About/Editorial Policy và bio phải nói rõ đây là bút danh.
 
-### Amazon Associates — checklist khi được bật lại
+### Amazon Associates — checklist (đang áp dụng)
 
 - Chỉ đăng ký khi site công khai có nội dung gốc, gần đây và có bình luận/phân tích riêng. Amazon xem xét sau 3 qualifying sales; đơn tự mua không tính; hồ sơ có thể bị rút nếu không có đủ qualifying sales trong 180 ngày. Xác minh marketplace và điều khoản hiện hành trước khi đăng ký.
 - Khai báo mọi website/kênh sẽ dùng, thông tin liên hệ chính xác, hoàn thành tax interview và chọn phương thức thanh toán trong Associates Central.

@@ -171,9 +171,7 @@
     "store": "Store",
     "checkPrice": "Check price",
     "regions": {
-      "US": "United States",
-      "UK": "United Kingdom",
-      "DE": "Germany / EU"
+      "US": "United States"
     },
     "warrantyNote": "Warranty and availability vary by region; check the local retailer before you buy.",
     "bylineTeam": "Written and reviewed by the <link>{site} editorial team</link>",

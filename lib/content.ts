@@ -87,16 +87,13 @@ function pickBestOffer(offers: (Offer & { sourceProductId: string | null })[]) {
   })[0]
 }
 
-// Tracking ID Amazon Associates cho kênh website — mỗi marketplace một ID riêng
-// (ID của amazon.com không dùng được ở amazon.co.uk/.de). Đặt trong env:
-// AMAZON_WEB_TAG (US, VD "zerotech-web-20"), AMAZON_UK_TAG, AMAZON_DE_TAG. Các
+// Tracking ID Amazon Associates cho kênh website. Site chỉ nhắm Mỹ nên chỉ có
+// marketplace amazon.com — tag đặt trong env AMAZON_WEB_TAG. Các
 // kênh Pinterest/YouTube dùng ID riêng khi tạo link ở nơi đó. Link amazon.* trên
 // site luôn mang tag của đúng marketplace, kể cả khi offer trong DB lưu tag
 // khác. Link rút gọn amzn.to không sửa được — giữ nguyên.
 const AMAZON_MARKETS: Record<AmazonRegion, { host: string; tag: string | undefined }> = {
   US: { host: "www.amazon.com", tag: process.env.AMAZON_WEB_TAG },
-  UK: { host: "www.amazon.co.uk", tag: process.env.AMAZON_UK_TAG },
-  DE: { host: "www.amazon.de", tag: process.env.AMAZON_DE_TAG },
 }
 
 function amazonTagFor(hostname: string): string | undefined {

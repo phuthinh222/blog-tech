@@ -171,9 +171,7 @@
     "store": "Cửa hàng",
     "checkPrice": "Xem giá",
     "regions": {
-      "US": "Mỹ",
-      "UK": "Anh",
-      "DE": "Đức / EU"
+      "US": "Mỹ"
     },
     "warrantyNote": "Bảo hành và tình trạng hàng khác nhau theo nơi bán; hãy kiểm tra với nhà bán lẻ trước khi mua.",
     "bylineTeam": "Viết và duyệt bởi <link>đội ngũ biên tập {site}</link>",

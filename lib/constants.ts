@@ -2,10 +2,10 @@ export const SITE_NAME = "Zero Technology"
 
 export const SITE_URL = "https://www.zerotech-lab.site"
 
-// Tạm tắt toàn bộ link affiliate/nút mua (giai đoạn xây traffic). false = ẩn
-// nút mua, bảng "Where to buy", thanh mua dính đáy và hộp công bố affiliate
-// trong bài. Bật lại khi có chương trình affiliate (VD Amazon Associates).
-export const AFFILIATE_LINKS_ENABLED = false
+// Bật link affiliate Amazon Associates (tracking ID US: AMAZON_WEB_TAG trong
+// env). false = ẩn nút mua, bảng "Where to buy", thanh mua dính đáy, hộp công
+// bố affiliate trong bài và câu disclosure Amazon ở footer.
+export const AFFILIATE_LINKS_ENABLED = true
 
 export const CONTACT_EMAIL = "tetdecor85@gmail.com"
 

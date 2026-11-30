@@ -171,9 +171,7 @@
     "store": "商店",
     "checkPrice": "查看价格",
     "regions": {
-      "US": "美国",
-      "UK": "英国",
-      "DE": "德国 / 欧盟"
+      "US": "美国"
     },
     "warrantyNote": "保修和供货情况因地区而异，购买前请向当地零售商确认。",
     "bylineTeam": "由 <link>{site} 编辑团队</link>撰写和审核",
