@@ -10,7 +10,7 @@ Site review sản phẩm công nghệ + affiliate, hướng tới người đọ
 
 ## Viết bài review sản phẩm
 
-**Thị trường mục tiêu: Hoa Kỳ.** **Affiliate đang bật** (chỉ Amazon Associates US/amazon.com, không dùng marketplace khác; tracking ID `reidtruong222-20` qua env `AMAZON_WEB_TAG`): `AFFILIATE_LINKS_ENABLED = true` trong `lib/constants.ts` hiện CTA, bảng Where to buy, disclosure ở cấp bài và câu chuẩn ở footer. Offer Amazon lưu trong `product_offers` (merchant `Amazon`, market `US`, `source_product_id` = ASIN, `price` để trống); chỉ thêm khi người dùng gửi link và đã xác nhận link dẫn tới đúng sản phẩm. Các profile tác giả là **bút danh tiếng Anh** của các desk biên tập theo danh mục; không tạo người, ảnh chân dung, kinh nghiệm hoặc hoạt động thử nghiệm giả. About/Editorial Policy và bio phải nói rõ đây là bút danh.
+**Thị trường mục tiêu: Hoa Kỳ.** **Affiliate đang bật** (chỉ Amazon Associates US/amazon.com, không dùng marketplace khác; tracking ID `zeroreviews-20` qua env `AMAZON_WEB_TAG`): `AFFILIATE_LINKS_ENABLED = true` trong `lib/constants.ts` hiện CTA, bảng Where to buy, disclosure ở cấp bài và câu chuẩn ở footer. Offer Amazon lưu trong `product_offers` (merchant `Amazon`, market `US`, `source_product_id` = ASIN, `price` để trống); chỉ thêm khi người dùng gửi link và đã xác nhận link dẫn tới đúng sản phẩm. Các profile tác giả là **bút danh tiếng Anh** của các desk biên tập theo danh mục; không tạo người, ảnh chân dung, kinh nghiệm hoặc hoạt động thử nghiệm giả. About/Editorial Policy và bio phải nói rõ đây là bút danh.
 
 ### Amazon Associates — checklist (đang áp dụng)
 
