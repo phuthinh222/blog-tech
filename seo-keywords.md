@@ -15,13 +15,13 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 ## 2. Trang chủ & danh mục
 
-| URL                       | Keyword chính (en)             | Keyword phụ (en)                                                       | Keyword chính (vi)           | Cạnh tranh          |
-| ------------------------- | ------------------------------ | ---------------------------------------------------------------------- | ---------------------------- | ------------------- |
-| `/`                       | budget tech reviews            | honest tech reviews, desk setup gear reviews, budget gaming gear       | đánh giá đồ công nghệ giá rẻ | Cao (chỉ cần brand) |
-| `/categories/gaming-gear` | budget gaming gear reviews     | budget gaming mouse, budget mechanical keyboard, budget gaming headset | review gaming gear giá rẻ    | Trung bình          |
-| `/categories/pc-laptop`   | budget pc and laptop reviews   | budget laptop for programming, budget pc parts                         | review pc laptop giá rẻ      | Trung bình          |
-| `/categories/audio-video` | budget audio reviews           | budget earbuds, budget PC speakers, budget studio monitors             | review tai nghe, loa giá rẻ  | Trung bình          |
-| `/categories/desk-setup`  | desk setup accessories reviews | monitor arm, monitor light bar, desk pegboard                          | phụ kiện setup bàn làm việc  | Thấp–TB             |
+| URL                       | Keyword chính (en)                    | Keyword phụ (en)                                                        | Keyword chính (vi)               | Cạnh tranh          |
+| ------------------------- | ------------------------------------- | ----------------------------------------------------------------------- | -------------------------------- | ------------------- |
+| `/`                       | budget tech reviews                   | honest tech reviews, desk setup gear reviews, budget gaming gear        | đánh giá đồ công nghệ giá rẻ     | Cao (chỉ cần brand) |
+| `/categories/gaming-gear` | budget gaming gear reviews            | budget gaming mouse, budget mechanical keyboard, budget gaming headset  | review gaming gear giá rẻ        | Trung bình          |
+| `/categories/pc-laptop`   | budget pc, laptop and monitor reviews | budget gaming monitor, 240hz ips monitor, budget laptop for programming | review pc laptop màn hình giá rẻ | Trung bình          |
+| `/categories/audio-video` | budget audio reviews                  | budget earbuds, budget PC speakers, budget studio monitors              | review tai nghe, loa giá rẻ      | Trung bình          |
+| `/categories/desk-setup`  | desk setup accessories reviews        | monitor arm, monitor light bar, desk pegboard                           | phụ kiện setup bàn làm việc      | Thấp–TB             |
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
