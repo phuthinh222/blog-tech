@@ -44,7 +44,10 @@
       "label": "Phụ kiện",
       "value": "Kệ phẳng, móc treo, cốc bút, giỏ lưới — khác nhau theo phân loại"
     },
-    { "label": "Lắp đặt", "value": "Kẹp vào mép bàn, không cần khoan tường" },
+    {
+      "label": "Lắp đặt",
+      "value": "Kẹp vào mép bàn, không cần khoan tường"
+    },
     {
       "label": "Không có",
       "value": "Thông số tải trọng, bảo hành rõ ràng, chuẩn lỗ tương thích phụ kiện hãng lớn (như IKEA SKÅDIS) — trừ khi shop ghi rõ"
@@ -66,7 +69,7 @@
     "Hàng không thương hiệu: chất liệu, độ dày tấm và chất lượng kẹp có thể khác nhau giữa các shop dù ảnh giống nhau.",
     "Không có thông số tải trọng — đặt đồ nặng hoặc lệch một bên có thể làm bảng nghiêng, kẹp trượt.",
     "Biên độ kẹp thường không ghi rõ; bàn quá dày, có gờ hoặc thanh ngang dưới mép sẽ không lắp được.",
-    "Tranh chỗ với giá treo màn hình kẹp bàn (như North Bayou F80) ở mép sau bàn.",
+    "Tranh chỗ với giá treo màn hình kẹp bàn (như WALI GSMP001N) ở mép sau bàn.",
     "Bảng đứng sau màn hình có thể chắn ánh sáng hắt tường, cản luồng gió sau PC hoặc vướng cáp.",
     "Phụ kiện có thể không vừa với hệ khác (IKEA SKÅDIS…) vì khoảng cách lỗ không được chuẩn hóa."
   ],
@@ -85,11 +88,11 @@
     },
     {
       "title": "Bố trí trên bàn: màn hình, arm và đèn",
-      "content": "Pegboard kẹp bàn chiếm đúng khu vực mà các phụ kiện desk setup khác cũng cần:\n\n- **Giá treo màn hình kẹp bàn** như North Bayou F80 cũng kẹp ở mép sau. Hãy đặt arm lệch một bên và pegboard bên còn lại, đo xem mép sau đủ dài cho cả hai. Theo MyByWays, tay dưới của F80 xoay quanh chân đế và có thể quét đổ đồ gần đó — đừng đặt kệ pegboard trong vòng quay ấy.\n- **Độ sâu bàn:** bảng dựng sau màn hình làm màn hình bị đẩy về phía người ngồi. Với bàn sâu 60 cm và màn 27 inch như VSP IP2705F, khoảng cách mắt có thể bị rút ngắn; bàn sâu 70–80 cm thoải mái hơn.\n- **Đèn treo màn hình có LED hắt tường** như Sidohome SG301: dải RGB sẽ chiếu lên pegboard thay vì lên tường. Mặt bảng trắng phản xạ tốt, nhưng đồ treo trên bảng sẽ tạo bóng đổ — nên để vùng ngay sau màn hình trống.\n- **PC đặt trên bàn:** đừng dựng bảng sát mặt hút/xả gió của case."
+      "content": "Pegboard kẹp bàn chiếm đúng khu vực mà các phụ kiện desk setup khác cũng cần:\n\n- **Giá treo màn hình kẹp bàn** như [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) cũng kẹp ở mép sau. Hãy đặt arm lệch một bên và pegboard bên còn lại, đo xem mép sau đủ dài cho cả hai. Ở tay lò xo khí, tay dưới xoay quanh chân đế — MyByWays ghi nhận điều này ở một tay North Bayou — và có thể quét đổ đồ gần đó, nên đừng đặt kệ pegboard trong vòng quay ấy.\n- **Độ sâu bàn:** bảng dựng sau màn hình làm màn hình bị đẩy về phía người ngồi. Với bàn sâu 60 cm và màn 27 inch như VSP IP2705F, khoảng cách mắt có thể bị rút ngắn; bàn sâu 70–80 cm thoải mái hơn.\n- **Đèn treo màn hình có LED hắt tường** như Sidohome SG301: dải RGB sẽ chiếu lên pegboard thay vì lên tường. Mặt bảng trắng phản xạ tốt, nhưng đồ treo trên bảng sẽ tạo bóng đổ — nên để vùng ngay sau màn hình trống.\n- **PC đặt trên bàn:** đừng dựng bảng sát mặt hút/xả gió của case."
     },
     {
       "title": "So sánh: các phân loại trên sàn, hệ pegboard có thương hiệu và phụ kiện cùng danh mục",
-      "content": "**Trong cùng một listing:** phân loại khác nhau về số tấm, kích thước và việc **có kèm chân kẹp hay không**. Đọc kỹ tên phân loại — có phân loại chỉ là tấm bảng hoặc chỉ là bộ phụ kiện.\n\n**So với hệ có thương hiệu:**\n\n- **IKEA SKÅDIS + SKÅDIS connector:** bảng lỗ tròn với hệ phụ kiện rất rộng; bộ kẹp bàn có thông số độ dày rõ (tối đa 5 cm) và bán riêng theo cặp. Đổi lại, nhiều người đánh giá trên trang IKEA phản ánh thiếu ốc hoặc lỗ trên tay kẹp không khớp với bảng.\n- **Mount-It clamp-on pegboard:** bảng thép, có công bố biên độ kẹp; giá cao hơn hàng không thương hiệu.\n- **Hàng không thương hiệu (bài này):** rẻ và nhiều lựa chọn màu/kích thước, nhưng chất liệu, tải trọng và chuẩn lỗ đều phải tự hỏi shop.\n\n**Với các bài cùng danh mục trên Zero Reviews:** nếu mục tiêu chính là **trống mặt bàn**, giá treo màn hình North Bayou F80 thường mang lại nhiều diện tích hơn vì nhấc cả chân đế màn hình lên; pegboard bổ sung chỗ cho đồ lặt vặt. Nếu mục tiêu là **ánh sáng và không khí** cho góc bàn, đèn treo màn hình Sidohome SG301 là nâng cấp rẻ khác — và cả ba có thể dùng cùng nhau nếu bố trí như mục trên."
+      "content": "**Trong cùng một listing:** phân loại khác nhau về số tấm, kích thước và việc **có kèm chân kẹp hay không**. Đọc kỹ tên phân loại — có phân loại chỉ là tấm bảng hoặc chỉ là bộ phụ kiện.\n\n**So với hệ có thương hiệu:**\n\n- **IKEA SKÅDIS + SKÅDIS connector:** bảng lỗ tròn với hệ phụ kiện rất rộng; bộ kẹp bàn có thông số độ dày rõ (tối đa 5 cm) và bán riêng theo cặp. Đổi lại, nhiều người đánh giá trên trang IKEA phản ánh thiếu ốc hoặc lỗ trên tay kẹp không khớp với bảng.\n- **Mount-It clamp-on pegboard:** bảng thép, có công bố biên độ kẹp; giá cao hơn hàng không thương hiệu.\n- **Hàng không thương hiệu (bài này):** rẻ và nhiều lựa chọn màu/kích thước, nhưng chất liệu, tải trọng và chuẩn lỗ đều phải tự hỏi shop.\n\n**Với các bài cùng danh mục trên Zero Reviews:** nếu mục tiêu chính là **trống mặt bàn**, một giá treo màn hình như WALI GSMP001N thường mang lại nhiều diện tích hơn vì nhấc cả chân đế màn hình lên; pegboard bổ sung chỗ cho đồ lặt vặt. Nếu mục tiêu là **ánh sáng và không khí** cho góc bàn, đèn treo màn hình Sidohome SG301 là nâng cấp rẻ khác — và cả ba có thể dùng cùng nhau nếu bố trí như mục trên."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
@@ -101,7 +104,7 @@
     },
     {
       "title": "Có nên mua bảng pegboard kẹp bàn?",
-      "content": "Có, nếu bạn coi nó đúng là một món phụ kiện rẻ để gom đồ nhẹ chứ không phải kệ chứa đồ. Pegboard kẹp bàn giải quyết tốt việc bàn bừa bộn mà không cần khoan tường, và bản trắng lỗ khe dễ phối với hầu hết setup. Điểm 7,4 phản ánh việc mọi thứ quan trọng — chất liệu, tải trọng, biên độ kẹp, độ đồng đều giữa các shop — đều không có thông số để xác minh. Trước khi đặt: đo độ dày và độ sâu bàn, hỏi shop chất liệu và biên độ kẹp, chọn đúng phân loại có chân kẹp, và chừa chỗ nếu bạn dùng giá treo màn hình như North Bayou F80. Nếu cần thông số rõ ràng và hệ phụ kiện lớn, IKEA SKÅDIS kèm bộ kẹp bàn là lựa chọn đáng cân nhắc hơn."
+      "content": "Có, nếu bạn coi nó đúng là một món phụ kiện rẻ để gom đồ nhẹ chứ không phải kệ chứa đồ. Pegboard kẹp bàn giải quyết tốt việc bàn bừa bộn mà không cần khoan tường, và bản trắng lỗ khe dễ phối với hầu hết setup. Điểm 7,4 phản ánh việc mọi thứ quan trọng — chất liệu, tải trọng, biên độ kẹp, độ đồng đều giữa các shop — đều không có thông số để xác minh. Trước khi đặt: đo độ dày và độ sâu bàn, hỏi shop chất liệu và biên độ kẹp, chọn đúng phân loại có chân kẹp, và chừa chỗ nếu bạn dùng giá treo màn hình như WALI GSMP001N. Nếu cần thông số rõ ràng và hệ phụ kiện lớn, IKEA SKÅDIS kèm bộ kẹp bàn là lựa chọn đáng cân nhắc hơn."
     }
   ],
   "faq": [
@@ -118,8 +121,8 @@
       "answer": "Không có con số được công bố — cả shop lẫn IKEA và Mount-It đều không ghi tải trọng cho cấu hình kẹp bàn. Chỉ nên treo đồ nhẹ, để đồ nặng hơn ở thấp và gần chân kẹp."
     },
     {
-      "question": "Dùng chung với giá treo màn hình North Bayou F80 được không?",
-      "answer": "Được nếu mép sau bàn đủ dài cho hai bộ kẹp. Đặt arm một bên, pegboard bên kia, và tránh vùng mà tay dưới của F80 xoay qua."
+      "question": "Dùng chung với giá treo màn hình kẹp bàn như WALI GSMP001N được không?",
+      "answer": "Được nếu mép sau bàn đủ dài cho hai bộ kẹp. Đặt arm một bên, pegboard bên kia, và tránh vùng mà tay dưới của giá treo xoay qua."
     },
     {
       "question": "Phụ kiện IKEA SKÅDIS có lắp vừa không?",

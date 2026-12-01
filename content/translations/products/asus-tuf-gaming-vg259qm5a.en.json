@@ -3,11 +3,26 @@
   "summary": "The ASUS TUF Gaming VG259QM5A is a 24.5-inch 1080p gaming monitor with a 240Hz Fast IPS panel, 1ms GTG response, G-SYNC Compatible and FreeSync Premium support, ELMB Sync and 99% sRGB, for about $180. The trade-offs: the stand only tilts, HDR10 is basic at 300 nits, and there's no independent lab review yet.",
   "description": "## Who is it for?\n\n- FPS players who want 240Hz with IPS color.\n- NVIDIA or AMD GPU owners who want adaptive sync.\n- Anyone connecting a PC and a console through two HDMI ports.\n\n## Why consider it?\n\n- 240Hz Fast IPS with 1ms GTG (ASUS).\n- G-SYNC Compatible, FreeSync Premium and ELMB Sync.\n- 240Hz over both DisplayPort and HDMI.",
   "specs": [
-    { "label": "Screen size", "value": "24.5 inches, 16:9, anti-glare (ASUS)" },
-    { "label": "Panel", "value": "Fast IPS, 178°/178° viewing angles (ASUS)" },
-    { "label": "Resolution", "value": "1920 × 1080 (Full HD)" },
-    { "label": "Refresh rate", "value": "Up to 240Hz over DisplayPort and HDMI (ASUS)" },
-    { "label": "Response time", "value": "1ms GTG, 0.3ms (min) per ASUS" },
+    {
+      "label": "Screen size",
+      "value": "24.5 inches, 16:9, anti-glare (ASUS)"
+    },
+    {
+      "label": "Panel",
+      "value": "Fast IPS, 178°/178° viewing angles (ASUS)"
+    },
+    {
+      "label": "Resolution",
+      "value": "1920 × 1080 (Full HD)"
+    },
+    {
+      "label": "Refresh rate",
+      "value": "Up to 240Hz over DisplayPort and HDMI (ASUS)"
+    },
+    {
+      "label": "Response time",
+      "value": "1ms GTG, 0.3ms (min) per ASUS"
+    },
     {
       "label": "Adaptive sync",
       "value": "G-SYNC Compatible, AMD FreeSync Premium, VESA AdaptiveSync; ELMB Sync (ASUS)"
@@ -16,12 +31,18 @@
       "label": "Color / brightness",
       "value": "99% sRGB, 300 nits, 1000:1 contrast, 16.7M colors (ASUS)"
     },
-    { "label": "HDR", "value": "HDR10 (no DisplayHDR certification)" },
+    {
+      "label": "HDR",
+      "value": "HDR10 (no DisplayHDR certification)"
+    },
     {
       "label": "Ports",
       "value": "1 × DisplayPort 1.4, 2 × HDMI 2.0, headphone jack (ASUS). No USB-C"
     },
-    { "label": "Speakers", "value": "2 × 2W (ASUS)" },
+    {
+      "label": "Speakers",
+      "value": "2 × 2W (ASUS)"
+    },
     {
       "label": "Gaming features",
       "value": "GamePlus (crosshair, FPS counter, timer), Shadow Boost, GameVisual, Dynamic Crosshair and AI Visual (ASUS)"
@@ -38,8 +59,14 @@
       "label": "In the box",
       "value": "Power cord, DisplayPort cable, L-shaped screwdriver, quick start guide, warranty card (ASUS, varies by region)"
     },
-    { "label": "Amazon US ASIN", "value": "B0FP16G94B" },
-    { "label": "Warranty", "value": "Varies by region; check your local retailer" },
+    {
+      "label": "Amazon US ASIN",
+      "value": "B0FP16G94B"
+    },
+    {
+      "label": "Warranty",
+      "value": "Varies by region; check your local retailer"
+    },
     {
       "label": "Reference price",
       "value": "About $180 — $179.99 at Adorama (Dec 2026); Amazon pricing changes over time"
@@ -60,7 +87,7 @@
     },
     {
       "title": "Design, stand and ports",
-      "content": "According to ASUS's spec sheet, the VG259QM5A's stand **only tilts from +23° to -5°** — **no height adjustment, swivel or pivot**. Note that ASUS's overview page shows height and pivot illustrations, but those belong to a different stand; the spec sheet says \"Height Adjustment: No\". To raise the screen to eye level, use its VESA 100 × 100 mount with an arm such as the [North Bayou F80](/reviews/north-bayou-f80-monitor-arm) (ASUS lists 2.9 kg without the stand).\n\nPorts: **one DisplayPort 1.4, two HDMI 2.0** and a headphone jack. Based on the signal ranges ASUS publishes, both DisplayPort and HDMI reach 240Hz at 1080p — handy for connecting a PC and a console at once (consoles usually top out at 120Hz). There's no USB-C or USB hub.\n\nTwo 2W speakers cover system sounds, but use headphones for gaming. The box includes a DisplayPort cable, power cord and L-shaped screwdriver (varies by region)."
+      "content": "According to ASUS's spec sheet, the VG259QM5A's stand **only tilts from +23° to -5°** — **no height adjustment, swivel or pivot**. Note that ASUS's overview page shows height and pivot illustrations, but those belong to a different stand; the spec sheet says \"Height Adjustment: No\". To raise the screen to eye level, use its VESA 100 × 100 mount with an arm such as the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) (ASUS lists 2.9 kg without the stand).\n\nPorts: **one DisplayPort 1.4, two HDMI 2.0** and a headphone jack. Based on the signal ranges ASUS publishes, both DisplayPort and HDMI reach 240Hz at 1080p — handy for connecting a PC and a console at once (consoles usually top out at 120Hz). There's no USB-C or USB hub.\n\nTwo 2W speakers cover system sounds, but use headphones for gaming. The box includes a DisplayPort cable, power cord and L-shaped screwdriver (varies by region)."
     },
     {
       "title": "Versions: VG259QM5A, VG259QM and VG259QMRL5A",
@@ -103,7 +130,7 @@
     },
     {
       "question": "Does the VG259QM5A have a height-adjustable stand?",
-      "answer": "No. ASUS's spec sheet lists a tilt-only stand (+23° to -5°) with no height adjustment. It has a VESA 100 × 100 mount, so you can add an arm such as the North Bayou F80 (the panel weighs 2.9 kg without the stand)."
+      "answer": "No. ASUS's spec sheet lists a tilt-only stand (+23° to -5°) with no height adjustment. It has a VESA 100 × 100 mount, so you can add an arm such as the WALI GSMP001N (the panel weighs 2.9 kg without the stand)."
     },
     {
       "question": "Can it run 240Hz over HDMI?",
@@ -140,8 +167,8 @@
     ],
     "alternatives": [
       {
-        "name": "North Bayou F80 monitor arm",
-        "slug": "north-bayou-f80-monitor-arm",
+        "name": "WALI GSMP001N monitor arm",
+        "slug": "wali-gsmp001n-monitor-arm",
         "note": "A budget VESA 100 gas-spring arm that adds height, swivel and pivot to this tilt-only monitor."
       },
       {

@@ -6,7 +6,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 ## 1. Chiến lược tổng
 
-- **Thế mạnh của site:** sản phẩm giá rẻ, hãng nhỏ/châu Á (VXE, AULA, SoundPEATS, Redmi, Xiaomi, North Bayou) — site review lớn ít viết, kết quả Google thường chỉ có Reddit/YouTube/Amazon → **long-tail "<sản phẩm> review" dễ lên top nhất**.
+- **Thế mạnh của site:** sản phẩm giá rẻ, hãng nhỏ/châu Á (VXE, AULA, SoundPEATS, Redmi, Xiaomi, WALI) — site review lớn ít viết, kết quả Google thường chỉ có Reddit/YouTube/Amazon → **long-tail "<sản phẩm> review" dễ lên top nhất**.
 - **Tránh đối đầu trực diện** keyword đầu (VD "best gaming mouse", "best monitor") — để sau khi site có uy tín.
 - **Cụm chủ đề (topic cluster):** mỗi danh mục = 1 trang danh mục (pillar) + guide (ý định "cách chọn") + review (ý định "<sản phẩm> review") + bài so sánh "A vs B" (ý định gần mua). Liên kết qua lại trong cụm.
 - Brand "Zero Reviews" chỉ cần ở trang chủ; trang con đặt keyword lên đầu title.
@@ -45,7 +45,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `edifier-mr3`                  | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
 | `microlab-m105`                | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
 | `asus-tuf-gaming-vg259qm5a`    | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                              | đánh giá asus vg259qm5a             | Thấp–TB               |
-| `north-bayou-f80-monitor-arm`  | north bayou f80 review            | north bayou f80 weight limit, f80 gas spring monitor arm                                                                | đánh giá giá treo north bayou f80   | Thấp                  |
+| `wali-gsmp001n-monitor-arm`    | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                            | đánh giá arm màn hình wali          | Thấp                  |
 | `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)    | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301    | Thấp (brand chỉ ở VN) |
 | `clamp-on-desk-pegboard`       | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
 
@@ -61,12 +61,12 @@ Ghi chú:
 
 | Guide (slug hiện tại)                             | Keyword chính (en)                      | Keyword chính (vi)                      | Review liên kết tới                             |
 | ------------------------------------------------- | --------------------------------------- | --------------------------------------- | ----------------------------------------------- |
-| `is-a-monitor-arm-worth-it`                       | is a monitor arm worth it               | có nên mua giá treo màn hình            | North Bayou F80                                 |
+| `is-a-monitor-arm-worth-it`                       | is a monitor arm worth it               | có nên mua giá treo màn hình            | WALI GSMP001N                                   |
 | `best-mouse-for-programmers`                      | best mouse for programmers              | chuột cho lập trình viên                | G305 X SUPERLIGHT, VXE R1 SE (nên thêm link)    |
 | `quiet-mechanical-keyboard-for-office`            | quiet mechanical keyboard for office    | bàn phím cơ yên tĩnh văn phòng          | AULA F75 Pro (nên thêm link)                    |
 | `mid-range-laptop-for-programming`                | mid-range laptop for programming        | laptop lập trình tầm trung              | (chưa có review laptop)                         |
 | `gaming-gifts`                                    | gaming gifts under $80                  | quà tặng gaming                         | G305 X SUPERLIGHT                               |
-| `cyber-monday-budget-desk-gear`                   | cyber monday budget desk gear           | đồ setup bàn giá rẻ cyber monday        | AULA F75 Pro, Cloud III, North Bayou F80        |
+| `cyber-monday-budget-desk-gear`                   | cyber monday budget desk gear           | đồ setup bàn giá rẻ cyber monday        | AULA F75 Pro, Cloud III, WALI GSMP001N          |
 | `how-to-choose-a-gaming-mouse`                    | how to choose a gaming mouse            | cách chọn chuột gaming                  | G305 X SUPERLIGHT, G502 X LIGHTSPEED, VXE R1 SE |
 | `palm-vs-claw-vs-fingertip-grip`                  | palm vs claw vs fingertip grip          | kiểu cầm chuột palm claw fingertip      | G305 X SUPERLIGHT, G502 X LIGHTSPEED, VXE R1 SE |
 | `best-75-percent-keyboards-for-coding-and-gaming` | best 75% keyboard for coding and gaming | bàn phím 75% cho lập trình và chơi game | RK R75, Razer BlackWidow V4 75%, Womier S-K80   |
@@ -85,7 +85,7 @@ Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nh�
 | 4   | edifier mr3 vs microlab m105           | So sánh    | Edifier, Microlab                  |
 | 5   | best budget gaming mouse under $30     | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)   |
 | 7   | best budget wireless earbuds with anc  | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa) |
-| 8   | budget desk setup ideas                | Guide      | North Bayou, Sidohome, pegboard    |
+| 8   | budget desk setup ideas                | Guide      | WALI GSMP001N, Sidohome, pegboard  |
 | 10  | gasket mount keyboard explained        | Giải thích | AULA F75 Pro                       |
 
 Trang `/best/…` chỉ nên làm khi có ≥ 3 review cùng loại (xem todo.md).

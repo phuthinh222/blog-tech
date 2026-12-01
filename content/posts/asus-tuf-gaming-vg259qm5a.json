@@ -20,11 +20,26 @@
     "value": 8.3
   },
   "specs": [
-    { "label": "Kích thước", "value": "24,5 inch, tỉ lệ 16:9, bề mặt chống chói (ASUS)" },
-    { "label": "Tấm nền", "value": "Fast IPS, góc nhìn 178°/178° (ASUS)" },
-    { "label": "Độ phân giải", "value": "1920 × 1080 (Full HD)" },
-    { "label": "Tần số quét", "value": "Tối đa 240Hz qua cả DisplayPort và HDMI (ASUS)" },
-    { "label": "Thời gian phản hồi", "value": "1ms GTG, 0,3ms (min) theo ASUS" },
+    {
+      "label": "Kích thước",
+      "value": "24,5 inch, tỉ lệ 16:9, bề mặt chống chói (ASUS)"
+    },
+    {
+      "label": "Tấm nền",
+      "value": "Fast IPS, góc nhìn 178°/178° (ASUS)"
+    },
+    {
+      "label": "Độ phân giải",
+      "value": "1920 × 1080 (Full HD)"
+    },
+    {
+      "label": "Tần số quét",
+      "value": "Tối đa 240Hz qua cả DisplayPort và HDMI (ASUS)"
+    },
+    {
+      "label": "Thời gian phản hồi",
+      "value": "1ms GTG, 0,3ms (min) theo ASUS"
+    },
     {
       "label": "Đồng bộ khung hình",
       "value": "G-SYNC Compatible, AMD FreeSync Premium, VESA AdaptiveSync; ELMB Sync (ASUS)"
@@ -33,12 +48,18 @@
       "label": "Màu sắc / độ sáng",
       "value": "99% sRGB, 300 nits, tương phản 1000:1, 16,7 triệu màu (ASUS)"
     },
-    { "label": "HDR", "value": "HDR10 (không có chứng nhận DisplayHDR)" },
+    {
+      "label": "HDR",
+      "value": "HDR10 (không có chứng nhận DisplayHDR)"
+    },
     {
       "label": "Cổng kết nối",
       "value": "1 × DisplayPort 1.4, 2 × HDMI 2.0, jack tai nghe (ASUS). Không có USB-C"
     },
-    { "label": "Loa", "value": "2 loa 2W (ASUS)" },
+    {
+      "label": "Loa",
+      "value": "2 loa 2W (ASUS)"
+    },
     {
       "label": "Tính năng gaming",
       "value": "GamePlus (tâm ngắm, đếm FPS, hẹn giờ), Shadow Boost, GameVisual, Dynamic Crosshair và AI Visual (ASUS)"
@@ -55,8 +76,14 @@
       "label": "Phụ kiện",
       "value": "Cáp nguồn, cáp DisplayPort, tua vít chữ L, hướng dẫn nhanh, thẻ bảo hành (ASUS, tùy khu vực)"
     },
-    { "label": "Mã ASIN (Amazon Mỹ)", "value": "B0FP16G94B" },
-    { "label": "Bảo hành", "value": "Tùy khu vực và nơi bán" },
+    {
+      "label": "Mã ASIN (Amazon Mỹ)",
+      "value": "B0FP16G94B"
+    },
+    {
+      "label": "Bảo hành",
+      "value": "Tùy khu vực và nơi bán"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 180 USD — Adorama niêm yết 179,99 USD (12/2026); giá Amazon thay đổi theo thời điểm"
@@ -93,7 +120,7 @@
     },
     {
       "title": "Thiết kế, chân đế và cổng kết nối",
-      "content": "Theo bảng thông số của ASUS, chân đế của VG259QM5A **chỉ nghiêng +23° đến -5°** — **không chỉnh chiều cao, không xoay, không xoay dọc**. Lưu ý: trang giới thiệu của ASUS có hình minh họa chỉnh cao/xoay dọc, nhưng đó là của bản chân đế khác; bảng thông số ghi rõ \"Height Adjustment: No\". Nếu cần nâng màn lên ngang tầm mắt, hãy dùng ngàm VESA 100 × 100 với một arm như [North Bayou F80](/reviews/north-bayou-f80-monitor-arm) (màn nặng 2,9 kg khi tháo chân, theo ASUS).\n\nCổng kết nối: **1 DisplayPort 1.4, 2 HDMI 2.0** và jack tai nghe. Theo dải tần ASUS công bố, cả DisplayPort và HDMI đều chạy tới 240Hz ở 1080p — tiện khi cắm cùng lúc PC và máy console (console thường giới hạn ở 120Hz). Không có USB-C hay cổng USB.\n\nMàn có 2 loa 2W, đủ cho âm thanh hệ thống, nhưng chơi game nên dùng tai nghe. Hộp kèm cáp DisplayPort, cáp nguồn và tua vít chữ L (tùy khu vực)."
+      "content": "Theo bảng thông số của ASUS, chân đế của VG259QM5A **chỉ nghiêng +23° đến -5°** — **không chỉnh chiều cao, không xoay, không xoay dọc**. Lưu ý: trang giới thiệu của ASUS có hình minh họa chỉnh cao/xoay dọc, nhưng đó là của bản chân đế khác; bảng thông số ghi rõ \"Height Adjustment: No\". Nếu cần nâng màn lên ngang tầm mắt, hãy dùng ngàm VESA 100 × 100 với một arm như [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) (màn nặng 2,9 kg khi tháo chân, theo ASUS).\n\nCổng kết nối: **1 DisplayPort 1.4, 2 HDMI 2.0** và jack tai nghe. Theo dải tần ASUS công bố, cả DisplayPort và HDMI đều chạy tới 240Hz ở 1080p — tiện khi cắm cùng lúc PC và máy console (console thường giới hạn ở 120Hz). Không có USB-C hay cổng USB.\n\nMàn có 2 loa 2W, đủ cho âm thanh hệ thống, nhưng chơi game nên dùng tai nghe. Hộp kèm cáp DisplayPort, cáp nguồn và tua vít chữ L (tùy khu vực)."
     },
     {
       "title": "Các phiên bản: VG259QM5A, VG259QM và VG259QMRL5A",
@@ -119,7 +146,7 @@
     },
     {
       "question": "VG259QM5A có chỉnh được chiều cao không?",
-      "answer": "Không. Bảng thông số của ASUS ghi chân đế chỉ nghiêng +23° đến -5°, không chỉnh cao. Màn có ngàm VESA 100 × 100 nên bạn có thể lắp arm như North Bayou F80 (màn nặng 2,9 kg khi tháo chân)."
+      "answer": "Không. Bảng thông số của ASUS ghi chân đế chỉ nghiêng +23° đến -5°, không chỉnh cao. Màn có ngàm VESA 100 × 100 nên bạn có thể lắp arm như WALI GSMP001N (màn nặng 2,9 kg khi tháo chân)."
     },
     {
       "question": "Cắm HDMI có chạy được 240Hz không?",

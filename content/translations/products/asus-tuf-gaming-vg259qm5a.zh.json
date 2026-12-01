@@ -3,22 +3,46 @@
   "summary": "华硕 TUF Gaming VG259QM5A 是一款 24.5 英寸 1080p 游戏显示器，采用 240Hz Fast IPS 面板，1ms GTG 响应，支持 G-SYNC Compatible 和 FreeSync Premium，并带 ELMB Sync 和 99% sRGB，售价约 180 美元。不过它的支架只能俯仰，HDR10 仅为基础水平（300 尼特），目前也没有独立实测评测。",
   "description": "## 适合谁？\n\n- 想要 240Hz 和 IPS 色彩的 FPS 玩家。\n- 想用自适应同步的 NVIDIA 或 AMD 显卡用户。\n- 需要通过两个 HDMI 同时连接电脑和主机的用户。\n\n## 为什么值得考虑？\n\n- 240Hz Fast IPS，1ms GTG（华硕）。\n- G-SYNC Compatible、FreeSync Premium 和 ELMB Sync。\n- DisplayPort 和 HDMI 均可达 240Hz。",
   "specs": [
-    { "label": "尺寸", "value": "24.5 英寸，16:9，防眩光（华硕）" },
-    { "label": "面板", "value": "Fast IPS，可视角度 178°/178°（华硕）" },
-    { "label": "分辨率", "value": "1920 × 1080（全高清）" },
-    { "label": "刷新率", "value": "DisplayPort 和 HDMI 最高 240Hz（华硕）" },
-    { "label": "响应时间", "value": "1ms GTG，0.3ms（最小），据华硕" },
+    {
+      "label": "尺寸",
+      "value": "24.5 英寸，16:9，防眩光（华硕）"
+    },
+    {
+      "label": "面板",
+      "value": "Fast IPS，可视角度 178°/178°（华硕）"
+    },
+    {
+      "label": "分辨率",
+      "value": "1920 × 1080（全高清）"
+    },
+    {
+      "label": "刷新率",
+      "value": "DisplayPort 和 HDMI 最高 240Hz（华硕）"
+    },
+    {
+      "label": "响应时间",
+      "value": "1ms GTG，0.3ms（最小），据华硕"
+    },
     {
       "label": "自适应同步",
       "value": "G-SYNC Compatible、AMD FreeSync Premium、VESA AdaptiveSync；ELMB Sync（华硕）"
     },
-    { "label": "色彩 / 亮度", "value": "99% sRGB，300 尼特，1000:1 对比度，1670 万色（华硕）" },
-    { "label": "HDR", "value": "HDR10（无 DisplayHDR 认证）" },
+    {
+      "label": "色彩 / 亮度",
+      "value": "99% sRGB，300 尼特，1000:1 对比度，1670 万色（华硕）"
+    },
+    {
+      "label": "HDR",
+      "value": "HDR10（无 DisplayHDR 认证）"
+    },
     {
       "label": "接口",
       "value": "1 × DisplayPort 1.4，2 × HDMI 2.0，耳机接口（华硕）。无 USB-C"
     },
-    { "label": "扬声器", "value": "2 × 2W（华硕）" },
+    {
+      "label": "扬声器",
+      "value": "2 × 2W（华硕）"
+    },
     {
       "label": "游戏功能",
       "value": "GamePlus（准星、帧数计数、计时器）、Shadow Boost、GameVisual、Dynamic Crosshair 和 AI Visual（华硕）"
@@ -35,8 +59,14 @@
       "label": "包装内容",
       "value": "电源线、DisplayPort 线、L 形螺丝刀、快速入门指南、保修卡（华硕，因地区而异）"
     },
-    { "label": "美国亚马逊 ASIN", "value": "B0FP16G94B" },
-    { "label": "保修", "value": "因地区和卖家而异" },
+    {
+      "label": "美国亚马逊 ASIN",
+      "value": "B0FP16G94B"
+    },
+    {
+      "label": "保修",
+      "value": "因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "约 180 美元——Adorama 标价 179.99 美元（2026 年 12 月）；亚马逊价格随时变化"
@@ -57,7 +87,7 @@
     },
     {
       "title": "设计、支架和接口",
-      "content": "根据华硕参数表，VG259QM5A 的支架**仅支持 +23° 到 -5° 俯仰**——**不能升降、旋转或竖屏**。注意，华硕介绍页有升降和竖屏示意图，但那是其他支架版本的；参数表明确写着\"Height Adjustment: No\"。如果想把屏幕抬到视线高度，可以用 VESA 100 × 100 接口搭配 [North Bayou F80](/reviews/north-bayou-f80-monitor-arm) 等支架（据华硕，不含支架重 2.9 kg）。\n\n接口：**1 个 DisplayPort 1.4、2 个 HDMI 2.0** 和耳机接口。根据华硕公布的信号频率范围，DisplayPort 和 HDMI 在 1080p 下都能达到 240Hz——方便同时连接电脑和主机（主机通常最高 120Hz）。没有 USB-C 或 USB 集线器。\n\n两个 2W 扬声器足够播放系统声音，玩游戏建议用耳机。包装内含 DisplayPort 线、电源线和 L 形螺丝刀（因地区而异）。"
+      "content": "根据华硕参数表，VG259QM5A 的支架**仅支持 +23° 到 -5° 俯仰**——**不能升降、旋转或竖屏**。注意，华硕介绍页有升降和竖屏示意图，但那是其他支架版本的；参数表明确写着\"Height Adjustment: No\"。如果想把屏幕抬到视线高度，可以用 VESA 100 × 100 接口搭配 [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) 等支架（据华硕，不含支架重 2.9 kg）。\n\n接口：**1 个 DisplayPort 1.4、2 个 HDMI 2.0** 和耳机接口。根据华硕公布的信号频率范围，DisplayPort 和 HDMI 在 1080p 下都能达到 240Hz——方便同时连接电脑和主机（主机通常最高 120Hz）。没有 USB-C 或 USB 集线器。\n\n两个 2W 扬声器足够播放系统声音，玩游戏建议用耳机。包装内含 DisplayPort 线、电源线和 L 形螺丝刀（因地区而异）。"
     },
     {
       "title": "版本区别：VG259QM5A、VG259QM 和 VG259QMRL5A",
@@ -100,7 +130,7 @@
     },
     {
       "question": "VG259QM5A 支架可以升降吗？",
-      "answer": "不可以。华硕参数表写明支架仅能俯仰（+23° 到 -5°），不可升降。它有 VESA 100 × 100 接口，可以加装 North Bayou F80 等支架（不含支架重 2.9 kg）。"
+      "answer": "不可以。华硕参数表写明支架仅能俯仰（+23° 到 -5°），不可升降。它有 VESA 100 × 100 接口，可以加装 WALI GSMP001N 等支架（不含支架重 2.9 kg）。"
     },
     {
       "question": "HDMI 能跑 240Hz 吗？",
@@ -137,8 +167,8 @@
     ],
     "alternatives": [
       {
-        "name": "North Bayou F80 显示器支架",
-        "slug": "north-bayou-f80-monitor-arm",
+        "name": "WALI GSMP001N 显示器支架",
+        "slug": "wali-gsmp001n-monitor-arm",
         "note": "平价 VESA 100 气弹簧支架，可为这款仅能俯仰的显示器增加升降、旋转和竖屏。"
       },
       {
