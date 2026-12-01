@@ -19,13 +19,13 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 | ------------------------- | ------------------------------ | ---------------------------------------------------------------------- | ---------------------------- | ------------------- |
 | `/`                       | budget tech reviews            | honest tech reviews, desk setup gear reviews, budget gaming gear       | đánh giá đồ công nghệ giá rẻ | Cao (chỉ cần brand) |
 | `/categories/gaming-gear` | budget gaming gear reviews     | budget gaming mouse, budget mechanical keyboard, budget gaming headset | review gaming gear giá rẻ    | Trung bình          |
-| `/categories/pc-laptop`   | budget monitor reviews         | budget gaming monitor, 24 inch gaming monitor, 27 inch IPS monitor     | review màn hình giá rẻ       | Trung bình          |
+| `/categories/pc-laptop`   | budget pc and laptop reviews   | budget laptop for programming, budget pc parts                         | review pc laptop giá rẻ      | Trung bình          |
 | `/categories/audio-video` | budget audio reviews           | budget earbuds, budget PC speakers, budget studio monitors             | review tai nghe, loa giá rẻ  | Trung bình          |
 | `/categories/desk-setup`  | desk setup accessories reviews | monitor arm, monitor light bar, desk pegboard                          | phụ kiện setup bàn làm việc  | Thấp–TB             |
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (16 bài)
+## 3. Bài review (17 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -44,6 +44,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `redmi-buds-6-play`            | redmi buds 6 play review          | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play          | Thấp–TB               |
 | `edifier-mr3`                  | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
 | `microlab-m105`                | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
+| `asus-tuf-gaming-vg259qm5a`    | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                              | đánh giá asus vg259qm5a             | Thấp–TB               |
 | `north-bayou-f80-monitor-arm`  | north bayou f80 review            | north bayou f80 weight limit, f80 gas spring monitor arm                                                                | đánh giá giá treo north bayou f80   | Thấp                  |
 | `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)    | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301    | Thấp (brand chỉ ở VN) |
 | `clamp-on-desk-pegboard`       | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |

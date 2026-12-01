@@ -1,0 +1,172 @@
+{
+  "title": "华硕 TUF Gaming VG259QM5A：这款 24.5 英寸 240Hz Fast IPS 显示器适合 FPS 玩家吗？",
+  "summary": "华硕 TUF Gaming VG259QM5A 是一款 24.5 英寸 1080p 游戏显示器，采用 240Hz Fast IPS 面板，1ms GTG 响应，支持 G-SYNC Compatible 和 FreeSync Premium，并带 ELMB Sync 和 99% sRGB，售价约 180 美元。不过它的支架只能俯仰，HDR10 仅为基础水平（300 尼特），目前也没有独立实测评测。",
+  "description": "## 适合谁？\n\n- 想要 240Hz 和 IPS 色彩的 FPS 玩家。\n- 想用自适应同步的 NVIDIA 或 AMD 显卡用户。\n- 需要通过两个 HDMI 同时连接电脑和主机的用户。\n\n## 为什么值得考虑？\n\n- 240Hz Fast IPS，1ms GTG（华硕）。\n- G-SYNC Compatible、FreeSync Premium 和 ELMB Sync。\n- DisplayPort 和 HDMI 均可达 240Hz。",
+  "specs": [
+    { "label": "尺寸", "value": "24.5 英寸，16:9，防眩光（华硕）" },
+    { "label": "面板", "value": "Fast IPS，可视角度 178°/178°（华硕）" },
+    { "label": "分辨率", "value": "1920 × 1080（全高清）" },
+    { "label": "刷新率", "value": "DisplayPort 和 HDMI 最高 240Hz（华硕）" },
+    { "label": "响应时间", "value": "1ms GTG，0.3ms（最小），据华硕" },
+    {
+      "label": "自适应同步",
+      "value": "G-SYNC Compatible、AMD FreeSync Premium、VESA AdaptiveSync；ELMB Sync（华硕）"
+    },
+    { "label": "色彩 / 亮度", "value": "99% sRGB，300 尼特，1000:1 对比度，1670 万色（华硕）" },
+    { "label": "HDR", "value": "HDR10（无 DisplayHDR 认证）" },
+    {
+      "label": "接口",
+      "value": "1 × DisplayPort 1.4，2 × HDMI 2.0，耳机接口（华硕）。无 USB-C"
+    },
+    { "label": "扬声器", "value": "2 × 2W（华硕）" },
+    {
+      "label": "游戏功能",
+      "value": "GamePlus（准星、帧数计数、计时器）、Shadow Boost、GameVisual、Dynamic Crosshair 和 AI Visual（华硕）"
+    },
+    {
+      "label": "支架",
+      "value": "仅俯仰 +23° ~ -5°；不可升降、旋转或竖屏；VESA 100 × 100 mm（华硕）"
+    },
+    {
+      "label": "尺寸 / 重量",
+      "value": "含支架 55.9 × 40.1 × 17.4 cm；含支架 3.4 kg，不含支架 2.9 kg（华硕）"
+    },
+    {
+      "label": "包装内容",
+      "value": "电源线、DisplayPort 线、L 形螺丝刀、快速入门指南、保修卡（华硕，因地区而异）"
+    },
+    { "label": "美国亚马逊 ASIN", "value": "B0FP16G94B" },
+    { "label": "保修", "value": "因地区和卖家而异" },
+    {
+      "label": "参考价格",
+      "value": "约 180 美元——Adorama 标价 179.99 美元（2026 年 12 月）；亚马逊价格随时变化"
+    }
+  ],
+  "sections": [
+    {
+      "title": "华硕 TUF Gaming VG259QM5A 是什么显示器？",
+      "content": "华硕 TUF Gaming VG259QM5A 是华硕新款 TUF Gaming \"Series 5\" 系列中的 24.5 英寸 1080p 游戏显示器。据华硕介绍，它采用 **240Hz Fast IPS** 面板，响应时间 1ms GTG（最小 0.3ms），支持 **G-SYNC Compatible** 和 **AMD FreeSync Premium**，并带 ELMB Sync 和 99% sRGB 色域。\n\n它面向想要高刷新率和 IPS 色彩的 FPS 及快节奏游戏玩家（Valorant、CS2、Apex、堡垒之夜），售价约 180 美元（Adorama 标价 179.99 美元，2026 年 12 月）。\n\n不要与老款 **VG259QM**（有 280Hz 超频模式）或 **VG259QMRL5A**（同系列的另一型号）混淆。亚马逊商品页常写作\"25 英寸\"，但华硕标注的实际尺寸是 24.5 英寸。"
+    },
+    {
+      "title": "游戏性能：240Hz Fast IPS、ELMB Sync 和自适应同步",
+      "content": "VG259QM5A 的最大卖点是 **IPS 面板上的 240Hz**。与 144–180Hz 显示器相比，240Hz 让快速转动视角时更流畅清晰——但你需要显卡在轻量电竞游戏中达到约 240 FPS。\n\n华硕标称响应时间 1ms GTG。显示器支持：\n\n- **G-SYNC Compatible** 和 **FreeSync Premium**：帧率波动时减少画面撕裂和卡顿，NVIDIA 和 AMD 显卡都能用。\n- **ELMB Sync**：华硕的背光频闪运动模糊抑制技术，可与自适应同步同时开启——很多显示器只能二选一。\n- **GamePlus**：屏幕准星、计时器和帧数计数；**Shadow Boost** 提亮暗部；**Dynamic Crosshair/AI Visual** 是华硕的 AI 功能。\n\nZero Reviews 没有实际使用过这款显示器，我们也没有找到针对 VG259QM5A 的独立实测评测（输入延迟、过冲、均匀性）。TechSpot 等媒体的好评针对的是**老款 VG259QM**，不能直接套用到本型号。"
+    },
+    {
+      "title": "色彩、亮度和 HDR",
+      "content": "华硕标注 **99% sRGB**、300 尼特亮度和 1000:1 对比度。对于游戏和日常使用来说相当不错：IPS 色彩更鲜艳，可视角度也比入门 240Hz TN 面板更宽。\n\n不过：\n\n- **HDR10 只是信号支持**：没有 DisplayHDR 认证，亮度 300 尼特且没有局部调光，HDR 效果不明显。\n- **1000:1 对比度**意味着在暗室中黑色偏灰——这是 IPS 的通病。\n- **24.5 英寸 1080p**（约 90 PPI）更适合游戏而非大量文字工作；如果主要用来编程或办公，27 英寸 1440p 显示器看起来更舒服。"
+    },
+    {
+      "title": "设计、支架和接口",
+      "content": "根据华硕参数表，VG259QM5A 的支架**仅支持 +23° 到 -5° 俯仰**——**不能升降、旋转或竖屏**。注意，华硕介绍页有升降和竖屏示意图，但那是其他支架版本的；参数表明确写着\"Height Adjustment: No\"。如果想把屏幕抬到视线高度，可以用 VESA 100 × 100 接口搭配 [North Bayou F80](/reviews/north-bayou-f80-monitor-arm) 等支架（据华硕，不含支架重 2.9 kg）。\n\n接口：**1 个 DisplayPort 1.4、2 个 HDMI 2.0** 和耳机接口。根据华硕公布的信号频率范围，DisplayPort 和 HDMI 在 1080p 下都能达到 240Hz——方便同时连接电脑和主机（主机通常最高 120Hz）。没有 USB-C 或 USB 集线器。\n\n两个 2W 扬声器足够播放系统声音，玩游戏建议用耳机。包装内含 DisplayPort 线、电源线和 L 形螺丝刀（因地区而异）。"
+    },
+    {
+      "title": "版本区别：VG259QM5A、VG259QM 和 VG259QMRL5A",
+      "content": "华硕 24.5 英寸 TUF 系列有几个相似的名字：\n\n- **VG259QM5A（本文）**：240Hz Fast IPS、ELMB Sync、99% sRGB、仅俯仰支架、2 × HDMI 2.0 + 1 × DP 1.4。\n- **VG259QM**（老款，约 2020 年）：240Hz IPS，有 280Hz 超频模式和可升降支架；TechSpot 等媒体评价很高，但是不同的产品。\n- **VG259QMRL5A**：Series 5 系列中的另一款——参数和支架可能不同，看到这个名字请查看华硕页面。\n\n部分零售商标注的参数有误（例如给 VG259QM5A 写\"280Hz\"或\"可升降\"）。请以华硕官方参数表为准，下单前核对型号。本文对应的亚马逊商品为 ASIN B0FP16G94B。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合购买：**\n\n- 玩 FPS 或快节奏游戏，电脑在 1080p 下能跑到约 200 FPS 以上。\n- 想要 240Hz，同时更喜欢 IPS 色彩而不是 TN 面板。\n- 使用 NVIDIA 或 AMD 显卡，想要自适应同步。\n- 预算约 180 美元，坐得离屏幕比较近。\n\n**不适合购买：**\n\n- 主要处理文字、代码或表格——27 英寸 1440p 显示器更清晰。\n- 需要开箱即可升降或竖屏的支架，又不想另买支架。\n- 想要真正的 HDR 或深邃黑色（可以看 mini-LED 或 OLED 显示器）。\n- 显卡只能跑 60–100 FPS——更便宜的 144–165Hz 显示器更合适。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **没有实际使用过**华硕 TUF Gaming VG259QM5A。本文综合了以下来源：\n\n- 华硕美国产品页和技术参数（asus.com/us）：面板、刷新率、响应时间、接口、支架、尺寸、重量和配件。\n- 国际零售商页面（Adorama、Newegg、Caseking、LDLC），用于参考价格和核对参数。\n- 美国亚马逊商品页（ASIN B0FP16G94B）。\n\n我们没有找到该型号的独立实测评测，老款 VG259QM 的评测不作为 VG259QM5A 的结果。信息更新于 2026 年 12 月。文中图片为华硕官方图片，来自品牌国际网站。"
+    },
+    {
+      "title": "华硕 TUF Gaming VG259QM5A 值得买吗？",
+      "content": "如果你想要一款约 180 美元、用于 FPS 游戏的 24.5 英寸 1080p 240Hz 显示器，同时具备 IPS 色彩以及 G-SYNC Compatible 和 FreeSync Premium，VG259QM5A 从参数上看是合理的选择——尤其是 ELMB Sync 和 HDMI 240Hz。\n\n缺点是支架仅能俯仰、HDR 几乎没用、1080p 不适合大量文字工作，而且还没有独立实测评测。因此 7.9/10 的评分是基于华硕公布参数和上述来源的编辑判断，并非我们的实测结果。如果购买，建议预留预算添置一个 VESA 100 显示器支架，以获得更好的坐姿。"
+    }
+  ],
+  "pros": [
+    "据华硕，Fast IPS 面板 240Hz、1ms GTG——足以应对竞技 FPS。",
+    "同时支持 G-SYNC Compatible 和 FreeSync Premium，NVIDIA 和 AMD 显卡都能用。",
+    "ELMB Sync 可与自适应同步同时开启运动模糊抑制。",
+    "99% sRGB 和 178° IPS 可视角度——同刷新率下色彩优于 TN 面板。",
+    "HDMI 2.0 也能跑 240Hz，两个 HDMI 方便同时连接电脑和主机。",
+    "2W × 2 扬声器、耳机接口和 VESA 100，售价约 180 美元。"
+  ],
+  "cons": [
+    "支架仅能俯仰，不能升降或旋转——注重人体工学需另买支架。",
+    "300 尼特、基础 HDR10，无 DisplayHDR 认证——HDR 作用很小。",
+    "IPS 1000:1 对比度让暗场不如 VA 或 OLED 深邃。",
+    "24.5 英寸 1080p 办公时文字不如 1440p 清晰。",
+    "该型号暂无 RTINGS、Tom's Hardware 等独立实测评测；参数主要来自华硕。",
+    "没有 USB-C 或 USB 集线器；2W 扬声器只能凑合用。"
+  ],
+  "buying_advice": "适合 FPS 玩家的平价 240Hz IPS 显示器",
+  "faq": [
+    {
+      "question": "华硕 VG259QM5A 是 24.5 英寸还是 25 英寸？",
+      "answer": "华硕标注的实际尺寸是 24.5 英寸。包括亚马逊在内的很多商品页四舍五入写成\"25 英寸\"。"
+    },
+    {
+      "question": "VG259QM5A 支架可以升降吗？",
+      "answer": "不可以。华硕参数表写明支架仅能俯仰（+23° 到 -5°），不可升降。它有 VESA 100 × 100 接口，可以加装 North Bayou F80 等支架（不含支架重 2.9 kg）。"
+    },
+    {
+      "question": "HDMI 能跑 240Hz 吗？",
+      "answer": "可以。华硕标注 DisplayPort 1.4 和 HDMI 2.0 在 1080p 下的场频范围都是 48–240Hz。PS5、Xbox Series X 等主机通常最高输出 120Hz。"
+    },
+    {
+      "question": "VG259QM5A 能在 NVIDIA 显卡上使用 G-SYNC 吗？",
+      "answer": "可以。华硕将其标注为 G-SYNC Compatible 和 AMD FreeSync Premium，NVIDIA（通过 DisplayPort）和 AMD 显卡都能开启自适应同步。"
+    },
+    {
+      "question": "VG259QM5A 和 VG259QM 有什么区别？",
+      "answer": "VG259QM 是老款，有 280Hz 超频模式和可升降支架。VG259QM5A 是新款 Series 5，240Hz、ELMB Sync、99% sRGB、华硕 AI 功能，支架仅能俯仰。VG259QM 的评测不能直接套用到 VG259QM5A。"
+    },
+    {
+      "question": "这款显示器适合办公和编程吗？",
+      "answer": "能用，但不理想。24.5 英寸 1080p 的文字不如 27 英寸 1440p 清晰，支架也不能升降。以办公为主选 1440p；以 FPS 为主，VG259QM5A 更合适。"
+    }
+  ],
+  "seo_title": "华硕 TUF VG259QM5A 评测：240Hz IPS 显示器值得买吗？",
+  "seo_description": "华硕 TUF VG259QM5A：24.5 英寸 1080p Fast IPS、240Hz、1ms、G-SYNC Compatible、FreeSync Premium、ELMB Sync，约 180 美元。优缺点和适合人群。",
+  "verdict_summary": "一款约 180 美元的 24.5 英寸 1080p Fast IPS 240Hz 游戏显示器，支持 G-SYNC Compatible、FreeSync Premium、ELMB Sync 和 99% sRGB。参数上适合 FPS，但支架仅能俯仰，HDR 几乎没用，且暂无独立实测评测。",
+  "extras": {
+    "productName": "ASUS TUF Gaming VG259QM5A 25 Inch 1080p 240Hz Gaming Monitor",
+    "regionalNote": "全球以华硕 TUF Gaming VG259QM5A 名称销售（24.5 英寸，常标为\"25 英寸\"）。不要与老款 VG259QM（280Hz 超频、可升降支架）或 VG259QMRL5A 混淆。保修因地区而异，请向当地卖家确认。",
+    "bestFor": [
+      "想要 240Hz 和 IPS 色彩的 FPS 玩家",
+      "使用自适应同步的 NVIDIA 或 AMD 显卡",
+      "通过 HDMI 连接电脑和主机"
+    ],
+    "notFor": [
+      "更适合 1440p 的大量文字工作",
+      "需要开箱即可升降支架的用户",
+      "追求真正 HDR 或深邃黑色的用户"
+    ],
+    "alternatives": [
+      {
+        "name": "North Bayou F80 显示器支架",
+        "slug": "north-bayou-f80-monitor-arm",
+        "note": "平价 VESA 100 气弹簧支架，可为这款仅能俯仰的显示器增加升降、旋转和竖屏。"
+      },
+      {
+        "name": "华硕 TUF Gaming VG259QM",
+        "note": "老款，有 280Hz 超频模式和可升降支架，如果还能买到。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "华硕 — TUF Gaming VG259QM5A 产品页（美国）",
+        "url": "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm5a/"
+      },
+      {
+        "label": "华硕 — TUF Gaming VG259QM5A 技术参数（美国）",
+        "url": "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm5a/techspec/"
+      },
+      {
+        "label": "Adorama — 华硕 TUF Gaming VG259QM5A",
+        "url": "https://www.adorama.com/asus-tuf-gaming-vg259qm5a-24-5-inch-240hz-monitor/p/asvg259qm5a"
+      },
+      {
+        "label": "Newegg — 华硕 TUF Gaming VG259QM5A",
+        "url": "https://www.newegg.com/p/24-281-392"
+      },
+      {
+        "label": "Caseking — 华硕 TUF Gaming Series 5 VG259QM5A",
+        "url": "https://www.caseking.de/en/asus-tuf-gaming-series-5-vg259qm5a-24.5-inch-full-hd-gaming-monitor-240hz-fast-ips/TFAS-382.html"
+      }
+    ]
+  }
+}
