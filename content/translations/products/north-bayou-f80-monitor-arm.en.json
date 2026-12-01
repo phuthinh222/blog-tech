@@ -3,7 +3,10 @@
   "summary": "The North Bayou (NB) F80 is the best-known budget gas-spring monitor arm: VESA 75/100, height, tilt, swivel and portrait rotation, desk clamp or grommet mount. The catch is the load rating — retailers list anything from 2–6.5 kg to 2–9 kg — and monitors that are too light don't work either. Here's how to tell whether yours fits.",
   "description": "## Who is it for?\n\n- Owners of tilt-only monitors (ASUS TUF VG249QE5A, Xiaomi G24i and similar) who want height adjustment and portrait mode.\n- 22–27-inch VESA 75/100 monitors weighing roughly 2–6.5 kg without the stand.\n- Small desks that need the space under the screen.\n\n## Why consider it?\n\n- Gas-spring height adjustment, tilt, swivel and 360° rotation for a very low price.\n- Clamp or grommet mounting, with cables routed inside the arm.\n- Sold worldwide in black and white, so it's easy to find and return.",
   "specs": [
-    { "label": "Type", "value": "Single-monitor gas-spring arm, desk mounted" },
+    {
+      "label": "Type",
+      "value": "Single-monitor gas-spring arm, desk mounted"
+    },
     {
       "label": "Model",
       "value": "NB-F80 (black), F80W (white); some retailers sell extra colors"
@@ -16,12 +19,18 @@
       "label": "Load capacity",
       "value": "2–6.5 kg / 4.4–14.3 lb (Zylax, Newegg Canada); 2–9 kg / 4.4–19.8 lb (Woolworths, Amazon listings via Frontdeskreview) — check your listing"
     },
-    { "label": "VESA", "value": "75 × 75 and 100 × 100 mm" },
+    {
+      "label": "VESA",
+      "value": "75 × 75 and 100 × 100 mm"
+    },
     {
       "label": "Tilt",
       "value": "+35° to −50° (Zylax, Newegg Canada) or +85° to −30° (other listings) — sources differ"
     },
-    { "label": "Swivel / rotation", "value": "About 180° / 360°" },
+    {
+      "label": "Swivel / rotation",
+      "value": "About 180° / 360°"
+    },
     {
       "label": "Height travel",
       "value": "About 250 mm (Zylax) or 260 mm (Woolworths, Frontdeskreview)"
@@ -30,7 +39,10 @@
       "label": "Mounting",
       "value": "C-clamp or grommet; maximum desk thickness not clearly published by North Bayou (one US retailer lists about 3.1 in / 79 mm)"
     },
-    { "label": "Material", "value": "Aluminium alloy with plastic covers; internal cable routing" },
+    {
+      "label": "Material",
+      "value": "Aluminium alloy with plastic covers; internal cable routing"
+    },
     {
       "label": "Gas spring durability",
       "value": "20,000 motion cycles, according to retailer listings (not independently verified)"
@@ -67,7 +79,7 @@
     },
     {
       "title": "F80 variants, other North Bayou arms and how it fits with other gear on this site",
-      "content": "**Within North Bayou's range:**\n\n- **F80 / F80W** (this review): the same arm in black or white.\n- **FP80:** a laptop-tray version instead of a VESA plate — a different product, so read the listing carefully.\n- **H80:** a pole-style mount with a mostly fixed arm height. MyByWays owns both and prefers the H80's finish, though moving it along the pole needs tools.\n- **F100A:** a double-extension arm for 22–35-inch screens (Memory Express) — the step up for larger, heavier monitors.\n- **F160:** a dual-monitor arm for two 17–27-inch screens.\n\n**With monitors reviewed on Zero Reviews:**\n\n- **ASUS TUF Gaming VG249QE5A:** VESA 100, 3.3 kg with stand (ASUS), tilt-only stand — the most natural F80 pairing.\n- **Xiaomi G24i:** VESA 75, 3.0 kg with base (Xiaomi), tilt-only. It mounts, but confirm the bare panel stays above the ~2 kg minimum.\n- **VSP IP2705F (27-inch):** VESA 100, but retailers don't clearly publish its weight, so weigh it before buying an arm.\n\n**With other desk-setup gear:** a clamp-on desk pegboard and the F80 both want the back edge of the desk, so measure for both and remember the F80's lower arm sweeps behind the monitor. A monitor light bar such as the Sidohome SG301 rides on top of the screen and moves with the arm — convenient, but it adds a little load to the spring."
+      "content": "**Within North Bayou's range:**\n\n- **F80 / F80W** (this review): the same arm in black or white.\n- **FP80:** a laptop-tray version instead of a VESA plate — a different product, so read the listing carefully.\n- **H80:** a pole-style mount with a mostly fixed arm height. MyByWays owns both and prefers the H80's finish, though moving it along the pole needs tools.\n- **F100A:** a double-extension arm for 22–35-inch screens (Memory Express) — the step up for larger, heavier monitors.\n- **F160:** a dual-monitor arm for two 17–27-inch screens.\n\n**With some popular budget monitors:**\n\n- **ASUS TUF Gaming VG249QE5A:** VESA 100, 3.3 kg with stand (ASUS), tilt-only stand — the most natural F80 pairing.\n- **Xiaomi G24i:** VESA 75, 3.0 kg with base (Xiaomi), tilt-only. It mounts, but confirm the bare panel stays above the ~2 kg minimum.\n- **VSP IP2705F (27-inch):** VESA 100, but retailers don't clearly publish its weight, so weigh it before buying an arm.\n\n**With other desk-setup gear:** a clamp-on desk pegboard and the F80 both want the back edge of the desk, so measure for both and remember the F80's lower arm sweeps behind the monitor. A monitor light bar such as the Sidohome SG301 rides on top of the screen and moves with the arm — convenient, but it adds a little load to the spring."
     },
     {
       "title": "Who should buy it — and who shouldn't",

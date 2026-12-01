@@ -24,7 +24,7 @@
     },
     {
       "title": "Ví dụ thực tế: giá treo rẻ trên bàn phổ thông",
-      "content": "[North Bayou F80](/reviews/north-bayou-f80-monitor-arm) là một trong những tay lò xo khí giá rẻ nổi tiếng nhất. Các trang bán thống nhất về VESA 75 và 100, kiểu kẹp bàn hoặc xuyên bàn, hành trình nâng khoảng 250 mm, ngả +35° đến −50°, xoay ngang 180° và xoay 360°. Chúng không thống nhất về tải trọng: một nhà bán lẻ ở Úc ghi 17–27 inch và 2–6,5 kg, trong khi trang khác ghi tới 30–32 inch và 9 kg. Hãy dùng con số thận trọng hơn trừ khi trang bán bạn mua ghi khác.\n\nÁp dụng với các màn đã review trên site:\n\n- **[Xiaomi G24i](/reviews/xiaomi-g24i-gaming-monitor):** Xiaomi ghi 3,0 kg kèm đế, nên màn trần nhẹ hơn và nằm thoải mái trong dải của F80. VESA 75 × 75. Rất hợp.\n- **[ASUS VG249QE5A](/reviews/asus-tuf-gaming-vg249qe5a):** ASUS ghi 3,3 kg kèm chân đế và VESA 100 × 100. Cũng vừa vặn, và giá treo bổ sung nâng hạ, xoay dọc mà chân đế gốc không có.\n- **[VSP IP2705F](/reviews/vsp-ip2705f-27-inch-monitor):** VESA 100 × 100 theo trang bán lẻ, nhưng trọng lượng không được công bố thống nhất. Hãy cân trước khi mua.\n\nNếu muốn bàn gọn hơn, một [bảng pegboard kẹp bàn](/reviews/clamp-on-desk-pegboard) cũng kẹp vào cùng mép bàn. Hãy tính vị trí để cả hai ngàm kẹp vừa mép bàn và bảng không cản đường xoay của giá treo, nhất là khi xoay màn sang dọc."
+      "content": "[North Bayou F80](/reviews/north-bayou-f80-monitor-arm) là một trong những tay lò xo khí giá rẻ nổi tiếng nhất. Các trang bán thống nhất về VESA 75 và 100, kiểu kẹp bàn hoặc xuyên bàn, hành trình nâng khoảng 250 mm, ngả +35° đến −50°, xoay ngang 180° và xoay 360°. Chúng không thống nhất về tải trọng: một nhà bán lẻ ở Úc ghi 17–27 inch và 2–6,5 kg, trong khi trang khác ghi tới 30–32 inch và 9 kg. Hãy dùng con số thận trọng hơn trừ khi trang bán bạn mua ghi khác.\n\nÁp dụng với vài màn hình giá rẻ phổ biến:\n\n- **Xiaomi G24i:** Xiaomi ghi 3,0 kg kèm đế, nên màn trần nhẹ hơn và nằm thoải mái trong dải của F80. VESA 75 × 75. Rất hợp.\n- **ASUS VG249QE5A:** ASUS ghi 3,3 kg kèm chân đế và VESA 100 × 100. Cũng vừa vặn, và giá treo bổ sung nâng hạ, xoay dọc mà chân đế gốc không có.\n- **VSP IP2705F:** VESA 100 × 100 theo trang bán lẻ, nhưng trọng lượng không được công bố thống nhất. Hãy cân trước khi mua.\n\nNếu muốn bàn gọn hơn, một [bảng pegboard kẹp bàn](/reviews/clamp-on-desk-pegboard) cũng kẹp vào cùng mép bàn. Hãy tính vị trí để cả hai ngàm kẹp vừa mép bàn và bảng không cản đường xoay của giá treo, nhất là khi xoay màn sang dọc."
     },
     {
       "title": "Mẹo lắp đặt tránh các lỗi thường gặp",
@@ -65,11 +65,7 @@
       "answer": "Được, miễn là cả hai ngàm kẹp vừa mép bàn và bảng pegboard không cản chuyển động của giá treo. Hãy tính vị trí trước khi siết ngàm nào."
     }
   ],
-  "relatedPosts": [
-    "north-bayou-f80-monitor-arm",
-    "clamp-on-desk-pegboard",
-    "asus-tuf-gaming-vg249qe5a"
-  ],
+  "relatedPosts": ["north-bayou-f80-monitor-arm", "clamp-on-desk-pegboard"],
   "seo": {
     "metaTitle": "Có Nên Mua Giá Treo Màn Hình? Kiểm Tra VESA, Tải Trọng, Bàn",
     "metaDescription": "Có nên mua giá treo màn hình? Danh sách kiểm tra VESA, trọng lượng màn trần, mép bàn; so sánh tay lò xo khí và tay cơ, mẹo lắp và các sai lầm khiến màn trôi.",

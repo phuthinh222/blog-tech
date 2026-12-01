@@ -2,6 +2,7 @@ import type { NextConfig } from "next"
 import createNextIntlPlugin from "next-intl/plugin"
 import SLUG_REDIRECTS from "./lib/slug-redirects.json"
 import GUIDE_SLUG_REDIRECTS from "./lib/guide-slug-redirects.json"
+import REMOVED_CONTENT from "./lib/removed-content.json"
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts")
 
@@ -42,7 +43,27 @@ const nextConfig: NextConfig = {
       },
     ])
 
+    // Bài đã gỡ khỏi site (VD toàn bộ review/guide màn hình, 12/2026) → 301 về
+    // trang danh mục thay vì 404. Đặt trước bySlug/guideBySlug.
+    const removedCategory = REMOVED_CONTENT.category
+    const removed = [
+      ...REMOVED_CONTENT.reviews.map((slug) => ["reviews", slug] as const),
+      ...REMOVED_CONTENT.guides.map((slug) => ["guides", slug] as const),
+    ].flatMap(([section, slug]) => [
+      {
+        source: `/${section}/${slug}`,
+        destination: `/categories/${removedCategory}`,
+        permanent: true,
+      },
+      {
+        source: `/:locale(en|vi|zh)/${section}/${slug}`,
+        destination: `/:locale/categories/${removedCategory}`,
+        permanent: true,
+      },
+    ])
+
     return [
+      ...removed,
       ...bySlug,
       ...guideBySlug,
       ...Object.entries({

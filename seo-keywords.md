@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (19 bài)
+## 3. Bài review (16 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -40,9 +40,6 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `hyperx-cloud-iii`             | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                        | đánh giá hyperx cloud iii           | Trung bình–Cao        |
 | `royal-kludge-r75`             | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs aula f75 pro                         | đánh giá royal kludge r75           | **Thấp**              |
 | `womier-sk80`                  | womier sk80 review                | womier s-k80, sk80 vs sk80 pro, womier sk80 screen gif, womier sk80 software mac, sk80 vs rk r75                        | đánh giá womier sk80                | **Thấp**              |
-| `xiaomi-g24i-gaming-monitor`   | xiaomi g24i review                | xiaomi gaming monitor g24i 180hz, g24i settings, g24i vs g24                                                            | đánh giá xiaomi g24i                | **Thấp**              |
-| `asus-tuf-gaming-vg249qe5a`    | asus vg249qe5a review             | vg249qe5a 146hz, asus tuf 24 inch monitor, vg249qe5a vs vg249q1a                                                        | đánh giá asus vg249qe5a             | Thấp–TB               |
-| `vsp-ip2705f-27-inch-monitor`  | vsp ip2705f review                | vsp 27 inch monitor, ip2705f 100hz                                                                                      | đánh giá màn hình vsp ip2705f       | **Thấp** (chủ yếu VN) |
 | `soundpeats-t3-pro`            | soundpeats t3 pro review          | soundpeats t3 pro anc, t3 pro app, t3 pro vs t3                                                                         | đánh giá soundpeats t3 pro          | **Thấp**              |
 | `redmi-buds-6-play`            | redmi buds 6 play review          | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play          | Thấp–TB               |
 | `edifier-mr3`                  | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
@@ -55,15 +52,14 @@ Ghi chú:
 
 - **G305 LIGHTSPEED:** ở Việt Nam/châu Á bán tên "G304 LIGHTSPEED" → keyword vi dùng G304, bài nhắc cả hai tên ngay đoạn đầu. (Bài G305 X SUPERLIGHT đã gỡ 12/2026, URL cũ 301 sang G305 LIGHTSPEED.)
 - **Sidohome, pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm.
-- **VSP, Microlab:** gần như chỉ có người Việt tìm → ưu tiên tối ưu bản `/vi`.
-- **Amazon US availability:** VSP IP2705F được xác định trong bài là không có trên Amazon; không gắn Amazon US link. Với Xiaomi G24i, Redmi Buds, VXE, Microlab và các model khác, availability cần kiểm tra lại trực tiếp trước khi tạo offer; đừng kết luận theo tên hãng.
+- **Microlab:** gần như chỉ có người Việt tìm → ưu tiên tối ưu bản `/vi`.
+- **Màn hình:** toàn bộ review và guide màn hình (Xiaomi G24i, ASUS VG249QE5A, VSP IP2705F, guide 24/27 inch) đã gỡ 12/2026; URL cũ 301 về `/categories/pc-laptop` (`lib/removed-content.json`).
+- **Amazon US availability:** Với Redmi Buds, VXE, Microlab và các model khác, availability cần kiểm tra lại trực tiếp trước khi tạo offer; đừng kết luận theo tên hãng.
 
 ## 4. Bài hướng dẫn (guides)
 
 | Guide (slug hiện tại)                             | Keyword chính (en)                      | Keyword chính (vi)                      | Review liên kết tới                             |
 | ------------------------------------------------- | --------------------------------------- | --------------------------------------- | ----------------------------------------------- |
-| `how-to-choose-24-inch-gaming-monitor`            | how to choose a 24 inch gaming monitor  | cách chọn màn hình gaming 24 inch       | Xiaomi G24i, ASUS VG249QE5A                     |
-| `27-inch-monitor-for-coding`                      | 27 inch monitor for coding              | màn hình 27 inch cho lập trình          | VSP IP2705F, North Bayou F80                    |
 | `is-a-monitor-arm-worth-it`                       | is a monitor arm worth it               | có nên mua giá treo màn hình            | North Bayou F80                                 |
 | `best-mouse-for-programmers`                      | best mouse for programmers              | chuột cho lập trình viên                | G305 X SUPERLIGHT, VXE R1 SE (nên thêm link)    |
 | `quiet-mechanical-keyboard-for-office`            | quiet mechanical keyboard for office    | bàn phím cơ yên tĩnh văn phòng          | AULA F75 Pro (nên thêm link)                    |
@@ -81,18 +77,15 @@ Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nh�
 
 Ưu tiên theo mức dễ + gần ý định mua, tận dụng review đã có:
 
-| #   | Keyword                                | Loại bài   | Dùng lại review                      |
-| --- | -------------------------------------- | ---------- | ------------------------------------ |
-| 1   | vxe r1 se vs logitech g305             | So sánh    | VXE R1 SE, G305 LIGHTSPEED           |
-| 2   | xiaomi g24i vs asus vg249qe5a          | So sánh    | Xiaomi G24i, ASUS                    |
-| 3   | soundpeats t3 pro vs redmi buds 6 play | So sánh    | SoundPEATS, Redmi                    |
-| 4   | edifier mr3 vs microlab m105           | So sánh    | Edifier, Microlab                    |
-| 5   | best budget gaming mouse under $30     | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)     |
-| 6   | best budget 24 inch gaming monitor     | `/best/…`  | Xiaomi G24i, ASUS (+ 1 review nữa)   |
-| 7   | best budget wireless earbuds with anc  | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa)   |
-| 8   | budget desk setup ideas                | Guide      | North Bayou, Sidohome, pegboard, VSP |
-| 9   | 144hz vs 165hz vs 180hz monitor        | Giải thích | ASUS, Xiaomi                         |
-| 10  | gasket mount keyboard explained        | Giải thích | AULA F75 Pro                         |
+| #   | Keyword                                | Loại bài   | Dùng lại review                    |
+| --- | -------------------------------------- | ---------- | ---------------------------------- |
+| 1   | vxe r1 se vs logitech g305             | So sánh    | VXE R1 SE, G305 LIGHTSPEED         |
+| 3   | soundpeats t3 pro vs redmi buds 6 play | So sánh    | SoundPEATS, Redmi                  |
+| 4   | edifier mr3 vs microlab m105           | So sánh    | Edifier, Microlab                  |
+| 5   | best budget gaming mouse under $30     | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)   |
+| 7   | best budget wireless earbuds with anc  | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa) |
+| 8   | budget desk setup ideas                | Guide      | North Bayou, Sidohome, pegboard    |
+| 10  | gasket mount keyboard explained        | Giải thích | AULA F75 Pro                       |
 
 Trang `/best/…` chỉ nên làm khi có ≥ 3 review cùng loại (xem todo.md).
 
