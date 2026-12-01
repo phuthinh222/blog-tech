@@ -1,0 +1,188 @@
+{
+  "title": "Logitech G305 LIGHTSPEED: Is This Budget AA-Powered Wireless Gaming Mouse Still Worth It?",
+  "summary": "The Logitech G305 LIGHTSPEED (sold as the G304 in Asia) is a compact wireless gaming mouse with a HERO 12K sensor, 1 ms LIGHTSPEED wireless and an AA battery Logitech rates for up to 250 hours, usually around $30–60. The trade-offs: it weighs 99 g, has no Bluetooth or wired mode, and stores only one onboard profile.",
+  "description": "## Who is it for?\n\n- Anyone who wants a big-brand wireless mouse for little money.\n- Small-to-medium hands using a claw or fingertip grip.\n- People who'd rather swap an AA battery than recharge.\n\n## Why consider it?\n\n- Reliable 1 ms LIGHTSPEED wireless.\n- Up to 250 hours on one AA battery (Logitech).\n- Compact shell with built-in receiver storage.",
+  "specs": [
+    {
+      "label": "Regional names",
+      "value": "G305 LIGHTSPEED (US, Europe); G304 LIGHTSPEED (Asia) — same specs. Logitech's US page also lists \"G304 Gaming Mouse\" in the box contents"
+    },
+    { "label": "Amazon US ASIN (Black)", "value": "B07CMS5Q6N" },
+    {
+      "label": "Sensor",
+      "value": "Logitech HERO: 200–12,000 DPI, 400+ IPS, 40G, zero smoothing/acceleration/filtering (Logitech)"
+    },
+    {
+      "label": "Report rate",
+      "value": "1,000 Hz (1 ms) over LIGHTSPEED (Logitech); no 4,000/8,000 Hz mode"
+    },
+    {
+      "label": "Connection",
+      "value": "LIGHTSPEED 2.4 GHz wireless only, via a USB-A receiver that stores inside the mouse. No Bluetooth, no wired mode"
+    },
+    {
+      "label": "Buttons",
+      "value": "6 programmable: left, right, middle, DPI and two side buttons (Logitech)"
+    },
+    {
+      "label": "Switches",
+      "value": "Mechanical, main buttons rated for 10 million clicks, with mechanical button tensioning (Logitech)"
+    },
+    {
+      "label": "Battery",
+      "value": "One AA: up to 250 hours of continuous use; Endurance mode up to 9 months of typical use (Logitech)"
+    },
+    { "label": "Onboard memory", "value": "1 profile (Logitech)" },
+    { "label": "Processor", "value": "32-bit ARM (Logitech)" },
+    { "label": "Dimensions", "value": "116.6 mm long × 62.1 mm wide × 38.2 mm high (Logitech)" },
+    { "label": "Weight", "value": "99 g / 3.49 oz (Logitech)" },
+    { "label": "Lighting", "value": "No RGB; a small DPI/battery indicator only" },
+    { "label": "Colors", "value": "Black, white, blue, mint, lilac (varies by region)" },
+    { "label": "Software", "value": "Logitech G HUB (Windows, macOS)" },
+    {
+      "label": "In the box",
+      "value": "Mouse, LIGHTSPEED USB receiver, documentation (Logitech)"
+    },
+    { "label": "Warranty", "value": "Varies by region; check your local retailer" },
+    {
+      "label": "Reference price",
+      "value": "About $30–60 — Logitech's US store lists $59.99, on sale for $29.99 (Dec 2026)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the Logitech G305 LIGHTSPEED?",
+      "content": "The Logitech G305 LIGHTSPEED is a compact wireless gaming mouse that launched in 2018 and is still widely sold. In Asia it's called the **G304 LIGHTSPEED**, with identical specs.\n\nAccording to Logitech, the G305 uses a HERO sensor (200–12,000 DPI), 1 ms LIGHTSPEED 2.4 GHz wireless, six programmable buttons and runs on **a single AA battery** for up to 250 hours. It weighs 99 g and measures 116.6 × 62.1 × 38.2 mm.\n\nThe price is the headline: Logitech's US store lists it at $59.99 but discounts it heavily — it's $29.99 in December 2026. At that price it's one of the cheapest wireless mice from a major brand.\n\nDon't confuse it with the **G305 X SUPERLIGHT** (2026), its successor: much lighter (59 g), with a HERO 44K sensor, a rechargeable battery and Bluetooth, at a higher price."
+    },
+    {
+      "title": "Design: compact, symmetrical, with receiver storage",
+      "content": "The G305 has a short, fairly low symmetrical shape. At 116.6 mm long and 62.1 mm wide it suits **claw** and **fingertip** grips and small-to-medium hands best. Palm-grip users with large hands may find it too short.\n\nIt has six buttons: left, right, middle click, a DPI button behind the wheel and two side buttons on the left. The symmetrical shape works for left-handers too, but the side buttons end up under the little finger.\n\nThe top shell comes off to swap the AA battery, and there's a slot inside to store the USB receiver — handy when the mouse goes in a laptop bag. Logitech also cites a mechanical button-tensioning system for consistent, lighter main clicks.\n\nThere's no RGB, just a small indicator for DPI and battery. Colors include black, white, blue, mint and lilac."
+    },
+    {
+      "title": "Performance: HERO 12K and 1 ms LIGHTSPEED",
+      "content": "Logitech rates the HERO sensor at 200–12,000 DPI, 400+ IPS and 40G, with zero smoothing, acceleration or filtering. Since most players use 400–1,600 DPI, 12,000 is plenty — see our guide [What is mouse DPI?](/guides/what-is-mouse-dpi).\n\nLIGHTSPEED 2.4 GHz runs at 1,000 Hz (1 ms). Tom's Hardware credited the sensor and the reliable wireless connection; RTINGS praised its low click latency for gaming.\n\nZero Reviews hasn't used the G305. Note that it has no 4,000/8,000 Hz polling like newer mice, and it stores only **one profile** onboard — for per-game DPI and button setups you'll need G HUB running on the PC."
+    },
+    {
+      "title": "The AA battery: strength or weakness?",
+      "content": "The G305 doesn't have a built-in rechargeable battery; it uses **one AA cell**. Logitech rates it for up to 250 hours of continuous use, and Endurance mode (set in G HUB) stretches that to about 9 months of typical use.\n\nThe upside: no charging routine, a dead battery takes seconds to replace, and there's no built-in lithium cell to wear out over the years. You can use rechargeable NiMH AAs too.\n\nThe downside: the battery adds weight, and RTINGS noted the mouse is back-heavy. Tom's Hardware counted the AA requirement as a drawback when similarly priced rivals are rechargeable, and Tom's Guide criticized the lack of Bluetooth or a wired mode — so if the battery dies mid-match, you can't plug in a cable and keep playing."
+    },
+    {
+      "title": "Versions: G305, G304 and G305 X SUPERLIGHT",
+      "content": "The similar names are easy to mix up:\n\n- **G305 LIGHTSPEED (this review)**: HERO 12K, AA battery, 99 g, LIGHTSPEED only, one profile. Sold in the US and Europe.\n- **G304 LIGHTSPEED**: the Asian name for the same mouse, with identical specs.\n- **G305 X SUPERLIGHT / G304 X SUPERLIGHT** (2026): the successor with a HERO 44K sensor, 59 g, a rechargeable USB-C battery, Bluetooth and wired USB-C, and 5 profiles; Logitech's US store lists it at $79.99.\n\nIf you play FPS and want a light, rechargeable mouse, the G305 X SUPERLIGHT is worth the extra money. If you want the cheapest wireless Logitech mouse, the original G305 is still a great buy on sale. On Amazon US, check that the title says \"G305 LIGHTSPEED\" and \"HERO 12K\" to get the right model."
+    },
+    {
+      "title": "Logitech G305 vs VXE R1 SE vs Logitech G502 X LIGHTSPEED",
+      "content": "We've covered two mice worth comparing:\n\n- **[VXE R1 SE](/reviews/vxe-r1-se)**: also budget-priced and similar in size (about 121 × 64 × 38 mm), but much lighter (51–55 g), tri-mode (2.4 GHz, Bluetooth, wired) and rechargeable. On the other hand, specs vary between listings and warranty depends on the seller. For FPS and a light mouse, the R1 SE fits better; for a big brand and proven wireless, the G305 is the safer choice.\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**: a wireless multi-button mouse (13 controls), right-handed ergonomic shape, rechargeable battery up to 140 hours, 102 g, $159.99 list. Better for MMO/MOBA and palm grip; the G305 is far cheaper and more compact for claw/fingertip.\n\nIf you want a wired ergonomic mouse with lots of buttons, see the [Razer Basilisk V3](/reviews/razer-basilisk-v3)."
+    },
+    {
+      "title": "Who should buy it and who shouldn't?",
+      "content": "**Buy it if:**\n\n- You want a big-brand wireless mouse at a low price, especially on sale.\n- You have small-to-medium hands and use a claw or fingertip grip.\n- You hate charging and don't mind swapping an AA battery.\n- You want a compact mouse for a laptop bag, with the receiver stored inside.\n\n**Skip it if:**\n\n- You play competitive FPS and want an ultralight mouse under 65 g.\n- You need Bluetooth for a tablet or multiple computers.\n- You want a rechargeable battery and the option to plug in a cable.\n- You have large hands and use a palm grip — 116.6 mm is fairly short."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews **has not used** the Logitech G305 LIGHTSPEED. This review is compiled from:\n\n- Logitech G's US product page and spec sheet (logitechg.com): sensor, report rate, buttons, battery, dimensions, weight and price.\n- Reviews from RTINGS, Tom's Hardware, Tom's Guide and SlashGear: hands-on impressions, strengths and weaknesses.\n- The Amazon US listing for the product (ASIN B07CMS5Q6N).\n\nInformation current as of December 2026. Photos are official Logitech G images from the brand's international website."
+    },
+    {
+      "title": "Should you buy the Logitech G305 LIGHTSPEED?",
+      "content": "Yes, if you want a cheap, durable Logitech wireless mouse with a stable connection and no charging. At around $30 on sale, the G305 is still excellent value despite launching in 2018.\n\nThe trade-offs are its 99 g weight, LIGHTSPEED-only connection (no Bluetooth or cable), AA battery and single onboard profile. FPS players who want a light mouse should consider the VXE R1 SE or the G305 X SUPERLIGHT. Our 8.2/10 score is an editorial judgment based on manufacturer specs and the reviews cited above, not our own measurements."
+    }
+  ],
+  "pros": [
+    "Reliable 1 ms LIGHTSPEED wireless, which Tom's Hardware found dependable, usually for under $50.",
+    "Up to 250 hours on one AA battery (Logitech) — no charging, just swap the battery.",
+    "Accurate HERO 12K sensor with no smoothing or acceleration; RTINGS praised its low click latency.",
+    "Compact symmetrical shell (116.6 × 62.1 mm) suits claw and fingertip grips.",
+    "The receiver stores inside the mouse, handy for laptop bags.",
+    "Several colors (black, white, blue, mint, lilac) and frequent deep discounts."
+  ],
+  "cons": [
+    "99 g and back-heavy per RTINGS — much heavier than modern FPS mice like the VXE R1 SE (51–55 g).",
+    "No Bluetooth and no wired mode; Tom's Guide counted that as a major drawback.",
+    "Uses an AA battery instead of a rechargeable one; Tom's Hardware saw that as a disadvantage against rechargeable rivals.",
+    "Only one onboard profile, fewer than many gaming mice (often five).",
+    "1,000 Hz only, and the 12K sensor is dated next to the HERO 44K in the G305 X SUPERLIGHT.",
+    "Side buttons are on the left only, so left-handers can't use them comfortably."
+  ],
+  "buying_advice": "Cheap, reliable Logitech wireless mouse on an AA battery",
+  "faq": [
+    {
+      "question": "What's the difference between the Logitech G305 and G304?",
+      "answer": "None. The G304 LIGHTSPEED is the Asian name for the G305 LIGHTSPEED, with the same HERO 12K sensor, AA battery, 99 g weight and six buttons."
+    },
+    {
+      "question": "Does the Logitech G305 have Bluetooth or a wired mode?",
+      "answer": "No. The G305 connects only through its LIGHTSPEED 2.4 GHz receiver, with no Bluetooth and no cable port. If you need both, look at the G305 X SUPERLIGHT or VXE R1 SE."
+    },
+    {
+      "question": "How long does the G305 battery last?",
+      "answer": "Logitech rates one AA battery for up to 250 hours of continuous use, and Endurance mode in G HUB for about 9 months of typical use. Real-world life depends on usage and battery type."
+    },
+    {
+      "question": "Is the G305 good for FPS games?",
+      "answer": "Yes — the HERO sensor and 1 ms LIGHTSPEED are fine for FPS. But 99 g is heavy by modern FPS standards; if you flick a lot, the VXE R1 SE (51–55 g) or G305 X SUPERLIGHT (59 g) will feel lighter."
+    },
+    {
+      "question": "Should I buy the G305 or the G305 X SUPERLIGHT?",
+      "answer": "The G305 X SUPERLIGHT is lighter (59 g) and adds a rechargeable battery, Bluetooth, a wired mode and HERO 44K, but lists at $79.99. The G305 is much cheaper (usually $30–50) and never needs charging. For lots of FPS, get the X; for a budget wireless mouse, the G305 is still a great buy."
+    },
+    {
+      "question": "Logitech G305 or VXE R1 SE?",
+      "answer": "The VXE R1 SE is much lighter (51–55 g), tri-mode and rechargeable for less money. The G305 offers a big brand, G HUB software, proven wireless and clearer warranty support, but weighs 99 g and is LIGHTSPEED-only."
+    }
+  ],
+  "seo_title": "Logitech G305 LIGHTSPEED Review: Budget Wireless Mouse Worth It?",
+  "seo_description": "Logitech G305 LIGHTSPEED (G304): HERO 12K, 1 ms LIGHTSPEED, 250-hour AA battery, 99 g, about $30–60. Pros, cons, vs VXE R1 SE and G305 X, who should buy.",
+  "verdict_summary": "A compact Logitech wireless gaming mouse with a HERO 12K sensor, 1 ms LIGHTSPEED and up to 250 hours on an AA battery, usually around $30–50. Still great value, but it weighs 99 g, has no Bluetooth or wired mode, and stores only one profile.",
+  "extras": {
+    "productName": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
+    "regionalNote": "Sold as the G305 LIGHTSPEED in the US and Europe and as the G304 LIGHTSPEED in Asia — same mouse. Don't confuse it with the 2026 G305 X SUPERLIGHT (59 g, rechargeable, Bluetooth). Warranty varies by region; check your local retailer.",
+    "bestFor": [
+      "Budget big-brand wireless mouse",
+      "Small-to-medium hands with claw or fingertip grip",
+      "People who prefer swapping AA batteries to charging"
+    ],
+    "notFor": [
+      "FPS players who want an ultralight mouse",
+      "Anyone who needs Bluetooth or a wired mode",
+      "Large hands with a palm grip"
+    ],
+    "alternatives": [
+      {
+        "name": "VXE R1 SE",
+        "slug": "vxe-r1-se",
+        "note": "Similar size, 51–55 g, tri-mode and rechargeable for less money, with less consistent specs."
+      },
+      {
+        "name": "Logitech G502 X LIGHTSPEED",
+        "slug": "logitech-g502-x-lightspeed",
+        "note": "Wireless 13-control ergonomic mouse for MMO/MOBA and palm grip, at a much higher price."
+      },
+      {
+        "name": "Logitech G305 X SUPERLIGHT",
+        "note": "The 2026 successor: 59 g, HERO 44K, rechargeable, Bluetooth and wired, $79.99 list."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Logitech G — G305 LIGHTSPEED product page and specs (US)",
+        "url": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse.910-005280"
+      },
+      {
+        "label": "RTINGS — Logitech G305 LIGHTSPEED review",
+        "url": "https://www.rtings.com/mouse/reviews/logitech/g305-lightspeed"
+      },
+      {
+        "label": "Tom's Hardware — Logitech G305 Lightspeed review",
+        "url": "https://www.tomshardware.com/reviews/logitech-g305-lightspeed"
+      },
+      {
+        "label": "Tom's Guide — Logitech G305 Lightspeed review",
+        "url": "https://www.tomsguide.com/computing/peripherals/Logitech-G305-Lightspeed-review"
+      },
+      {
+        "label": "SlashGear — Logitech G305 review",
+        "url": "https://www.slashgear.com/logitech-g305-review-a-lightspeed-gaming-mouse-for-the-mainstream-21530963"
+      }
+    ]
+  }
+}

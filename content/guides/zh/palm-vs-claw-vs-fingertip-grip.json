@@ -16,7 +16,7 @@
     },
     {
       "title": "抓握：手指弓起，掌根抵住尾部",
-      "content": "**接触点：** 只有掌根接触鼠标尾部；手指弓起，用指尖按键；拇指和无名指夹住两侧。\n\n**手感：** 快速而精准。弓起的手指便于快速点击，并能用手指和手腕做细微修正，所以抓握在 FPS 游戏中很常见。RTINGS 指出这种握法往往依赖较紧绷的手部姿势，长时间使用可能比放松的趴握更累。\n\n**选什么：** 中等长度、隆起偏后的鼠标，让掌根有地方抵住。[Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight)（约 117 × 64 × 38 mm，59 g）和 [VXE R1 SE](/reviews/vxe-r1-se)（约 121 × 64 × 38 mm，51–55 g）都适合手小到中等的抓握用户。\n\n**注意：** 尾部没有隆起的扁平鼠标会让手掌无处借力。"
+      "content": "**接触点：** 只有掌根接触鼠标尾部；手指弓起，用指尖按键；拇指和无名指夹住两侧。\n\n**手感：** 快速而精准。弓起的手指便于快速点击，并能用手指和手腕做细微修正，所以抓握在 FPS 游戏中很常见。RTINGS 指出这种握法往往依赖较紧绷的手部姿势，长时间使用可能比放松的趴握更累。\n\n**选什么：** 中等长度、隆起偏后的鼠标，让掌根有地方抵住。Logitech G305 X SUPERLIGHT（约 117 × 64 × 38 mm，59 g）和 [VXE R1 SE](/reviews/vxe-r1-se)（约 121 × 64 × 38 mm，51–55 g）都适合手小到中等的抓握用户。\n\n**注意：** 尾部没有隆起的扁平鼠标会让手掌无处借力。"
     },
     {
       "title": "指握：只有指尖接触",
@@ -32,7 +32,7 @@
     },
     {
       "title": "从握法到选鼠标：接下来看什么",
-      "content": "确定握法后，接下来要决定重量、连接方式和预算。我们的指南 [游戏鼠标怎么选](/guides/how-to-choose-a-gaming-mouse) 逐步讲解这些决定，并附快速选择表。\n\n简而言之：\n\n- **趴握、手中等到偏大、需要很多按键：** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)。\n- **抓握或指握、玩 FPS、想要大品牌：** [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight)。\n- **抓握或指握、玩 FPS、预算有限：** [VXE R1 SE](/reviews/vxe-r1-se)。"
+      "content": "确定握法后，接下来要决定重量、连接方式和预算。我们的指南 [游戏鼠标怎么选](/guides/how-to-choose-a-gaming-mouse) 逐步讲解这些决定，并附快速选择表。\n\n简而言之：\n\n- **趴握、手中等到偏大、需要很多按键：** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)。\n- **抓握或指握、玩 FPS、想要大品牌：** Logitech G305 X SUPERLIGHT。\n- **抓握或指握、玩 FPS、预算有限：** [VXE R1 SE](/reviews/vxe-r1-se)。"
     },
     {
       "title": "本文信息来源",
@@ -65,7 +65,7 @@
       "answer": "可以，但较长的趴握鼠标常会把手往后推，弓起手指按键会比较别扭。如果你主要用抓握，中等长度、尾部隆起的鼠标更合适。"
     }
   ],
-  "relatedPosts": ["logitech-g305-x-superlight", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "relatedPosts": ["logitech-g305-lightspeed", "vxe-r1-se", "logitech-g502-x-lightspeed"],
   "seo": {
     "metaTitle": "趴握、抓握还是指握：你是哪种鼠标握法？",
     "metaDescription": "按接触点区分趴握、抓握和指握，附一分钟自测方法，以及每种握法适合的鼠标形状、尺寸和重量。",

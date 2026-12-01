@@ -3,8 +3,14 @@
   "summary": "The Razer Basilisk V3 is a wired, right-handed ergonomic gaming mouse with a Focus+ 26K sensor, 11 programmable buttons, a 4-way HyperScroll tilt wheel, Gen-2 optical switches and Chroma RGB, listed at $69.99. The trade-offs: it weighs 101 g, it's wired only, and the newer Basilisk V3 35K now sells for about the same or less.",
   "description": "## Who is it for?\n\n- Right-handed palm-grip users with medium to large hands.\n- MMO, MOBA and multi-genre players who want plenty of side buttons.\n- Anyone who scrolls long documents and spreadsheets and wants a free-spin wheel.\n\n## Why consider it?\n\n- 11 programmable buttons and 5 onboard profiles.\n- 4-way HyperScroll tilt wheel with Smart-Reel.\n- Gen-2 optical switches rated for 70 million clicks.",
   "specs": [
-    { "label": "Part number", "value": "RZ01-04000100-R3U1 (Black, US)" },
-    { "label": "Shape", "value": "Ergonomic, right-handed only, with a thumb rest (Razer)" },
+    {
+      "label": "Part number",
+      "value": "RZ01-04000100-R3U1 (Black, US)"
+    },
+    {
+      "label": "Shape",
+      "value": "Ergonomic, right-handed only, with a thumb rest (Razer)"
+    },
     {
       "label": "Sensor",
       "value": "Razer Focus+ optical: up to 26,000 DPI, 650 IPS, 50G acceleration (Razer)"
@@ -25,20 +31,38 @@
       "label": "Scroll wheel",
       "value": "4-way HyperScroll tilt wheel; electronically actuated notched and free-spin modes, Smart-Reel configurable in Synapse (Razer)"
     },
-    { "label": "Onboard memory", "value": "5 profiles (Razer)" },
+    {
+      "label": "Onboard memory",
+      "value": "5 profiles (Razer)"
+    },
     {
       "label": "Connection",
       "value": "Wired only, Razer Speedflex cable. No wireless or Bluetooth"
     },
-    { "label": "Lighting", "value": "Razer Chroma RGB, 11 zones including underglow (Razer)" },
-    { "label": "Feet", "value": "100% PTFE (Razer)" },
-    { "label": "Dimensions", "value": "130 mm long × 75 mm wide × 42.5 mm high (Razer)" },
-    { "label": "Weight", "value": "101 g / 3.56 oz, excluding cable (Razer)" },
+    {
+      "label": "Lighting",
+      "value": "Razer Chroma RGB, 11 zones including underglow (Razer)"
+    },
+    {
+      "label": "Feet",
+      "value": "100% PTFE (Razer)"
+    },
+    {
+      "label": "Dimensions",
+      "value": "130 mm long × 75 mm wide × 42.5 mm high (Razer)"
+    },
+    {
+      "label": "Weight",
+      "value": "101 g / 3.56 oz, excluding cable (Razer)"
+    },
     {
       "label": "Software",
       "value": "Razer Synapse for remapping, macros, DPI, lighting and wheel modes; Razer's page doesn't list macOS support"
     },
-    { "label": "Warranty", "value": "Up to 2 years per Razer; varies by region and retailer" },
+    {
+      "label": "Warranty",
+      "value": "Up to 2 years per Razer; varies by region and retailer"
+    },
     {
       "label": "Reference price",
       "value": "About $70 — $69.99 on Razer's US store (Nov 2026); often discounted at retailers"
@@ -67,7 +91,7 @@
     },
     {
       "title": "Razer Basilisk V3 vs Logitech G502 X LIGHTSPEED",
-      "content": "We've also covered the Logitech G502 X LIGHTSPEED, another right-handed mouse with lots of buttons:\n\n- **Weight**: nearly identical — 101 g for the Basilisk V3, 102 g for the black G502 X LIGHTSPEED.\n- **Connection**: the Basilisk V3 is wired only; the G502 X LIGHTSPEED is 2.4 GHz wireless with up to 140 hours of battery life, according to Logitech.\n- **Buttons and wheel**: the G502 X has 13 programmable controls and a reversible, removable DPI-Shift button; the Basilisk V3 has 11 buttons and the HyperScroll wheel with Smart-Reel.\n- **Lighting**: the Basilisk V3 has 11-zone RGB; the G502 X LIGHTSPEED has no RGB.\n- **Price**: about $70 for the Basilisk V3 versus a $159.99 list price for the G502 X LIGHTSPEED on Logitech's US store.\n\nIf your mouse stays on one desk and you want to save money, the Basilisk V3 costs about half as much. If you want wireless, the G502 X LIGHTSPEED (or Basilisk V3 Pro) fits better. FPS players who prefer light mice should look at the [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) or [VXE R1 SE](/reviews/vxe-r1-se)."
+      "content": "We've also covered the Logitech G502 X LIGHTSPEED, another right-handed mouse with lots of buttons:\n\n- **Weight**: nearly identical — 101 g for the Basilisk V3, 102 g for the black G502 X LIGHTSPEED.\n- **Connection**: the Basilisk V3 is wired only; the G502 X LIGHTSPEED is 2.4 GHz wireless with up to 140 hours of battery life, according to Logitech.\n- **Buttons and wheel**: the G502 X has 13 programmable controls and a reversible, removable DPI-Shift button; the Basilisk V3 has 11 buttons and the HyperScroll wheel with Smart-Reel.\n- **Lighting**: the Basilisk V3 has 11-zone RGB; the G502 X LIGHTSPEED has no RGB.\n- **Price**: about $70 for the Basilisk V3 versus a $159.99 list price for the G502 X LIGHTSPEED on Logitech's US store.\n\nIf your mouse stays on one desk and you want to save money, the Basilisk V3 costs about half as much. If you want wireless, the G502 X LIGHTSPEED (or Basilisk V3 Pro) fits better. FPS players who prefer light mice should look at the Logitech G305 X SUPERLIGHT or [VXE R1 SE](/reviews/vxe-r1-se)."
     },
     {
       "title": "Who should buy it and who shouldn't?",
@@ -153,7 +177,6 @@
       },
       {
         "name": "Logitech G305 X SUPERLIGHT",
-        "slug": "logitech-g305-x-superlight",
         "note": "59 g wireless mouse for FPS players who prefer a light, smaller shape."
       },
       {

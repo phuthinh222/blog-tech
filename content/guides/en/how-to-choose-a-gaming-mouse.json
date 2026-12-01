@@ -27,7 +27,7 @@
     },
     {
       "title": "Quick picks: which mouse for which player?",
-      "content": "Here's how the mice we've covered fit the four decisions. Zero Reviews hasn't used these mice; the details come from manufacturer specs and the sources in each review.\n\n| You are… | Consider | Why |\n|---|---|---|\n| FPS player on a tight budget, claw or fingertip grip | [VXE R1 SE](/reviews/vxe-r1-se) | About 51–55 g, tri-mode, PAW3395 SE sensor; ATK lists the SE+ at $18.98 (Nov 2026) |\n| FPS player who wants a big brand, small-to-medium hands | [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) | 59 g, LIGHTSPEED + Bluetooth + USB-C, HERO 44K; $79.99 list |\n| MMO/MOBA player or right-handed palm grip, medium-to-large hands | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | 13 programmable controls, 131 × 79 mm body, about 140 h battery; 102 g; $159.99 list |\n\nOn paper, the G305 X SUPERLIGHT (about 117 × 64 × 38 mm) and the VXE R1 SE (about 121 × 64 × 38 mm) are close in size, so if one shape suits you the other probably will too. The G502 X is far larger and heavier — a different tool for a different player."
+      "content": "Here's how these mice fit the four decisions. Zero Reviews hasn't used these mice; the details come from manufacturer specs and the sources in each review.\n\n| You are… | Consider | Why |\n|---|---|---|\n| FPS player on a tight budget, claw or fingertip grip | [VXE R1 SE](/reviews/vxe-r1-se) | About 51–55 g, tri-mode, PAW3395 SE sensor; ATK lists the SE+ at $18.98 (Nov 2026) |\n| FPS player who wants a big brand, small-to-medium hands | Logitech G305 X SUPERLIGHT | 59 g, LIGHTSPEED + Bluetooth + USB-C, HERO 44K; $79.99 list |\n| MMO/MOBA player or right-handed palm grip, medium-to-large hands | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | 13 programmable controls, 131 × 79 mm body, about 140 h battery; 102 g; $159.99 list |\n\nOn paper, the G305 X SUPERLIGHT (about 117 × 64 × 38 mm) and the VXE R1 SE (about 121 × 64 × 38 mm) are close in size, so if one shape suits you the other probably will too. The G502 X is far larger and heavier — a different tool for a different player."
     },
     {
       "title": "Common mistakes when buying a gaming mouse",
@@ -35,7 +35,7 @@
     },
     {
       "title": "Sources for this guide",
-      "content": "Zero Reviews has not used these mice directly. This guide was compiled in November 2026 from manufacturer specifications, published grip and testing guides, and our own review pages for the Logitech G305 X SUPERLIGHT, Logitech G502 X LIGHTSPEED and VXE R1 SE. Prices change often; warranty varies by region.\n\n- [Logitech — Find the right mouse for your hand size](https://www.logitech.com/en-ca/ergo/mouse-hand-size)\n- [RTINGS — Mouse design and ergonomics tests](https://www.rtings.com/mouse/tests/design/ergonomics)\n- [Corsair — Mouse grips explained: fingertip vs palm vs claw](https://www.corsair.com/us/en/explorer/gamer/mice/mouse-grips-explained-fingertip-vs-palm-vs-claw/)\n- [Glorious — Gaming mouse buying guide](https://www.gloriousgaming.com/blogs/guides-resources/gaming-mouse-buying-guide)\n- [Logitech G — G305 X SUPERLIGHT](https://www.logitechg.com/en-us/shop/p/g305-x-superlight.910-007737)\n- [Tom's Hardware — Logitech G502 X LIGHTSPEED review](https://www.tomshardware.com/peripherals/gaming-mice/logitech-g502-x-lightspeed-review)"
+      "content": "Zero Reviews has not used these mice directly. This guide was compiled in November 2026 from manufacturer specifications, published grip and testing guides, Logitech's G305 X SUPERLIGHT product page, and our own review pages for the Logitech G502 X LIGHTSPEED and VXE R1 SE. Prices change often; warranty varies by region.\n\n- [Logitech — Find the right mouse for your hand size](https://www.logitech.com/en-ca/ergo/mouse-hand-size)\n- [RTINGS — Mouse design and ergonomics tests](https://www.rtings.com/mouse/tests/design/ergonomics)\n- [Corsair — Mouse grips explained: fingertip vs palm vs claw](https://www.corsair.com/us/en/explorer/gamer/mice/mouse-grips-explained-fingertip-vs-palm-vs-claw/)\n- [Glorious — Gaming mouse buying guide](https://www.gloriousgaming.com/blogs/guides-resources/gaming-mouse-buying-guide)\n- [Logitech G — G305 X SUPERLIGHT](https://www.logitechg.com/en-us/shop/p/g305-x-superlight.910-007737)\n- [Tom's Hardware — Logitech G502 X LIGHTSPEED review](https://www.tomshardware.com/peripherals/gaming-mice/logitech-g502-x-lightspeed-review)"
     }
   ],
   "faq": [
@@ -64,7 +64,7 @@
       "answer": "Look for a long, tall body around 125–130 mm or more. Among the mice we've covered, the Logitech G502 X LIGHTSPEED (131.4 × 79.2 × 41.1 mm) suits right-handed palm grips with medium to large hands; the G305 X SUPERLIGHT and VXE R1 SE are better for claw and fingertip grips."
     }
   ],
-  "relatedPosts": ["logitech-g305-x-superlight", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "relatedPosts": ["logitech-g305-lightspeed", "vxe-r1-se", "logitech-g502-x-lightspeed"],
   "seo": {
     "metaTitle": "How to Choose a Gaming Mouse: Grip, Weight & Wireless",
     "metaDescription": "How to choose a gaming mouse: match grip and hand size, pick a weight, choose wired, 2.4 GHz or Bluetooth, and set a budget, with quick picks for FPS and MMO players.",

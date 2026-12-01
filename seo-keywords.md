@@ -31,7 +31,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 
 | URL `/reviews/…`               | Keyword chính (en)                | Keyword phụ / câu hỏi (en)                                                                                              | Keyword chính (vi)                  | Cạnh tranh            |
 | ------------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------- |
-| `logitech-g305-x-superlight`   | logitech g305 x superlight review | g304 x superlight, g305 x superlight vs g305, g305 x superlight 8k, g305 x superlight skates                            | đánh giá logitech g304 x superlight | Trung bình            |
+| `logitech-g305-lightspeed`     | logitech g305 lightspeed review   | logitech g304, g305 vs g305 x superlight, g305 battery life, g305 vs vxe r1 se                                          | đánh giá logitech g304              | Trung bình            |
 | `logitech-g502-x-lightspeed`   | logitech g502 x lightspeed review | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed | Trung bình–Cao        |
 | `razer-basilisk-v3`            | razer basilisk v3 review          | basilisk v3 vs basilisk v3 35k, basilisk v3 vs g502 x, basilisk v3 weight, basilisk v3 scroll wheel                     | đánh giá razer basilisk v3          | Trung bình–Cao        |
 | `vxe-r1-se`                    | vxe r1 se review                  | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                  | **Thấp**              |
@@ -53,7 +53,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 
 Ghi chú:
 
-- **G305 X SUPERLIGHT:** ở Việt Nam/châu Á bán tên "G304 X SUPERLIGHT" → keyword vi dùng G304 X, bài nhắc cả hai tên ngay đoạn đầu.
+- **G305 LIGHTSPEED:** ở Việt Nam/châu Á bán tên "G304 LIGHTSPEED" → keyword vi dùng G304, bài nhắc cả hai tên ngay đoạn đầu. (Bài G305 X SUPERLIGHT đã gỡ 12/2026, URL cũ 301 sang G305 LIGHTSPEED.)
 - **Sidohome, pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm.
 - **VSP, Microlab:** gần như chỉ có người Việt tìm → ưu tiên tối ưu bản `/vi`.
 - **Amazon US availability:** VSP IP2705F được xác định trong bài là không có trên Amazon; không gắn Amazon US link. Với Xiaomi G24i, Redmi Buds, VXE, Microlab và các model khác, availability cần kiểm tra lại trực tiếp trước khi tạo offer; đừng kết luận theo tên hãng.
@@ -81,18 +81,18 @@ Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nh�
 
 Ưu tiên theo mức dễ + gần ý định mua, tận dụng review đã có:
 
-| #   | Keyword                                 | Loại bài   | Dùng lại review                      |
-| --- | --------------------------------------- | ---------- | ------------------------------------ |
-| 1   | vxe r1 se vs logitech g305 x superlight | So sánh    | VXE R1 SE, G305 X SUPERLIGHT         |
-| 2   | xiaomi g24i vs asus vg249qe5a           | So sánh    | Xiaomi G24i, ASUS                    |
-| 3   | soundpeats t3 pro vs redmi buds 6 play  | So sánh    | SoundPEATS, Redmi                    |
-| 4   | edifier mr3 vs microlab m105            | So sánh    | Edifier, Microlab                    |
-| 5   | best budget gaming mouse under $30      | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)     |
-| 6   | best budget 24 inch gaming monitor      | `/best/…`  | Xiaomi G24i, ASUS (+ 1 review nữa)   |
-| 7   | best budget wireless earbuds with anc   | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa)   |
-| 8   | budget desk setup ideas                 | Guide      | North Bayou, Sidohome, pegboard, VSP |
-| 9   | 144hz vs 165hz vs 180hz monitor         | Giải thích | ASUS, Xiaomi                         |
-| 10  | gasket mount keyboard explained         | Giải thích | AULA F75 Pro                         |
+| #   | Keyword                                | Loại bài   | Dùng lại review                      |
+| --- | -------------------------------------- | ---------- | ------------------------------------ |
+| 1   | vxe r1 se vs logitech g305             | So sánh    | VXE R1 SE, G305 LIGHTSPEED           |
+| 2   | xiaomi g24i vs asus vg249qe5a          | So sánh    | Xiaomi G24i, ASUS                    |
+| 3   | soundpeats t3 pro vs redmi buds 6 play | So sánh    | SoundPEATS, Redmi                    |
+| 4   | edifier mr3 vs microlab m105           | So sánh    | Edifier, Microlab                    |
+| 5   | best budget gaming mouse under $30     | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)     |
+| 6   | best budget 24 inch gaming monitor     | `/best/…`  | Xiaomi G24i, ASUS (+ 1 review nữa)   |
+| 7   | best budget wireless earbuds with anc  | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa)   |
+| 8   | budget desk setup ideas                | Guide      | North Bayou, Sidohome, pegboard, VSP |
+| 9   | 144hz vs 165hz vs 180hz monitor        | Giải thích | ASUS, Xiaomi                         |
+| 10  | gasket mount keyboard explained        | Giải thích | AULA F75 Pro                         |
 
 Trang `/best/…` chỉ nên làm khi có ≥ 3 review cùng loại (xem todo.md).
 

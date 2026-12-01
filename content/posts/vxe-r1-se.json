@@ -30,7 +30,10 @@
       "label": "Cảm biến",
       "value": "PixArt PAW3395 SE, tối đa 18.000 DPI, 400 IPS, 40G (listing MaxGaming); bản R1, Pro, Pro Max dùng PAW3395 bản đầy đủ (tới 26.000 DPI)"
     },
-    { "label": "Vi điều khiển", "value": "Nordic (ATK, cho dòng R1)" },
+    {
+      "label": "Vi điều khiển",
+      "value": "Nordic (ATK, cho dòng R1)"
+    },
     {
       "label": "Polling rate",
       "value": "Chưa thống nhất: MaxGaming ghi 125–2000Hz, keeb-finder ghi 1000Hz, RTINGS lưu ý có báo cáo bản SE+ không đạt được 2000Hz. Nên tính là 1000Hz"
@@ -115,7 +118,7 @@
     },
     {
       "title": "So sánh R1 SE với SE+, các bản R1 khác và chuột Logitech",
-      "content": "Trong dòng R1, tên gọi khá rối và hàng thay đổi liên tục:\n\n- **R1 SE / R1 SE+** (bài này): PAW3395 SE, hai bản thấp nhất. Các listing mô tả SE+ là bản pin lớn hơn; store ATK hiện chỉ liệt kê SE+ ở tầm này, nên nhiều nơi bán \"R1 SE\" thực tế giao bản SE+.\n- **R1**: PAW3395 bản đầy đủ, phần còn lại tương tự; MaxGaming ghi cũng hướng tới 2000Hz.\n- **R1 Pro / R1 Pro Max**: PAW3395 đầy đủ, 4000Hz với dongle riêng, bản Pro nhẹ hơn, bản Pro Max pin lớn hơn; khoảng 35–55 USD trên store ATK (11/2026).\n- **R1 S / R1 N**: các bản giá rẻ khác trên store ATK — kiểm tra dòng cảm biến trước khi mua.\n\nSo với các chuột đã có trên Zero Reviews:\n\n- ****Logitech G305 X SUPERLIGHT**** (59g, HERO 44K, niêm yết 79,99 USD; tại Việt Nam khoảng 1,8–2,1 triệu đồng): gần như cùng kích thước, cũng 3 chế độ. Logitech công bố rõ trọng lượng, pin (trên 130 giờ) và polling, G HUB mạnh hơn và có đường nâng lên 8000Hz. VXE nhẹ hơn vài gam và rẻ hơn khoảng 3–4 lần.\n- ****Logitech G502 X LIGHTSPEED**** (102g, 13 điều khiển lập trình, không Bluetooth): công cụ khác hẳn, dành cho game MMO/MOBA và người cầm palm tay phải. Chơi FPS là chính mà ngân sách thấp thì R1 SE hợp hơn; cần macro và nhiều nút thì chọn G502 X."
+      "content": "Trong dòng R1, tên gọi khá rối và hàng thay đổi liên tục:\n\n- **R1 SE / R1 SE+** (bài này): PAW3395 SE, hai bản thấp nhất. Các listing mô tả SE+ là bản pin lớn hơn; store ATK hiện chỉ liệt kê SE+ ở tầm này, nên nhiều nơi bán \"R1 SE\" thực tế giao bản SE+.\n- **R1**: PAW3395 bản đầy đủ, phần còn lại tương tự; MaxGaming ghi cũng hướng tới 2000Hz.\n- **R1 Pro / R1 Pro Max**: PAW3395 đầy đủ, 4000Hz với dongle riêng, bản Pro nhẹ hơn, bản Pro Max pin lớn hơn; khoảng 35–55 USD trên store ATK (11/2026).\n- **R1 S / R1 N**: các bản giá rẻ khác trên store ATK — kiểm tra dòng cảm biến trước khi mua.\n\nSo với các chuột cùng phân khúc:\n\n- ****Logitech G305 X SUPERLIGHT**** (59g, HERO 44K, niêm yết 79,99 USD; tại Việt Nam khoảng 1,8–2,1 triệu đồng): gần như cùng kích thước, cũng 3 chế độ. Logitech công bố rõ trọng lượng, pin (trên 130 giờ) và polling, G HUB mạnh hơn và có đường nâng lên 8000Hz. VXE nhẹ hơn vài gam và rẻ hơn khoảng 3–4 lần.\n- ****Logitech G502 X LIGHTSPEED**** (102g, 13 điều khiển lập trình, không Bluetooth): công cụ khác hẳn, dành cho game MMO/MOBA và người cầm palm tay phải. Chơi FPS là chính mà ngân sách thấp thì R1 SE hợp hơn; cần macro và nhiều nút thì chọn G502 X."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",

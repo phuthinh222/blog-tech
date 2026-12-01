@@ -11,14 +11,26 @@
       "label": "传感器",
       "value": "PixArt PAW3395 SE，最高 18,000 DPI、400 IPS、40G（MaxGaming）；R1、Pro、Pro Max 使用完整版 PAW3395（最高 26,000 DPI）"
     },
-    { "label": "主控", "value": "Nordic（ATK，R1 系列）" },
+    {
+      "label": "主控",
+      "value": "Nordic（ATK，R1 系列）"
+    },
     {
       "label": "回报率",
       "value": "说法不一：MaxGaming 标 125–2000Hz，keeb-finder 标 1000Hz，RTINGS 提到有报告称 SE+ 实际达不到 2000Hz。建议按 1000Hz 看待"
     },
-    { "label": "连接方式", "value": "三模：2.4GHz（USB-A 接收器）、蓝牙、USB-C 有线" },
-    { "label": "按键", "value": "6 个（左右键、两个侧键、滚轮按键、DPI 键）（MaxGaming）" },
-    { "label": "尺寸", "value": "120.6 × 64 × 37.8 mm（MaxGaming），R1 全系列通用" },
+    {
+      "label": "连接方式",
+      "value": "三模：2.4GHz（USB-A 接收器）、蓝牙、USB-C 有线"
+    },
+    {
+      "label": "按键",
+      "value": "6 个（左右键、两个侧键、滚轮按键、DPI 键）（MaxGaming）"
+    },
+    {
+      "label": "尺寸",
+      "value": "120.6 × 64 × 37.8 mm（MaxGaming），R1 全系列通用"
+    },
     {
       "label": "重量",
       "value": "来源不一：51g（MaxGaming，SE+ 页面）与 55g（RTINGS 型号表、keeb-finder）"
@@ -27,7 +39,10 @@
       "label": "电池",
       "value": "来源不一：SE+ 约 500mAh（RTINGS）或 520mAh（keeb-finder）；标称续航从 1000Hz 下 35 小时（MaxGaming）到 180 小时（keeb-finder）不等"
     },
-    { "label": "微动", "value": "据零售商标注为华诺机械微动，具体型号各页面不同" },
+    {
+      "label": "微动",
+      "value": "据零售商标注为华诺机械微动，具体型号各页面不同"
+    },
     {
       "label": "软件",
       "value": "ATK 网页驱动，可在浏览器中使用（MeinMMO，基于 R1 Pro）；无 RGB"
@@ -36,7 +51,10 @@
       "label": "不支持",
       "value": "无 RGB、无无线充电、无 4000/8000Hz（仅 R1 Pro/Pro Max 搭配 4K 接收器）、无 USB-C 接收器"
     },
-    { "label": "保修", "value": "因地区和卖家而异，请向当地零售商确认" },
+    {
+      "label": "保修",
+      "value": "因地区和卖家而异，请向当地零售商确认"
+    },
     {
       "label": "参考价格",
       "value": "ATK 官方商店 SE+ 标价 18.98 美元（2026 年 11 月）；第三方卖家通常更贵，也常有折扣"
@@ -65,7 +83,7 @@
     },
     {
       "title": "R1 SE 与 SE+、其他 R1 型号及罗技鼠标对比",
-      "content": "R1 系列命名混乱，库存也经常变化：\n\n- **R1 SE / R1 SE+**（本文）：PAW3395 SE，入门型号。各页面称 SE+ 为大电池版本；ATK 商店目前在这一档只列出 SE+，所以很多标为 “R1 SE” 的商品实际发的是 SE+。\n- **R1**：完整版 PAW3395，其余相近；MaxGaming 称其同样标称 2000Hz。\n- **R1 Pro / R1 Pro Max**：完整版 PAW3395，搭配另售接收器 4000Hz，Pro 更轻、Pro Max 电池更大，ATK 商店标价约 35–55 美元（2026 年 11 月）。\n- **R1 S / R1 N**：ATK 商店的其他平价版本——购买前请确认传感器型号。\n\n与 Zero Reviews 已评测的鼠标相比：\n\n- **罗技 G305 X SUPERLIGHT**（59 克、HERO 44K、标价 79.99 美元）：尺寸几乎相同，同样三模。罗技的重量、电池（130 小时以上）和回报率都有明确标注，G HUB 更强，还可升级到 8000Hz。VXE 轻几克，价格约为四分之一。\n- **罗技 G502 X LIGHTSPEED**（102 克、13 个可编程控件、无蓝牙）：完全不同的工具，面向 MMO/MOBA 玩家和右手趴握。预算有限、以 FPS 为主选 R1 SE；需要宏和大量按键选 G502 X。"
+      "content": "R1 系列命名混乱，库存也经常变化：\n\n- **R1 SE / R1 SE+**（本文）：PAW3395 SE，入门型号。各页面称 SE+ 为大电池版本；ATK 商店目前在这一档只列出 SE+，所以很多标为 “R1 SE” 的商品实际发的是 SE+。\n- **R1**：完整版 PAW3395，其余相近；MaxGaming 称其同样标称 2000Hz。\n- **R1 Pro / R1 Pro Max**：完整版 PAW3395，搭配另售接收器 4000Hz，Pro 更轻、Pro Max 电池更大，ATK 商店标价约 35–55 美元（2026 年 11 月）。\n- **R1 S / R1 N**：ATK 商店的其他平价版本——购买前请确认传感器型号。\n\n与同类鼠标相比：\n\n- **罗技 G305 X SUPERLIGHT**（59 克、HERO 44K、标价 79.99 美元）：尺寸几乎相同，同样三模。罗技的重量、电池（130 小时以上）和回报率都有明确标注，G HUB 更强，还可升级到 8000Hz。VXE 轻几克，价格约为四分之一。\n- **罗技 G502 X LIGHTSPEED**（102 克、13 个可编程控件、无蓝牙）：完全不同的工具，面向 MMO/MOBA 玩家和右手趴握。预算有限、以 FPS 为主选 R1 SE；需要宏和大量按键选 G502 X。"
     },
     {
       "title": "谁适合买，谁不适合？",

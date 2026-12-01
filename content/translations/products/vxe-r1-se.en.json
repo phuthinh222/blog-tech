@@ -83,7 +83,7 @@
     },
     {
       "title": "VXE R1 SE vs SE+, other R1 models and Logitech alternatives",
-      "content": "Within the R1 family, the naming is confusing and stock changes often:\n\n- **R1 SE / R1 SE+** (this review): PAW3395 SE, the entry models. Listings describe the SE+ as the version with the larger battery; ATK's store currently lists only the SE+ in this tier, so many \"SE\" listings now ship the SE+.\n- **R1**: full PAW3395, otherwise similar; MaxGaming says it also targets 2,000 Hz.\n- **R1 Pro / R1 Pro Max**: full PAW3395, 4,000 Hz with a separate dongle, lighter (Pro) or bigger-battery (Pro Max) builds, listed at roughly US$35–55 on ATK's store (November 2026).\n- **R1 S / R1 N**: other budget variants on ATK's store — check the sensor line before buying.\n\nAgainst the mice already reviewed on Zero Reviews:\n\n- ****Logitech G305 X SUPERLIGHT**** (59 g, HERO 44K, US$79.99 list): almost the same size and also tri-mode. Logitech's weight, battery (130+ hours) and polling figures are clearly documented, G HUB is more capable, and the 8,000 Hz upgrade path exists. The VXE is a few grams lighter and around a quarter of the price.\n- ****Logitech G502 X LIGHTSPEED**** (102 g, 13 programmable controls, no Bluetooth): a completely different tool for MMO/MOBA players and right-handed palm grips. For FPS-first players on a budget, the R1 SE is the better fit; for macros and lots of buttons, the G502 X is."
+      "content": "Within the R1 family, the naming is confusing and stock changes often:\n\n- **R1 SE / R1 SE+** (this review): PAW3395 SE, the entry models. Listings describe the SE+ as the version with the larger battery; ATK's store currently lists only the SE+ in this tier, so many \"SE\" listings now ship the SE+.\n- **R1**: full PAW3395, otherwise similar; MaxGaming says it also targets 2,000 Hz.\n- **R1 Pro / R1 Pro Max**: full PAW3395, 4,000 Hz with a separate dongle, lighter (Pro) or bigger-battery (Pro Max) builds, listed at roughly US$35–55 on ATK's store (November 2026).\n- **R1 S / R1 N**: other budget variants on ATK's store — check the sensor line before buying.\n\nAgainst similar mice:\n\n- ****Logitech G305 X SUPERLIGHT**** (59 g, HERO 44K, US$79.99 list): almost the same size and also tri-mode. Logitech's weight, battery (130+ hours) and polling figures are clearly documented, G HUB is more capable, and the 8,000 Hz upgrade path exists. The VXE is a few grams lighter and around a quarter of the price.\n- ****Logitech G502 X LIGHTSPEED**** (102 g, 13 programmable controls, no Bluetooth): a completely different tool for MMO/MOBA players and right-handed palm grips. For FPS-first players on a budget, the R1 SE is the better fit; for macros and lots of buttons, the G502 X is."
     },
     {
       "title": "Who should buy it — and who shouldn't",
@@ -160,7 +160,6 @@
     "alternatives": [
       {
         "name": "Logitech G305 X SUPERLIGHT",
-        "slug": "logitech-g305-x-superlight",
         "note": "Nearly the same size, 59 g, tri-mode, documented 130+ hour battery and an 8,000 Hz upgrade path — at around four times the price."
       },
       {

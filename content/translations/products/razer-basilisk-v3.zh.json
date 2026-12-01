@@ -3,30 +3,66 @@
   "summary": "Razer Basilisk V3 是一款面向右手用户的有线人体工学游戏鼠标，配备 Focus+ 26K 传感器、11 个可编程按键、四向 HyperScroll 倾斜滚轮、第二代光学微动和 Chroma RGB，标价 69.99 美元。不过它重 101 g、只有有线版本，而且更新的 Basilisk V3 35K 目前价格相当甚至更低。",
   "description": "## 适合谁？\n\n- 中大手、习惯趴握的右手用户。\n- 需要较多侧键的 MMO、MOBA 和多类型游戏玩家。\n- 经常滚动长文档、表格，想要无极滚动滚轮的用户。\n\n## 为什么值得考虑？\n\n- 11 个可编程按键，5 个板载配置。\n- 四向 HyperScroll 倾斜滚轮，支持 Smart-Reel。\n- 第二代光学微动，寿命 7000 万次点击。",
   "specs": [
-    { "label": "型号", "value": "RZ01-04000100-R3U1（黑色，美国）" },
-    { "label": "造型", "value": "人体工学，仅右手，带拇指托（Razer）" },
+    {
+      "label": "型号",
+      "value": "RZ01-04000100-R3U1（黑色，美国）"
+    },
+    {
+      "label": "造型",
+      "value": "人体工学，仅右手，带拇指托（Razer）"
+    },
     {
       "label": "传感器",
       "value": "Razer Focus+ 光学：最高 26,000 DPI，650 IPS，50G 加速度（Razer）"
     },
-    { "label": "回报率", "value": "Razer 参数表未列出；未提及 8000Hz HyperPolling" },
-    { "label": "按键", "value": "11 个可编程按键，包括拇指下方的多功能扳机键（Razer）" },
-    { "label": "微动", "value": "Razer 第二代光学微动，寿命 7000 万次点击（Razer）" },
+    {
+      "label": "回报率",
+      "value": "Razer 参数表未列出；未提及 8000Hz HyperPolling"
+    },
+    {
+      "label": "按键",
+      "value": "11 个可编程按键，包括拇指下方的多功能扳机键（Razer）"
+    },
+    {
+      "label": "微动",
+      "value": "Razer 第二代光学微动，寿命 7000 万次点击（Razer）"
+    },
     {
       "label": "滚轮",
       "value": "四向 HyperScroll 倾斜滚轮；电子切换段落/无极模式，可在 Synapse 中设置 Smart-Reel（Razer）"
     },
-    { "label": "板载内存", "value": "5 个配置（Razer）" },
-    { "label": "连接", "value": "仅有线，Razer Speedflex 线缆。无无线、无蓝牙" },
-    { "label": "灯光", "value": "Razer Chroma RGB，11 个区域，含底部灯带（Razer）" },
-    { "label": "脚贴", "value": "100% PTFE（Razer）" },
-    { "label": "尺寸", "value": "长 130 mm × 宽 75 mm × 高 42.5 mm（Razer）" },
-    { "label": "重量", "value": "101 g，不含线缆（Razer）" },
+    {
+      "label": "板载内存",
+      "value": "5 个配置（Razer）"
+    },
+    {
+      "label": "连接",
+      "value": "仅有线，Razer Speedflex 线缆。无无线、无蓝牙"
+    },
+    {
+      "label": "灯光",
+      "value": "Razer Chroma RGB，11 个区域，含底部灯带（Razer）"
+    },
+    {
+      "label": "脚贴",
+      "value": "100% PTFE（Razer）"
+    },
+    {
+      "label": "尺寸",
+      "value": "长 130 mm × 宽 75 mm × 高 42.5 mm（Razer）"
+    },
+    {
+      "label": "重量",
+      "value": "101 g，不含线缆（Razer）"
+    },
     {
       "label": "软件",
       "value": "Razer Synapse：改键、宏、DPI、灯光、滚轮模式；Razer 页面未列出 macOS 支持"
     },
-    { "label": "保修", "value": "据 Razer 最长 2 年；因地区和卖家而异" },
+    {
+      "label": "保修",
+      "value": "据 Razer 最长 2 年；因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "约 70 美元——Razer 美国商店 69.99 美元（2026 年 11 月）；零售商常有折扣"
@@ -55,7 +91,7 @@
     },
     {
       "title": "Razer Basilisk V3 对比 Logitech G502 X LIGHTSPEED",
-      "content": "我们也评测过 Logitech G502 X LIGHTSPEED，另一款多按键的右手鼠标：\n\n- **重量**：几乎相同——Basilisk V3 101 g，黑色 G502 X LIGHTSPEED 102 g。\n- **连接**：Basilisk V3 仅有线；G502 X LIGHTSPEED 为 2.4GHz 无线，据 Logitech 续航最长 140 小时。\n- **按键和滚轮**：G502 X 有 13 个可编程控件和可翻转、可拆卸的 DPI-Shift 键；Basilisk V3 有 11 个按键和带 Smart-Reel 的 HyperScroll 滚轮。\n- **灯光**：Basilisk V3 有 11 区 RGB；G502 X LIGHTSPEED 没有 RGB。\n- **价格**：Basilisk V3 约 70 美元，G502 X LIGHTSPEED 在 Logitech 美国商店标价 159.99 美元。\n\n如果鼠标固定在桌面使用且想省钱，Basilisk V3 价格约为一半。如果需要无线，G502 X LIGHTSPEED（或 Basilisk V3 Pro）更合适。喜欢轻鼠标的 FPS 玩家可以看看 [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) 或 [VXE R1 SE](/reviews/vxe-r1-se)。"
+      "content": "我们也评测过 Logitech G502 X LIGHTSPEED，另一款多按键的右手鼠标：\n\n- **重量**：几乎相同——Basilisk V3 101 g，黑色 G502 X LIGHTSPEED 102 g。\n- **连接**：Basilisk V3 仅有线；G502 X LIGHTSPEED 为 2.4GHz 无线，据 Logitech 续航最长 140 小时。\n- **按键和滚轮**：G502 X 有 13 个可编程控件和可翻转、可拆卸的 DPI-Shift 键；Basilisk V3 有 11 个按键和带 Smart-Reel 的 HyperScroll 滚轮。\n- **灯光**：Basilisk V3 有 11 区 RGB；G502 X LIGHTSPEED 没有 RGB。\n- **价格**：Basilisk V3 约 70 美元，G502 X LIGHTSPEED 在 Logitech 美国商店标价 159.99 美元。\n\n如果鼠标固定在桌面使用且想省钱，Basilisk V3 价格约为一半。如果需要无线，G502 X LIGHTSPEED（或 Basilisk V3 Pro）更合适。喜欢轻鼠标的 FPS 玩家可以看看 Logitech G305 X SUPERLIGHT 或 [VXE R1 SE](/reviews/vxe-r1-se)。"
     },
     {
       "title": "谁适合买，谁不适合？",
@@ -133,7 +169,6 @@
       },
       {
         "name": "Logitech G305 X SUPERLIGHT",
-        "slug": "logitech-g305-x-superlight",
         "note": "59 g 无线鼠标，适合偏好轻巧小造型的 FPS 玩家。"
       },
       {

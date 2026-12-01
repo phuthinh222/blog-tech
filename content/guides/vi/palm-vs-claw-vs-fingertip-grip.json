@@ -16,7 +16,7 @@
     },
     {
       "title": "Claw grip: ngón cong, gót bàn tay tì đuôi chuột",
-      "content": "**Điểm tiếp xúc:** chỉ phần gót lòng bàn tay chạm vào đuôi chuột; các ngón cong lên để đầu ngón bấm nút; ngón cái và ngón áp út kẹp hai bên.\n\n**Cảm giác:** nhanh và chính xác. Ngón tay cong giúp click nhanh và chỉnh tâm nhỏ bằng ngón và cổ tay, nên claw grip phổ biến trong game FPS. RTINGS lưu ý kiểu cầm này thường dựa vào tư thế bàn tay căng hơn, nên có thể mỏi hơn palm grip thả lỏng khi chơi lâu.\n\n**Nên chọn:** chuột dài vừa, có gù lệch về phía sau để gót bàn tay có chỗ tì. [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) (khoảng 117 × 64 × 38 mm, 59 g) và [VXE R1 SE](/reviews/vxe-r1-se) (khoảng 121 × 64 × 38 mm, 51–55 g) đều hợp claw grip với tay nhỏ đến vừa.\n\n**Cần tránh:** chuột quá dẹt, không có gù phía sau, khiến lòng bàn tay không có chỗ tựa."
+      "content": "**Điểm tiếp xúc:** chỉ phần gót lòng bàn tay chạm vào đuôi chuột; các ngón cong lên để đầu ngón bấm nút; ngón cái và ngón áp út kẹp hai bên.\n\n**Cảm giác:** nhanh và chính xác. Ngón tay cong giúp click nhanh và chỉnh tâm nhỏ bằng ngón và cổ tay, nên claw grip phổ biến trong game FPS. RTINGS lưu ý kiểu cầm này thường dựa vào tư thế bàn tay căng hơn, nên có thể mỏi hơn palm grip thả lỏng khi chơi lâu.\n\n**Nên chọn:** chuột dài vừa, có gù lệch về phía sau để gót bàn tay có chỗ tì. Logitech G305 X SUPERLIGHT (khoảng 117 × 64 × 38 mm, 59 g) và [VXE R1 SE](/reviews/vxe-r1-se) (khoảng 121 × 64 × 38 mm, 51–55 g) đều hợp claw grip với tay nhỏ đến vừa.\n\n**Cần tránh:** chuột quá dẹt, không có gù phía sau, khiến lòng bàn tay không có chỗ tựa."
     },
     {
       "title": "Fingertip grip: chỉ đầu ngón chạm chuột",
@@ -32,7 +32,7 @@
     },
     {
       "title": "Từ kiểu cầm tới chọn chuột: đọc gì tiếp?",
-      "content": "Khi đã biết kiểu cầm, các quyết định tiếp theo là trọng lượng, kết nối và ngân sách. Bài [Cách Chọn Chuột Gaming](/guides/how-to-choose-a-gaming-mouse) đi qua từng bước, kèm bảng chọn nhanh.\n\nTóm tắt:\n\n- **Cầm palm, tay vừa đến lớn, cần nhiều nút:** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed).\n- **Cầm claw hoặc fingertip, chơi FPS, muốn hãng lớn:** [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight).\n- **Cầm claw hoặc fingertip, chơi FPS, ngân sách thấp:** [VXE R1 SE](/reviews/vxe-r1-se)."
+      "content": "Khi đã biết kiểu cầm, các quyết định tiếp theo là trọng lượng, kết nối và ngân sách. Bài [Cách Chọn Chuột Gaming](/guides/how-to-choose-a-gaming-mouse) đi qua từng bước, kèm bảng chọn nhanh.\n\nTóm tắt:\n\n- **Cầm palm, tay vừa đến lớn, cần nhiều nút:** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed).\n- **Cầm claw hoặc fingertip, chơi FPS, muốn hãng lớn:** Logitech G305 X SUPERLIGHT.\n- **Cầm claw hoặc fingertip, chơi FPS, ngân sách thấp:** [VXE R1 SE](/reviews/vxe-r1-se)."
     },
     {
       "title": "Nguồn thông tin của bài viết",
@@ -65,7 +65,7 @@
       "answer": "Được, nhưng chuột palm dài thường đẩy tay ra sau và khiến việc bấm bằng ngón cong khá gượng. Nếu chủ yếu cầm claw, chuột dài vừa có gù phía sau sẽ hợp hơn."
     }
   ],
-  "relatedPosts": ["logitech-g305-x-superlight", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "relatedPosts": ["logitech-g305-lightspeed", "vxe-r1-se", "logitech-g502-x-lightspeed"],
   "seo": {
     "metaTitle": "Palm, Claw Hay Fingertip: Bạn Cầm Chuột Kiểu Nào?",
     "metaDescription": "Phân biệt palm, claw và fingertip grip theo điểm tiếp xúc, kèm bài tự kiểm tra một phút và dáng, cỡ, trọng lượng chuột hợp với từng kiểu cầm.",

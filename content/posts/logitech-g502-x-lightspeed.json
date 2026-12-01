@@ -28,13 +28,22 @@
       "label": "Mã sản phẩm",
       "value": "Thay đổi theo khu vực và màu, VD 910-006178 (đen) và 910-006187 (trắng) ở Mỹ"
     },
-    { "label": "Năm ra mắt", "value": "2022 (cùng G502 X có dây và G502 X PLUS)" },
+    {
+      "label": "Năm ra mắt",
+      "value": "2022 (cùng G502 X có dây và G502 X PLUS)"
+    },
     {
       "label": "Cảm biến",
       "value": "HERO; lúc ra mắt 100–25.600 DPI, trang sản phẩm Logitech hiện ghi HERO 44K sau bản cập nhật firmware 2026 qua G HUB"
     },
-    { "label": "Tốc độ / gia tốc", "value": "Trên 400 IPS, trên 40G (Logitech)" },
-    { "label": "Tần số phản hồi", "value": "1000Hz (1ms) — không có 4000/8000Hz" },
+    {
+      "label": "Tốc độ / gia tốc",
+      "value": "Trên 400 IPS, trên 40G (Logitech)"
+    },
+    {
+      "label": "Tần số phản hồi",
+      "value": "1000Hz (1ms) — không có 4000/8000Hz"
+    },
     {
       "label": "Kết nối",
       "value": "Không dây LIGHTSPEED 2.4GHz qua receiver USB-A, hoặc cắm dây USB-C; không có Bluetooth"
@@ -47,9 +56,18 @@
       "label": "Nút DPI-Shift",
       "value": "Xoay 180° hoặc tháo ra thay bằng nắp che (Logitech)"
     },
-    { "label": "Con lăn", "value": "Cuộn siêu nhanh (free-spin) / có nấc, nghiêng trái phải" },
-    { "label": "Bộ nhớ onboard", "value": "Có, 5 cấu hình (Logitech)" },
-    { "label": "Kích thước", "value": "131,4 × 79,2 × 41,1 mm (Logitech)" },
+    {
+      "label": "Con lăn",
+      "value": "Cuộn siêu nhanh (free-spin) / có nấc, nghiêng trái phải"
+    },
+    {
+      "label": "Bộ nhớ onboard",
+      "value": "Có, 5 cấu hình (Logitech)"
+    },
+    {
+      "label": "Kích thước",
+      "value": "131,4 × 79,2 × 41,1 mm (Logitech)"
+    },
     {
       "label": "Trọng lượng",
       "value": "102g (đen), 101,5g (trắng) theo Logitech; không có hệ thống tạ"
@@ -62,8 +80,14 @@
       "label": "Sạc",
       "value": "Cổng USB-C; tương thích sạc không dây POWERPLAY (bán riêng)"
     },
-    { "label": "Đèn", "value": "Không có RGB, chỉ có đèn báo trạng thái phía trước" },
-    { "label": "Phần mềm", "value": "Logitech G HUB (Windows 10+, macOS 10.14+)" },
+    {
+      "label": "Đèn",
+      "value": "Không có RGB, chỉ có đèn báo trạng thái phía trước"
+    },
+    {
+      "label": "Phần mềm",
+      "value": "Logitech G HUB (Windows 10+, macOS 10.14+)"
+    },
     {
       "label": "Bảo hành",
       "value": "Thường 24 tháng chính hãng tại nhà bán lẻ Việt Nam (tùy nơi bán)"
@@ -108,7 +132,7 @@
     },
     {
       "title": "So sánh các bản G502: chọn đúng mẫu",
-      "content": "Tên G502 có nhiều phiên bản dễ nhầm, hãy kiểm tra đúng tên khi mua:\n\n- **G502 X** (có dây): cùng thiết kế và switch LIGHTFORCE, nhẹ hơn (khoảng 89g), rẻ nhất trong bộ ba — hợp nếu không cần không dây.\n- **G502 X LIGHTSPEED** (bài này): không dây, 102g, không RGB, pin tới 140 giờ.\n- **G502 X PLUS**: giống bản LIGHTSPEED nhưng thêm 8 vùng RGB LIGHTSYNC, nặng 106g, pin tới 130 giờ khi tắt RGB, đắt hơn khoảng 20 USD. Tom's Guide cho rằng bản LIGHTSPEED đáng mua hơn vì RGB không đáng thêm tiền.\n- **G502 LIGHTSPEED** (đời 2019, thế hệ trước): không dây, 114g, có tạ, sạc micro-USB, switch cơ thường. Chỉ nên mua khi giá giảm sâu.\n\nSo với **Logitech G305 X SUPERLIGHT** đã có trên Zero Reviews: G305 X không dây, đối xứng, 6 nút, chỉ 59g, có Bluetooth và rẻ bằng khoảng một nửa — hợp game thủ FPS tay nhỏ đến trung bình. Nếu muốn chuột siêu nhẹ giá rẻ nhất thì **VXE R1 SE** (khoảng 51–55g) là hướng khác hẳn."
+      "content": "Tên G502 có nhiều phiên bản dễ nhầm, hãy kiểm tra đúng tên khi mua:\n\n- **G502 X** (có dây): cùng thiết kế và switch LIGHTFORCE, nhẹ hơn (khoảng 89g), rẻ nhất trong bộ ba — hợp nếu không cần không dây.\n- **G502 X LIGHTSPEED** (bài này): không dây, 102g, không RGB, pin tới 140 giờ.\n- **G502 X PLUS**: giống bản LIGHTSPEED nhưng thêm 8 vùng RGB LIGHTSYNC, nặng 106g, pin tới 130 giờ khi tắt RGB, đắt hơn khoảng 20 USD. Tom's Guide cho rằng bản LIGHTSPEED đáng mua hơn vì RGB không đáng thêm tiền.\n- **G502 LIGHTSPEED** (đời 2019, thế hệ trước): không dây, 114g, có tạ, sạc micro-USB, switch cơ thường. Chỉ nên mua khi giá giảm sâu.\n\nSo với **Logitech G305 X SUPERLIGHT**: G305 X không dây, đối xứng, 6 nút, chỉ 59g, có Bluetooth và rẻ bằng khoảng một nửa — hợp game thủ FPS tay nhỏ đến trung bình. Nếu muốn chuột siêu nhẹ giá rẻ nhất thì **VXE R1 SE** (khoảng 51–55g) là hướng khác hẳn."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",

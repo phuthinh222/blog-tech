@@ -21,7 +21,10 @@
     "value": 8
   },
   "specs": [
-    { "label": "Mã sản phẩm", "value": "RZ01-04000100-R3U1 (bản đen, Mỹ)" },
+    {
+      "label": "Mã sản phẩm",
+      "value": "RZ01-04000100-R3U1 (bản đen, Mỹ)"
+    },
     {
       "label": "Kiểu dáng",
       "value": "Công thái học, chỉ cho tay phải, có chỗ tựa ngón cái (Razer)"
@@ -46,7 +49,10 @@
       "label": "Con lăn",
       "value": "HyperScroll nghiêng 4 hướng; chuyển nấc/quay tự do bằng điện tử, có chế độ Smart-Reel chỉnh trong Synapse (Razer)"
     },
-    { "label": "Bộ nhớ onboard", "value": "5 profile (Razer)" },
+    {
+      "label": "Bộ nhớ onboard",
+      "value": "5 profile (Razer)"
+    },
     {
       "label": "Kết nối",
       "value": "Chỉ có dây, cáp Razer Speedflex. Không có không dây, không Bluetooth"
@@ -55,17 +61,26 @@
       "label": "Đèn",
       "value": "Razer Chroma RGB 11 vùng, gồm dải đèn viền dưới thân chuột (Razer)"
     },
-    { "label": "Feet", "value": "100% PTFE (Razer)" },
+    {
+      "label": "Feet",
+      "value": "100% PTFE (Razer)"
+    },
     {
       "label": "Kích thước",
       "value": "Dài 130 mm × rộng 75 mm × cao 42,5 mm (Razer)"
     },
-    { "label": "Trọng lượng", "value": "101 g, không tính dây (Razer)" },
+    {
+      "label": "Trọng lượng",
+      "value": "101 g, không tính dây (Razer)"
+    },
     {
       "label": "Phần mềm",
       "value": "Razer Synapse: đổi nút, macro, DPI, đèn, chế độ con lăn; trang Razer không ghi hỗ trợ macOS"
     },
-    { "label": "Bảo hành", "value": "Tới 2 năm theo Razer; tùy khu vực và nơi bán" },
+    {
+      "label": "Bảo hành",
+      "value": "Tới 2 năm theo Razer; tùy khu vực và nơi bán"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 70 USD — 69,99 USD trên Razer Store Mỹ (11/2026); thường được giảm giá tại nhà bán lẻ"
@@ -110,7 +125,7 @@
     },
     {
       "title": "So sánh với Logitech G502 X LIGHTSPEED",
-      "content": "Trên Zero Reviews đã có Logitech G502 X LIGHTSPEED — một chuột nhiều nút khác cho tay phải:\n\n- **Trọng lượng**: gần như bằng nhau — Basilisk V3 101 g, G502 X LIGHTSPEED 102 g (bản đen).\n- **Kết nối**: Basilisk V3 chỉ có dây; G502 X LIGHTSPEED không dây 2.4GHz, pin tới 140 giờ theo Logitech.\n- **Nút và con lăn**: G502 X có 13 điều khiển lập trình và nút DPI-Shift xoay/tháo được; Basilisk V3 có 11 nút và con lăn HyperScroll với Smart-Reel.\n- **Đèn**: Basilisk V3 có RGB 11 vùng; G502 X LIGHTSPEED không có RGB.\n- **Giá**: Basilisk V3 khoảng 70 USD; G502 X LIGHTSPEED niêm yết 159,99 USD trên store Logitech Mỹ.\n\nNếu bạn để chuột cố định trên bàn và muốn tiết kiệm, Basilisk V3 rẻ hơn khoảng một nửa. Nếu cần không dây, G502 X LIGHTSPEED (hoặc Basilisk V3 Pro) hợp hơn. Người chơi FPS thích chuột nhẹ nên xem [Logitech G305 X SUPERLIGHT](/reviews/logitech-g305-x-superlight) hoặc [VXE R1 SE](/reviews/vxe-r1-se)."
+      "content": "Trên Zero Reviews đã có Logitech G502 X LIGHTSPEED — một chuột nhiều nút khác cho tay phải:\n\n- **Trọng lượng**: gần như bằng nhau — Basilisk V3 101 g, G502 X LIGHTSPEED 102 g (bản đen).\n- **Kết nối**: Basilisk V3 chỉ có dây; G502 X LIGHTSPEED không dây 2.4GHz, pin tới 140 giờ theo Logitech.\n- **Nút và con lăn**: G502 X có 13 điều khiển lập trình và nút DPI-Shift xoay/tháo được; Basilisk V3 có 11 nút và con lăn HyperScroll với Smart-Reel.\n- **Đèn**: Basilisk V3 có RGB 11 vùng; G502 X LIGHTSPEED không có RGB.\n- **Giá**: Basilisk V3 khoảng 70 USD; G502 X LIGHTSPEED niêm yết 159,99 USD trên store Logitech Mỹ.\n\nNếu bạn để chuột cố định trên bàn và muốn tiết kiệm, Basilisk V3 rẻ hơn khoảng một nửa. Nếu cần không dây, G502 X LIGHTSPEED (hoặc Basilisk V3 Pro) hợp hơn. Người chơi FPS thích chuột nhẹ nên xem Logitech G305 X SUPERLIGHT hoặc [VXE R1 SE](/reviews/vxe-r1-se)."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
