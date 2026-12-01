@@ -1,0 +1,172 @@
+{
+  "title": "NB SmooVex A5: Is a Mechanical-Spring Monitor Arm for Screens up to 32 Inches More Durable Than Gas?",
+  "summary": "The NB SmooVex A5 is a single monitor arm from North Bayou that swaps the usual gas spring for a mechanical spring. It fits 17–32-inch screens weighing 2–9 kg with VESA 75/100, has a quick-release VESA plate and mounts by clamp or grommet. NB claims 50,000 lift cycles. The trade-offs: a lower load limit than many gas-spring arms at this level, specs that don't fully match across sources, and no independent lab review yet.",
+  "description": "## Who is it for?\n\n- Owners of 22–32-inch VESA 75/100 monitors of moderate weight.\n- Anyone worried about gas-spring arms sagging after a few years.\n- People who want quick installation with a quick-release VESA plate.\n\n## Why consider it?\n\n- Mechanical spring rated for 50,000 lift cycles by NB.\n- Quick-release VESA plate and a tension indicator window.\n- +90°/−25° tilt, ±90° swivel and portrait rotation.",
+  "specs": [
+    { "label": "Type", "value": "Single desk-mounted arm with a mechanical spring (no gas strut)" },
+    { "label": "Model", "value": "NB SmooVex A5 (black: A5-B; silver also available)" },
+    {
+      "label": "Screen size",
+      "value": "17–32 in (North Bayou South Africa, Simplist Desk); the Amazon listing says \"up to 32 inch\""
+    },
+    {
+      "label": "Load capacity",
+      "value": "2–9 kg per North Bayou South Africa; PC Tech Kits notes the Amazon listing gives no load figure"
+    },
+    { "label": "VESA", "value": "75 × 75 and 100 × 100 mm, quick-release plate" },
+    {
+      "label": "Height / reach",
+      "value": "Up to 420 mm high, up to 520 mm of extension, 230 mm pole (North Bayou South Africa)"
+    },
+    {
+      "label": "Adjustment",
+      "value": "Tilt +90° / −25°, swivel ±90°; rotation listed as ±90° on the South African page and ±360° in NB's images"
+    },
+    {
+      "label": "Mounting",
+      "value": "C-clamp or grommet; 20–80 mm desk thickness (North Bayou South Africa)"
+    },
+    {
+      "label": "Spring",
+      "value": "Mechanical spring; NB claims 50,000 lift cycles and 2× the lifespan of gas springs (not independently verified)"
+    },
+    {
+      "label": "Features",
+      "value": "Internal cable management and a tension indicator window (per NB's images)"
+    },
+    { "label": "Colors", "value": "Black, silver" },
+    { "label": "Amazon US ASIN", "value": "B0G523STF2 (black)" },
+    {
+      "label": "Warranty",
+      "value": "Varies by region; Sri Lankan retailer Simplist Desk lists 4 years"
+    },
+    {
+      "label": "Reference price",
+      "value": "We couldn't verify a USD price; check the current price on Amazon (Dec 2026)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the NB SmooVex A5?",
+      "content": "The NB SmooVex A5 is a single monitor arm from **North Bayou (NB)**, the brand known for budget arms like the F80. Its main difference is a **mechanical spring** instead of a **gas spring** — NB pitches it as free from gas leaks and gradual loss of tension.\n\nAccording to North Bayou South Africa, the A5 fits **17–32-inch** screens weighing **2–9 kg**, uses VESA 75/100, reaches up to 420 mm high and 520 mm out, and mounts by clamp or grommet on desks 20–80 mm thick. NB's marketing images also show a quick-release VESA plate, internal cable routing and a tension indicator window.\n\nNote: North Bayou also sells an **A5 Gaming Monitor Arm** for 27–50-inch screens up to 18 kg — **that's a different product**. This review covers the SmooVex A5 for screens up to 32 inches (Amazon US ASIN B0G523STF2)."
+    },
+    {
+      "title": "Mechanical spring vs gas spring",
+      "content": "Most budget arms use a **gas spring**: a pressurized cylinder that supports the monitor's weight. The common complaint is that after a few years the gas can leak, tension drops and the screen slowly sags.\n\nThe SmooVex A5 uses a **mechanical (metal) spring**. NB's images claim **50,000 lift cycles** and **twice the lifespan of gas springs**, with \"no more air leaks, no more loss of tension\". PC Tech Kits also mentions the benefit of avoiding gas leaks and sagging, but notes the brand **doesn't provide lab-style durability proof**.\n\nZero Reviews hasn't used the A5. In principle a mechanical spring should hold up better over time, but real-world quality also depends on the joints and the tension mechanism — something only long-term use can confirm."
+    },
+    {
+      "title": "Load and compatibility",
+      "content": "Check three things before buying:\n\n1. **VESA 75 × 75 or 100 × 100 mm** holes on the back of your monitor.\n2. **Weight without the stand between 2 and 9 kg** (per North Bayou South Africa). For example, the [ASUS TUF Gaming VG259QM5A](/reviews/asus-tuf-gaming-vg259qm5a) weighs 2.9 kg without its stand per ASUS — within range, but close to the minimum, so you'll need a low spring tension.\n3. **Screen size up to 32 inches**. For a 34-inch ultrawide or a large curved monitor, choose a higher-capacity arm such as the A5 Gaming (27–50 inches) or the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) (up to 12 kg).\n\nNote: according to PC Tech Kits, the SmooVex A5's Amazon listing **doesn't state a load capacity**. The 2–9 kg figure comes from North Bayou South Africa (model A5-B). If your monitor is close to 9 kg, ask the seller before ordering."
+    },
+    {
+      "title": "Positioning and installation",
+      "content": "According to North Bayou South Africa and NB's marketing images:\n\n- **Up to 420 mm high** and **520 mm of reach**, with a 230 mm pole — enough to bring the top of the screen to eye level on most desks.\n- **Tilt +90° / −25°** and **swivel ±90°**. Rotation is listed as ±90° on the South African page but ±360° in NB's images — portrait mode works either way.\n- **Quick-release VESA plate**: attach the plate to the monitor first, then click it onto the arm. NB advertises a three-step install.\n- **Tension indicator window** (\"See What You Adjust\") shows the spring setting instead of leaving you to guess.\n- **C-clamp or grommet**, for desks 20–80 mm thick. Desks thinner than 20 mm or made of glass need a reinforcement plate.\n- **Internal cable routing** keeps the desk tidier.\n\nIf you're also installing a [clamp-on desk pegboard](/reviews/clamp-on-desk-pegboard), leave room on the desk edge for both clamps."
+    },
+    {
+      "title": "NB SmooVex A5 vs WALI GSMP001N",
+      "content": "We've also covered the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm), another budget single arm with a gas spring:\n\n- **Mechanism**: the NB A5 uses a mechanical spring; the WALI uses a gas spring (rated for 20,000 cycles by WALI).\n- **Load**: A5 2–9 kg (North Bayou South Africa); WALI up to 12 kg flat and about 9 kg curved, with no published minimum.\n- **Screen size**: A5 up to 32 inches; WALI up to 34 inches.\n- **Features**: the A5 has a quick-release VESA plate and a tension indicator; WALI doesn't list either.\n- **Desk thickness**: A5 20–80 mm; WALI 10–70 mm.\n\nFor heavier monitors or 34-inch screens, the WALI fits better. For a moderately heavy 24–32-inch monitor where spring longevity and easy installation matter most, the NB SmooVex A5 is worth considering."
+    },
+    {
+      "title": "Who should buy it and who shouldn't?",
+      "content": "**Buy it if:**\n\n- Your monitor is 22–32 inches, VESA 75/100 and weighs 3–8 kg without the stand.\n- You're worried about gas springs leaking after a few years and want a mechanical spring.\n- You want quick installation with a quick-release plate and a visible tension setting.\n- Your desk is 20–80 mm thick with a solid edge or cable hole.\n\n**Skip it if:**\n\n- You have a 34-inch or larger ultrawide, or a monitor over 9 kg.\n- Your desk is thinner than 20 mm and can't be reinforced.\n- You need two monitors (NB sells a separate dual version) or a laptop tray.\n- You want to buy based on independent lab testing — there isn't any yet."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews **has not used** the NB SmooVex A5. This review is compiled from:\n\n- North Bayou South Africa's product page (northbayou.co.za, model A5-B): screen size, load, VESA, adjustment, height, reach and desk thickness.\n- NB's marketing images (via Sri Lankan retailer Simplist Desk): 50,000-cycle spring, quick-release VESA plate, tension indicator and cable management.\n- PC Tech Kits' review (Aug 2026): adjustment ranges and the note that the Amazon listing lacks a load rating. That site uses Amazon affiliate links — used for context only.\n- The Amazon US listing (ASIN B0G523STF2).\n\nInformation current as of December 2026. Photos are NB marketing images from Simplist Desk's listing (Sri Lanka), because we couldn't find an official international product page with images for this model."
+    },
+    {
+      "title": "Should you buy the NB SmooVex A5?",
+      "content": "If your monitor is 22–32 inches and moderately heavy, and you want an arm with a mechanical spring, a quick-release VESA plate and a visible tension setting, the NB SmooVex A5 is worth considering — especially if you've had a gas-spring arm sag after a few years.\n\nThe trade-offs are a 9 kg maximum, a 32-inch limit, specs that don't fully match across sources and a 50,000-cycle claim that hasn't been independently verified. Our 7.8/10 score is an editorial judgment based on published specs and the sources above, not our own measurements. For heavy or 34-inch monitors, look at the WALI GSMP001N."
+    }
+  ],
+  "pros": [
+    "Mechanical spring with no gas to leak — NB claims 50,000 lift cycles and twice the lifespan of gas springs.",
+    "Quick-release VESA plate: attach it to the monitor, then click it onto the arm, which makes solo installation easier.",
+    "Tension indicator window helps you match the spring to your monitor without guessing.",
+    "+90°/−25° tilt, ±90° swivel and portrait rotation.",
+    "Internal cable routing, plus clamp or grommet mounting for 20–80 mm desks.",
+    "Black and silver options, with a cleaner design than older budget gas-spring arms."
+  ],
+  "cons": [
+    "9 kg maximum per North Bayou South Africa — lower than the WALI GSMP001N (12 kg) and not ideal for large curved screens.",
+    "Supports screens up to 32 inches, not 34-inch or larger ultrawides.",
+    "Inconsistent specs: rotation is listed as ±90° or ±360°, and the Amazon listing gives no load rating.",
+    "The 50,000-cycle figure is the manufacturer's; there's no independent lab review.",
+    "Desks thinner than 20 mm fall outside the published clamp range.",
+    "No clearly published USD price to compare; Amazon pricing changes over time."
+  ],
+  "buying_advice": "Mechanical-spring arm for 22–32-inch monitors",
+  "faq": [
+    {
+      "question": "How much weight can the NB SmooVex A5 hold?",
+      "answer": "North Bayou South Africa lists 2–9 kg for 17–32-inch screens. The Amazon listing doesn't give a load rating, so if your monitor is close to 9 kg, ask the seller first."
+    },
+    {
+      "question": "Is a mechanical spring better than a gas spring?",
+      "answer": "In principle, a mechanical spring can't leak gas, so it's less likely to lose tension over time. NB claims 50,000 lift cycles and twice the lifespan of gas springs, but those are manufacturer figures without independent verification."
+    },
+    {
+      "question": "Is the SmooVex A5 the same as the North Bayou A5 Gaming Monitor Arm?",
+      "answer": "No. The A5 Gaming is a different model for 27–50-inch screens up to 18 kg. The SmooVex A5 in this review is for 17–32-inch screens weighing 2–9 kg."
+    },
+    {
+      "question": "Does it work with the ASUS TUF VG259QM5A?",
+      "answer": "Yes. The VG259QM5A uses VESA 100 and weighs 2.9 kg without its stand per ASUS, within the 2–9 kg range. Because that's close to the minimum, set the spring tension low so the screen stays put."
+    },
+    {
+      "question": "How thick can my desk be?",
+      "answer": "According to North Bayou South Africa, the clamp and grommet support desks 20–80 mm thick. Thinner or glass desks need a reinforcement plate."
+    },
+    {
+      "question": "NB SmooVex A5 or WALI GSMP001N?",
+      "answer": "The WALI holds more (up to 12 kg) and fits screens up to 34 inches, but uses a gas spring. The NB A5 uses a mechanical spring and adds a quick-release VESA plate and tension indicator, which suits moderately heavy 22–32-inch monitors."
+    }
+  ],
+  "seo_title": "NB SmooVex A5 Review: Mechanical Spring Monitor Arm Worth It?",
+  "seo_description": "NB SmooVex A5 monitor arm: mechanical spring, 17–32-inch screens, 2–9 kg, VESA 75/100, quick-release plate. Pros, cons, vs WALI GSMP001N and who should buy.",
+  "verdict_summary": "A North Bayou single monitor arm with a mechanical spring for 17–32-inch screens weighing 2–9 kg, with VESA 75/100, a quick-release plate and a tension indicator. It's built for long-term durability, but its load limit is lower than gas-spring rivals and there's no independent review yet.",
+  "extras": {
+    "productName": "NB SmooVex Monitor Arm Model A5",
+    "regionalNote": "Sold as the NB (North Bayou) SmooVex A5; the black version is coded A5-B in some regions. Don't confuse it with North Bayou's A5 Gaming Monitor Arm for 27–50-inch screens. Warranty varies by region; check your local retailer.",
+    "bestFor": [
+      "22–32-inch VESA 75/100 monitors of moderate weight",
+      "Buyers worried about gas-spring sag",
+      "Quick installation with a quick-release VESA plate"
+    ],
+    "notFor": [
+      "34-inch or larger ultrawides",
+      "Monitors heavier than 9 kg",
+      "Desks thinner than 20 mm"
+    ],
+    "alternatives": [
+      {
+        "name": "WALI GSMP001N",
+        "slug": "wali-gsmp001n-monitor-arm",
+        "note": "Gas-spring arm with a higher 12 kg limit and support for screens up to 34 inches."
+      },
+      {
+        "name": "ASUS TUF Gaming VG259QM5A",
+        "slug": "asus-tuf-gaming-vg259qm5a",
+        "note": "A tilt-only 240Hz monitor (2.9 kg without stand, VESA 100) that an arm can upgrade."
+      },
+      {
+        "name": "North Bayou A5 Gaming Monitor Arm",
+        "note": "A different, larger model for 27–50-inch screens up to 18 kg."
+      }
+    ],
+    "sources": [
+      {
+        "label": "North Bayou South Africa — Mechanical Spring Monitor Arm for 17–32\" screens (A5-B)",
+        "url": "https://www.northbayou.co.za/product/mechanical-spring-monitor-arm-for-17-32-screens-a5-b/"
+      },
+      {
+        "label": "Simplist Desk — NB SmooVex A5 listing",
+        "url": "https://desk.simplist.lk/product/nb-a5-ergonomic-monitor-arm/"
+      },
+      {
+        "label": "PC Tech Kits — NB SmooVex monitor mount review (Aug 2026)",
+        "url": "https://pctechkits.com/nb-smoovex-monitor-mount-review/"
+      }
+    ]
+  }
+}

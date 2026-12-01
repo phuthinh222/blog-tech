@@ -1,0 +1,159 @@
+{
+  "title": "NB SmooVex A5：支持 32 英寸的机械弹簧显示器支架比气弹簧更耐用吗？",
+  "summary": "NB SmooVex A5 是 North Bayou 推出的单屏显示器支架，用机械弹簧取代常见的气弹簧。它支持 17–32 英寸、2–9 公斤的显示器，VESA 75/100，带快拆 VESA 板，可夹桌或穿孔安装。NB 宣称弹簧可升降 50,000 次。不过它的承重上限低于很多同级气弹簧支架，各来源参数不完全一致，也还没有独立实测评测。",
+  "description": "## 适合谁？\n\n- 22–32 英寸、VESA 75/100、重量中等的显示器用户。\n- 担心气弹簧支架用几年后下沉的用户。\n- 想用快拆 VESA 板快速安装的用户。\n\n## 为什么值得考虑？\n\n- NB 标称机械弹簧可升降 50,000 次。\n- 快拆 VESA 板和弹簧力度显示窗。\n- 俯仰 +90°/−25°、水平摆动 ±90°，可竖屏。",
+  "specs": [
+    { "label": "类型", "value": "桌面单屏支架，机械弹簧（非气弹簧）" },
+    { "label": "型号", "value": "NB SmooVex A5（黑色：A5-B；另有银色）" },
+    {
+      "label": "屏幕尺寸",
+      "value": "17–32 英寸（North Bayou 南非、Simplist Desk）；亚马逊商品页写\"最大 32 英寸\""
+    },
+    {
+      "label": "承重",
+      "value": "据 North Bayou 南非页面为 2–9 公斤；PC Tech Kits 指出亚马逊商品页未写承重"
+    },
+    { "label": "VESA", "value": "75 × 75 和 100 × 100 mm，快拆 VESA 板" },
+    {
+      "label": "高度 / 前伸",
+      "value": "最高 420 mm，最大前伸 520 mm，立杆高 230 mm（North Bayou 南非）"
+    },
+    {
+      "label": "调节",
+      "value": "俯仰 +90° / −25°，水平摆动 ±90°；屏幕旋转南非页面写 ±90°，NB 宣传图写 ±360°"
+    },
+    { "label": "安装", "value": "C 型夹或穿孔底座；桌板厚 20–80 mm（North Bayou 南非）" },
+    {
+      "label": "弹簧",
+      "value": "机械弹簧；NB 宣称升降 50,000 次、寿命为气弹簧的 2 倍（未经独立验证）"
+    },
+    { "label": "功能", "value": "内置理线和弹簧力度显示窗（据 NB 宣传图）" },
+    { "label": "颜色", "value": "黑色、银色" },
+    { "label": "美国亚马逊 ASIN", "value": "B0G523STF2（黑色）" },
+    { "label": "保修", "value": "因地区而异；斯里兰卡零售商 Simplist Desk 标注 4 年" },
+    {
+      "label": "参考价格",
+      "value": "未能核实美元价格；请在亚马逊查看当前价格（2026 年 12 月）"
+    }
+  ],
+  "sections": [
+    {
+      "title": "NB SmooVex A5 是什么显示器支架？",
+      "content": "NB SmooVex A5 是 **North Bayou（NB）** 推出的单屏显示器支架，NB 以 F80 等平价支架闻名。它最大的不同是用**机械弹簧**取代**气弹簧**——NB 宣传其不会漏气、也不会逐渐失去支撑力。\n\n据 North Bayou 南非页面，A5 支持 **17–32 英寸**、**2–9 公斤**的显示器，VESA 75/100，最高 420 mm、前伸 520 mm，可夹桌或穿孔安装，适用 20–80 mm 厚的桌板。NB 宣传图还展示了快拆 VESA 板、内置理线和弹簧力度显示窗。\n\n注意：North Bayou 另有一款 **A5 Gaming Monitor Arm**，适用 27–50 英寸、最高 18 公斤——**是不同的产品**。本文介绍的是最大 32 英寸的 SmooVex A5（美国亚马逊 ASIN B0G523STF2）。"
+    },
+    {
+      "title": "机械弹簧和气弹簧有什么区别？",
+      "content": "大多数平价支架使用**气弹簧**：用一个加压气缸支撑显示器重量。常见问题是用了几年后可能漏气，支撑力下降，屏幕慢慢下沉。\n\nSmooVex A5 使用**机械（金属）弹簧**。NB 宣传图声称可**升降 50,000 次**、**寿命为气弹簧的 2 倍**，\"不再漏气，不再失去张力\"。PC Tech Kits 也提到了避免漏气和下沉的优点，但指出厂商**没有提供实验室级别的耐久性证明**。\n\nZero Reviews 没有实际使用过 A5。理论上机械弹簧随时间更耐用，但实际品质还取决于关节和弹簧力度调节机构——这只有长期使用才能确认。"
+    },
+    {
+      "title": "承重与兼容性",
+      "content": "购买前检查三点：\n\n1. 显示器背面有 **VESA 75 × 75 或 100 × 100 mm** 孔。\n2. **不含底座重量在 2–9 公斤之间**（据 North Bayou 南非）。例如，据华硕，[华硕 TUF Gaming VG259QM5A](/reviews/asus-tuf-gaming-vg259qm5a) 不含底座重 2.9 公斤——在范围内，但接近下限，需要把弹簧力调小。\n3. **屏幕最大 32 英寸**。34 英寸带鱼屏或大尺寸曲面屏，请选择承重更高的支架，如 A5 Gaming（27–50 英寸）或 [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm)（最高 12 公斤）。\n\n注意：据 PC Tech Kits，SmooVex A5 的亚马逊商品页**没有写承重**。2–9 公斤来自 North Bayou 南非页面（型号 A5-B）。如果显示器接近 9 公斤，下单前请先询问卖家。"
+    },
+    {
+      "title": "调整位置与安装",
+      "content": "据 North Bayou 南非页面和 NB 宣传图：\n\n- **最高 420 mm**、**前伸 520 mm**，立杆高 230 mm——大多数桌子上都能把屏幕上沿调到与视线平齐。\n- **俯仰 +90° / −25°**，**水平摆动 ±90°**。屏幕旋转在南非页面写 ±90°，宣传图写 ±360°——两者都能竖屏。\n- **快拆 VESA 板**：先把 VESA 板装到显示器上，再卡到支架上锁定。NB 宣传三步完成安装。\n- **弹簧力度显示窗**（\"See What You Adjust\"）能看到当前力度设置，不用靠猜。\n- **C 型夹或穿孔底座**，适用 20–80 mm 厚的桌板。薄于 20 mm 或玻璃桌面需要加固板。\n- **内置理线**让桌面更整洁。\n\n如果你还要安装[夹桌洞洞板](/reviews/clamp-on-desk-pegboard)，请在桌边为两个夹具都留出空间。"
+    },
+    {
+      "title": "NB SmooVex A5 对比 WALI GSMP001N",
+      "content": "我们也评测过 [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm)，另一款平价单屏气弹簧支架：\n\n- **机构**：NB A5 用机械弹簧；WALI 用气弹簧（WALI 标称测试 20,000 次）。\n- **承重**：A5 2–9 公斤（North Bayou 南非）；WALI 平面屏最大 12 公斤、曲面屏约 9 公斤，未公布最小承重。\n- **屏幕尺寸**：A5 最大 32 英寸；WALI 最大 34 英寸。\n- **功能**：A5 有快拆 VESA 板和力度显示窗；WALI 未标注这两项。\n- **桌板厚度**：A5 20–80 mm；WALI 10–70 mm。\n\n显示器较重或是 34 英寸时，WALI 更合适。如果是重量中等的 24–32 英寸显示器，并且更看重弹簧寿命和安装便利，NB SmooVex A5 值得考虑。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合购买：**\n\n- 显示器 22–32 英寸、VESA 75/100，不含底座 3–8 公斤。\n- 担心气弹簧几年后漏气，想要机械弹簧。\n- 想用快拆板和可视力度设置快速安装。\n- 桌板厚 20–80 mm，桌边结实或有走线孔。\n\n**不适合购买：**\n\n- 34 英寸及以上带鱼屏，或显示器超过 9 公斤。\n- 桌板薄于 20 mm 且无法加固。\n- 需要双屏（NB 另有双屏版本）或笔记本托盘。\n- 想根据独立实测评测购买——目前还没有。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **没有实际使用过** NB SmooVex A5。本文综合了以下来源：\n\n- North Bayou 南非产品页（northbayou.co.za，型号 A5-B）：屏幕尺寸、承重、VESA、调节、高度、前伸和桌板厚度。\n- NB 宣传图（来自斯里兰卡零售商 Simplist Desk）：50,000 次弹簧、快拆 VESA 板、力度显示窗和理线。\n- PC Tech Kits 评测（2026 年 8 月）：调节范围，以及亚马逊商品页缺少承重的说明。该网站使用亚马逊联盟链接——仅作参考。\n- 美国亚马逊商品页（ASIN B0G523STF2）。\n\n信息更新于 2026 年 12 月。文中图片为 NB 宣传图，来自 Simplist Desk（斯里兰卡）的商品页，因为我们没有找到该型号带图片的官方国际产品页。"
+    },
+    {
+      "title": "NB SmooVex A5 值得买吗？",
+      "content": "如果你的显示器是 22–32 英寸、重量中等，又想要一款带机械弹簧、快拆 VESA 板和可视力度设置的支架，NB SmooVex A5 值得考虑——尤其是用过几年后下沉的气弹簧支架的人。\n\n缺点是最大 9 公斤、只到 32 英寸、各来源参数不完全一致，50,000 次的说法也未经独立验证。因此 7.8/10 的评分是基于公布参数和上述来源的编辑判断，并非我们的实测结果。较重或 34 英寸的显示器请看 WALI GSMP001N。"
+    }
+  ],
+  "pros": [
+    "机械弹簧不会漏气——NB 宣称升降 50,000 次、寿命为气弹簧的 2 倍。",
+    "快拆 VESA 板：先装到显示器上再卡到支架上，一个人安装更容易。",
+    "弹簧力度显示窗，按显示器调节力度不用猜。",
+    "俯仰 +90°/−25°、水平摆动 ±90°，可竖屏。",
+    "内置理线，可夹桌或穿孔安装，适用 20–80 mm 桌板。",
+    "有黑色和银色，设计比老式平价气弹簧支架更简洁。"
+  ],
+  "cons": [
+    "据 North Bayou 南非最大 9 公斤——低于 WALI GSMP001N（12 公斤），不适合大尺寸曲面屏。",
+    "最大支持 32 英寸，不适合 34 英寸及以上带鱼屏。",
+    "参数不一致：屏幕旋转写 ±90° 或 ±360°，亚马逊商品页没有承重。",
+    "50,000 次是厂商数据，没有独立实测评测。",
+    "薄于 20 mm 的桌板不在公布的夹持范围内。",
+    "没有明确公布的美元价格可供比较；亚马逊价格随时变化。"
+  ],
+  "buying_advice": "适合 22–32 英寸显示器的机械弹簧支架",
+  "faq": [
+    {
+      "question": "NB SmooVex A5 能承重多少？",
+      "answer": "North Bayou 南非标注 17–32 英寸屏幕 2–9 公斤。亚马逊商品页没有写承重，如果显示器接近 9 公斤，请先询问卖家。"
+    },
+    {
+      "question": "机械弹簧比气弹簧好吗？",
+      "answer": "原理上机械弹簧不会漏气，随时间失去支撑力的可能性更小。NB 宣称升降 50,000 次、寿命为气弹簧的 2 倍，但这些是厂商数据，未经独立验证。"
+    },
+    {
+      "question": "SmooVex A5 和 North Bayou A5 Gaming Monitor Arm 是同一款吗？",
+      "answer": "不是。A5 Gaming 是另一款，适用 27–50 英寸、最高 18 公斤。本文的 SmooVex A5 适用 17–32 英寸、2–9 公斤。"
+    },
+    {
+      "question": "能用于华硕 TUF VG259QM5A 吗？",
+      "answer": "可以。据华硕，VG259QM5A 采用 VESA 100、不含底座重 2.9 公斤，在 2–9 公斤范围内。由于接近下限，请把弹簧力调小，让屏幕停稳。"
+    },
+    {
+      "question": "桌板多厚可以安装？",
+      "answer": "据 North Bayou 南非，夹具和穿孔底座支持 20–80 mm 厚的桌板。更薄或玻璃桌面需要加固板。"
+    },
+    {
+      "question": "NB SmooVex A5 还是 WALI GSMP001N？",
+      "answer": "WALI 承重更高（最高 12 公斤），支持最大 34 英寸，但用的是气弹簧。NB A5 用机械弹簧，并带快拆 VESA 板和力度显示窗，适合重量中等的 22–32 英寸显示器。"
+    }
+  ],
+  "seo_title": "NB SmooVex A5 评测：机械弹簧显示器支架值得买吗？",
+  "seo_description": "NB SmooVex A5 显示器支架：机械弹簧、17–32 英寸、2–9 公斤、VESA 75/100、快拆板。优缺点、对比 WALI GSMP001N 和适合人群。",
+  "verdict_summary": "North Bayou 推出的机械弹簧单屏显示器支架，适用 17–32 英寸、2–9 公斤，VESA 75/100，带快拆板和力度显示窗。主打长期耐用，但承重上限低于同级气弹簧产品，也还没有独立评测。",
+  "extras": {
+    "productName": "NB SmooVex Monitor Arm Model A5",
+    "regionalNote": "以 NB（North Bayou）SmooVex A5 名称销售；黑色版在部分地区编号为 A5-B。不要与 North Bayou 适用 27–50 英寸的 A5 Gaming Monitor Arm 混淆。保修因地区而异，请向当地卖家确认。",
+    "bestFor": [
+      "重量中等的 22–32 英寸 VESA 75/100 显示器",
+      "担心气弹簧下沉的用户",
+      "用快拆 VESA 板快速安装"
+    ],
+    "notFor": ["34 英寸及以上带鱼屏", "超过 9 公斤的显示器", "薄于 20 mm 的桌板"],
+    "alternatives": [
+      {
+        "name": "WALI GSMP001N",
+        "slug": "wali-gsmp001n-monitor-arm",
+        "note": "气弹簧支架，承重更高（12 公斤），支持最大 34 英寸。"
+      },
+      {
+        "name": "华硕 TUF Gaming VG259QM5A",
+        "slug": "asus-tuf-gaming-vg259qm5a",
+        "note": "仅能俯仰的 240Hz 显示器（不含底座 2.9 公斤，VESA 100），加装支架可升级。"
+      },
+      {
+        "name": "North Bayou A5 Gaming Monitor Arm",
+        "note": "另一款更大的型号，适用 27–50 英寸、最高 18 公斤。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "North Bayou 南非 — 17–32 英寸机械弹簧显示器支架（A5-B）",
+        "url": "https://www.northbayou.co.za/product/mechanical-spring-monitor-arm-for-17-32-screens-a5-b/"
+      },
+      {
+        "label": "Simplist Desk — NB SmooVex A5 商品页",
+        "url": "https://desk.simplist.lk/product/nb-a5-ergonomic-monitor-arm/"
+      },
+      {
+        "label": "PC Tech Kits — NB SmooVex 显示器支架评测（2026 年 8 月）",
+        "url": "https://pctechkits.com/nb-smoovex-monitor-mount-review/"
+      }
+    ]
+  }
+}

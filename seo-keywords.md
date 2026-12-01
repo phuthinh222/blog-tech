@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (17 bài)
+## 3. Bài review (18 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -46,6 +46,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `microlab-m105`                | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
 | `asus-tuf-gaming-vg259qm5a`    | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                              | đánh giá asus vg259qm5a             | Thấp–TB               |
 | `wali-gsmp001n-monitor-arm`    | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                            | đánh giá arm màn hình wali          | Thấp                  |
+| `nb-smoovex-a5-monitor-arm`    | nb smoovex a5 review              | north bayou a5 monitor arm, mechanical spring monitor arm, smoovex vs gas spring, nb a5 vs wali                         | đánh giá arm màn hình nb smoovex a5 | Thấp                  |
 | `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)    | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301    | Thấp (brand chỉ ở VN) |
 | `clamp-on-desk-pegboard`       | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
 
