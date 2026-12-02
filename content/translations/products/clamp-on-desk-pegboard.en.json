@@ -59,11 +59,11 @@
     },
     {
       "title": "Planning the desk: monitor, arm and lighting",
-      "content": "A clamp-on pegboard occupies exactly the zone that other desk-setup accessories want too:\n\n- **Clamp-mounted monitor arms** such as the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) also grab the back edge. Put the arm off to one side and the pegboard on the other, and measure that the edge is long enough for both. On gas-spring arms the lower arm swivels around its base — MyByWays noted this on a North Bayou arm — and can sweep things off the desk, so keep pegboard shelves out of that arc.\n- **Desk depth:** a board standing behind the monitor pushes the screen toward you. On a 60 cm-deep desk with a 27-inch monitor such as the VSP IP2705F, viewing distance can get uncomfortably short; 70–80 cm desks are more forgiving.\n- **Monitor light bars with a rear RGB strip,** such as the Sidohome SG301, will light up the pegboard instead of the wall. A white board reflects that light well, but items hanging on it cast shadows, so keep the area directly behind the monitor clear.\n- **A PC on the desk:** don't stand the board right against the case's intake or exhaust."
+      "content": "A clamp-on pegboard occupies exactly the zone that other desk-setup accessories want too:\n\n- **Clamp-mounted monitor arms** such as the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) also grab the back edge. Put the arm off to one side and the pegboard on the other, and measure that the edge is long enough for both. On gas-spring arms the lower arm swivels around its base — MyByWays noted this on a North Bayou arm — and can sweep things off the desk, so keep pegboard shelves out of that arc.\n- **Desk depth:** a board standing behind the monitor pushes the screen toward you. On a 60 cm-deep desk with a 27-inch monitor such as the VSP IP2705F, viewing distance can get uncomfortably short; 70–80 cm desks are more forgiving.\n- **Monitor light bars** such as the [Quntis ScreenLinear Pro](/reviews/quntis-screenlinear-monitor-light-bar) only light the desk in front, so the pegboard doesn't get in their way. Bars with a rear backlight will light up the pegboard instead of the wall, and items hanging on it cast shadows, so keep the area directly behind the monitor clear.\n- **A PC on the desk:** don't stand the board right against the case's intake or exhaust."
     },
     {
       "title": "Bundles, branded systems and related gear on this site",
-      "content": "**Within one listing:** bundles differ in panel count, size and — critically — **whether the clamps are included**. Read the bundle name carefully; some options are just the board, others just the accessory set.\n\n**Against branded systems:**\n\n- **IKEA SKÅDIS + SKÅDIS connector:** round-hole boards with a very wide accessory range, and a desk clamp with a published thickness limit (5 cm), sold separately as a pair. On the downside, several buyer reviews on IKEA's page mention missing screws or holes in the clamp arm that don't line up with the board.\n- **Mount-It clamp-on pegboard:** steel, with a published clamp range; costs more than unbranded boards.\n- **Unbranded board (this review):** cheap, with plenty of color and size options, but you have to ask the seller about material, load and hole spacing.\n\n**Against other desk-setup reviews on Zero Reviews:** if the main goal is **freeing desk space**, a monitor arm such as the WALI GSMP001N usually wins more area, because it lifts the monitor's whole stand off the desk; a pegboard then adds room for small items. If the goal is **lighting and atmosphere**, the Sidohome SG301 monitor light is another inexpensive upgrade — and all three can coexist if you lay them out as described above."
+      "content": "**Within one listing:** bundles differ in panel count, size and — critically — **whether the clamps are included**. Read the bundle name carefully; some options are just the board, others just the accessory set.\n\n**Against branded systems:**\n\n- **IKEA SKÅDIS + SKÅDIS connector:** round-hole boards with a very wide accessory range, and a desk clamp with a published thickness limit (5 cm), sold separately as a pair. On the downside, several buyer reviews on IKEA's page mention missing screws or holes in the clamp arm that don't line up with the board.\n- **Mount-It clamp-on pegboard:** steel, with a published clamp range; costs more than unbranded boards.\n- **Unbranded board (this review):** cheap, with plenty of color and size options, but you have to ask the seller about material, load and hole spacing.\n\n**Against other desk-setup reviews on Zero Reviews:** if the main goal is **freeing desk space**, a monitor arm such as the WALI GSMP001N usually wins more area, because it lifts the monitor's whole stand off the desk; a pegboard then adds room for small items. If the goal is **lighting and atmosphere**, the Quntis ScreenLinear Pro monitor light bar is another sensible upgrade — and all three can coexist if you lay them out as described above."
     },
     {
       "title": "Who should buy it — and who shouldn't",
@@ -117,8 +117,8 @@
       "answer": "Not reliably. SKÅDIS uses round holes with its own spacing, while this board uses slots and doesn't publish a hole pattern. Buy accessories from the same seller."
     },
     {
-      "question": "Can I put it behind a monitor with an RGB light bar like the Sidohome SG301?",
-      "answer": "Yes — the RGB strip will light the white board instead of the wall. Keep the area directly behind the monitor clear to avoid shadows from hanging items."
+      "question": "Can I use it with a monitor light bar like the Quntis ScreenLinear Pro?",
+      "answer": "Yes. The light bar clips to the top of the monitor and only lights the desk in front, so a pegboard behind it doesn't interfere. Keep the top shelf below the bar so it doesn't get in the way when you angle the light."
     }
   ],
   "seo_title": "Clamp-On Desk Pegboard Review: Clamp Range, Load & Fit",
@@ -154,9 +154,9 @@
         "note": "Frees more desk space by lifting the monitor — plan room for both clamps."
       },
       {
-        "name": "Sidohome SG301 monitor light",
-        "slug": "sidohome-sg301-monitor-light",
-        "note": "Budget light bar whose rear RGB strip will shine onto the pegboard."
+        "name": "Quntis ScreenLinear Pro monitor light bar",
+        "slug": "quntis-screenlinear-monitor-light-bar",
+        "note": "Auto-dimming light bar that clips to the monitor and lights the desk in front of the pegboard."
       }
     ],
     "sources": [

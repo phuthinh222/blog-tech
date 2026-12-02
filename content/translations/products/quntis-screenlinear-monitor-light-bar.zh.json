@@ -1,0 +1,185 @@
+{
+  "title": "Quntis ScreenLinear Pro：自动调光、带遥控器、CRI 98 的屏幕挂灯",
+  "summary": "Quntis ScreenLinear Pro（Quntis 官方商店称 Focus Dual-Control 41 cm）是一款非对称照明的屏幕挂灯，据 Quntis 介绍，配备环境光传感器自动调光、无线圆盘遥控器加触控按键，色温 3000–6500K，CRI > 98，标价约 53–56 美元。不过亚马逊页面把多个名称相近的版本放在一起，Quntis 各页面的部分参数也不一致。",
+  "description": "## 适合谁？\n\n- 晚上使用 17–27 英寸平面显示器工作、学习或玩游戏的用户。\n- 想用挂灯取代台灯、让桌面更整洁的用户。\n- 喜欢桌面遥控器和自动调光的用户。\n\n## 为什么值得考虑？\n\n- 非对称光学设计，照亮桌面而不在屏幕上反光（Quntis）。\n- 环境光自动调光，3000–6500K、5–100% 无级调节。\n- Quntis 标称 CRI > 98，并列出蓝光与频闪认证。",
+  "specs": [
+    { "label": "类型", "value": "屏幕挂灯，45° 非对称光学设计（Quntis）" },
+    {
+      "label": "本文版本",
+      "value": "ScreenLinear Pro 灰色（Quntis 商店：Focus Dual-Control 41 cm Grey，型号 LI-HY-2213-GY）；白色版 LI-HY-2213-WT"
+    },
+    {
+      "label": "长度 / 材质",
+      "value": "41 cm（16.1 英寸），铝合金 + ABS（Quntis）。亚马逊页面写宽 15.7 英寸——来源不一致"
+    },
+    {
+      "label": "适配显示器",
+      "value": "17–27 英寸平面屏，屏幕顶边厚度 0.3–7 cm，三折铰链夹（Quntis）"
+    },
+    { "label": "控制方式", "value": "灯体触控按键 + 无线圆盘遥控器（2 节 AAA 电池）" },
+    { "label": "亮度 / 色温", "value": "5–100%，3000–6500K，无级调节（Quntis）" },
+    {
+      "label": "自动调光",
+      "value": "环境光传感器；目标照度亚马逊写 900 lux，Quntis 商店图片写 700 lux——来源不一致"
+    },
+    {
+      "label": "LED / CRI / 光通量",
+      "value": "78 颗 3014 LED（39 冷光 + 39 暖光），CRI > 98，255 lm ±10%（Quntis）"
+    },
+    { "label": "定时", "value": "2 小时自动关闭（长按电源键）" },
+    {
+      "label": "供电",
+      "value": "USB-C 5V/1A，约 5 W；Quntis 称附 1.5 m 直角线——亚马逊页面写 6.5 英尺"
+    },
+    {
+      "label": "认证（据 Quntis）",
+      "value": "IEC 62471、IEC/TR 62778（蓝光）、IEEE 1789（频闪）"
+    },
+    { "label": "不具备", "value": "背光/RGB、内置电池、人体感应、附带摄像头支架" },
+    { "label": "亚马逊美国 ASIN", "value": "B08DKQ3JG1（款式：ScreenLinear Pro Gray）" },
+    {
+      "label": "保修",
+      "value": "亚马逊页面写 Quntis 提供\"1 年产品质量支持\"。因地区和零售商而异"
+    },
+    {
+      "label": "参考价格",
+      "value": "约 53–56 美元——Quntis 美国商店灰色 55.99 美元 / 白色 52.99 美元（2026 年 12 月）；亚马逊实时价格请点击按钮查看"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quntis ScreenLinear Pro 是什么？",
+      "content": "Quntis ScreenLinear Pro 是一根架在显示器顶部的 LED 灯条，把光线斜向照到键盘和桌面上。Quntis 专做台灯和屏幕挂灯，主要通过亚马逊和自家美国商店销售。\n\n本文介绍的是**带遥控器的灰色版**。在亚马逊美国，它的款式名为 **ScreenLinear Pro Gray**（ASIN B08DKQ3JG1）；在 Quntis 商店则叫 **Monitor Light Bar Focus Dual-Control 41 cm Grey**，两个页面使用相同的产品图。据 Quntis 介绍，灯长 41 cm，带环境光自动调光、圆盘遥控器和触控按键，色温 3000–6500K，CRI > 98。2026 年 12 月 Quntis 标价 55.99 美元（白色版 52.99 美元）。\n\n本文取代我们此前的 Sidohome SG301 评测：Quntis 公布的参数和认证更清楚，增加了自动调光，并在美国正式销售。"
+    },
+    {
+      "title": "光线质量：防眩光、CRI 与亮度",
+      "content": "屏幕挂灯的核心是**非对称光学设计**。Quntis 称其透镜以 45° 角把光投向桌面，照亮键盘前方区域，同时不在屏幕上形成反光。这也是选择挂灯而不是在显示器旁放台灯的主要原因。\n\n据 Quntis：\n\n- **78 颗 3014 LED**（39 冷白 + 39 暖光），**CRI > 98**，光通量 **255 lm ±10%**。\n- 通过 **IEC 62471**（光生物安全）、**IEC/TR 62778**（蓝光危害）和 **IEEE 1789**（频闪）认证。\n- 商店图片显示桌面不同距离的照度约为 832 / 657 / 440 lux。\n\nCRI > 98 在这一品类中属于较高水平，适合纸上画图或需要分辨桌上物品颜色的人——但这是厂商数据，并非我们测量。255 lm 的光通量也说明它是**工作区照明**，不能替代房间主灯。"
+    },
+    {
+      "title": "自动调光、遥控器与定时",
+      "content": "此版本配有**环境光传感器**：开启自动模式后，灯会调节亮度让桌面保持在稳定水平。目标值并不统一——亚马逊页面写 **900 lux**，Quntis 商店图片写 **700 lux**。无论哪个数字，实际好处是天色变暗时不用频繁手动调节。\n\n有两种控制方式：\n\n- **灯体触控按键**——灯在手边时很方便。\n- **无线圆盘遥控器**（2 节 AAA）放在桌上，可开关、调亮度、调色温和开启自动模式。根据 Quntis 的说明图，长按电源键 3 秒开启 **2 小时自动关闭**。\n\n灯会**记住上次的亮度和色温**。没有 App、没有 Wi-Fi/蓝牙，也没有人体感应（Quntis 把这一功能留给更贵的 Radar 系列）。"
+    },
+    {
+      "title": "安装、显示器兼容与摄像头",
+      "content": "灯通过带配重的**三折铰链夹**架在显示器上，无需粘贴或打孔。Quntis 商店写明此版本适用于 **17–27 英寸平面显示器**，屏幕顶边厚度 **0.3–7 cm**。亚马逊页面的对比表则把类似的 ScreenLinear 型号标为支持曲面屏——由于来源不一致，曲率较大的曲面屏或带鱼屏用户请选择名称中带 \"Curved\" 的 Quntis 型号。\n\n供电为 **USB-C 5V/1A**（约 5 W），可接显示器 USB 口、电脑或手机充电头。Quntis 称附带 1.5 m 直角线，亚马逊页面写 6.5 英尺。如果显示器休眠时 USB 口断电，灯也会随之关闭。\n\n挂灯会占用很多人放外接摄像头的位置。Quntis 单独出售可粘在灯体上的摄像头支架；Creative Bloq 的评测也提到，与摄像头共用显示器顶部需要重新安排。"
+    },
+    {
+      "title": "在亚马逊上选对版本",
+      "content": "亚马逊把多个款式放在同一页面，下单前请看清 **Style** 选项：\n\n- **ScreenLinear Pro Gray**（ASIN B08DKQ3JG1）——本文版本：41 cm，触控 + 遥控，自动调光，2 小时定时。\n- **ScreenLinear Pro White**——功能相同，白色外观（Quntis 商店：LI-HY-2213-WT）。\n- **ScreenLinear PRO+**——另一款型号。Make Tech Easier 和 Creative Bloq 评测过的 PRO+ 灯条更长并配旋钮遥控器，请查看其单独参数。\n\nCreative Bloq 还提到，早期的 \"Pro\" **没有遥控器，也不能自动调光**——Quntis 的命名随时间变化，不要只看 \"Pro\" 这个词。想要屏幕后方背光请看 **Glow** 或 **RGB** 系列；曲面屏请选标有 \"Curved\" 的型号。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合购买：**\n\n- 晚上工作、学习或玩游戏，想要不反光的桌面照明。\n- 使用 17–27 英寸平面显示器，想把台灯从桌上移走。\n- 喜欢自动调光和伸手就能拿到的遥控器。\n- 需要高 CRI 光线（据 Quntis）来看纸质文件或手绘。\n\n**不适合购买：**\n\n- 使用曲率较大的曲面屏或 34 英寸以上带鱼屏。\n- 想要屏幕后方的背光或 RGB。\n- 摄像头夹在显示器顶部且不想挪动。\n- 需要照亮整个房间——255 lm 只够桌面使用。\n\n如果你正在安装 [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) 或 [NB SmooVex A5](/reviews/nb-smoovex-a5-monitor-arm) 这类显示器支架，挂灯仍然可用：它夹在屏幕顶边，与底座无关。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **尚未实际使用** Quntis ScreenLinear Pro。本文整理自：\n\n- Quntis 美国官方商店（quntis.com）：Focus Dual-Control 41 cm 灰色与白色产品页——长度、适配显示器、LED、CRI、光通量、供电、认证和标价。\n- 亚马逊美国页面（ASIN B08DKQ3JG1）：款式名称、900 lux 自动调光目标、功率、保修和 ScreenLinear 对比表。\n- Creative Bloq、The Gadgeteer 和 Make Tech Easier 对 ScreenLinear Pro/PRO+ 的评测，用于核对命名和控制方式。\n\n信息更新于 2026 年 12 月。图片为 Quntis 国际官方商店的官方图片。评分是基于公开参数和上述来源的编辑判断，并非我们的测量结果。"
+    },
+    {
+      "title": "Quntis ScreenLinear Pro 值得买吗？",
+      "content": "如果你使用 17–27 英寸平面显示器，想要一款带自动调光、桌面遥控器且光线参数公开清楚（CRI > 98、蓝光与频闪认证）的屏幕挂灯，约 53–56 美元的 Quntis ScreenLinear Pro 是合理的选择——价格明显低于高端挂灯，同时具备最重要的功能。\n\n不足之处是亚马逊上的版本名称容易混淆，Quntis 各页面部分参数不一致，没有背光，官方只标明支持平面屏。8.3/10 的评分是基于 Quntis 参数和上述来源的编辑判断，并非我们实测。下单前请确认 Style 为 **ScreenLinear Pro Gray**（或 White），并确认显示器在 17–27 英寸范围内。"
+    }
+  ],
+  "pros": [
+    "非对称光学设计照亮键盘和桌面，同时减少屏幕反光。",
+    "环境光传感器随房间光线自动调节亮度。",
+    "两种控制方式：灯体触控或桌面圆盘遥控器。",
+    "3000–6500K、5–100% 无级调节，带记忆功能和 2 小时自动关闭。",
+    "Quntis 公布 CRI > 98 及蓝光、频闪认证——参数比许多低价挂灯更清楚。",
+    "铝合金灯体，USB-C 供电，另有白色版适合浅色桌搭。"
+  ],
+  "cons": [
+    "命名混乱：亚马逊页面混合了 ScreenLinear PRO+、Pro Gray 和 Pro White，亚马逊和 Quntis 商店的名称也不同。",
+    "Quntis 各页面参数不一致：长度（40 或 41 cm）、自动调光目标（700 或 900 lux）、线长（1.5 m 或 6.5 英尺）。",
+    "Quntis 只标明此版本适用 17–27 英寸平面屏；曲面屏和带鱼屏用户应另选型号。",
+    "没有背光——需要屏幕后方氛围光请选 Glow 或 RGB 系列。",
+    "遥控器需 2 节 AAA 电池，桌上多一样东西。",
+    "占用显示器顶部，夹式摄像头需要挪位或另购支架。"
+  ],
+  "buying_advice": "适合 17–27 英寸平面屏的自动调光挂灯",
+  "faq": [
+    {
+      "question": "Quntis ScreenLinear Pro 带遥控器吗？",
+      "answer": "目前的 Pro Gray 和 Pro White 同时有灯体触控按键和无线圆盘遥控器（2 节 AAA）。部分旧评测提到的 \"Pro\" 没有遥控器——那是早期型号，请核对页面图片和款式。"
+    },
+    {
+      "question": "能用于曲面显示器吗？",
+      "answer": "Quntis 商店标明此版本适用于 17–27 英寸平面屏，而亚马逊对比表把类似型号标为支持曲面屏。由于来源不一致，曲面屏用户建议选择名称中带 \"Curved\" 的 Quntis 型号。"
+    },
+    {
+      "question": "自动调光如何工作？",
+      "answer": "灯上的传感器读取环境光并调节输出，让桌面保持稳定照度——亚马逊写 900 lux，Quntis 商店图片写 700 lux。可通过遥控器开关此功能。"
+    },
+    {
+      "question": "有屏幕后方背光吗？",
+      "answer": "没有。ScreenLinear Pro 只照亮显示器前方的桌面。需要屏幕后方氛围光请看 Quntis 的 Glow 或 RGB 型号。"
+    },
+    {
+      "question": "怎么供电？",
+      "answer": "通过 USB-C 接口（5V/1A）：可接显示器 USB 口、电脑或手机充电头。亚马逊页面标注功率约 5 W。"
+    },
+    {
+      "question": "已经装了 WALI GSMP001N 这类显示器支架，还需要挂灯吗？",
+      "answer": "两者解决不同问题：支架把屏幕调到视线高度并腾出桌面，挂灯则照亮键盘且不在屏幕上反光。挂灯夹在显示器顶部，可与 WALI GSMP001N 或 NB SmooVex A5 一起使用。"
+    }
+  ],
+  "seo_title": "Quntis 屏幕挂灯评测：ScreenLinear Pro 值得买吗？",
+  "seo_description": "Quntis ScreenLinear Pro 屏幕挂灯：自动调光、圆盘遥控、3000–6500K、CRI > 98、适配 17–27 英寸平面屏。优缺点、版本选择与适合人群。",
+  "verdict_summary": "约 53–56 美元的屏幕挂灯，据 Quntis 介绍具备自动调光、圆盘遥控加触控、3000–6500K 和 CRI > 98。适合晚间桌面工作，但亚马逊版本名称混乱，且 Quntis 只标明适用 17–27 英寸平面屏。",
+  "extras": {
+    "productName": "Quntis Computer Monitor Lamp, Screen Monitor Light Bar with Auto-Dimming (ScreenLinear Pro Gray)",
+    "regionalNote": "亚马逊上名为 ScreenLinear Pro（Gray 或 White），Quntis 商店名为 Monitor Light Bar Focus Dual-Control 41 cm。同一亚马逊页面上的 PRO+ 是另一款型号。保修因地区而异，请向当地零售商确认。",
+    "bestFor": [
+      "17–27 英寸平面显示器",
+      "晚间工作学习、避免屏幕反光",
+      "60 美元以内的自动调光与桌面遥控"
+    ],
+    "notFor": [
+      "曲率较大的曲面屏或 34 英寸以上带鱼屏",
+      "需要背光或 RGB",
+      "显示器顶部夹着不想挪动的摄像头"
+    ],
+    "alternatives": [
+      {
+        "name": "WALI GSMP001N 显示器支架",
+        "slug": "wali-gsmp001n-monitor-arm",
+        "note": "平价气弹簧支架；挂灯夹在显示器上，两者可同时使用。"
+      },
+      {
+        "name": "NB SmooVex A5 显示器支架",
+        "slug": "nb-smoovex-a5-monitor-arm",
+        "note": "另一款腾出桌面空间的显示器支架，可与挂灯搭配。"
+      },
+      {
+        "name": "Quntis ScreenLinear Glow / RGB",
+        "note": "同品牌带背光的型号，适合需要屏幕后方氛围光的用户。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Quntis — Monitor Light Bar Focus Dual-Control 41 cm Grey（官方商店）",
+        "url": "https://www.quntis.com/products/quntis-40cm-monitor-light-bar-with-remote-and-touch-control-eye-caring-computer-monitor-lamp-auto-stepless-dimming-and-color-temperature-curved-screen-light-no-glare-anti-blue-desk-light-bar"
+      },
+      {
+        "label": "Quntis — Monitor Light Bar Focus Dual-Control 41 cm White（官方商店）",
+        "url": "https://www.quntis.com/products/quntis-white-auto-dimming-monitor-light-bar-with-remote-control-no-glare-led-screen-lamp-with-smart-ambient-light-sensor-for-eye-protection-ideal-for-office-gaming-setup"
+      },
+      {
+        "label": "亚马逊美国 — Quntis ScreenLinear Pro（B08DKQ3JG1）",
+        "url": "https://www.amazon.com/dp/B08DKQ3JG1"
+      },
+      {
+        "label": "Creative Bloq — Quntis ScreenLinear Pro+ 评测",
+        "url": "https://www.creativebloq.com/reviews/quntis-screenlinear-pro-plus"
+      },
+      {
+        "label": "The Gadgeteer — Quntis Monitor Light Bar Pro 评测",
+        "url": "https://the-gadgeteer.com/2023/12/08/quntis-monitor-light-bar-pro-review/"
+      },
+      {
+        "label": "Make Tech Easier — Quntis Monitor Light Bar PRO+ 评测",
+        "url": "https://www.maketecheasier.com/review/quntis-monitor-light-bar-pro-plus/"
+      }
+    ]
+  }
+}

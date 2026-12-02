@@ -2,7 +2,7 @@
   "logitech-g102-gen-2-lightsync": "logitech-g305-lightspeed",
   "review-tai-nghe-soundpeats-t3-pro": "soundpeats-t3-pro",
   "review-loa-kiem-am-edifier-mr3": "edifier-mr3",
-  "review-den-man-hinh-sidohome-sg301": "sidohome-sg301-monitor-light",
+  "review-den-man-hinh-sidohome-sg301": "quntis-screenlinear-monitor-light-bar",
   "review-tai-nghe-redmi-buds-6-play": "redmi-buds-6-play",
   "review-loa-may-tinh-microlab-m105": "microlab-m105",
   "bang-pegboard-kep-ban-decor-setup-ban-lam-viec": "clamp-on-desk-pegboard",
@@ -14,5 +14,6 @@
   "logitech-g102-gen-2": "logitech-g305-lightspeed",
   "hyperx-cloud-stinger-2-core": "hyperx-cloud-iii",
   "logitech-g305-x-superlight": "logitech-g305-lightspeed",
-  "north-bayou-f80-monitor-arm": "wali-gsmp001n-monitor-arm"
+  "north-bayou-f80-monitor-arm": "wali-gsmp001n-monitor-arm",
+  "sidohome-sg301-monitor-light": "quntis-screenlinear-monitor-light-bar"
 }

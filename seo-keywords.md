@@ -29,31 +29,31 @@ Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitl
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
-| URL `/reviews/…`               | Keyword chính (en)                | Keyword phụ / câu hỏi (en)                                                                                              | Keyword chính (vi)                  | Cạnh tranh            |
-| ------------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------- |
-| `logitech-g305-lightspeed`     | logitech g305 lightspeed review   | logitech g304, g305 vs g305 x superlight, g305 battery life, g305 vs vxe r1 se                                          | đánh giá logitech g304              | Trung bình            |
-| `logitech-g502-x-lightspeed`   | logitech g502 x lightspeed review | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed | Trung bình–Cao        |
-| `razer-basilisk-v3`            | razer basilisk v3 review          | basilisk v3 vs basilisk v3 35k, basilisk v3 vs g502 x, basilisk v3 weight, basilisk v3 scroll wheel                     | đánh giá razer basilisk v3          | Trung bình–Cao        |
-| `vxe-r1-se`                    | vxe r1 se review                  | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                  | **Thấp**              |
-| `razer-blackwidow-v4-75`       | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%    | Trung bình–Cao        |
-| `aula-f75-pro`                 | aula f75 pro review               | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro               | **Thấp**              |
-| `hyperx-cloud-iii`             | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                        | đánh giá hyperx cloud iii           | Trung bình–Cao        |
-| `royal-kludge-r75`             | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs aula f75 pro                         | đánh giá royal kludge r75           | **Thấp**              |
-| `womier-sk80`                  | womier sk80 review                | womier s-k80, sk80 vs sk80 pro, womier sk80 screen gif, womier sk80 software mac, sk80 vs rk r75                        | đánh giá womier sk80                | **Thấp**              |
-| `soundpeats-t3-pro`            | soundpeats t3 pro review          | soundpeats t3 pro anc, t3 pro app, t3 pro vs t3                                                                         | đánh giá soundpeats t3 pro          | **Thấp**              |
-| `redmi-buds-6-play`            | redmi buds 6 play review          | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play          | Thấp–TB               |
-| `edifier-mr3`                  | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
-| `microlab-m105`                | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
-| `asus-tuf-gaming-vg259qm5a`    | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                              | đánh giá asus vg259qm5a             | Thấp–TB               |
-| `wali-gsmp001n-monitor-arm`    | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                            | đánh giá arm màn hình wali          | Thấp                  |
-| `nb-smoovex-a5-monitor-arm`    | nb smoovex a5 review              | north bayou a5 monitor arm, mechanical spring monitor arm, smoovex vs gas spring, nb a5 vs wali                         | đánh giá arm màn hình nb smoovex a5 | Thấp                  |
-| `sidohome-sg301-monitor-light` | rgb monitor light bar (budget)    | monitor light bar with rgb backlight, sidohome sg301                                                                    | đèn treo màn hình sidohome sg301    | Thấp (brand chỉ ở VN) |
-| `clamp-on-desk-pegboard`       | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
+| URL `/reviews/…`                        | Keyword chính (en)                | Keyword phụ / câu hỏi (en)                                                                                              | Keyword chính (vi)                  | Cạnh tranh            |
+| --------------------------------------- | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------- |
+| `logitech-g305-lightspeed`              | logitech g305 lightspeed review   | logitech g304, g305 vs g305 x superlight, g305 battery life, g305 vs vxe r1 se                                          | đánh giá logitech g304              | Trung bình            |
+| `logitech-g502-x-lightspeed`            | logitech g502 x lightspeed review | g502 x lightspeed vs g502 x plus, g502 x lightspeed vs g502 lightspeed, g502 x lightspeed battery life, hero 44k update | đánh giá logitech g502 x lightspeed | Trung bình–Cao        |
+| `razer-basilisk-v3`                     | razer basilisk v3 review          | basilisk v3 vs basilisk v3 35k, basilisk v3 vs g502 x, basilisk v3 weight, basilisk v3 scroll wheel                     | đánh giá razer basilisk v3          | Trung bình–Cao        |
+| `vxe-r1-se`                             | vxe r1 se review                  | vxe dragonfly r1 se, r1 se vs r1 se+, vxe r1 se software                                                                | đánh giá vxe r1 se                  | **Thấp**              |
+| `razer-blackwidow-v4-75`                | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 vs aula f75 pro, blackwidow v4 75 switches  | đánh giá razer blackwidow v4 75%    | Trung bình–Cao        |
+| `aula-f75-pro`                          | aula f75 pro review               | aula f75 pro vs f75, aula f75 pro switches, aula f75 pro software                                                       | đánh giá aula f75 pro               | **Thấp**              |
+| `hyperx-cloud-iii`                      | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                        | đánh giá hyperx cloud iii           | Trung bình–Cao        |
+| `royal-kludge-r75`                      | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs aula f75 pro                         | đánh giá royal kludge r75           | **Thấp**              |
+| `womier-sk80`                           | womier sk80 review                | womier s-k80, sk80 vs sk80 pro, womier sk80 screen gif, womier sk80 software mac, sk80 vs rk r75                        | đánh giá womier sk80                | **Thấp**              |
+| `soundpeats-t3-pro`                     | soundpeats t3 pro review          | soundpeats t3 pro anc, t3 pro app, t3 pro vs t3                                                                         | đánh giá soundpeats t3 pro          | **Thấp**              |
+| `redmi-buds-6-play`                     | redmi buds 6 play review          | redmi buds 6 play battery, buds 6 play vs buds 6 active                                                                 | đánh giá redmi buds 6 play          | Thấp–TB               |
+| `edifier-mr3`                           | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                   | đánh giá loa edifier mr3            | Trung bình            |
+| `microlab-m105`                         | microlab m105 review              | microlab m-105 2.1 speakers                                                                                             | đánh giá loa microlab m105          | **Thấp** (chủ yếu VN) |
+| `asus-tuf-gaming-vg259qm5a`             | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                              | đánh giá asus vg259qm5a             | Thấp–TB               |
+| `wali-gsmp001n-monitor-arm`             | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                            | đánh giá arm màn hình wali          | Thấp                  |
+| `nb-smoovex-a5-monitor-arm`             | nb smoovex a5 review              | north bayou a5 monitor arm, mechanical spring monitor arm, smoovex vs gas spring, nb a5 vs wali                         | đánh giá arm màn hình nb smoovex a5 | Thấp                  |
+| `quntis-screenlinear-monitor-light-bar` | quntis monitor light bar          | quntis screenlinear pro, auto dimming monitor light bar, monitor light bar with remote                                  | đèn treo màn hình quntis            | Trung bình            |
+| `clamp-on-desk-pegboard`                | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
 
 Ghi chú:
 
 - **G305 LIGHTSPEED:** ở Việt Nam/châu Á bán tên "G304 LIGHTSPEED" → keyword vi dùng G304, bài nhắc cả hai tên ngay đoạn đầu. (Bài G305 X SUPERLIGHT đã gỡ 12/2026, URL cũ 301 sang G305 LIGHTSPEED.)
-- **Sidohome, pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm.
+- **Pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm. (Bài Sidohome SG301 đã thay bằng Quntis ScreenLinear Pro 12/2026, URL cũ 301 sang bài Quntis.)
 - **Microlab:** gần như chỉ có người Việt tìm → ưu tiên tối ưu bản `/vi`.
 - **Màn hình:** toàn bộ review và guide màn hình (Xiaomi G24i, ASUS VG249QE5A, VSP IP2705F, guide 24/27 inch) đã gỡ 12/2026; URL cũ 301 về `/categories/pc-laptop` (`lib/removed-content.json`).
 - **Amazon US availability:** Với Redmi Buds, VXE, Microlab và các model khác, availability cần kiểm tra lại trực tiếp trước khi tạo offer; đừng kết luận theo tên hãng.
@@ -86,7 +86,7 @@ Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nh�
 | 4   | edifier mr3 vs microlab m105           | So sánh    | Edifier, Microlab                  |
 | 5   | best budget gaming mouse under $30     | `/best/…`  | VXE R1 SE (+ cần 1–2 review nữa)   |
 | 7   | best budget wireless earbuds with anc  | `/best/…`  | SoundPEATS, Redmi (+ 1 review nữa) |
-| 8   | budget desk setup ideas                | Guide      | WALI GSMP001N, Sidohome, pegboard  |
+| 8   | budget desk setup ideas                | Guide      | WALI GSMP001N, Quntis, pegboard    |
 | 10  | gasket mount keyboard explained        | Giải thích | AULA F75 Pro                       |
 
 Trang `/best/…` chỉ nên làm khi có ≥ 3 review cùng loại (xem todo.md).
