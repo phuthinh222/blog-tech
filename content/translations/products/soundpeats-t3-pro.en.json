@@ -3,49 +3,107 @@
   "summary": "The SoundPEATS T3 Pro brings active noise cancellation (rated up to 35 dB), a transparency mode, Bluetooth 5.4 and 12 mm drivers to a budget price. Here's what the specs say, where sources disagree and who should buy them.",
   "description": "## Who is it for?\n\n- Commuters who want ANC on a small budget.\n- Listeners who like a bass-forward sound.\n- Anyone trying noise cancellation for the first time.\n\n## Why consider it?\n\n- ANC rated up to 35 dB plus transparency mode (SoundPEATS).\n- 12 mm dynamic drivers and an EQ app.\n- 4 mics for calls, Bluetooth 5.4, IPX4.",
   "specs": [
-    { "label": "Type", "value": "True wireless, in-ear with short stems" },
-    { "label": "Noise control", "value": "ANC up to 35 dB, transparency mode (SoundPEATS)" },
-    { "label": "Driver", "value": "12 mm dynamic (SoundPEATS)" },
-    { "label": "Microphones", "value": "4 mics with call noise reduction" },
-    { "label": "Bluetooth", "value": "5.4 (one retailer lists 5.2 — check the listing)" },
-    { "label": "Codecs", "value": "SBC; AAC listed by some sources but not others" },
     {
-      "label": "Battery",
+      "label": "Type",
+      "value": "True wireless, in-ear with short stems"
+    },
+    {
+      "label": "Colors",
+      "value": "Black, white, beige (varies by seller)"
+    },
+    {
+      "label": "Noise control",
+      "value": "ANC up to 35 dB, transparency mode (SoundPEATS)"
+    },
+    {
+      "label": "Microphones",
+      "value": "4 mics with AI ENC call noise reduction (SoundPEATS)"
+    },
+    {
+      "label": "Driver",
+      "value": "12 mm dynamic, spatial audio effect (SoundPEATS)"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4, BT8932F chip (one retailer lists 5.2 — check the listing)"
+    },
+    {
+      "label": "Codecs",
+      "value": "SBC; AAC listed by some sources but not others"
+    },
+    {
+      "label": "Latency",
+      "value": "Low-latency game mode (a retailer lists about 80 ms; not confirmed by SoundPEATS)"
+    },
+    {
+      "label": "Battery capacity",
+      "value": "40 mAh per earbud, 450 mAh case"
+    },
+    {
+      "label": "Battery life",
       "value": "About 7 h per charge, 28 h with case (ANC off, SoundPEATS figures)"
     },
-    { "label": "Water resistance", "value": "IPX4" },
-    { "label": "Weight", "value": "4.15 g per earbud" },
-    { "label": "App", "value": "PeatsAudio: ANC/transparency, EQ, game mode, touch controls" },
-    { "label": "Warranty", "value": "Varies by region and seller" }
+    {
+      "label": "Charging",
+      "value": "USB-C; about 1.5 h to fully charge the earbuds"
+    },
+    {
+      "label": "Water resistance",
+      "value": "IPX4"
+    },
+    {
+      "label": "Weight",
+      "value": "4.15 g per earbud; 44.5 g for case and earbuds"
+    },
+    {
+      "label": "App",
+      "value": "PeatsAudio: ANC/transparency, EQ, Adaptive EQ, game mode, touch controls"
+    },
+    {
+      "label": "Warranty",
+      "value": "Varies by region and seller"
+    },
+    {
+      "label": "Reference price",
+      "value": "About $49 on SoundPEATS' official store (October 2026); check the current price before buying"
+    }
   ],
   "sections": [
     {
       "title": "What are the SoundPEATS T3 Pro?",
-      "content": "SoundPEATS is a Chinese audio brand known for feature-packed, affordable earbuds. The T3 Pro are a short-stem true wireless model whose headline features are active noise cancellation, which SoundPEATS rates at up to 35 dB, and a transparency mode. Don't confuse them with the original T3 (Bluetooth 5.2, weaker ANC), which some older reviews cover."
+      "content": "SoundPEATS is a Chinese audio brand known for feature-packed, affordable earbuds. The T3 Pro are a short-stem true wireless model whose headline features are active noise cancellation, which SoundPEATS rates at up to 35 dB, and a transparency mode. SoundPEATS' own store lists them at about $49, and they come in black, white and beige depending on the seller. Don't confuse them with the original T3 (Bluetooth 5.2, weaker ANC), which some older reviews cover."
     },
     {
-      "title": "Noise cancellation and transparency",
-      "content": "According to SoundPEATS, the ANC reduces noise by up to 35 dB — a manufacturer figure, not an independent measurement. Budget ANC like this mainly reduces steady low-frequency noise (bus engines, air conditioning) and does much less against voices. Independent reviews describe it as effective for everyday noise at this price. Transparency mode lets you hear announcements or conversations without removing the earbuds. Some people feel ear pressure with ANC; if so, use it only when needed."
+      "title": "Design: short stems and a leather-look case",
+      "content": "Each earbud weighs 4.15 g according to SoundPEATS, with a short-stem in-ear design and silicone tips in three sizes (S, M, L); a good seal matters because it adds passive isolation on top of ANC. The oval case measures about 64.7 × 49.15 × 32.1 mm, has a leather-look finish on the black version and weighs 44.5 g with the earbuds inside. Charging is over USB-C. The IPX4 rating covers sweat and splashes during workouts, not heavy rain or submersion."
     },
     {
-      "title": "Sound and codecs",
-      "content": "The 12 mm drivers are larger than the 10 mm drivers common in budget earbuds, and reviews describe a bass-forward tuning that suits pop and EDM. The PeatsAudio app offers EQ to rebalance it. Codec support is unclear: some listings mention AAC, while at least one retailer spec sheet and a user review say SBC only. If AAC matters to you (for example on iPhone), check the listing you buy from."
+      "title": "Active noise cancellation and transparency mode",
+      "content": "ANC is the main reason to pick the T3 Pro over other earbuds at this price. SoundPEATS rates it at up to 35 dB — a manufacturer figure, not an independent measurement. Budget ANC like this mainly reduces steady low-frequency noise (bus engines, air conditioning, fans) and does much less against voices. In a hands-on review, the Vietnamese tech site Sforum found it decent for the price: on a busy street some background noise remained, but with music playing it was barely noticeable. The same reviewer felt slightly dizzy after about 20 minutes with ANC on; that ear-pressure feeling is common for people new to ANC, so you may prefer to switch it on only when needed. Transparency mode lets you hear announcements or conversations without removing the earbuds."
     },
     {
-      "title": "Battery, calls and app",
-      "content": "SoundPEATS rates about 7 hours per charge and 28 hours with the case, with ANC off; expect less with ANC on. Four microphones handle call noise reduction, and the app adds a low-latency game mode and touch-control customisation. Multipoint (two devices at once) isn't clearly listed, so don't count on it."
+      "title": "Sound: 12 mm drivers, codecs and Adaptive EQ",
+      "content": "The 12 mm dynamic drivers are larger than the 10 mm drivers common in budget earbuds, and SoundPEATS adds a spatial audio effect. Reviews describe a bass-forward tuning that suits EDM, dance and pop. Sforum found the treble fairly thin at default settings, so acoustic or detail-heavy music may sound less refined; running Adaptive EQ in the PeatsAudio app, or setting your own EQ, helps balance it. Codec support is unclear: some listings mention AAC, while at least one retailer spec sheet and a user review say SBC only. If AAC matters to you (for example on iPhone), check the listing you buy from."
+    },
+    {
+      "title": "Calls, connectivity and game mode",
+      "content": "Four microphones with AI ENC noise reduction are meant to separate your voice from background noise on calls. SoundPEATS lists Bluetooth 5.4 with the BT8932F chip, though one retailer still shows 5.2. A low-latency game mode is available; a retailer lists about 80 ms, which SoundPEATS doesn't confirm, but it should be fine for video and casual mobile games. The PeatsAudio app (iOS and Android) toggles ANC, transparency and game mode and lets you remap touch controls. Multipoint (connecting to a phone and a laptop at once) isn't in SoundPEATS' official specs; some buyers say it works, but don't count on it."
+    },
+    {
+      "title": "Battery: 7 hours per charge, 28 hours total",
+      "content": "Each earbud has a 40 mAh battery and the case 450 mAh. SoundPEATS rates about 7 hours per charge and 28 hours with the case with ANC off, and about 1.5 hours to fully charge the earbuds; expect less with ANC on (no separate figure is published). The Redmi Buds 6 Play are rated longer (36 hours) but have no ANC, transparency mode or AAC. At 3–4 hours of listening a day, 28 hours is roughly a week between case charges."
     },
     {
       "title": "Who should buy them — and who shouldn't",
-      "content": "Buy them if you want working ANC and transparency on a tight budget and like a bassy sound. Skip them if you need flight-grade ANC, guaranteed AAC/LDAC, multipoint, or the longest battery life — the Redmi Buds 6 Play last longer but have no ANC."
+      "content": "**Buy them if you:**\n\n- Want working ANC and transparency on a tight budget.\n- Commute by bus or train, or work in a noisy café or office.\n- Like a bassy sound for EDM, dance or pop.\n\n**Skip them if you:**\n\n- Need flight-grade ANC like premium earbuds.\n- Need guaranteed AAC/LDAC, or multipoint.\n- Want the longest battery life — the Redmi Buds 6 Play last longer but have no ANC.\n- Prefer a neutral, detailed sound or are sensitive to ANC ear pressure.\n\nIf you can spend more, mid-range ANC earbuds offer noticeably better noise cancellation and sound."
     },
     {
       "title": "Sources for this review",
-      "content": "Zero Reviews has not used these earbuds in person. This is a research roundup based on SoundPEATS' official T3 Pro page, an independent spec comparison (Turbo VS) and published reviews, checked November 2026. Where sources disagree (Bluetooth version, AAC) we say so. Images are official SoundPEATS photos."
+      "content": "Zero Reviews has not used these earbuds in person. This is a research roundup based on SoundPEATS' official T3 Pro page and specs, an independent spec comparison (Turbo VS), a retailer spec sheet and published reviews, including a hands-on review from Sforum, checked November 2026. Comments on ANC and sound quality are quoted from those reviews, not our own measurements. Where sources disagree (Bluetooth version, AAC, latency) we say so. Images are official SoundPEATS photos. Prices change by color and over time — check the listing before you buy."
     },
     {
       "title": "Should you buy the SoundPEATS T3 Pro?",
-      "content": "They are a sensible, low-cost way to try ANC: transparency mode, 12 mm drivers, an EQ app and IPX4. Battery life is average and some specs are inconsistently documented, so check the listing before you buy."
+      "content": "They are a sensible, low-cost way to try ANC: a 35 dB rating from SoundPEATS, transparency mode, 12 mm drivers, an app with Adaptive EQ and game mode, and IPX4. In exchange, battery life is average, the ANC can't match premium earbuds, the default tuning leans bassy and some specs are inconsistently documented. If you want to try noise cancellation for the first time without spending much, they're a reasonable choice — just check the listing for codec support before you buy."
     }
   ],
   "pros": [
@@ -58,36 +116,37 @@
   ],
   "cons": [
     "Battery life (about 7 h / 28 h, ANC off) is only average and drops with ANC on.",
+    "Budget ANC can't match premium earbuds, especially against voices; a Sforum reviewer felt slightly dizzy after about 20 minutes with ANC on.",
+    "Default tuning is bass-heavy with thin treble and may need EQ.",
+    "Multipoint isn't in SoundPEATS' official specs.",
     "AAC support is unclear — some sources list SBC only.",
-    "Budget ANC can't match premium earbuds, especially against voices.",
-    "Multipoint isn't clearly listed.",
-    "Default tuning is bass-heavy and may need EQ."
+    "Specs differ between sellers (Bluetooth version, latency), so rely on SoundPEATS' official figures."
   ],
   "buying_advice": "Good budget ANC pick",
   "faq": [
     {
       "question": "Do the SoundPEATS T3 Pro have ANC?",
-      "answer": "Yes. SoundPEATS rates the active noise cancellation at up to 35 dB, and there is also a transparency mode."
+      "answer": "Yes. SoundPEATS rates the active noise cancellation at up to 35 dB, and there is also a transparency mode for hearing your surroundings."
     },
     {
       "question": "How long does the battery last?",
-      "answer": "About 7 hours per charge and 28 hours with the case according to SoundPEATS, with ANC off. Expect less with ANC on."
+      "answer": "About 7 hours per charge and 28 hours with the case according to SoundPEATS, with ANC off. Expect less with ANC on. A full charge of the earbuds takes about 1.5 hours over USB-C."
     },
     {
-      "question": "Do they support AAC for iPhone?",
-      "answer": "Sources disagree: some list AAC, others SBC only. Check the listing if AAC is important to you."
+      "question": "Do they work well with iPhone?",
+      "answer": "They pair and work with iPhone, and the PeatsAudio app is on iOS and Android. AAC support is less clear: some sources list AAC, others SBC only. If AAC matters to you, check the listing you buy from."
     },
     {
-      "question": "Are the T3 Pro the same as the T3?",
-      "answer": "No. The original T3 uses Bluetooth 5.2 and has weaker ANC; the T3 Pro is the newer model."
+      "question": "SoundPEATS T3 Pro or Redmi Buds 6 Play?",
+      "answer": "Pick the T3 Pro for ANC and transparency mode. Pick the Redmi Buds 6 Play for longer battery life (Xiaomi rates 36 hours) and a very light design if you don't need ANC."
     },
     {
-      "question": "T3 Pro or Redmi Buds 6 Play?",
-      "answer": "Pick the T3 Pro for ANC and transparency. Pick the Redmi Buds 6 Play for longer battery life (Xiaomi rates 36 hours) if you don't need ANC."
+      "question": "Can ANC make you dizzy?",
+      "answer": "Some people new to ANC feel ear pressure or slight dizziness; a Sforum reviewer noticed it after about 20 minutes. If it happens, use ANC only when you need it and take breaks."
     },
     {
-      "question": "Are they water resistant?",
-      "answer": "They are rated IPX4, which covers sweat and splashes, not submersion."
+      "question": "Is there audio lag when gaming?",
+      "answer": "There is a low-latency game mode; a retailer lists about 80 ms, which SoundPEATS doesn't confirm. It should be fine for video and casual mobile games — turn it on in the app when you play."
     }
   ],
   "seo_title": "SoundPEATS T3 Pro Review: Budget ANC Earbuds Worth It?",
