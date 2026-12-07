@@ -17,7 +17,7 @@
     },
     {
       "label": "Desk thickness",
-      "value": "Under 2 in (about 5 cm) per KDD; clamp has protective pads and a tightening handle"
+      "value": "Under 2 in (about 5 cm) per KDD's listing text; KDD's dimension image says the clamp opens to a max of 2.36 in (6 cm). Clamp has protective pads and a tightening handle"
     },
     {
       "label": "Material",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Installation: desktop or desk side, under 2 inches thick",
-      "content": "KDD says installation needs **no drilling and no tools**: clamp the board to the desktop or the side of the desk, then tighten the handle. The clamp has **protective pads** to avoid scratching the desk. The key limit: **the desk must be less than 2 inches** (about 5 cm) thick.\n\nBefore ordering, check:\n\n- **Desk thickness:** most home desks are 15–30 mm thick and fit; thick solid-wood or gaming desks are worth measuring.\n- **Under the edge:** a lip, crossbar, drawer or frame right under the edge will block the clamp.\n- **Position:** mounted on the **side of the desk**, the board stands beside you and doesn't block the area behind the monitor; mounted on the back edge, it uses the space behind the screen but competes with a monitor arm.\n\n**Planning around an arm and a light bar:** if you already use a clamp-mounted monitor arm such as the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) or [NB SmooVex A5](/reviews/nb-smoovex-a5-monitor-arm), the cleanest layout is the arm on the back edge and the pegboard on the side, out of the arm's swing. A monitor light bar like the [Quntis ScreenLinear Pro](/reviews/quntis-screenlinear-monitor-light-bar) only lights the desk in front, so the pegboard doesn't get in its way."
+      "content": "KDD says installation needs **no drilling and no tools**: clamp the board to the desktop or the side of the desk, then tighten the handle. The clamp has **protective pads** to avoid scratching the desk. The key limit: **the desk must be less than 2 inches** (about 5 cm) thick, according to KDD's listing description.\n\n**Note — KDD's own sources disagree:** the dimension image on KDD's product page says the clamp opens to a **maximum of 2.36 inches (6 cm)**. The 6 cm figure is most likely the clamp's maximum opening before the protective pads are accounted for; we haven't measured it, so we can't confirm which number is right. To be safe, treat **under 2 inches (5 cm)** as the limit; a 2–2.36 in (5–6 cm) desk may fit but will be right at the edge.\n\nBefore ordering, check:\n\n- **Desk thickness:** most home desks are 15–30 mm thick and fit; thick solid-wood or gaming desks are worth measuring.\n- **Under the edge:** a lip, crossbar, drawer or frame right under the edge will block the clamp.\n- **Position:** mounted on the **side of the desk**, the board stands beside you and doesn't block the area behind the monitor; mounted on the back edge, it uses the space behind the screen but competes with a monitor arm.\n\n**Planning around an arm and a light bar:** if you already use a clamp-mounted monitor arm such as the [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) or [NB SmooVex A5](/reviews/nb-smoovex-a5-monitor-arm), the cleanest layout is the arm on the back edge and the pegboard on the side, out of the arm's swing. A monitor light bar like the [Quntis ScreenLinear Pro](/reviews/quntis-screenlinear-monitor-light-bar) only lights the desk in front, so the pegboard doesn't get in its way."
     },
     {
       "title": "Materials, durability and what buyers report",
@@ -69,7 +69,7 @@
     },
     {
       "title": "Sources for this review",
-      "content": "Zero Reviews **has not used** the KDD 7-in-1 Clamp-on Desk Pegboard. This review is compiled from:\n\n- KDD's Amazon US listing (ASIN B0DKX9FMCT): included accessories, installation, desk-thickness limit, material, dimensions, weight and model number, plus Amazon's summary of buyer reviews.\n- The product page on KDD's website (kddservice.com): list price.\n- Target's listing for the Mount-It clamp-on pegboard, IKEA's SKÅDIS connector page and PC Gamer's review of the Thermaltake Gaming Desk Pegboard, for comparison.\n\nInformation current as of December 2026. There are no photos yet because we haven't obtained official KDD images we're licensed to use. The score is an editorial judgment based on published specs and the sources above, not our own measurements."
+      "content": "Zero Reviews **has not used** the KDD 7-in-1 Clamp-on Desk Pegboard. This review is compiled from:\n\n- KDD's Amazon US listing (ASIN B0DKX9FMCT): included accessories, installation, desk-thickness limit, material, dimensions, weight and model number, plus Amazon's summary of buyer reviews.\n- The product page on KDD's website (kddservice.com): list price.\n- Target's listing for the Mount-It clamp-on pegboard, IKEA's SKÅDIS connector page and PC Gamer's review of the Thermaltake Gaming Desk Pegboard, for comparison.\n\nInformation current as of December 2026. Product images are official KDD photos from the product page on KDD's website (kddservice.com). The score is an editorial judgment based on published specs and the sources above, not our own measurements."
     },
     {
       "title": "Should you buy the KDD 7-in-1 Clamp-on Desk Pegboard?",
@@ -100,7 +100,7 @@
     },
     {
       "question": "How thick can my desk be?",
-      "answer": "KDD says the desk must be less than 2 inches (about 5 cm) thick. Also check that there's no lip, crossbar or drawer under the edge that would block the clamp."
+      "answer": "KDD's listing text says the desk must be less than 2 inches (about 5 cm) thick, while KDD's dimension image says the clamp opens to a max of 2.36 inches (6 cm). Treat 2 inches as the safe limit; a 2–2.36 in desk will be right at the edge. Also check that there's no lip, crossbar or drawer under the edge that would block the clamp."
     },
     {
       "question": "How much weight can it hold?",
