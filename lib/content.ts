@@ -63,7 +63,7 @@ type ProductRow = {
     price: number | null
     affiliate_url: string
     source_url: string | null
-    availability: string
+    availability: string | null
     commission_rate: number | null
     last_checked_at: string
     source_product_id: string | null
@@ -71,8 +71,8 @@ type ProductRow = {
 }
 
 // Thuật toán chọn Best Offer — README mục 10:
-// availability IN_STOCK trước → commission_rate cao nhất → giá thấp nhất →
-// last_checked_at gần nhất.
+// availability IN_STOCK trước (NULL = không rõ, VD offer Amazon) →
+// commission_rate cao nhất → giá thấp nhất → last_checked_at gần nhất.
 function pickBestOffer(offers: (Offer & { sourceProductId: string | null })[]) {
   if (offers.length === 0) return null
   const inStock = offers.filter((o) => o.availability === "IN_STOCK")

@@ -8,7 +8,7 @@ export type Offer = {
   price: number | null
   affiliateUrl: string
   sourceUrl: string | null
-  availability: string
+  availability: string | null
   commissionRate: number | null
   lastCheckedAt: string
 }
