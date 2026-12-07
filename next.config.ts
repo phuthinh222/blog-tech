@@ -45,22 +45,36 @@ const nextConfig: NextConfig = {
 
     // Bài đã gỡ khỏi site (VD toàn bộ review/guide màn hình, 12/2026) → 301 về
     // trang danh mục thay vì 404. Đặt trước bySlug/guideBySlug.
-    const removedCategory = REMOVED_CONTENT.category
+    // Đích mặc định là trang danh mục `category`; `destinations` ghi đè theo slug
+    // (VD bài điện thoại → /categories vì site không còn danh mục điện thoại).
+    // Mỗi URL cũ đi thẳng tới đích trong 1 lần 301 (en không tiền tố, nên
+    // /en/... không đi qua /en/categories rồi mới về /categories).
+    const removedDestinations: Record<string, string> = REMOVED_CONTENT.destinations
+    const removedTo = (slug: string) =>
+      removedDestinations[slug] ?? `/categories/${REMOVED_CONTENT.category}`
     const removed = [
       ...REMOVED_CONTENT.reviews.map((slug) => ["reviews", slug] as const),
       ...REMOVED_CONTENT.guides.map((slug) => ["guides", slug] as const),
-    ].flatMap(([section, slug]) => [
-      {
-        source: `/${section}/${slug}`,
-        destination: `/categories/${removedCategory}`,
-        permanent: true,
-      },
-      {
-        source: `/:locale(en|vi|zh)/${section}/${slug}`,
-        destination: `/:locale/categories/${removedCategory}`,
-        permanent: true,
-      },
-    ])
+    ].flatMap(([section, slug]) => {
+      const to = removedTo(slug)
+      const rules = [
+        { source: `/${section}/${slug}`, destination: to, permanent: true },
+        { source: `/en/${section}/${slug}`, destination: to, permanent: true },
+        {
+          source: `/:locale(vi|zh)/${section}/${slug}`,
+          destination: `/:locale${to}`,
+          permanent: true,
+        },
+      ]
+      if (section !== "reviews") return rules
+      // Đường dẫn /articles/<slug> thời trước (không tiền tố = tiếng Việt).
+      return [
+        ...rules,
+        { source: `/articles/${slug}`, destination: `/vi${to}`, permanent: true },
+        { source: `/en/articles/${slug}`, destination: to, permanent: true },
+        { source: `/zh/articles/${slug}`, destination: `/zh${to}`, permanent: true },
+      ]
+    })
 
     return [
       ...removed,
@@ -102,7 +116,12 @@ const nextConfig: NextConfig = {
           permanent: true,
         },
         {
-          source: `/:locale(en|vi|zh)/categories/${from}`,
+          source: `/en/categories/${from}`,
+          destination: to ? `/categories/${to}` : "/categories",
+          permanent: true,
+        },
+        {
+          source: `/:locale(vi|zh)/categories/${from}`,
           destination: to ? `/:locale/categories/${to}` : "/:locale/categories",
           permanent: true,
         },

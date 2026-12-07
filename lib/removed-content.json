@@ -5,7 +5,9 @@
     "vsp-ip2705f-27-inch-monitor",
     "asus-tuf-gaming-vg249qe5a-24-inch-ips-146hz",
     "xiaomi-gaming-monitor-g24i-ela5625eu-180hz",
-    "man-hinh-vsp-ip2705f-ip2706sg-27-inch-fhd-120hz-ips-1ms"
+    "man-hinh-vsp-ip2705f-ip2706sg-27-inch-fhd-120hz-ips-1ms",
+    "dell-15-dc15250-i7-1355u-16gb-1tb",
+    "iphone-16-128gb"
   ],
   "guides": [
     "how-to-choose-24-inch-gaming-monitor",
@@ -13,5 +15,8 @@
     "chon-man-hinh-gaming-24-inch-pho-thong",
     "cach-chon-man-hinh-27-inch-de-lap-trinh"
   ],
-  "category": "pc-laptop"
+  "category": "pc-laptop",
+  "destinations": {
+    "iphone-16-128gb": "/categories"
+  }
 }
