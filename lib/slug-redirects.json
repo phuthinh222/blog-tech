@@ -5,7 +5,7 @@
   "review-den-man-hinh-sidohome-sg301": "quntis-screenlinear-monitor-light-bar",
   "review-tai-nghe-redmi-buds-6-play": "redmi-buds-6-play",
   "review-loa-may-tinh-microlab-m105": "microlab-m105",
-  "bang-pegboard-kep-ban-decor-setup-ban-lam-viec": "clamp-on-desk-pegboard",
+  "bang-pegboard-kep-ban-decor-setup-ban-lam-viec": "kdd-clamp-on-desk-pegboard",
   "review-tai-nghe-hyperx-cloud-stinger-2-core": "hyperx-cloud-iii",
   "gia-treo-man-hinh-north-bayou-f80-ez90-ema7304-warrior-wa-mh0801": "wali-gsmp001n-monitor-arm",
   "aula-f75-pro-ban-phim-co-khong-day-3-mode": "aula-f75-pro",
@@ -15,5 +15,6 @@
   "hyperx-cloud-stinger-2-core": "hyperx-cloud-iii",
   "logitech-g305-x-superlight": "logitech-g305-lightspeed",
   "north-bayou-f80-monitor-arm": "wali-gsmp001n-monitor-arm",
-  "sidohome-sg301-monitor-light": "quntis-screenlinear-monitor-light-bar"
+  "sidohome-sg301-monitor-light": "quntis-screenlinear-monitor-light-bar",
+  "clamp-on-desk-pegboard": "kdd-clamp-on-desk-pegboard"
 }

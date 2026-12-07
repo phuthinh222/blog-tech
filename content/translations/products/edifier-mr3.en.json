@@ -1,130 +1,159 @@
 {
-  "title": "Edifier MR3: Affordable Bluetooth Studio Monitors for Your Desk",
-  "summary": "The Edifier MR3 is a pair of compact powered studio monitors with 3.5-inch woofers, silk-dome tweeters, 36 W total, a 52 Hz–40 kHz response, Hi-Res certification, Bluetooth 5.4 multipoint and TRS, RCA and AUX inputs. Independent measurements back up the neutral tuning but show limited bass and volume. Here's who it suits, and when the MR4, MR5 or a cheap 2.1 set makes more sense.",
-  "description": "## Who is it for?\n\n- Desk users upgrading from laptop or cheap PC speakers.\n- Beginners in music production, video editing or podcasting.\n- Small rooms and near-field listening, roughly arm's length away.\n\n## Why consider it?\n\n- Neutral tuning that independent reviewers (Erin's Audio Corner, KitGuru) describe as accurate for the price.\n- Balanced TRS, RCA, 3.5 mm AUX and Bluetooth 5.4 with two-device multipoint (Edifier).\n- Front headphone output, rear tone knobs and room compensation via the ConneX app.",
+  "title": "Edifier MR3: Compact Bluetooth Studio Monitors for Desks and Home Studios",
+  "summary": "The Edifier MR3 is Edifier's smallest pair of powered studio monitors: 3.5-inch woofers, 1-inch silk-dome tweeters, 18 W × 2 RMS, a 52 Hz–40 kHz response, Hi-Res certification, Bluetooth 5.4 multipoint and TRS, RCA and AUX inputs, listed at $149.99. Independent measurements back up the neutral tuning but show limited bass and volume — here's when the MR3 makes sense and when to step up to the MR5.",
+  "description": "## Who is it for?\n\n- Desk users upgrading from laptop or cheap PC speakers.\n- Beginners in music production, video editing or podcasting.\n- Small rooms and near-field listening, roughly arm's length away.\n\n## Why consider it?\n\n- Neutral tuning that independent reviewers (Erin's Audio Corner, KitGuru) describe as accurate for the price.\n- Balanced TRS, RCA, 3.5 mm AUX and Bluetooth 5.4 with two-device multipoint (Edifier).\n- Front headphone output, Music/Monitor/Custom modes and room compensation in the ConneX app.",
   "specs": [
     {
       "label": "Type",
       "value": "Powered 2.0 near-field studio monitors (one active, one passive speaker)"
     },
     {
-      "label": "Drivers",
-      "value": "3.5-inch mid/bass + 1-inch silk-dome tweeter in a waveguide (Edifier)"
+      "label": "Version covered",
+      "value": "MR3 in black (Amazon US ASIN B0DGXTBQTY); a white version is the same price on Edifier's US store"
     },
-    { "label": "Power", "value": "18 W + 18 W RMS, bi-amped class-D (Edifier, B&H)" },
+    {
+      "label": "Drivers",
+      "value": "3.5-inch mid/bass + 1-inch silk-dome tweeter in a dimpled waveguide (Edifier)"
+    },
+    {
+      "label": "Power",
+      "value": "18 W + 18 W RMS, bi-amped class-D (Edifier, B&H)"
+    },
     {
       "label": "Max SPL",
       "value": "92.5 dB @ 1 m (Edifier); Erin's Audio Corner puts usable maximum output nearer 86 dB"
     },
-    { "label": "Frequency response", "value": "52 Hz – 40 kHz (Edifier)" },
-    { "label": "Signal-to-noise ratio", "value": "≥ 85 dB(A) (Edifier)" },
-    { "label": "Hi-Res", "value": "Hi-Res Audio certified, 24-bit/96 kHz processing (Edifier)" },
+    {
+      "label": "Frequency response",
+      "value": "52 Hz – 40 kHz (Edifier)"
+    },
+    {
+      "label": "Signal-to-noise ratio",
+      "value": "≥ 85 dB(A) (Edifier)"
+    },
+    {
+      "label": "Hi-Res",
+      "value": "Hi-Res Audio certified, 24-bit/96 kHz processing (Edifier)"
+    },
     {
       "label": "Inputs",
-      "value": "Balanced ¼\" TRS, RCA, 3.5 mm AUX, Bluetooth; ⅛\" headphone out on the front"
+      "value": "Balanced ¼\" TRS, RCA, 3.5 mm AUX, Bluetooth; 3.5 mm headphone out on the front"
     },
-    { "label": "Bluetooth", "value": "5.4, SBC codec only, two devices at once (Edifier)" },
+    {
+      "label": "Input sensitivity",
+      "value": "TRS 1228 ± 100 mV (+4 dBu), RCA/AUX 775 ± 50 mV (Edifier's Amazon listing)"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4, SBC codec only, two devices at once (Edifier)"
+    },
     {
       "label": "Tuning",
-      "value": "Rear high (±6 dB above 10 kHz) and low (±6 dB around 125 Hz) knobs; room compensation (Low Cutoff, Acoustic Space, Desktop Control) via knobs or ConneX app (Edifier)"
+      "value": "Music / Monitor / Custom modes; rear high (±6 dB above 10 kHz) and low (±6 dB around 125 Hz) knobs; Low Cutoff, Acoustic Space and Desktop Control room compensation in the EDIFIER ConneX app"
+    },
+    {
+      "label": "Size / weight",
+      "value": "125.5 × 220 × 185 mm (active), 125.5 × 220 × 176 mm (passive); 3.85 kg for the pair (Edifier)"
+    },
+    {
+      "label": "Cabinet",
+      "value": "MDF; black or white"
     },
     {
       "label": "Not included",
-      "value": "Optical input, USB audio input, subwoofer output, XLR input, stands"
+      "value": "Optical input, USB audio, XLR input, subwoofer output, AAC/aptX/LDAC, stands"
     },
-    { "label": "Cabinet", "value": "MDF; black or white" },
     {
-      "label": "Size / weight",
-      "value": "125.5 × 220 × 185 mm (active speaker); 3.85 kg net for the pair (Edifier)"
+      "label": "Warranty",
+      "value": "Varies by region; check your local retailer"
     },
     {
       "label": "Reference price",
-      "value": "Edifier lists US$149.99 on its US store (November 2026); often discounted"
-    },
-    { "label": "Warranty", "value": "Varies by region; check your local retailer" }
+      "value": "About $150 — Edifier's US store lists $149.99 for both black and white (December 2026); check Amazon for the current price"
+    }
   ],
   "sections": [
     {
       "title": "What is the Edifier MR3?",
-      "content": "The MR3 is Edifier's entry-level studio monitor pair: a powered 2.0 set in which the left speaker holds the amplifier, inputs and controls and the right one is passive. Unlike typical PC speakers, which boost bass and treble to sound exciting in a shop, monitors aim for a flat response so a recording sounds the way it was mixed. That makes the MR3 useful for editing video, mixing a podcast or learning music production, and pleasant for anyone who prefers an honest sound.\n\nThe pitch is unusually broad for the price: Hi-Res certification, a front headphone jack, balanced TRS inputs and Bluetooth 5.4 in one box. Edifier lists the pair at US$149.99 on its US store (November 2026), and it is often discounted, so it's worth waiting for a sale."
+      "content": "The Edifier MR3 is Edifier's smallest pair of **powered 2.0 studio monitors**: the left speaker holds the amplifier, inputs and controls, and the right one is passive. Unlike entertainment PC speakers, which usually boost bass and treble to sound impressive in a store, studio monitors aim for a flat response so recordings sound the way they were mixed. That makes the MR3 a good fit for video editors, podcasters, beginner producers and anyone who wants accurate sound at a desk.\n\nIt packs a lot in at a low price: Hi-Res certification, a front headphone jack, balanced TRS inputs, Bluetooth 5.4 multipoint and an app for tuning. Edifier's US store lists it at **$149.99** in black or white (December 2026). This review covers the **black** version sold on Amazon US (ASIN B0DGXTBQTY), alongside the specs on Edifier's global site."
     },
     {
-      "title": "Design, controls and setup",
-      "content": "MDF cabinets are the norm at this price, and Edifier pairs them with a 3.5-inch mid/bass driver and a 1-inch silk-dome tweeter set in a shallow waveguide. Erin's Audio Corner credits that waveguide with keeping dispersion even across a reasonable listening angle — which matters at a desk, where your head moves and you rarely sit exactly on-axis.\n\nAt 220 mm tall and about 185 mm deep, each speaker fits either side of a 24–27-inch monitor, but check desk depth if you also use a keyboard tray or a monitor arm base. The front knob controls volume and the front 3.5 mm jack lets you switch to headphones without reaching behind the speaker, a small detail that matters daily. Around the back, high and low knobs adjust treble above 10 kHz and bass around 125 Hz by ±6 dB, and Edifier adds room-compensation presets (Low Cutoff, Acoustic Space, Desktop Control) available on the knobs or in the ConneX app.\n\nTwo practical notes from reviews: KitGuru points out that no stands are included, unlike some older Edifier pairs, and that the custom EQ in the app is fairly restrictive. Budget for cheap foam pads or desk stands — tilting the tweeters toward your ears makes a bigger difference than any EQ preset."
+      "title": "Design, sound modes and placement",
+      "content": "The MR3 uses **MDF** cabinets, a 3.5-inch mid/bass driver and a 1-inch silk-dome tweeter in a dimpled waveguide. Erin's Audio Corner notes the waveguide gives even dispersion across a reasonable listening window — important at a desk, where your head moves and you rarely sit exactly on-axis.\n\nEach speaker is 220 mm tall and about 185 mm deep (active) or 176 mm (passive), so the pair fits either side of a 24–27-inch monitor. The front has a volume knob and a **3.5 mm headphone jack**. Around the back are high (±6 dB above 10 kHz) and low (±6 dB around 125 Hz) knobs.\n\nEdifier's listing describes three modes — **Music, Monitor and Custom** — and the **EDIFIER ConneX** app adds EQ and three room-compensation settings:\n\n- **Low Cutoff:** rolls off low frequencies to suit the room's size and shape.\n- **Acoustic Space:** compensates for the mid/bass build-up near a wall or corner.\n- **Desktop Control:** compensates for reflections off the desk surface.\n\nTwo caveats from KitGuru: unlike some older Edifier models, there are no stands in the box, and the app's custom EQ is fairly limited. A cheap pair of foam pads or stands that angle the tweeters toward your ears usually does more than any EQ preset."
     },
     {
       "title": "Sound, bass and volume: the real trade-offs",
-      "content": "Edifier rates 18 W RMS per side, a 52 Hz–40 kHz response and a 92.5 dB maximum SPL at 1 m. Independent testing tells a more useful story. Erin's Audio Corner measured the MR3 and rated it highly for near-field desktop use, saying it outperforms similarly priced speakers including Edifier's own MR4 — but put its practical maximum output at roughly 86 dB, noticeably below Edifier's number. KitGuru (8/10) heard a relatively flat, balanced sound, and other reviews make the same point — deep, physical bass is simply not part of the package.\n\nIn practice this means clear voices, well-separated instruments and treble that isn't harsh, which is exactly what you want for dialogue editing or checking a mix. What you give up is the low end: a 3.5-inch woofer simply can't move enough air for the deep bass in electronic music or action films, and there is no subwoofer output to fix that later. Volume is ample at arm's length in a bedroom or home office but runs out in a living room or when you want to fill a space for a party.\n\nPlacement matters more than with bass-boosted speakers. Pushing the MR3 against a wall adds bass but muddies it; that is what the Desktop Control and Low Cutoff settings are for. KitGuru notes the flat tuning depends on placement, which is true of any monitor. Treat these as expectations built from published measurements — Zero Reviews has not measured the speakers."
+      "content": "Edifier rates 18 W RMS per side, a 52 Hz–40 kHz response and a 92.5 dB maximum SPL at 1 m. Independent testing tells a more useful story. **Erin's Audio Corner** measured the MR3 and rated it highly for near-field desktop use, saying it outperforms similarly priced speakers including Edifier's own MR4 — but put its **practical maximum output at roughly 86 dB**, noticeably below Edifier's number. **KitGuru** (8/10) heard a relatively flat, balanced sound, and other reviews make the same point: deep, physical bass isn't part of the package.\n\nIn practice this means clear voices, well-separated instruments and treble that isn't harsh — exactly what you want for dialogue editing or checking a mix. What you give up is the low end: a 3.5-inch woofer can't move enough air for the deep bass in electronic music or action films, and there's **no subwoofer output** to fix that later. Volume is ample at arm's length in a bedroom or home office but runs out in a living room.\n\nPlacement matters more than with bass-boosted speakers: pushing the MR3 against a wall adds bass but muddies it, which is what Acoustic Space and Low Cutoff are for. Treat these as expectations built from published measurements and reviews — Zero Reviews has not measured the speakers."
     },
     {
-      "title": "Connectivity and Bluetooth",
-      "content": "Balanced ¼-inch TRS inputs are the reason a beginner producer would choose the MR3 over a regular PC speaker: connected to an audio interface, they reject interference from long cable runs. RCA and 3.5 mm AUX cover PCs, turntables with a phono preamp and TVs with an analog output. Edifier's page confirms Bluetooth 5.4 with two devices connected at once, so a phone and a laptop can share the speakers without re-pairing.\n\nThe limits are just as important. Bluetooth is SBC only — no AAC, aptX or LDAC — so for critical listening use a cable. There is no optical input, no USB audio input, no XLR and no subwoofer output. Some US retailer listing titles mention an optical input; Edifier's own spec sheet does not list one, so trust the manufacturer. If your TV only has an optical output, you'll need a small DAC (digital-to-analog converter)."
+      "title": "Connectivity: TRS, RCA, AUX and Bluetooth 5.4",
+      "content": "The **balanced ¼-inch TRS** inputs are why beginner producers pick the MR3 over ordinary PC speakers: connected to an audio interface or mixer, they reject noise over longer cable runs. **RCA** and **3.5 mm AUX** cover computers, turntables (with a phono preamp) and TVs with an analog output, and Edifier says RCA and AUX can stay connected to two sources at once. Bluetooth 5.4 connects **two devices** simultaneously, so a phone and a laptop can share the speakers without re-pairing.\n\nThe limits are worth stating plainly:\n\n- Bluetooth is **SBC only** — no AAC, aptX or LDAC — so plug in for critical listening.\n- There's **no** optical, USB audio, XLR or subwoofer output. A TV with only an optical output needs a small DAC.\n- Some retailer listing titles have mentioned an \"optical input\", but Edifier's official spec sheet has none — trust the manufacturer's specs."
     },
     {
       "title": "MR3 vs MR4, MR5 and the Microlab M105",
-      "content": "The **MR4** (Edifier lists 21 W + 21 W, a 4-inch woofer and 60 Hz–20 kHz) has a slightly bigger woofer and a Monitor/Music mode switch, but Edifier's page doesn't mention Bluetooth, and Erin's Audio Corner found the newer MR3 performs better overall. Unless you find the MR4 much cheaper, the MR3 is the more complete package.\n\nThe **MR5** is a different class: a three-way design with a 5-inch woofer, 3.75-inch midrange and 1-inch tweeter, 110 W RMS, 46 Hz–40 kHz, 101 dB maximum SPL, an XLR input and — on Edifier's current global page — Bluetooth 6.0 with LDAC. It also weighs 10.38 kg for the pair versus 3.85 kg and is far deeper (280 mm), so it needs a large desk or stands. Pick the MR5 for a larger room, deeper bass or an XLR setup; pick the MR3 if the speakers live on a normal desk.\n\nOn this site, the **Microlab M105** (reviewed separately) is the budget alternative: a wired 2.1 set rated around 10 W with a small subwoofer, costing a fraction of the MR3. It will sound bassier out of the box for films and casual music, but it has no Bluetooth, no balanced inputs, no headphone jack and no accuracy to speak of. If you edit audio or video, the MR3 is worth the extra; if you only want more bass than a laptop for YouTube and games, the M105 is enough."
+      "content": "**Pick the right listing on Amazon:** the listing covered here is the **black** MR3; the white version has the same specs. The MR3, MR4 and MR5 have similar names and photos on Amazon, so check for **MR3** and the 18 W × 2 / 3.5-inch specs before ordering.\n\n**MR4** (Edifier lists 21 W + 21 W, a 4-inch woofer and 60 Hz–20 kHz) has a slightly bigger woofer, but Edifier's page doesn't mention Bluetooth, and Erin's Audio Corner found the newer MR3 performs better. Unless the MR4 is clearly cheaper, the MR3 is the more complete package.\n\n**MR5** is a different class: a 3-way design with a 5-inch woofer, 3.75-inch midrange and 1-inch tweeter, 110 W RMS, 46 Hz–40 kHz, 101 dB, XLR inputs, and Bluetooth 6.0 with LDAC according to Edifier's global site. In exchange the pair weighs 10.38 kg (vs 3.85 kg), is 280 mm deep, costs considerably more and needs a deep desk or stands. Choose the MR5 for a larger room, deeper bass or XLR; choose the MR3 for a normal desk.\n\nOn this site, the **[Microlab M105](/reviews/microlab-m105)** is the budget alternative: a wired 2.1 set of around 10 W with a small subwoofer. It sounds bassier out of the box and suits movies and games, but has no Bluetooth, balanced inputs or headphone jack and isn't aimed at accuracy. For audio or video work the MR3 is worth the extra money; for a bit more bass than laptop speakers while watching YouTube, the M105 is enough."
     },
     {
       "title": "Who should buy it — and who shouldn't",
-      "content": "Buy it if you want accurate, compact monitors for desk listening, entry-level production, podcast editing or video work; if you switch between a phone and a computer (multipoint helps); or if you want a headphone jack within reach. It also suits listeners who find bass-heavy PC speakers tiring.\n\nSkip it if you want room-filling volume, heavy bass for EDM and movies (a 2.1 set or the MR5 fits better), an optical input for your TV, high-quality Bluetooth codecs, or a subwoofer output to expand later. And if your desk is shallow and pressed against a wall, plan on using the room-compensation settings — or expect boomy bass."
+      "content": "**Buy it if you:**\n\n- Want compact, accurate speakers for a desk setup.\n- Are starting out in music production, video editing or podcasting and need balanced TRS inputs.\n- Switch between a phone and a computer often (two-device Bluetooth).\n- Want a front headphone jack, or find bass-heavy PC speakers fatiguing.\n\n**Skip it if you:**\n\n- Need loud speakers for a living room or want heavy bass for EDM and action movies — a 2.1 set or the MR5 fits better.\n- Need an optical input for a TV or want high-quality Bluetooth (LDAC/aptX).\n- Want a subwoofer output to upgrade later.\n\nOn a shallow desk pushed against a wall, plan on using Acoustic Space or Low Cutoff, or the bass will boom."
     },
     {
       "title": "Sources for this review",
-      "content": "Zero Reviews has not used the MR3 in person. This is a research roundup, updated November 2026, based on Edifier's global product pages for the MR3, MR4 and MR5, Edifier's US store listing, B&H's spec listing, and published reviews by Erin's Audio Corner (measurements) and KitGuru. Sound descriptions are attributed to those reviewers; where Edifier's rated maximum SPL differs from Erin's measured output, both are given. Images are official Edifier product photos."
+      "content": "Zero Reviews **has not used** the Edifier MR3. This review is compiled from:\n\n- Edifier's global product pages for the MR3, MR4 and MR5 (specs, inputs, comparison).\n- Edifier's US store: list price and colors (December 2026).\n- Edifier's Amazon US listing (ASIN B0DGXTBQTY): Music/Monitor/Custom modes, input sensitivity and passive-speaker dimensions.\n- B&H's spec sheet.\n- Erin's Audio Corner's measurements and review, and KitGuru's review.\n\nSound impressions are attributed to those sources; where Edifier's maximum SPL differs from Erin's Audio Corner's measurement, both are given. Photos are official Edifier product images. Information current as of December 2026. The score is an editorial judgment based on published specs and the sources above, not our own measurements."
     },
     {
       "title": "Should you buy the Edifier MR3?",
-      "content": "For a desk, yes — the MR3 is one of the most complete budget monitor pairs available: independent measurements back up the neutral tuning, and you get balanced inputs, multipoint Bluetooth, a headphone jack and room tuning at a price Edifier lists at US$149.99 and that is often discounted. Accept that the bass and volume are limited by 3.5-inch woofers, that Bluetooth is SBC only and that there's no optical or sub output. If you need more of any of those, step up to the MR5 rather than trying to EQ the MR3 into something it isn't."
+      "content": "For a desk, yes — the MR3 is one of the most complete budget studio monitors: independent measurements confirm the neutral tuning, and you get balanced TRS inputs, two-device Bluetooth, a headphone jack and room compensation for around $150.\n\nAccept that bass and volume are limited by the 3.5-inch woofers, Bluetooth is SBC only, and there's no optical input or subwoofer output. The 8.4/10 score is an editorial judgment based on Edifier's specs and the measurements and reviews cited above. If you need more on any of those points, step up to the MR5 rather than trying to EQ the MR3 into something it isn't."
     }
   ],
   "pros": [
-    "Neutral, balanced tuning backed by independent measurements (Erin's Audio Corner) and reviews (KitGuru 8/10).",
-    "Balanced TRS, RCA, 3.5 mm AUX and Bluetooth 5.4 in one compact pair.",
-    "Bluetooth multipoint: two devices connected at once (Edifier).",
-    "Front headphone output and front volume knob for daily convenience.",
-    "Rear tone knobs plus room-compensation presets for desk or wall placement.",
-    "Strong value for Hi-Res-certified monitors at a US$149.99 list price (Edifier) that is often discounted."
+    "Neutral, balanced sound backed by Erin's Audio Corner's measurements and KitGuru's 8/10 review.",
+    "Lots of I/O for the size: balanced TRS for an audio interface or mixer, RCA, AUX and Bluetooth 5.4.",
+    "Bluetooth multipoint connects two devices at once (Edifier), so phone and laptop share the speakers without re-pairing.",
+    "Front-panel headphone jack and volume knob for everyday convenience.",
+    "Music/Monitor/Custom modes plus room compensation for wall or desktop placement.",
+    "Around $150 for Hi-Res-certified monitors with Bluetooth and balanced inputs from a major brand."
   ],
   "cons": [
     "3.5-inch woofers limit deep bass, and there's no subwoofer output to add one later.",
-    "Measured usable output (about 86 dB per Erin's Audio Corner) is lower than Edifier's 92.5 dB rating — desk and small rooms only.",
-    "Bluetooth is SBC only: no AAC, aptX or LDAC.",
-    "No optical, USB or XLR input; optical-only TVs need a DAC.",
-    "No stands included, and KitGuru found the app's custom EQ restrictive.",
-    "Neutral tuning can sound thin to listeners used to bass-boosted PC speakers."
+    "Erin's Audio Corner measured usable output around 86 dB, below Edifier's 92.5 dB claim — best for desks and small rooms.",
+    "Bluetooth is SBC only — no AAC, aptX or LDAC.",
+    "No optical, USB or XLR input; TVs with only an optical output need a small DAC.",
+    "No stands in the box, and KitGuru found the app's custom EQ fairly limited.",
+    "Neutral tuning can sound thin if you're used to bass-boosted PC speakers."
   ],
   "buying_advice": "Great for desks and beginner producers",
   "faq": [
     {
-      "question": "How are studio monitors different from PC speakers?",
-      "answer": "Monitors aim for a flat, accurate response so recordings sound as mixed; entertainment PC speakers usually boost bass and treble to sound more exciting."
+      "question": "How are studio monitors different from regular PC speakers?",
+      "answer": "Studio monitors are designed for accuracy, with a flat response so you hear recordings as they were mixed. Entertainment PC speakers usually boost bass and treble to sound impressive. Monitors suit music production, video editing and critical listening."
     },
     {
-      "question": "MR3 or MR5?",
-      "answer": "MR3 for normal desks and small rooms. The MR5 is a much larger three-way design (110 W RMS, 5-inch woofer, XLR, LDAC on Edifier's current page) for bigger rooms and deeper bass, at a higher price and almost three times the weight."
+      "question": "Edifier MR3 or MR5?",
+      "answer": "The MR3 (36 W, 3.5-inch woofers, about $150) suits desks and small rooms. The MR5 (110 W, 3-way, 5-inch woofer, XLR, LDAC per Edifier's global site) is clearly louder and deeper but nearly three times as heavy, costs considerably more and needs a deep desk or stands."
     },
     {
-      "question": "MR3 or MR4?",
-      "answer": "The MR4 has a slightly larger 4-inch woofer, but Edifier's page doesn't list Bluetooth and Erin's Audio Corner found the newer MR3 performs better. Choose the MR4 only if it's clearly cheaper and you don't need Bluetooth."
+      "question": "Edifier MR3 or MR4?",
+      "answer": "The MR4 has a slightly larger 4-inch woofer, but Edifier doesn't list Bluetooth for it and Erin's Audio Corner found the MR3 performs better. Only pick the MR4 if it's clearly cheaper and you don't need Bluetooth."
     },
     {
-      "question": "Can the MR3 connect to a TV?",
-      "answer": "Yes, via RCA or 3.5 mm if the TV has an analog output, or Bluetooth. There's no optical input, so optical-only TVs need a DAC."
+      "question": "Can I connect the Edifier MR3 to a TV?",
+      "answer": "Yes, via RCA or 3.5 mm AUX if the TV has an analog output, or over Bluetooth. The MR3 has no optical input, so a TV with only an optical output needs a DAC converter."
     },
     {
-      "question": "Does the Bluetooth support aptX or LDAC, and can it pair two devices?",
-      "answer": "Edifier lists SBC only, so no aptX or LDAC — use a cable for the best quality. It does support two connected devices at once."
+      "question": "Does the MR3 support LDAC/aptX, and can it connect two devices?",
+      "answer": "No LDAC or aptX — Edifier lists SBC only, so plug in for the best quality. It does connect to two Bluetooth devices at the same time."
     },
     {
       "question": "Edifier MR3 or Microlab M105?",
-      "answer": "The Microlab M105 is a much cheaper wired 2.1 set with a small subwoofer — bassier for movies and games but with no Bluetooth or balanced inputs. The MR3 is the better choice for accuracy, editing and flexible connections."
+      "answer": "The Microlab M105 is a much cheaper wired 2.1 set with a small subwoofer, so it's bassier for movies and games, but it has no Bluetooth or balanced inputs. The MR3 is the better choice for accurate sound, video or music work and more connectivity."
     }
   ],
   "seo_title": "Edifier MR3 Review: Budget Bluetooth Studio Monitors Worth It?",
-  "seo_description": "Edifier MR3: 36 W, 3.5-inch woofers, 52 Hz–40 kHz, Bluetooth 5.4 multipoint, TRS/RCA/AUX. Measured limits, pros and cons, MR3 vs MR4/MR5 and who should buy.",
-  "verdict_summary": "Accurate, compact monitors with balanced inputs, multipoint Bluetooth, a headphone jack and room tuning — excellent for desks and beginner producers, but bass and volume are limited and Bluetooth is SBC only.",
+  "seo_description": "Edifier MR3: 18 W × 2, 3.5-inch woofers, 52 Hz–40 kHz, Bluetooth 5.4 multipoint, TRS/RCA/AUX. Measured limits, pros and cons, MR3 vs MR4/MR5 and who should buy.",
+  "verdict_summary": "Around $150 studio monitors with neutral tuning backed by independent measurements, TRS/RCA/AUX inputs, two-device Bluetooth 5.4, a headphone jack and room compensation — excellent value for desks and beginner producers, but bass and volume are limited and Bluetooth is SBC only.",
   "extras": {
-    "productName": "Edifier MR3 studio monitors",
+    "productName": "Edifier MR3 Powered Studio Monitor",
     "bestFor": [
       "Desk listening and near-field setups",
       "Entry-level music production, podcast and video editing",
@@ -153,6 +182,10 @@
     ],
     "sources": [
       {
+        "label": "Amazon US — Edifier MR3 listing (B0DGXTBQTY)",
+        "url": "https://www.amazon.com/dp/B0DGXTBQTY"
+      },
+      {
         "label": "Edifier Global — MR3 product page",
         "url": "https://www.edifier.com/global/p/studio-monitors/mr3"
       },
@@ -164,7 +197,10 @@
         "label": "Edifier Global — MR4 product page",
         "url": "https://www.edifier.com/global/p/studio-monitors/mr4"
       },
-      { "label": "Edifier US store — MR3 listing", "url": "https://us.edifier.com/products/mr3" },
+      {
+        "label": "Edifier US store — MR3 listing",
+        "url": "https://us.edifier.com/products/mr3"
+      },
       {
         "label": "Erin's Audio Corner — Edifier MR3 measurements and review",
         "url": "https://erinsaudiocorner.com/loudspeakers/edifier_mr3/"
@@ -177,6 +213,7 @@
         "label": "B&H — Edifier MR3 specifications",
         "url": "https://www.bhphotovideo.com/c/product/1889563-REG/edifier_mr3_black_mr3_powered_studio_monitor.html"
       }
-    ]
+    ],
+    "regionalNote": "Sold on Amazon US as the \"Edifier MR3 Powered Studio Monitor\" (black, ASIN B0DGXTBQTY; also in white). Don't confuse it with the MR4 or the larger MR5. Warranty varies by region; check your local retailer."
   }
 }

@@ -1,11 +1,11 @@
 {
   "slug": "edifier-mr3",
-  "title": "Edifier MR3: Loa Kiểm Âm Bluetooth Cho Góc Làm Việc Và Làm Nhạc",
-  "excerpt": "Edifier MR3 là cặp loa kiểm âm (studio monitor) giá rẻ: củ bass 3,5 inch, tweeter vòm lụa 1 inch, tổng 36W, dải tần 52Hz–40kHz, chứng nhận Hi-Res, Bluetooth 5.4 kết nối 2 thiết bị và đủ cổng TRS, RCA, AUX. Phép đo độc lập xác nhận chất âm trung tính nhưng bass và độ to có giới hạn. Với giá khoảng 2 triệu, nó có đáng mua — và khi nào nên chọn MR4, MR5 hay một bộ 2.1 rẻ hơn?",
+  "title": "Edifier MR3: Loa Kiểm Âm Bluetooth Nhỏ Gọn Cho Bàn Làm Việc Và Làm Nhạc",
+  "excerpt": "Edifier MR3 là cặp loa kiểm âm (studio monitor) nhỏ nhất của Edifier: củ bass 3,5 inch, tweeter vòm lụa 1 inch, 18W × 2 RMS, dải tần 52Hz–40kHz, chứng nhận Hi-Res, Bluetooth 5.4 kết nối 2 thiết bị và đủ cổng TRS, RCA, AUX, giá niêm yết khoảng 150 USD. Phép đo độc lập xác nhận chất âm trung tính, nhưng bass và độ to có giới hạn — đây là lúc MR3 đáng mua và lúc nên chọn MR5.",
   "category": "audio-video",
   "author": "Zero Reviews",
   "publishedAt": "2026-10-28",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/edifier-mr3/cover.jpg",
   "images": [
@@ -27,26 +27,26 @@
   "specs": [
     {
       "label": "Loại loa",
-      "value": "Loa kiểm âm 2.0 chủ động (1 loa active chứa ampli và cổng, 1 loa passive), loa bookshelf"
+      "value": "Loa kiểm âm 2.0 chủ động, đặt bàn (1 loa active chứa ampli và cổng, 1 loa passive)"
     },
     {
-      "label": "Phiên bản trên trang bán",
-      "value": "MR3 (36W) và MR5 (110W) — chọn phân loại trước khi đặt"
+      "label": "Phiên bản trong bài",
+      "value": "MR3 màu đen (Amazon US ASIN B0DGXTBQTY); có thêm bản trắng cùng giá trên store Edifier Mỹ"
     },
     {
-      "label": "Củ loa (MR3)",
-      "value": "Bass/mid 3,5 inch + tweeter vòm lụa 1 inch trong waveguide (Edifier)"
+      "label": "Củ loa",
+      "value": "Bass/mid 3,5 inch + tweeter vòm lụa 1 inch trong waveguide có vân lõm (Edifier)"
     },
     {
-      "label": "Công suất (MR3)",
+      "label": "Công suất",
       "value": "18W + 18W RMS, ampli class-D bi-amp (Edifier, B&H)"
     },
     {
       "label": "Áp suất âm tối đa",
-      "value": "92,5 dB @1 m theo Edifier; Erin's Audio Corner đo mức to tối đa dùng được chỉ khoảng 86 dB"
+      "value": "92,5 dB @1 m theo Edifier; Erin's Audio Corner đo mức to tối đa dùng được khoảng 86 dB"
     },
     {
-      "label": "Dải tần (MR3)",
+      "label": "Dải tần",
       "value": "52Hz – 40kHz (Edifier)"
     },
     {
@@ -59,7 +59,11 @@
     },
     {
       "label": "Kết nối có dây",
-      "value": "TRS 6,35 mm cân bằng, RCA, AUX 3.5 mm; cổng tai nghe 3.5 mm ở mặt trước"
+      "value": "TRS 6,35 mm cân bằng, RCA, AUX 3,5 mm; cổng tai nghe 3,5 mm ở mặt trước"
+    },
+    {
+      "label": "Độ nhạy đầu vào",
+      "value": "TRS 1228 ± 100 mV (+4 dBu), RCA/AUX 775 ± 50 mV (listing Amazon của Edifier)"
     },
     {
       "label": "Bluetooth",
@@ -67,11 +71,11 @@
     },
     {
       "label": "Tùy chỉnh",
-      "value": "Núm treble (±6 dB trên 10kHz) và bass (±6 dB quanh 125Hz) phía sau; bù âm theo phòng (Low Cutoff, Acoustic Space, Desktop Control) qua núm hoặc app EDIFIER ConneX"
+      "value": "Chế độ Music / Monitor / Custom; núm treble (±6 dB trên 10kHz) và bass (±6 dB quanh 125Hz); bù âm theo phòng Low Cutoff, Acoustic Space, Desktop Control qua app EDIFIER ConneX"
     },
     {
       "label": "Kích thước / trọng lượng",
-      "value": "125,5 × 220 × 185 mm (loa active); cả cặp 3,85 kg (Edifier)"
+      "value": "125,5 × 220 × 185 mm (loa active), 125,5 × 220 × 176 mm (loa passive); cả cặp 3,85 kg (Edifier)"
     },
     {
       "label": "Thùng loa",
@@ -79,19 +83,15 @@
     },
     {
       "label": "Không có",
-      "value": "Cổng quang (optical), USB audio, XLR, cổng ra loa sub, chân kê loa"
-    },
-    {
-      "label": "MR5 (để so sánh)",
-      "value": "3 đường tiếng, 110W RMS, bass 5 inch + mid 3,75 inch + tweeter 1 inch, 46Hz–40kHz, 101 dB, thêm cổng XLR; trang Edifier toàn cầu ghi Bluetooth 6.0 có LDAC; cả cặp 10,38 kg"
+      "value": "Cổng quang (optical), USB audio, XLR, cổng ra loa sub, codec AAC/aptX/LDAC, chân kê loa"
     },
     {
       "label": "Bảo hành",
-      "value": "12 tháng chính hãng (FPT Shop, Meta.vn; tùy nơi bán, có shop ghi 15 tháng)"
+      "value": "Tùy khu vực và nơi bán — kiểm tra với nhà bán lẻ"
     },
     {
       "label": "Giá tham khảo",
-      "value": "MR3 khoảng 1,9–2 triệu; MR5 khoảng 3,4–4 triệu tại Việt Nam; MR3 niêm yết 149,99 USD trên store Edifier Mỹ (11/2026)"
+      "value": "Khoảng 150 USD (~3,9 triệu đồng quy đổi) — store Edifier Mỹ niêm yết 149,99 USD cho cả bản đen và trắng (12/2026); giá Amazon xem khi bấm nút"
     }
   ],
   "pros": [
@@ -99,8 +99,8 @@
     "Đủ cổng trong thân loa nhỏ: TRS cân bằng cho sound card/mixer, RCA, AUX và Bluetooth 5.4.",
     "Bluetooth kết nối cùng lúc 2 thiết bị (Edifier) — chuyển giữa điện thoại và laptop không cần ghép lại.",
     "Cổng tai nghe và núm âm lượng ở mặt trước, tiện dùng hằng ngày.",
-    "Núm chỉnh treble/bass và chế độ bù âm theo phòng khi phải đặt loa sát tường hoặc trên bàn.",
-    "Giá khoảng 2 triệu cho cặp loa kiểm âm có Hi-Res, Bluetooth của thương hiệu lớn."
+    "Ba chế độ Music/Monitor/Custom cùng bù âm theo phòng khi phải đặt loa sát tường hoặc trên bàn.",
+    "Khoảng 150 USD cho cặp loa kiểm âm có Hi-Res, Bluetooth và cổng cân bằng của một thương hiệu lớn."
   ],
   "cons": [
     "Củ bass 3,5 inch nên âm trầm sâu có giới hạn; không có cổng ra sub để gắn thêm loa trầm sau này.",
@@ -108,40 +108,40 @@
     "Bluetooth chỉ có codec SBC, không có AAC/aptX/LDAC.",
     "Không có cổng quang, USB hay XLR — TV chỉ có ngõ quang cần thêm bộ DAC.",
     "Không kèm chân kê loa, và KitGuru chê phần EQ tùy chỉnh trong app khá hạn chế.",
-    "Âm trung tính có thể nghe 'mỏng' với người quen loa vi tính tăng bass; trang bán gộp MR3 và MR5 nên dễ chọn nhầm phân loại."
+    "Âm trung tính có thể nghe 'mỏng' với người quen loa vi tính tăng bass."
   ],
   "sections": [
     {
       "title": "Edifier MR3 là loa gì?",
-      "content": "Edifier MR3 là cặp loa kiểm âm (studio monitor) 2.0 chủ động giá rẻ nhất của Edifier: loa bên trái chứa ampli, cổng kết nối và núm điều khiển, loa bên phải là loa thụ động. Khác với loa vi tính giải trí thường được chỉnh tăng bass và treble cho 'đã tai' khi nghe thử ở cửa hàng, loa kiểm âm hướng tới đáp tuyến phẳng để bản thu nghe đúng như khi được mix. Vì vậy MR3 hợp người dựng video, làm podcast, mới học làm nhạc, và cả người thích nghe nhạc với chất âm trung thực.\n\nĐiểm đặc biệt là MR3 gom nhiều thứ vào một mức giá thấp: chứng nhận Hi-Res, cổng tai nghe mặt trước, cổng TRS cân bằng và Bluetooth 5.4. Tại Việt Nam, MR3 có giá khoảng 1,9–2 triệu đồng (FPT Shop, CellphoneS), bảo hành 12 tháng; store Edifier Mỹ niêm yết 149,99 USD (11/2026) và thường có giảm giá. Trang bán của bài này gộp MR3 và bản lớn hơn MR5 — bài viết tập trung vào MR3, kèm phần so sánh để bạn chọn đúng."
+      "content": "Edifier MR3 là cặp **loa kiểm âm (studio monitor) 2.0 chủ động** nhỏ nhất của Edifier: loa bên trái chứa ampli, cổng kết nối và núm điều khiển, loa bên phải là loa thụ động. Khác với loa vi tính giải trí thường được chỉnh tăng bass và treble cho \"đã tai\", loa kiểm âm hướng tới đáp tuyến phẳng để bản thu nghe đúng như khi được mix. Vì vậy MR3 hợp người dựng video, làm podcast, mới học làm nhạc, và cả người thích nghe nhạc với chất âm trung thực ở bàn làm việc.\n\nMR3 gom nhiều thứ vào một mức giá thấp: chứng nhận Hi-Res, cổng tai nghe mặt trước, cổng TRS cân bằng, Bluetooth 5.4 kết nối 2 thiết bị và app chỉnh âm. Store Edifier Mỹ niêm yết **149,99 USD** cho cả bản đen và trắng (12/2026). Bài này dựa trên bản **màu đen** bán trên Amazon US (ASIN B0DGXTBQTY), cùng thông số trên trang Edifier toàn cầu."
     },
     {
-      "title": "Thiết kế, điều khiển và cách đặt loa",
-      "content": "MR3 dùng thùng gỗ MDF, củ bass/mid 3,5 inch và tweeter vòm lụa 1 inch đặt trong waveguide nông. Erin's Audio Corner nhận xét waveguide giúp âm thanh phân tán đều trong một góc nghe hợp lý — điều quan trọng khi ngồi bàn làm việc, vì đầu bạn di chuyển và hiếm khi ngồi đúng trục loa.\n\nMỗi loa cao 220 mm, sâu khoảng 185 mm, đặt vừa hai bên màn hình 24–27 inch, nhưng nên đo lại độ sâu bàn nếu bàn có chân giá treo màn hình hay khay bàn phím. Mặt trước có núm âm lượng và cổng tai nghe 3.5 mm, giúp chuyển sang tai nghe mà không phải với ra sau loa. Phía sau có núm treble (±6 dB trên 10kHz) và bass (±6 dB quanh 125Hz), cùng các chế độ bù âm theo phòng Low Cutoff, Acoustic Space và Desktop Control, chỉnh bằng núm hoặc app EDIFIER ConneX.\n\nHai lưu ý từ KitGuru: hộp không kèm chân kê loa như một số mẫu Edifier cũ, và phần EQ tùy chỉnh trong app khá hạn chế. Bạn nên mua thêm đệm mút hoặc chân kê rẻ để nghiêng tweeter hướng về tai — thay đổi này thường hiệu quả hơn mọi preset EQ."
+      "title": "Thiết kế, chế độ âm thanh và cách đặt loa",
+      "content": "MR3 dùng thùng gỗ **MDF**, củ bass/mid 3,5 inch và tweeter vòm lụa 1 inch đặt trong waveguide có vân lõm. Erin's Audio Corner nhận xét waveguide giúp âm thanh phân tán đều trong một góc nghe hợp lý — điều quan trọng ở bàn làm việc, vì đầu bạn di chuyển và hiếm khi ngồi đúng trục loa.\n\nMỗi loa cao 220 mm, sâu khoảng 185 mm (loa active) và 176 mm (loa passive), đặt vừa hai bên màn hình 24–27 inch. Mặt trước có núm âm lượng và **cổng tai nghe 3,5 mm**. Phía sau có núm treble (±6 dB trên 10kHz) và bass (±6 dB quanh 125Hz).\n\nTheo listing của Edifier, loa có ba chế độ **Music, Monitor và Custom**; trong app **EDIFIER ConneX** bạn chỉnh EQ và ba tùy chọn bù âm theo phòng:\n\n- **Low Cutoff:** giảm dải trầm thấp cho hợp kích thước phòng.\n- **Acoustic Space:** bù phần trung/trầm bị dày lên khi đặt loa sát tường hoặc góc phòng.\n- **Desktop Control:** bù phản xạ âm từ mặt bàn.\n\nHai lưu ý từ KitGuru: hộp không kèm chân kê loa như một số mẫu Edifier cũ, và phần EQ tùy chỉnh trong app khá hạn chế. Một cặp đệm mút hay chân kê rẻ để nghiêng tweeter hướng về tai thường hiệu quả hơn mọi preset EQ."
     },
     {
       "title": "Âm thanh, bass và độ to: đánh đổi thực tế",
-      "content": "Edifier công bố 18W RMS mỗi bên, dải tần 52Hz–40kHz và áp suất âm tối đa 92,5 dB ở 1 m. Phép đo độc lập cho bức tranh hữu ích hơn: Erin's Audio Corner đánh giá cao MR3 cho nghe gần ở bàn làm việc, nhận xét nó vượt các loa cùng giá kể cả MR4 của chính Edifier, nhưng ghi mức to tối đa dùng được chỉ khoảng 86 dB — thấp hơn rõ so với con số của hãng. KitGuru (8/10) nghe thấy âm khá phẳng, cân bằng; các bài đánh giá khác cũng nhắc cùng một điểm: âm trầm sâu, có lực không phải thế mạnh của MR3.\n\nTrên thực tế, điều đó nghĩa là giọng nói rõ, nhạc cụ tách bạch, treble không chói — đúng thứ bạn cần khi dựng hội thoại hay kiểm tra bản mix. Cái bạn đánh đổi là âm trầm: củ 3,5 inch không đẩy đủ không khí cho tiếng bass sâu của nhạc điện tử hay phim hành động, và MR3 không có cổng ra sub để bổ sung sau. Độ to đủ dùng ở khoảng cách một sải tay trong phòng ngủ, phòng làm việc, nhưng sẽ hụt ở phòng khách hay khi muốn mở to cho cả nhóm nghe.\n\nVị trí đặt loa ảnh hưởng nhiều hơn so với loa tăng bass. Đặt sát tường sẽ dày bass nhưng đục tiếng; đó là lý do có chế độ Desktop Control và Low Cutoff. Đây là kỳ vọng dựa trên phép đo và đánh giá đã công bố — Zero Reviews không tự đo loa này."
+      "content": "Edifier công bố 18W RMS mỗi bên, dải tần 52Hz–40kHz và áp suất âm tối đa 92,5 dB ở 1 m. Phép đo độc lập cho bức tranh hữu ích hơn: **Erin's Audio Corner** đánh giá cao MR3 cho nghe gần ở bàn làm việc, nhận xét nó vượt các loa cùng giá kể cả MR4 của chính Edifier, nhưng ghi **mức to tối đa dùng được chỉ khoảng 86 dB** — thấp hơn rõ so với con số của hãng. **KitGuru** (8/10) nghe thấy âm khá phẳng, cân bằng; các bài đánh giá khác cũng nhắc cùng một điểm: âm trầm sâu, có lực không phải thế mạnh của MR3.\n\nTrên thực tế, điều đó nghĩa là giọng nói rõ, nhạc cụ tách bạch, treble không chói — đúng thứ bạn cần khi dựng hội thoại hay kiểm tra bản mix. Cái bạn đánh đổi là âm trầm: củ 3,5 inch không đẩy đủ không khí cho tiếng bass sâu của nhạc điện tử hay phim hành động, và MR3 **không có cổng ra sub** để bổ sung sau. Độ to đủ dùng ở khoảng cách một sải tay trong phòng ngủ, phòng làm việc, nhưng sẽ hụt ở phòng khách.\n\nVị trí đặt loa ảnh hưởng nhiều hơn so với loa tăng bass: sát tường thì dày bass nhưng đục tiếng — đó là lý do có Acoustic Space và Low Cutoff. Đây là kỳ vọng dựa trên phép đo và đánh giá đã công bố; Zero Reviews không tự đo loa này."
     },
     {
       "title": "Kết nối: TRS, RCA, AUX và Bluetooth 5.4",
-      "content": "Cổng TRS 6,35 mm cân bằng là lý do người mới làm nhạc chọn MR3 thay vì loa vi tính thường: khi nối với sound card (audio interface), nó chống nhiễu tốt khi chạy dây dài. RCA và AUX 3.5 mm dùng cho máy tính, đầu đĩa than (có preamp phono) và TV có ngõ ra analog. Trang Edifier xác nhận Bluetooth 5.4 kết nối cùng lúc 2 thiết bị, nên điện thoại và laptop có thể dùng chung loa mà không phải ghép nối lại.\n\nGiới hạn cũng cần nói rõ: Bluetooth chỉ có SBC, không có AAC, aptX hay LDAC, nên nghe nghiêm túc hãy cắm dây. Loa không có cổng quang, USB audio, XLR hay cổng ra sub. Một số tiêu đề listing nhà bán lẻ Mỹ có ghi 'optical input', nhưng bảng thông số chính thức của Edifier không có cổng này — hãy tin thông số của hãng. TV chỉ có ngõ quang cần thêm một bộ DAC nhỏ."
+      "content": "Cổng **TRS 6,35 mm cân bằng** là lý do người mới làm nhạc chọn MR3 thay vì loa vi tính thường: khi nối với sound card (audio interface) hay mixer, nó chống nhiễu tốt khi chạy dây dài. **RCA** và **AUX 3,5 mm** dùng cho máy tính, đầu đĩa than (có preamp phono) và TV có ngõ ra analog; Edifier cho biết RCA và AUX có thể cắm cùng lúc hai nguồn. Bluetooth 5.4 kết nối cùng lúc **2 thiết bị**, nên điện thoại và laptop dùng chung loa mà không phải ghép nối lại.\n\nGiới hạn cũng cần nói rõ:\n\n- Bluetooth **chỉ có SBC**, không có AAC, aptX hay LDAC — nghe nghiêm túc hãy cắm dây.\n- **Không có** cổng quang, USB audio, XLR hay cổng ra sub. TV chỉ có ngõ quang cần thêm một bộ DAC nhỏ.\n- Một số tiêu đề listing nhà bán lẻ từng ghi \"optical input\", nhưng bảng thông số chính thức của Edifier không có cổng này — hãy tin thông số của hãng."
     },
     {
       "title": "MR3, MR4, MR5 hay Microlab M105: nên chọn loa nào?",
-      "content": "**MR4** (Edifier ghi 21W + 21W, bass 4 inch, 60Hz–20kHz) có củ bass lớn hơn một chút và nút chuyển chế độ Monitor/Music, nhưng trang Edifier không nhắc tới Bluetooth, và Erin's Audio Corner thấy MR3 đời mới hơn cho kết quả tốt hơn. Trừ khi MR4 rẻ hơn hẳn, MR3 là gói đầy đủ hơn.\n\n**MR5** thuộc phân khúc khác: 3 đường tiếng với bass 5 inch, mid 3,75 inch, tweeter 1 inch, 110W RMS, 46Hz–40kHz, 101 dB, có cổng XLR, và trên trang Edifier toàn cầu hiện ghi Bluetooth 6.0 có LDAC. Đổi lại cả cặp nặng 10,38 kg (so với 3,85 kg) và sâu tới 280 mm, cần bàn rộng hoặc chân loa; giá tại Việt Nam khoảng 3,4–4 triệu, gần gấp đôi MR3. Chọn MR5 nếu phòng rộng, muốn bass sâu hoặc làm nhạc cần XLR; chọn MR3 nếu loa đặt trên bàn làm việc bình thường. Trên trang bán, nhớ chọn đúng phân loại trước khi đặt.\n\nTrên site, **Microlab M105** (có bài review riêng) là lựa chọn tiết kiệm: bộ 2.1 có dây khoảng 10W với loa sub nhỏ, giá chỉ bằng khoảng một phần tư MR3. M105 nghe nhiều bass hơn ngay khi cắm, hợp xem phim, chơi game, nhưng không có Bluetooth, cổng cân bằng, cổng tai nghe và không hướng tới độ trung thực. Nếu bạn dựng audio/video, MR3 đáng đồng tiền thêm; nếu chỉ cần bass hơn loa laptop để xem YouTube, M105 là đủ."
+      "content": "**Chọn đúng sản phẩm trên Amazon:** listing trong bài là MR3 **màu đen**; bản trắng có cùng thông số. Trên Amazon, MR3, MR4 và MR5 có tên và ảnh khá giống nhau — kiểm tra chữ **MR3** và thông số 18W × 2, 3,5 inch trước khi đặt.\n\n**MR4** (Edifier ghi 21W + 21W, bass 4 inch, 60Hz–20kHz) có củ bass lớn hơn một chút, nhưng trang Edifier không nhắc tới Bluetooth, và Erin's Audio Corner thấy MR3 đời mới hơn cho kết quả tốt hơn. Trừ khi MR4 rẻ hơn hẳn, MR3 là gói đầy đủ hơn.\n\n**MR5** thuộc phân khúc khác: 3 đường tiếng với bass 5 inch, mid 3,75 inch, tweeter 1 inch, 110W RMS, 46Hz–40kHz, 101 dB, có cổng XLR, và trang Edifier toàn cầu ghi Bluetooth 6.0 có LDAC. Đổi lại cả cặp nặng 10,38 kg (so với 3,85 kg) và sâu tới 280 mm, cần bàn rộng hoặc chân loa, giá cũng cao hơn đáng kể. Chọn MR5 nếu phòng rộng, muốn bass sâu hoặc cần XLR; chọn MR3 nếu loa đặt trên bàn làm việc bình thường.\n\nTrên site, **[Microlab M105](/reviews/microlab-m105)** là lựa chọn tiết kiệm: bộ 2.1 có dây khoảng 10W với loa sub nhỏ. M105 nghe nhiều bass hơn ngay khi cắm, hợp xem phim, chơi game, nhưng không có Bluetooth, cổng cân bằng, cổng tai nghe và không hướng tới độ trung thực. Nếu bạn dựng audio/video, MR3 đáng đồng tiền thêm; nếu chỉ cần bass hơn loa laptop để xem YouTube, M105 là đủ."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
-      "content": "Nên mua MR3 nếu bạn muốn cặp loa kiểm âm gọn, chất âm trung thực cho góc bàn làm việc; mới bắt đầu làm nhạc, dựng video, podcast; hay chuyển qua lại giữa điện thoại và máy tính (kết nối 2 thiết bị rất tiện); hoặc muốn có cổng tai nghe ngay mặt trước. MR3 cũng hợp người thấy loa vi tính nhiều bass nghe nhanh mệt.\n\nKhông nên mua nếu bạn cần loa thật to cho phòng khách, thích bass mạnh cho EDM và phim hành động (bộ 2.1 hoặc MR5 hợp hơn), cần cổng quang để nối TV, muốn Bluetooth chất lượng cao (LDAC/aptX), hay muốn có cổng sub để nâng cấp sau. Nếu bàn của bạn nông và kê sát tường, hãy chuẩn bị dùng chế độ bù âm theo phòng, nếu không bass sẽ bị ù."
+      "content": "**Nên mua nếu bạn:**\n\n- Muốn cặp loa kiểm âm gọn, chất âm trung thực cho góc bàn làm việc.\n- Mới bắt đầu làm nhạc, dựng video, podcast và cần cổng TRS cân bằng.\n- Hay chuyển qua lại giữa điện thoại và máy tính (Bluetooth kết nối 2 thiết bị).\n- Muốn cổng tai nghe ngay mặt trước, hoặc thấy loa vi tính nhiều bass nghe nhanh mệt.\n\n**Không nên mua nếu bạn:**\n\n- Cần loa thật to cho phòng khách hoặc thích bass mạnh cho EDM, phim hành động — bộ 2.1 hoặc MR5 hợp hơn.\n- Cần cổng quang để nối TV hoặc muốn Bluetooth chất lượng cao (LDAC/aptX).\n- Muốn có cổng sub để nâng cấp sau.\n\nNếu bàn nông và kê sát tường, hãy chuẩn bị dùng Acoustic Space hoặc Low Cutoff, nếu không bass sẽ bị ù."
     },
     {
       "title": "Nguồn thông tin của bài viết",
-      "content": "Zero Reviews chưa trực tiếp sử dụng sản phẩm này. Bài viết tổng hợp và phân tích từ trang sản phẩm toàn cầu của Edifier cho MR3, MR4 và MR5, store Edifier Mỹ, bảng thông số của B&H, phép đo và đánh giá của Erin's Audio Corner, bài đánh giá của KitGuru, cùng giá và bảo hành tại các nhà bán lẻ Việt Nam (FPT Shop, CellphoneS, Meta.vn), cập nhật tháng 11/2026. Nhận xét về âm thanh được trích từ các nguồn trên; khi mức áp suất âm tối đa Edifier công bố khác với số đo của Erin's Audio Corner, bài ghi cả hai. Ảnh trong bài là ảnh sản phẩm chính thức của Edifier. Giá có thể thay đổi theo phân loại và thời điểm — hãy kiểm tra trên trang bán trước khi đặt hàng."
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** Edifier MR3. Bài viết tổng hợp và phân tích từ:\n\n- Trang sản phẩm toàn cầu của Edifier cho MR3, MR4 và MR5 (thông số, cổng, so sánh).\n- Store Edifier Mỹ: giá niêm yết và màu (12/2026).\n- Listing Amazon US của Edifier (ASIN B0DGXTBQTY): chế độ Music/Monitor/Custom, độ nhạy đầu vào, kích thước loa passive.\n- Bảng thông số của B&H.\n- Phép đo và đánh giá của Erin's Audio Corner, bài đánh giá của KitGuru.\n\nNhận xét về âm thanh được trích từ các nguồn trên; khi mức áp suất âm tối đa Edifier công bố khác với số đo của Erin's Audio Corner, bài ghi cả hai. Ảnh trong bài là ảnh sản phẩm chính thức của Edifier. Thông tin cập nhật tháng 12/2026. Điểm số là nhận định biên tập dựa trên thông số và các nguồn trên, không phải kết quả đo của Zero Reviews."
     },
     {
       "title": "Có nên mua Edifier MR3?",
-      "content": "Với góc bàn làm việc thì có — MR3 là một trong những cặp loa kiểm âm giá rẻ đầy đủ nhất: phép đo độc lập xác nhận chất âm trung tính, và bạn có cổng TRS cân bằng, Bluetooth kết nối 2 thiết bị, cổng tai nghe cùng chế độ bù âm theo phòng với giá khoảng 2 triệu. Hãy chấp nhận rằng bass và độ to bị giới hạn bởi củ 3,5 inch, Bluetooth chỉ SBC và không có cổng quang hay cổng sub. Nếu cần nhiều hơn ở những điểm này, hãy lên MR5 thay vì cố chỉnh EQ để MR3 thành thứ nó không phải."
+      "content": "Với góc bàn làm việc thì có — MR3 là một trong những cặp loa kiểm âm giá rẻ đầy đủ nhất: phép đo độc lập xác nhận chất âm trung tính, và bạn có cổng TRS cân bằng, Bluetooth kết nối 2 thiết bị, cổng tai nghe cùng chế độ bù âm theo phòng ở mức khoảng 150 USD.\n\nHãy chấp nhận rằng bass và độ to bị giới hạn bởi củ 3,5 inch, Bluetooth chỉ SBC và không có cổng quang hay cổng sub. Điểm 8,4/10 là nhận định biên tập dựa trên thông số hãng và các phép đo, đánh giá đã dẫn. Nếu cần nhiều hơn ở những điểm trên, hãy lên MR5 thay vì cố chỉnh EQ để MR3 thành thứ nó không phải."
     }
   ],
   "faq": [
@@ -151,7 +151,7 @@
     },
     {
       "question": "Nên mua Edifier MR3 hay MR5?",
-      "answer": "MR3 (36W, bass 3,5 inch, khoảng 2 triệu) hợp bàn làm việc, phòng nhỏ. MR5 (110W, 3 đường tiếng, bass 5 inch, XLR, LDAC theo trang Edifier toàn cầu, khoảng 3,4–4 triệu) to và sâu hơn rõ rệt nhưng nặng gần gấp ba, cần bàn rộng hoặc chân loa."
+      "answer": "MR3 (36W, bass 3,5 inch, khoảng 150 USD) hợp bàn làm việc, phòng nhỏ. MR5 (110W, 3 đường tiếng, bass 5 inch, XLR, LDAC theo trang Edifier toàn cầu) to và sâu hơn rõ rệt nhưng nặng gần gấp ba, đắt hơn đáng kể và cần bàn rộng hoặc chân loa."
     },
     {
       "question": "Nên mua Edifier MR3 hay MR4?",
@@ -159,11 +159,11 @@
     },
     {
       "question": "Edifier MR3 có kết nối TV được không?",
-      "answer": "Được, qua cổng RCA hoặc AUX 3.5 mm nếu TV có ngõ ra analog, hoặc qua Bluetooth. MR3 không có cổng quang (optical), nên TV chỉ có ngõ quang cần thêm bộ chuyển đổi DAC."
+      "answer": "Được, qua cổng RCA hoặc AUX 3,5 mm nếu TV có ngõ ra analog, hoặc qua Bluetooth. MR3 không có cổng quang (optical), nên TV chỉ có ngõ quang cần thêm bộ chuyển đổi DAC."
     },
     {
       "question": "Bluetooth của MR3 có LDAC/aptX và kết nối được 2 thiết bị không?",
-      "answer": "Không có LDAC hay aptX — Edifier chỉ ghi codec SBC, nên nghe chất lượng cao nhất hãy cắm dây. Nhưng MR3 có kết nối cùng lúc 2 thiết bị Bluetooth."
+      "answer": "Không có LDAC hay aptX — Edifier chỉ ghi codec SBC, nên nghe chất lượng cao nhất hãy cắm dây. Nhưng MR3 kết nối cùng lúc được 2 thiết bị Bluetooth."
     },
     {
       "question": "Nên chọn Edifier MR3 hay Microlab M105?",
@@ -171,24 +171,24 @@
     }
   ],
   "verdict": {
-    "summary": "Cặp loa kiểm âm khoảng 2 triệu với chất âm trung tính được phép đo độc lập xác nhận, cổng TRS/RCA/AUX, Bluetooth 5.4 kết nối 2 thiết bị, cổng tai nghe và bù âm theo phòng — rất đáng tiền cho góc làm việc và người mới làm nhạc, nhưng bass và độ to có giới hạn, Bluetooth chỉ SBC.",
+    "summary": "Cặp loa kiểm âm khoảng 150 USD với chất âm trung tính được phép đo độc lập xác nhận, cổng TRS/RCA/AUX, Bluetooth 5.4 kết nối 2 thiết bị, cổng tai nghe và bù âm theo phòng — rất đáng tiền cho góc làm việc và người mới làm nhạc, nhưng bass và độ to có giới hạn, Bluetooth chỉ SBC.",
     "recommendation": "Đáng mua cho góc bàn làm việc và người mới làm nhạc; phòng rộng hoặc cần bass sâu thì chọn MR5, chỉ cần bass giá rẻ thì xem Microlab M105."
   },
   "seo": {
-    "metaTitle": "Loa Kiểm Âm Edifier MR3: Đánh Giá, Có Nên Mua Thay MR5?",
-    "metaDescription": "Đánh giá loa kiểm âm Edifier MR3: 36W, bass 3,5 inch, 52Hz–40kHz, Bluetooth 5.4 kết nối 2 thiết bị, TRS/RCA/AUX. Ưu nhược điểm, so với MR4/MR5, ai nên mua.",
+    "metaTitle": "Loa Kiểm Âm Edifier MR3: Có Đáng Mua Hay Nên Chọn MR5?",
+    "metaDescription": "Edifier MR3: 18W × 2, bass 3,5 inch, 52Hz–40kHz, Bluetooth 5.4 kết nối 2 thiết bị, TRS/RCA/AUX. Ưu nhược điểm, phép đo độc lập, so với MR4/MR5, ai nên mua.",
     "keywords": [
       "Edifier MR3",
       "đánh giá loa Edifier MR3",
       "loa kiểm âm giá rẻ",
-      "loa Edifier",
+      "loa kiểm âm bluetooth",
       "Edifier MR5",
       "Edifier MR3 vs MR4",
-      "loa vi tính bluetooth",
-      "studio monitor"
+      "studio monitor",
+      "loa để bàn làm việc"
     ]
   },
-  "productName": "Loa Kiểm Âm Bluetooth EDIFIER MR3 / MR5 Bluetooth 5.4",
+  "productName": "Edifier MR3 Powered Studio Monitor, Hi-Res Active Bluetooth Speaker",
   "contentType": "review",
   "tags": ["edifier", "studio-monitor", "bookshelf-speaker", "bluetooth", "desk-setup"],
   "targetUsers": [
@@ -200,8 +200,8 @@
   "buyReasons": [
     "Chất âm trung tính, dải tần 52Hz–40kHz, chứng nhận Hi-Res.",
     "Đủ cổng TRS cân bằng, RCA, AUX và Bluetooth 5.4 kết nối 2 thiết bị.",
-    "Cổng tai nghe mặt trước, bù âm theo phòng.",
+    "Cổng tai nghe mặt trước, chế độ Music/Monitor/Custom và bù âm theo phòng.",
     "Thùng gỗ MDF, 2 màu đen/trắng.",
-    "Giá khoảng 2 triệu."
+    "Giá niêm yết khoảng 150 USD."
   ]
 }

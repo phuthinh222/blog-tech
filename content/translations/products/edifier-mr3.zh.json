@@ -1,114 +1,215 @@
 {
-  "title": "Edifier MR3：适合桌面办公与入门制作的蓝牙监听音箱",
-  "summary": "Edifier MR3 是一对平价有源监听音箱：3.5 英寸低音单元、1 英寸丝膜高音、总功率 36W、52Hz–40kHz 频响、Hi-Res 认证、支持双设备连接的蓝牙 5.4，以及 TRS、RCA、AUX 输入。独立测量证实其调音中性，但低频和音量有限。它适合谁？什么时候应该选 MR4、MR5 或更便宜的 2.1 音箱？",
-  "description": "## 适合谁？\n\n- 想从笔记本或廉价电脑音箱升级的桌面用户。\n- 刚入门音乐制作、视频剪辑或播客的人。\n- 小房间、近场（约一臂距离）聆听。\n\n## 为什么值得买？\n\n- 独立评测（Erin's Audio Corner、KitGuru）认为其调音在同价位中相当准确。\n- 平衡 TRS、RCA、3.5 mm AUX，以及可同时连接两台设备的蓝牙 5.4（Edifier）。\n- 前置耳机接口、背部音调旋钮，以及通过 ConneX App 设置的房间补偿。",
+  "title": "Edifier MR3：适合桌面和家庭工作室的小巧蓝牙监听音箱",
+  "summary": "Edifier MR3 是漫步者最小的一对有源监听音箱：3.5 英寸中低音单元、1 英寸丝膜高音、18W × 2 RMS、52Hz–40kHz 频响、Hi-Res 认证、蓝牙 5.4 双设备连接，以及 TRS、RCA、AUX 输入，美国官网标价 149.99 美元。独立测量证实其调音中性，但低频和音量有限——本文说明 MR3 何时值得买，何时该升级 MR5。",
+  "description": "## 适合谁？\n\n- 想从笔记本或廉价电脑音箱升级的桌面用户。\n- 入门音乐制作、视频剪辑或播客的人。\n- 小房间、近场聆听（约一臂距离）。\n\n## 为什么值得考虑？\n\n- 独立评测（Erin's Audio Corner、KitGuru）认为在这个价位调音准确、中性。\n- 平衡 TRS、RCA、3.5mm AUX 和支持双设备的蓝牙 5.4（Edifier）。\n- 前置耳机输出、Music/Monitor/Custom 模式，以及 ConneX 应用里的房间补偿。",
   "specs": [
-    { "label": "类型", "value": "2.0 有源近场监听音箱（一只有源、一只无源）" },
-    { "label": "单元", "value": "3.5 英寸中低音 + 1 英寸丝膜高音，带波导（Edifier）" },
-    { "label": "功率", "value": "18W + 18W RMS，双功放 D 类（Edifier、B&H）" },
+    {
+      "label": "类型",
+      "value": "有源 2.0 近场监听音箱（一只有源、一只无源）"
+    },
+    {
+      "label": "本文版本",
+      "value": "黑色 MR3（亚马逊美国 ASIN B0DGXTBQTY）；Edifier 美国官网另有同价白色款"
+    },
+    {
+      "label": "单元",
+      "value": "3.5 英寸中低音 + 1 英寸丝膜高音，带凹点波导（Edifier）"
+    },
+    {
+      "label": "功率",
+      "value": "18W + 18W RMS，D 类双功放（Edifier、B&H）"
+    },
     {
       "label": "最大声压级",
-      "value": "Edifier 标称 92.5 dB @1 m；Erin's Audio Corner 测得可用最大输出约 86 dB"
+      "value": "92.5 dB @1 米（Edifier）；Erin's Audio Corner 测得实际可用最大输出约 86 dB"
     },
-    { "label": "频响", "value": "52Hz – 40kHz（Edifier）" },
-    { "label": "信噪比", "value": "≥ 85 dB(A)（Edifier）" },
-    { "label": "Hi-Res", "value": "Hi-Res Audio 认证，24bit/96kHz 处理（Edifier）" },
-    { "label": "有线输入", "value": "6.35 mm 平衡 TRS、RCA、3.5 mm AUX；前置 3.5 mm 耳机输出" },
-    { "label": "蓝牙", "value": "蓝牙 5.4，仅 SBC 编码，可同时连接 2 台设备（Edifier）" },
     {
-      "label": "调节",
-      "value": "背部高音（10kHz 以上 ±6 dB）与低音（125Hz 附近 ±6 dB）旋钮；房间补偿（Low Cutoff、Acoustic Space、Desktop Control）可用旋钮或 ConneX App 设置（Edifier）"
+      "label": "频响",
+      "value": "52Hz – 40kHz（Edifier）"
     },
-    { "label": "不具备", "value": "光纤输入、USB 音频输入、XLR、低音炮输出、音箱脚架" },
-    { "label": "箱体", "value": "MDF；黑色或白色" },
+    {
+      "label": "信噪比",
+      "value": "≥ 85 dB(A)（Edifier）"
+    },
+    {
+      "label": "Hi-Res",
+      "value": "Hi-Res Audio 认证，24bit/96kHz 处理（Edifier）"
+    },
+    {
+      "label": "输入",
+      "value": "平衡 6.35mm TRS、RCA、3.5mm AUX、蓝牙；前面板 3.5mm 耳机输出"
+    },
+    {
+      "label": "输入灵敏度",
+      "value": "TRS 1228 ± 100 mV (+4 dBu)，RCA/AUX 775 ± 50 mV（Edifier 亚马逊页面）"
+    },
+    {
+      "label": "蓝牙",
+      "value": "5.4，仅 SBC 编码，可同时连接两台设备（Edifier）"
+    },
+    {
+      "label": "调音",
+      "value": "Music / Monitor / Custom 模式；背部高音（10kHz 以上 ±6 dB）和低音（125Hz 附近 ±6 dB）旋钮；EDIFIER ConneX 应用提供 Low Cutoff、Acoustic Space、Desktop Control 房间补偿"
+    },
     {
       "label": "尺寸 / 重量",
-      "value": "125.5 × 220 × 185 mm（有源音箱）；整对净重 3.85 kg（Edifier）"
+      "value": "125.5 × 220 × 185 mm（有源），125.5 × 220 × 176 mm（无源）；整对 3.85 kg（Edifier）"
+    },
+    {
+      "label": "箱体",
+      "value": "MDF；黑色或白色"
+    },
+    {
+      "label": "不具备",
+      "value": "光纤输入、USB 音频、XLR 输入、低音炮输出、AAC/aptX/LDAC、脚架"
+    },
+    {
+      "label": "保修",
+      "value": "因地区而异，请咨询当地零售商"
     },
     {
       "label": "参考价格",
-      "value": "Edifier 美国官网标价 149.99 美元（2026 年 11 月），经常有折扣"
-    },
-    { "label": "保修", "value": "因地区而异，请向当地零售商确认" }
+      "value": "约 150 美元——Edifier 美国官网黑白两色均标价 149.99 美元（2026 年 12 月）；亚马逊当前价格请点击按钮查看"
+    }
   ],
   "sections": [
     {
       "title": "Edifier MR3 是什么音箱？",
-      "content": "MR3 是 Edifier 入门级的监听音箱：一对 2.0 有源音箱，左侧主箱内置功放、输入接口和旋钮，右侧为无源副箱。普通电脑音箱为了在店里试听时显得“带劲”，通常会提升低音和高音；监听音箱则追求平直频响，让录音听起来接近混音时的样子。因此 MR3 适合剪辑视频、处理播客、学习音乐制作，也适合喜欢真实声音的听众。\n\n它在这个价位塞进了不少东西：Hi-Res 认证、前置耳机接口、平衡 TRS 输入和蓝牙 5.4。Edifier 美国官网标价 149.99 美元（2026 年 11 月），且经常打折，可以等促销再买。"
+      "content": "Edifier MR3 是漫步者最小的一对**有源 2.0 监听音箱**：左边音箱内置功放、接口和旋钮，右边是无源音箱。娱乐型电脑音箱通常会提升低音和高音，让人在店里一听就觉得\"带劲\"；监听音箱则追求平直的频响，让录音听起来和混音时一样。所以 MR3 适合视频剪辑、播客、入门音乐制作，以及想在桌面听到准确声音的人。\n\n它以低价集成了很多功能：Hi-Res 认证、前置耳机插孔、平衡 TRS 输入、蓝牙 5.4 双设备连接和调音应用。Edifier 美国官网黑白两色均标价 **149.99 美元**（2026 年 12 月）。本文基于亚马逊美国销售的**黑色款**（ASIN B0DGXTBQTY），并参考 Edifier 全球官网的规格。"
     },
     {
-      "title": "设计、操控与摆放",
-      "content": "MR3 采用 MDF 箱体，搭配 3.5 英寸中低音单元和置于浅波导中的 1 英寸丝膜高音。Erin's Audio Corner 认为这个波导让声音在合理的聆听角度内扩散均匀——在桌面上这一点很重要，因为头部会移动，很少正对音箱轴线。\n\n每只音箱高 220 mm、深约 185 mm，可放在 24–27 英寸显示器两侧，但如果桌面还有显示器支架底座或键盘托，请先量好桌深。前面板有音量旋钮和 3.5 mm 耳机接口，切换到耳机时无需伸手到箱体后面。背部有高音（10kHz 以上 ±6 dB）和低音（125Hz 附近 ±6 dB）旋钮，以及 Low Cutoff、Acoustic Space、Desktop Control 三种房间补偿，可用旋钮或 EDIFIER ConneX App 设置。\n\nKitGuru 提到两点：包装内没有像部分旧款 Edifier 那样附带音箱支架；App 的自定义 EQ 比较受限。建议另购便宜的海绵垫或桌面支架，把高音单元对准耳朵——这往往比任何 EQ 预设都更有效。"
+      "title": "设计、声音模式与摆放",
+      "content": "MR3 采用 **MDF** 箱体、3.5 英寸中低音单元，以及装在凹点波导中的 1 英寸丝膜高音。Erin's Audio Corner 指出，波导让声音在合理的聆听范围内扩散均匀——这在桌面上很重要，因为头部会移动，很少正对音箱轴线。\n\n每只音箱高 220 mm，深约 185 mm（有源）和 176 mm（无源），可放在 24–27 英寸显示器两侧。前面板有音量旋钮和 **3.5mm 耳机插孔**；背部有高音（10kHz 以上 ±6 dB）和低音（125Hz 附近 ±6 dB）旋钮。\n\n根据 Edifier 的商品页，音箱有 **Music、Monitor 和 Custom** 三种模式；**EDIFIER ConneX** 应用还提供 EQ 和三项房间补偿：\n\n- **Low Cutoff：**按房间大小衰减超低频。\n- **Acoustic Space：**补偿靠墙或墙角摆放时中低频的堆积。\n- **Desktop Control：**补偿桌面反射。\n\nKitGuru 提醒两点：不像部分老款漫步者，盒内没有脚架；应用中的自定义 EQ 比较有限。买一对便宜的海绵垫或脚架，让高音对准耳朵，通常比任何 EQ 预设都有效。"
     },
     {
       "title": "音质、低频与音量：真实的取舍",
-      "content": "Edifier 标称每声道 18W RMS、52Hz–40kHz 频响和 1 米处 92.5 dB 最大声压级。独立测试提供了更有用的信息：Erin's Audio Corner 对 MR3 的近场桌面表现评价很高，认为它优于同价位音箱，包括 Edifier 自家的 MR4，但其可用最大输出约为 86 dB，明显低于厂商数据。KitGuru（8/10）听到的是较平直、均衡的声音；其他评测也提到同一点：深沉、有力的低音并不是它的强项。\n\n实际意味着人声清晰、乐器分离好、高音不刺耳——正是剪辑对白或检查混音所需。代价是低频：3.5 英寸单元推动的空气有限，难以呈现电子音乐和动作片的深沉低音，而且 MR3 没有低音炮输出，以后也无法补救。在卧室或书房一臂距离内音量足够，但在客厅或多人聚会时就不够用了。\n\n摆放的影响比低音增强型音箱更大。紧贴墙面会增加低音但让声音发闷，这正是 Desktop Control 和 Low Cutoff 的用途。以上是基于已发表测量和评测得出的预期——Zero Reviews 并未自行测量这对音箱。"
+      "content": "Edifier 标称每声道 18W RMS、52Hz–40kHz 频响和 1 米处 92.5 dB 最大声压级。独立测试给出的信息更有用：**Erin's Audio Corner** 测量后高度评价 MR3 的桌面近场表现，认为它胜过同价位音箱，包括漫步者自家的 MR4——但测得**实际可用最大输出只有约 86 dB**，明显低于官方数字。**KitGuru**（8/10）听到的是相对平直、均衡的声音；其他评测也指出同一点：深沉、有冲击力的低频不是 MR3 的强项。\n\n实际意味着人声清晰、乐器分离好、高音不刺耳——正是剪辑对白或检查混音时需要的。代价是低频：3.5 英寸单元推不动足够的空气来呈现电子乐或动作片的深沉低音，而且 MR3 **没有低音炮输出**，无法日后补强。一臂距离的卧室或书房音量足够，但在客厅会不够用。\n\n摆放的影响比低音增强型音箱更大：贴墙会让低频变厚但变浑，这正是 Acoustic Space 和 Low Cutoff 的用途。以上是基于已发布测量和评测的预期——Zero Reviews 没有自行测量这对音箱。"
     },
     {
-      "title": "连接与蓝牙",
-      "content": "6.35 mm 平衡 TRS 输入是入门制作者选择 MR3 而不是普通电脑音箱的理由：连接声卡（音频接口）时，长线缆也能有效抑制干扰。RCA 和 3.5 mm AUX 可接电脑、带唱放的黑胶唱机和有模拟输出的电视。Edifier 页面确认蓝牙 5.4 可同时连接两台设备，手机和笔记本可以共用音箱，无需重新配对。\n\n限制同样要说清楚：蓝牙仅支持 SBC，没有 AAC、aptX 或 LDAC，认真听音请用线连接。没有光纤输入、USB 音频输入、XLR 和低音炮输出。部分美国零售商的商品标题写有“optical input”，但 Edifier 官方规格表并未列出——请以厂商数据为准。只有光纤输出的电视需要另配一个小型 DAC。"
+      "title": "连接：TRS、RCA、AUX 与蓝牙 5.4",
+      "content": "**平衡 6.35mm TRS** 输入是入门制作者选择 MR3 而非普通电脑音箱的原因：连接声卡或调音台时，长距离走线也能抑制噪声。**RCA** 和 **3.5mm AUX** 可接电脑、黑胶唱机（需唱放）和有模拟输出的电视，Edifier 表示 RCA 与 AUX 可同时接两个音源。蓝牙 5.4 可同时连接**两台设备**，手机和笔记本共用音箱无需重新配对。\n\n限制也要说清楚：\n\n- 蓝牙**仅支持 SBC**，没有 AAC、aptX 或 LDAC——认真听音请用有线。\n- **没有**光纤、USB 音频、XLR 或低音炮输出。只有光纤输出的电视需要一个小 DAC。\n- 部分零售商标题曾写\"optical input\"，但 Edifier 官方规格表没有这个接口——以厂商规格为准。"
     },
     {
       "title": "MR3、MR4、MR5 还是 Microlab M105？",
-      "content": "**MR4**（Edifier 标称 21W + 21W、4 英寸低音、60Hz–20kHz）低音单元稍大，并有 Monitor/Music 模式切换，但 Edifier 页面没有提到蓝牙，而 Erin's Audio Corner 发现较新的 MR3 整体表现更好。除非 MR4 明显便宜，否则 MR3 更全面。\n\n**MR5** 属于另一个级别：三分频设计，5 英寸低音 + 3.75 英寸中音 + 1 英寸高音，110W RMS，46Hz–40kHz，101 dB，带 XLR 输入；Edifier 全球官网目前标注其为蓝牙 6.0 并支持 LDAC。代价是整对重 10.38 kg（MR3 为 3.85 kg）、深达 280 mm，需要宽大的桌面或脚架。房间较大、想要更深低音或使用 XLR，选 MR5；音箱放在普通办公桌上，选 MR3。\n\n本站另有评测的 **Microlab M105** 是省钱之选：一套约 10W 的有线 2.1 音箱，带小型低音炮，价格只有 MR3 的一小部分。它开箱即有更多低音，适合看电影、玩游戏，但没有蓝牙、平衡输入和耳机接口，也不追求准确。如果你剪辑音频或视频，MR3 值得多花钱；如果只想比笔记本扬声器多点低音看 YouTube，M105 就够了。"
+      "content": "**在亚马逊上选对商品：**本文所述商品是**黑色** MR3；白色款规格相同。亚马逊上 MR3、MR4、MR5 的名称和图片很相似，下单前请确认标题有 **MR3**，并核对 18W × 2、3.5 英寸等规格。\n\n**MR4**（Edifier 标注 21W + 21W、4 英寸低音、60Hz–20kHz）低音单元稍大，但官网未提及蓝牙，Erin's Audio Corner 也认为更新的 MR3 表现更好。除非 MR4 明显更便宜，否则 MR3 更全面。\n\n**MR5** 属于另一个级别：三分频，5 英寸低音、3.75 英寸中音、1 英寸高音，110W RMS，46Hz–40kHz，101 dB，带 XLR 输入，Edifier 全球官网标注蓝牙 6.0 支持 LDAC。代价是整对重 10.38 kg（MR3 为 3.85 kg）、深 280 mm、价格高出不少，需要深桌或脚架。房间较大、想要更深低频或需要 XLR 选 MR5；普通桌面选 MR3。\n\n本站的 **[Microlab M105](/reviews/microlab-m105)** 是省钱之选：约 10W 的有线 2.1 套装，带小低音炮。它开箱低频更多，适合看电影、玩游戏，但没有蓝牙、平衡输入和耳机插孔，也不追求准确。做音视频工作，MR3 值得多花钱；只想在看 YouTube 时比笔记本扬声器多点低音，M105 就够了。"
     },
     {
       "title": "谁适合买，谁不适合？",
-      "content": "适合：想要一对小巧、声音准确的桌面监听音箱；刚入门音乐制作、视频剪辑或播客；经常在手机和电脑之间切换（双设备连接很方便）；或希望耳机接口就在手边的人。觉得重低音电脑音箱容易听累的人也适合。\n\n不适合：需要能填满客厅的音量；喜欢 EDM、动作片的重低音（2.1 音箱或 MR5 更合适）；需要光纤输入接电视；想要高品质蓝牙编码（LDAC/aptX）；或希望将来加装低音炮的人。如果桌子较浅且紧靠墙面，请准备使用房间补偿，否则低音会发轰。"
+      "content": "**适合你，如果你：**\n\n- 想要一对小巧、声音准确的桌面音箱。\n- 刚开始做音乐、剪视频或播客，需要平衡 TRS 输入。\n- 经常在手机和电脑之间切换（双设备蓝牙）。\n- 想要前置耳机插孔，或觉得重低音电脑音箱听久了累。\n\n**不适合你，如果你：**\n\n- 需要在客厅大声播放，或想要 EDM、动作片的重低音——2.1 套装或 MR5 更合适。\n- 需要光纤输入接电视，或想要高品质蓝牙（LDAC/aptX）。\n- 希望以后加装低音炮。\n\n如果桌子较浅且贴墙摆放，请准备使用 Acoustic Space 或 Low Cutoff，否则低频会发闷。"
     },
     {
       "title": "本文信息来源",
-      "content": "Zero Reviews 尚未亲自使用过这对音箱。本文为资料汇总与分析，更新于 2026 年 11 月，依据 Edifier 全球官网的 MR3、MR4、MR5 产品页、Edifier 美国官方商店、B&H 规格页，以及 Erin's Audio Corner（测量）和 KitGuru 的评测。音质描述均注明出处；Edifier 标称最大声压级与 Erin 测得的输出不一致时，两者都列出。图片为 Edifier 官方产品图。"
+      "content": "Zero Reviews **没有实际使用过** Edifier MR3。本文汇总分析自：\n\n- Edifier 全球官网的 MR3、MR4 和 MR5 产品页（规格、接口、对比）。\n- Edifier 美国官网：标价和颜色（2026 年 12 月）。\n- Edifier 的亚马逊美国商品页（ASIN B0DGXTBQTY）：Music/Monitor/Custom 模式、输入灵敏度和无源音箱尺寸。\n- B&H 规格表。\n- Erin's Audio Corner 的测量与评测，以及 KitGuru 的评测。\n\n音质描述均注明出处；Edifier 标称的最大声压级与 Erin's Audio Corner 的测量不同时，两者都列出。图片为 Edifier 官方产品图。信息更新于 2026 年 12 月。评分是基于公开规格和上述来源的编辑判断，并非我们的测量结果。"
     },
     {
       "title": "Edifier MR3 值得买吗？",
-      "content": "放在桌面上用，值得——MR3 是功能最齐全的平价监听音箱之一：独立测量证实其调音中性，同时提供平衡输入、双设备蓝牙、耳机接口和房间补偿，价格为 Edifier 标价 149.99 美元且常有折扣。你需要接受 3.5 英寸单元带来的低频和音量限制、仅支持 SBC 的蓝牙，以及没有光纤和低音炮输出。如果这些方面需要更多，请直接升级 MR5，而不是试图用 EQ 把 MR3 调成它不是的样子。"
+      "content": "放在桌面上的话，值得——MR3 是功能最齐全的入门监听音箱之一：独立测量证实其调音中性，约 150 美元就有平衡 TRS 输入、双设备蓝牙、耳机插孔和房间补偿。\n\n需要接受的是：3.5 英寸单元限制了低频和音量，蓝牙仅 SBC，没有光纤输入和低音炮输出。8.4/10 的评分是基于 Edifier 规格以及上文引用的测量和评测的编辑判断。如果这些方面你需要更多，请直接升级 MR5，而不是试图用 EQ 把 MR3 调成它不是的样子。"
     }
   ],
   "pros": [
-    "调音中性均衡，有 Erin's Audio Corner 的测量和 KitGuru（8/10）的评测支持。",
-    "小巧箱体内集成平衡 TRS、RCA、3.5 mm AUX 和蓝牙 5.4。",
-    "蓝牙可同时连接两台设备（Edifier）。",
-    "前置耳机接口和音量旋钮，日常使用方便。",
-    "背部音调旋钮和房间补偿，适应贴墙或桌面摆放。",
-    "Edifier 标价 149.99 美元且常有折扣，作为 Hi-Res 认证监听音箱性价比高。"
+    "调音中性、均衡，有 Erin's Audio Corner 的测量和 KitGuru 8/10 评分佐证。",
+    "体积小但接口多：可接声卡或调音台的平衡 TRS、RCA、AUX 和蓝牙 5.4。",
+    "蓝牙可同时连接两台设备（Edifier），手机和笔记本切换无需重新配对。",
+    "前面板耳机插孔和音量旋钮，日常使用方便。",
+    "Music/Monitor/Custom 模式加房间补偿，靠墙或放桌面都能调整。",
+    "约 150 美元即可获得大品牌、带 Hi-Res、蓝牙和平衡输入的监听音箱。"
   ],
   "cons": [
-    "3.5 英寸低音单元限制了深沉低频，且没有低音炮输出，无法日后扩展。",
-    "Erin's Audio Corner 测得可用输出约 86 dB，低于 Edifier 标称的 92.5 dB——只适合桌面和小房间。",
+    "3.5 英寸低音单元限制了深沉低频，也没有低音炮输出可后续扩展。",
+    "Erin's Audio Corner 测得可用输出约 86 dB，低于 Edifier 标称的 92.5 dB——适合桌面和小房间。",
     "蓝牙仅支持 SBC，没有 AAC、aptX 或 LDAC。",
-    "没有光纤、USB 或 XLR 输入；只有光纤输出的电视需要 DAC。",
-    "不附带音箱支架，KitGuru 认为 App 自定义 EQ 较受限。",
-    "中性调音对习惯重低音电脑音箱的人来说可能偏“薄”。"
+    "没有光纤、USB 或 XLR 输入；只有光纤输出的电视需要额外的 DAC。",
+    "包装不含脚架，KitGuru 认为应用中的自定义 EQ 比较有限。",
+    "习惯低音增强型电脑音箱的人可能会觉得中性调音偏\"薄\"。"
   ],
-  "buying_advice": "非常适合桌面和入门制作者",
+  "buying_advice": "适合桌面和入门制作者",
   "faq": [
     {
       "question": "监听音箱和普通电脑音箱有什么区别？",
-      "answer": "监听音箱追求平直、准确的频响，让录音听起来接近混音效果；娱乐型电脑音箱通常提升低音和高音，让声音更“带劲”。"
+      "answer": "监听音箱追求准确，频响平直，让你听到录音本来的样子；娱乐型电脑音箱通常会提升低音和高音来\"讨好耳朵\"。监听音箱适合音乐制作、视频剪辑和认真听音。"
     },
     {
-      "question": "选 MR3 还是 MR5？",
-      "answer": "普通桌面和小房间选 MR3。MR5 是更大的三分频设计（110W RMS、5 英寸低音、XLR，Edifier 现页面标注支持 LDAC），适合大房间和更深的低音，但价格更高、重量接近三倍。"
+      "question": "Edifier MR3 还是 MR5？",
+      "answer": "MR3（36W、3.5 英寸低音、约 150 美元）适合桌面和小房间。MR5（110W、三分频、5 英寸低音、XLR，Edifier 全球官网标注支持 LDAC）明显更响、低频更深，但重量接近三倍、价格高出不少，需要深桌或脚架。"
     },
     {
-      "question": "选 MR3 还是 MR4？",
-      "answer": "MR4 低音单元稍大（4 英寸），但 Edifier 页面未列出蓝牙，Erin's Audio Corner 认为较新的 MR3 表现更好。只有 MR4 明显更便宜且不需要蓝牙时才考虑它。"
+      "question": "Edifier MR3 还是 MR4？",
+      "answer": "MR4 低音单元稍大（4 英寸），但 Edifier 未标注蓝牙，Erin's Audio Corner 也认为 MR3 表现更好。只有在 MR4 明显更便宜且不需要蓝牙时才选它。"
     },
     {
-      "question": "MR3 能接电视吗？",
-      "answer": "可以，电视有模拟输出时用 RCA 或 3.5 mm 连接，或使用蓝牙。没有光纤输入，只有光纤输出的电视需要 DAC。"
+      "question": "Edifier MR3 能接电视吗？",
+      "answer": "可以，电视有模拟输出时用 RCA 或 3.5mm AUX，也可以用蓝牙。MR3 没有光纤输入，只有光纤输出的电视需要加一个 DAC 转换器。"
     },
     {
-      "question": "蓝牙支持 aptX 或 LDAC 吗？能连两台设备吗？",
-      "answer": "Edifier 只列出 SBC，不支持 aptX 或 LDAC——追求最佳音质请用线连接。但它支持同时连接两台设备。"
+      "question": "MR3 支持 LDAC/aptX 吗？能连两台设备吗？",
+      "answer": "不支持 LDAC 或 aptX——Edifier 只标注 SBC，追求最佳音质请用有线。但它可以同时连接两台蓝牙设备。"
     },
     {
       "question": "Edifier MR3 还是 Microlab M105？",
-      "answer": "Microlab M105 是便宜得多的有线 2.1 音箱，带小低音炮，看电影玩游戏低音更足，但没有蓝牙和平衡输入。需要准确声音、剪辑和灵活连接，选 MR3。"
+      "answer": "Microlab M105 是便宜得多的有线 2.1 套装，带小低音炮，看电影、玩游戏低频更多，但没有蓝牙和平衡输入。需要准确声音、做音视频和更多接口的话，MR3 更合适。"
     }
   ],
-  "seo_title": "Edifier MR3 评测：平价蓝牙监听音箱值得买吗？",
-  "seo_description": "Edifier MR3：36W、3.5 英寸低音、52Hz–40kHz、蓝牙 5.4 双设备连接、TRS/RCA/AUX。测量局限、优缺点、MR3 与 MR4/MR5 对比及适合人群。",
-  "verdict_summary": "小巧准确的监听音箱，带平衡输入、双设备蓝牙、耳机接口和房间补偿——非常适合桌面和入门制作，但低频与音量有限，蓝牙仅 SBC。"
+  "seo_title": "Edifier MR3 评测：入门蓝牙监听音箱值得买吗？",
+  "seo_description": "Edifier MR3：18W × 2、3.5 英寸低音、52Hz–40kHz、蓝牙 5.4 双连、TRS/RCA/AUX。实测局限、优缺点、与 MR4/MR5 对比及适合人群。",
+  "verdict_summary": "约 150 美元的监听音箱，调音中性且有独立测量佐证，带 TRS/RCA/AUX、蓝牙 5.4 双设备、耳机插孔和房间补偿——非常适合桌面和入门制作者，但低频和音量有限，蓝牙仅 SBC。",
+  "extras": {
+    "productName": "Edifier MR3 Powered Studio Monitor",
+    "regionalNote": "亚马逊美国商品名为 \"Edifier MR3 Powered Studio Monitor\"（黑色，ASIN B0DGXTBQTY；另有白色）。注意不要与 MR4 或更大的 MR5 混淆。保修因地区而异，请咨询当地零售商。",
+    "bestFor": ["桌面近场聆听", "入门音乐制作、播客和视频剪辑", "从笔记本或重低音电脑音箱升级"],
+    "notFor": [
+      "大客厅和大音量派对",
+      "偏爱重低音电影和 EDM 的人",
+      "只有光纤输出的电视",
+      "想要 LDAC/aptX 蓝牙的人"
+    ],
+    "alternatives": [
+      {
+        "name": "Edifier MR5",
+        "note": "更大的三分频型号，110W RMS，低频更深，带 XLR 和 LDAC——需要深桌或脚架。"
+      },
+      {
+        "name": "Edifier MR4",
+        "note": "低音单元稍大，有 Monitor/Music 模式，但未标注蓝牙；评测者更推荐 MR3。"
+      },
+      {
+        "name": "Microlab M105",
+        "slug": "microlab-m105",
+        "note": "便宜得多的有线 2.1 套装，带低音炮，偏娱乐而非准确。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amazon US — Edifier MR3 listing (B0DGXTBQTY)",
+        "url": "https://www.amazon.com/dp/B0DGXTBQTY"
+      },
+      {
+        "label": "Edifier Global — MR3 product page",
+        "url": "https://www.edifier.com/global/p/studio-monitors/mr3"
+      },
+      {
+        "label": "Edifier Global — MR5 product page",
+        "url": "https://www.edifier.com/global/p/studio-monitors/mr5"
+      },
+      {
+        "label": "Edifier Global — MR4 product page",
+        "url": "https://www.edifier.com/global/p/studio-monitors/mr4"
+      },
+      {
+        "label": "Edifier US store — MR3 listing",
+        "url": "https://us.edifier.com/products/mr3"
+      },
+      {
+        "label": "Erin's Audio Corner — Edifier MR3 measurements and review",
+        "url": "https://erinsaudiocorner.com/loudspeakers/edifier_mr3/"
+      },
+      {
+        "label": "KitGuru — Edifier MR3 review",
+        "url": "https://www.kitguru.net/peripherals/mat-mynett/edifier-mr3-studio-monitors-review/"
+      },
+      {
+        "label": "B&H — Edifier MR3 specifications",
+        "url": "https://www.bhphotovideo.com/c/product/1889563-REG/edifier_mr3_black_mr3_powered_studio_monitor.html"
+      }
+    ]
+  }
 }

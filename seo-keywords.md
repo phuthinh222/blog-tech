@@ -48,12 +48,12 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `wali-gsmp001n-monitor-arm`             | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                            | đánh giá arm màn hình wali          | Thấp                  |
 | `nb-smoovex-a5-monitor-arm`             | nb smoovex a5 review              | north bayou a5 monitor arm, mechanical spring monitor arm, smoovex vs gas spring, nb a5 vs wali                         | đánh giá arm màn hình nb smoovex a5 | Thấp                  |
 | `quntis-screenlinear-monitor-light-bar` | quntis monitor light bar          | quntis screenlinear pro, auto dimming monitor light bar, monitor light bar with remote                                  | đèn treo màn hình quntis            | Trung bình            |
-| `clamp-on-desk-pegboard`                | clamp on desk pegboard            | desk pegboard no drilling, clamp pegboard for desk                                                                      | pegboard kẹp bàn                    | Thấp                  |
+| `kdd-clamp-on-desk-pegboard`            | clamp on desk pegboard            | kdd 7 in 1 pegboard, desk pegboard no drilling, gaming pegboard headset controller holder, kdd vs mount-it pegboard     | pegboard kẹp bàn                    | Thấp                  |
 
 Ghi chú:
 
 - **G305 LIGHTSPEED:** ở Việt Nam/châu Á bán tên "G304 LIGHTSPEED" → keyword vi dùng G304, bài nhắc cả hai tên ngay đoạn đầu. (Bài G305 X SUPERLIGHT đã gỡ 12/2026, URL cũ 301 sang G305 LIGHTSPEED.)
-- **Pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm. (Bài Sidohome SG301 đã thay bằng Quntis ScreenLinear Pro 12/2026, URL cũ 301 sang bài Quntis.)
+- **Pegboard:** người đọc quốc tế không tìm theo tên hãng → nhắm keyword loại sản phẩm, KDD 7-in-1 làm keyword phụ. (Bài pegboard không thương hiệu đã thay bằng KDD 7-in-1 12/2026, URL cũ 301 sang bài KDD.) (Bài Sidohome SG301 đã thay bằng Quntis ScreenLinear Pro 12/2026, URL cũ 301 sang bài Quntis.)
 - **Microlab:** gần như chỉ có người Việt tìm → ưu tiên tối ưu bản `/vi`.
 - **Màn hình:** toàn bộ review và guide màn hình (Xiaomi G24i, ASUS VG249QE5A, VSP IP2705F, guide 24/27 inch) đã gỡ 12/2026; URL cũ 301 về `/categories/pc-laptop` (`lib/removed-content.json`).
 - **Amazon US availability:** Với Redmi Buds, VXE, Microlab và các model khác, availability cần kiểm tra lại trực tiếp trước khi tạo offer; đừng kết luận theo tên hãng.

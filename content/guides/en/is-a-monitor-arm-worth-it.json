@@ -24,7 +24,7 @@
     },
     {
       "title": "Worked example: a budget arm on a budget desk",
-      "content": "The [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) is a typical budget gas-spring arm. WALI lists VESA 75 and 100, a desk clamp or grommet mount for desks about 10–70 mm thick, up to 17.3 inches (about 44 cm) of height above the desk, 19.3 inches of reach, +70° to −45° tilt and portrait rotation. It rates up to 26.4 lb (12 kg) for flat screens and 19.8 lb (about 9 kg) for curved ones, but publishes no minimum load, and its swivel figure differs between the product page (±180°) and its images (±90°). When specs disagree, plan around the more conservative number.\n\nApplied to a real monitor:\n\n- **[ASUS TUF Gaming VG259QM5A](/reviews/asus-tuf-gaming-vg259qm5a):** ASUS lists 2.9 kg without the stand and VESA 100 × 100, comfortably within the WALI's range. The arm adds the height and portrait adjustment that the tilt-only stand lacks.\n- **A 34-inch curved ultrawide:** check its weight without the stand first. Many sit close to the WALI's 9 kg curved limit, so a higher-capacity arm may be safer.\n- **A very light portable or 21-inch monitor:** with no published minimum load, a light screen may drift upward. A mechanical pole arm or a riser can be a better fit.\n\nIf you also want to tidy the desk, a [clamp-on desk pegboard](/reviews/clamp-on-desk-pegboard) attaches to the same desk edge. Plan the layout so both clamps fit along the edge and the board doesn't block the arm's swing, especially when the arm rotates the screen to portrait."
+      "content": "The [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) is a typical budget gas-spring arm. WALI lists VESA 75 and 100, a desk clamp or grommet mount for desks about 10–70 mm thick, up to 17.3 inches (about 44 cm) of height above the desk, 19.3 inches of reach, +70° to −45° tilt and portrait rotation. It rates up to 26.4 lb (12 kg) for flat screens and 19.8 lb (about 9 kg) for curved ones, but publishes no minimum load, and its swivel figure differs between the product page (±180°) and its images (±90°). When specs disagree, plan around the more conservative number.\n\nApplied to a real monitor:\n\n- **[ASUS TUF Gaming VG259QM5A](/reviews/asus-tuf-gaming-vg259qm5a):** ASUS lists 2.9 kg without the stand and VESA 100 × 100, comfortably within the WALI's range. The arm adds the height and portrait adjustment that the tilt-only stand lacks.\n- **A 34-inch curved ultrawide:** check its weight without the stand first. Many sit close to the WALI's 9 kg curved limit, so a higher-capacity arm may be safer.\n- **A very light portable or 21-inch monitor:** with no published minimum load, a light screen may drift upward. A mechanical pole arm or a riser can be a better fit.\n\nIf you also want to tidy the desk, a [clamp-on desk pegboard](/reviews/kdd-clamp-on-desk-pegboard) attaches to the same desk edge. Plan the layout so both clamps fit along the edge and the board doesn't block the arm's swing, especially when the arm rotates the screen to portrait."
     },
     {
       "title": "Installation tips that prevent the usual problems",
@@ -67,7 +67,7 @@
   ],
   "relatedPosts": [
     "wali-gsmp001n-monitor-arm",
-    "clamp-on-desk-pegboard",
+    "kdd-clamp-on-desk-pegboard",
     "asus-tuf-gaming-vg259qm5a"
   ],
   "seo": {
