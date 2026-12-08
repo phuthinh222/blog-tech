@@ -1,0 +1,198 @@
+{
+  "title": "VSDinside K1 Pro: A TKL Keyboard With a Built-In Stream Deck, 6 LCD Keys and 3 Knobs",
+  "summary": "The VSDinside K1 Pro is a wired 87-key mechanical keyboard with a built-in control panel of 6 LCD keys and 3 aluminum knobs that works like a mini Stream Deck, plus a gasket mount, 3/5-pin hot-swap sockets and Haimu Red linear switches. The catch: the case is ABS plastic, there are no independent reviews yet and a few specs differ between sources.",
+  "description": "## Who is it for?\n\n- Streamers and video creators who want icon shortcuts right on the keyboard.\n- Anyone who wants one device instead of a keyboard plus a separate macro pad.\n- People who switch between Windows and macOS.\n\n## Why consider it?\n\n- 6 LCD keys for icons/GIFs and 3 aluminum knobs, with unlimited pages.\n- Gasket mount, layered dampening and hot-swap 3/5-pin sockets.\n- VSD Craft software for Windows and macOS, about $79 at VSDinside's store.",
+  "specs": [
+    {
+      "label": "Layout",
+      "value": "87-key TKL (Amazon listing); VSDinside calls it an \"80% layout\". The 6 LCD keys and 3 knobs sit above the arrow cluster on the right"
+    },
+    {
+      "label": "Control panel",
+      "value": "6 LCD keys showing icons, images or GIFs (JPG, PNG, GIF) and 3 aluminum knobs; unlimited pages, each with 6 keys + 3 knobs (VSDinside, Amazon listing)"
+    },
+    {
+      "label": "Connection",
+      "value": "Wired, USB-C; USB 2.0 (3.0 compatible), 1000 Hz polling (VSDinside). The Amazon listing says \"Corded Electric\" and doesn't mention 2.4GHz or Bluetooth"
+    },
+    {
+      "label": "Construction",
+      "value": "Gasket mount; layered dampening: EVA, IXPE switch pad, PET, bottom foam (VSDinside). Aluminum plate, ABS plastic case (Amazon listing)"
+    },
+    {
+      "label": "Switches",
+      "value": "Pre-lubed Haimu Red linear (VSDinside): 47±5 gf actuation, 2.0±0.5 mm actuation travel, 3.6±0.3 mm total travel. A Newegg listing says 45 gf"
+    },
+    {
+      "label": "Hot-swap",
+      "value": "Yes, 3-pin and 5-pin switches; 3 spare switches and a keycap/switch puller included"
+    },
+    {
+      "label": "Lighting",
+      "value": "RGB, 16.8 million colors, adjustable via the LCD keys, software or shortcuts (Amazon listing)"
+    },
+    {
+      "label": "Software",
+      "value": "VSD Craft (spelled \"VSD Craf\" on the listing) for Windows 10+ and macOS 11+, plus a web-based macro tool. LCD images/GIFs and time sync require the software and a wired connection"
+    },
+    {
+      "label": "Feet",
+      "value": "3°, 6° and 13° angles; non-slip rubber feet (VSDinside, Amazon listing)"
+    },
+    {
+      "label": "Size",
+      "value": "15.2 × 5.75 × 1.69 in (about 386 × 146 × 43 mm) per the Amazon listing; weight not published"
+    },
+    { "label": "Key lifespan", "value": "50 million keystrokes (Amazon listing)" },
+    {
+      "label": "In the box",
+      "value": "USB-A to USB-C cable, 3 spare switches, keycap puller, manual; no USB-C to USB-C cable"
+    },
+    { "label": "Colors", "value": "White and Black — each color is a separate Amazon listing" },
+    {
+      "label": "Warranty",
+      "value": "12 months (Amazon listing); varies by region and seller"
+    },
+    {
+      "label": "Reference price",
+      "value": "About $79 on VSDinside's official store (December 2026); check the current Amazon price via the button"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the VSDinside K1 Pro?",
+      "content": "VSDinside is a Chinese brand that makes Stream Deck-style controllers (it calls them **Stream Dock**). The K1 Pro is a wired **87-key** mechanical keyboard (TKL; VSDinside calls it an \"80% layout\") with an extra control panel in the top-right corner: **6 LCD keys** that show icons, images or GIFs and **3 aluminum knobs**.\n\nThe idea is to merge two devices into one: you still get a gasket-mount, hot-swap RGB keyboard, but you don't need a separate macro pad on your desk to launch apps, mute your mic, adjust volume or switch OBS scenes.\n\nOn Amazon US it's sold as the **VSD K1 Pro Programmable Macro Keyboard** (the manufacturer is listed as Shenzhen An Rui Xin Technology). VSDinside's own store sells the White and Black versions for about $79 (December 2026)."
+    },
+    {
+      "title": "6 LCD keys, 3 knobs and the VSD Craft software",
+      "content": "This is the main reason to pick the K1 Pro. According to VSDinside and the Amazon listing:\n\n- **6 LCD keys**: each shows an icon, a JPG/PNG image or a GIF you choose, so it's easy to remember what each key does. Each key can run a single action or a sequence (launch an app, open a website, a shortcut, a macro, media control).\n- **3 aluminum knobs**: system volume, RGB effects and Windows/Mac mode by default; functions can be reassigned in the software.\n- **Pages**: the software supports **unlimited pages**, each with 6 keys + 3 knobs. VSDinside's images show sample pages such as Favorite Web, Info Board (time, weather, calendar), Music Console and Keyboard (Ins/Home/PgUp/Del/End/PgDn).\n\nThe software is **VSD Craft** (spelled \"VSD Craf\" on the Amazon listing), with an interface similar to VSDinside's Stream Dock software and its own plugin store. The listing requires **Windows 10 or macOS 11 Big Sur or later**, and a web-based tool can configure macros for every key. Two notes from the listing itself: LCD images/GIFs and time sync **require the software and a wired connection**, and you should reset the keyboard after reinstalling or updating the software.\n\nWhat's unclear: VSDinside doesn't say whether the K1 Pro works with **Elgato Stream Deck plugins**, and doesn't mention **VIA/QMK**. Because the software is proprietary, plan on some time to set up your pages."
+    },
+    {
+      "title": "Typing: gasket mount, Haimu Red switches and hot-swap",
+      "content": "VSDinside describes a **gasket mount** with several layers: plate, EVA, IXPE switch pad, PET dampening sheet, PCB, bottom foam and silicone feet. The Amazon listing adds extended silicone gaskets, a per-key slotted PCB and pre-lubed stabilizers, aiming for a softer, bouncier feel with less case echo.\n\nThe stock switches are pre-lubed **Haimu Red** linears. VSDinside's spec image lists a 30 gf minimum initial force, **47±5 gf** actuation, 55 gf maximum bottom-out, 2.0±0.5 mm actuation travel and 3.6±0.3 mm total travel. A Newegg listing says 45 gf — within the manufacturer's ±5 gf tolerance. That's a light switch suited to fast typing and gaming; if you prefer heavier or tactile switches, the **3/5-pin hot-swap** sockets let you change them without soldering (3 spares are included).\n\nZero Reviews has **not typed on** the K1 Pro, and we found no independent measured review, so the typing description here is based on the manufacturer's claims.\n\nThe case is **ABS plastic** with an aluminum plate, per the Amazon listing. The feet offer 3°, 6° and 13° angles, and the keycaps are concave."
+    },
+    {
+      "title": "Versions, connectivity and what the K1 Pro doesn't have",
+      "content": "**Colors:** White and Black, each a separate Amazon listing — White is ASIN **B0FVLVG99M** (the link on this page), Black is **B0FVLWP6YJ**. The specs on both listings are the same; just pick the right color.\n\n**Don't mix up the name:** Keychron and GravaStar (Mercury K1 Pro) also sell keyboards called \"K1 Pro\". Neither has LCD keys, so look for **VSD/VSDinside** in the title.\n\n**Connectivity:** VSDinside and the Amazon listing describe the K1 Pro as a **wired** USB-C keyboard with 1000 Hz polling. Sources aren't fully consistent, though:\n\n- One Amazon bullet mentions switching \"connection modes\" with the knob.\n- VSDinside's images show an **ON/OFF switch** next to the USB-C port, without explaining what it does.\n- A user manual linked to the Black ASIN on manuals.plus is summarized by search results as listing three modes (wired, 2.4GHz, Bluetooth) and 81 keys; we couldn't open that page to verify it.\n\nBecause the Amazon listing clearly says **Corded Electric** and the Amazon and Newegg titles describe a wired keyboard, treat the K1 Pro as wired-only; don't buy it if you need wireless.\n\n**What it doesn't have:** no number pad, no wrist rest and no USB-C to USB-C cable. VSDinside doesn't publish the weight or the size and resolution of the LCD keys."
+    },
+    {
+      "title": "Compared with the Womier SK80, RK R75 and Elgato Stream Deck Neo",
+      "content": "- **[Womier SK80](/reviews/womier-sk80)**: a wired 75% keyboard that also has a color GIF screen, for about $50–60. The SK80's screen is mainly decorative and shows status; the K1 Pro has 6 pressable LCD keys and 3 knobs for controlling apps. Womier's software is Windows-only, while VSD Craft runs on Windows and macOS.\n- **[Royal Kludge R75](/reviews/royal-kludge-r75)**: wired 75%, gasket, hot-swap, one volume knob and VIA support on any OS for about $60. The R75 is more compact and VIA is more familiar for remapping; the K1 Pro wins if you want icon shortcuts.\n- **[Razer BlackWidow V4 75%](/reviews/razer-blackwidow-v4-75)**: aluminum top case, 8000 Hz polling and Synapse software at $189.99. It's for buyers who put build quality and gaming first, and has no LCD keys.\n- **Elgato Stream Deck Neo** ($99.99 at Elgato's store): a separate pad with 8 LCD keys and the largest plugin ecosystem. If you already own a keyboard you like, a Stream Deck Neo plus that keyboard is the safer software choice; the K1 Pro is cheaper and saves desk space by combining both."
+    },
+    {
+      "title": "Who should buy it — and who shouldn't",
+      "content": "**Buy it if you:**\n\n- Stream, edit video or design and want icon shortcuts (OBS, Photoshop, Premiere) without adding a macro pad.\n- Want a TKL keyboard with a gasket mount, hot-swap sockets and light linear switches for under about $80.\n- Use both Windows and macOS and need software for both.\n- Keep the keyboard on one desk, plugged in.\n\n**Skip it if you:**\n\n- Need wireless for a laptop or tablet.\n- Want an aluminum case or plan deep mods (stabilizer swaps, opening the case).\n- Rely on Elgato Stream Deck plugins or want to remap keys with VIA/QMK.\n- Need a number pad, or want a smaller 75% board — the LCD panel makes the K1 Pro about 386 mm (15.2 in) wide."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews has **not used** the VSDinside K1 Pro in person. This review is a research roundup based on:\n\n- The product page and promotional images on VSDinside's official store (vsdinside.com): key count, layout, gasket structure, Haimu Red switch specs, 1000 Hz polling, aluminum knobs and price.\n- The Amazon US listings for the White (B0FVLVG99M) and Black (B0FVLWP6YJ) versions: features, dimensions, accessories, OS requirements and warranty.\n- A Newegg listing and SpecPicks' spec page; Elgato's Stream Deck Neo page for comparison.\n\nChecked December 2026. We found no independent review of the K1 Pro, so comments on the typing feel are based on the manufacturer's description. Images are official VSDinside product photos."
+    },
+    {
+      "title": "Should you buy the VSDinside K1 Pro?",
+      "content": "If you want a TKL mechanical keyboard with a built-in \"mini Stream Deck\" — 6 LCD keys and 3 knobs for launching apps, controlling OBS or music — plus a gasket mount, hot-swap sockets and software for both Windows and macOS for about $79, the K1 Pro is worth considering and costs less than buying a keyboard and a Stream Deck separately.\n\nThe downsides are the plastic case, wired-only connection, proprietary software with no stated Elgato plugin or VIA support, no independent reviews yet and a few specs that differ between sources. The 7.4/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nIf you only want a keyboard with a decorative screen, the Womier SK80 is cheaper; if you need a large plugin ecosystem, consider an Elgato Stream Deck Neo alongside the keyboard you already have."
+    }
+  ],
+  "pros": [
+    "Combines a mechanical keyboard and a Stream Deck: 6 LCD keys for icons/GIFs and 3 aluminum knobs, no separate macro pad needed.",
+    "Unlimited pages with 6 keys + 3 knobs each — enough to split by app (OBS, Photoshop, music, browser).",
+    "Gasket mount with layered dampening (EVA, IXPE, PET, bottom foam) and pre-lubed stabilizers, per VSDinside.",
+    "3/5-pin hot-swap with 3 spare switches; Haimu Red linear specs are clearly published.",
+    "Software for Windows and macOS plus a web-based macro tool; every key can take a macro.",
+    "About $79 at VSDinside's store — less than a separate keyboard plus a Stream Deck Neo ($99.99)."
+  ],
+  "cons": [
+    "Wired-only per the Amazon listing; LCD images, GIFs and time sync need the software and a cable.",
+    "ABS plastic case; only the plate and knobs are aluminum.",
+    "Ships with a USB-A to USB-C cable only; USB-C-only laptops need another cable or an adapter.",
+    "No independent reviews yet; unclear whether VIA/QMK or Elgato Stream Deck plugins are supported.",
+    "Specs differ between sources: 45 vs 47 gf actuation, a manual summarized as 81 keys with three connection modes, and an unexplained ON/OFF switch in VSDinside's images.",
+    "No number pad or wrist rest; VSDinside doesn't publish the weight or LCD key size."
+  ],
+  "buying_advice": "TKL keyboard with a built-in mini Stream Deck",
+  "faq": [
+    {
+      "question": "How many LCD keys and knobs does the VSDinside K1 Pro have?",
+      "answer": "Each page has 6 LCD keys and 3 aluminum knobs. VSD Craft supports unlimited pages, so you can assign far more than six actions."
+    },
+    {
+      "question": "Is the VSDinside K1 Pro wireless?",
+      "answer": "The Amazon listing and VSDinside's store describe it as a wired USB-C keyboard. A manual on manuals.plus is summarized as listing three modes, and VSDinside's images show an unexplained ON/OFF switch, but no official source confirms wireless — don't buy it if you need wireless."
+    },
+    {
+      "question": "Can the K1 Pro replace an Elgato Stream Deck?",
+      "answer": "For basics like launching apps, shortcuts, macros, media and OBS control, yes. But it has 6 LCD keys per page (the Stream Deck Neo has 8) and uses VSDinside's own VSD Craft software; VSDinside doesn't say it supports Elgato plugins."
+    },
+    {
+      "question": "Does the VSDinside K1 Pro work on a Mac?",
+      "answer": "Yes. The Amazon listing requires macOS 11 Big Sur or later, and VSDinside's images show a Mac/Windows mode. You need VSD Craft to change LCD images/GIFs and sync the time."
+    },
+    {
+      "question": "What switches does the K1 Pro use, and can I swap them?",
+      "answer": "Pre-lubed Haimu Red linears with 47±5 gf actuation per VSDinside (a Newegg listing says 45 gf). The board is 3/5-pin hot-swap and includes 3 spare switches, so you can swap switches without soldering."
+    },
+    {
+      "question": "VSDinside K1 Pro or Womier SK80?",
+      "answer": "Pick the K1 Pro if you want pressable icon shortcuts and knobs for controlling apps, with software for both Windows and macOS. Pick the Womier SK80 if you just want a cheaper (about $50–60) 75% keyboard with a decorative screen and you use Windows."
+    }
+  ],
+  "seo_title": "VSDinside K1 Pro Review: Keyboard With a Built-In Stream Deck?",
+  "seo_description": "VSDinside K1 Pro: wired 87-key TKL, 6 LCD keys, 3 aluminum knobs, gasket, hot-swap, Haimu Red switches, about $79. Pros, cons, vs Stream Deck Neo, who should buy.",
+  "verdict_summary": "A wired 87-key TKL keyboard for about $79 with a built-in panel of 6 LCD keys and 3 knobs that works like a mini Stream Deck, plus a gasket mount, hot-swap and software for Windows and macOS. Handy for streamers and creators, but the case is plastic, it's wired-only and there are no independent reviews yet.",
+  "extras": {
+    "productName": "VSD K1 Pro Programmable Macro Keyboard",
+    "regionalNote": "Sold as the VSD K1 Pro or VSDinside K1 Pro in White and Black, each a separate listing. Keychron K1 Pro and GravaStar Mercury K1 Pro are unrelated keyboards without LCD keys.",
+    "bestFor": [
+      "Streamers and creators who want icon shortcuts on the keyboard",
+      "Combining a keyboard and a macro pad to save desk space",
+      "Users who switch between Windows and macOS"
+    ],
+    "notFor": [
+      "Anyone who needs wireless",
+      "Users who rely on Elgato Stream Deck plugins or VIA/QMK",
+      "Buyers who want an aluminum case or a number pad"
+    ],
+    "alternatives": [
+      {
+        "name": "Womier SK80",
+        "slug": "womier-sk80",
+        "note": "Cheaper wired 75% with a decorative color GIF screen; Windows-only software."
+      },
+      {
+        "name": "RK Royal Kludge R75",
+        "slug": "royal-kludge-r75",
+        "note": "Compact wired 75% with a volume knob and VIA support on any OS."
+      },
+      {
+        "name": "Razer BlackWidow V4 75%",
+        "slug": "razer-blackwidow-v4-75",
+        "note": "Aluminum top case, 8000 Hz polling and Synapse software at about $190; no LCD keys."
+      },
+      {
+        "name": "Elgato Stream Deck Neo",
+        "note": "Separate 8-LCD-key pad ($99.99) with the largest plugin ecosystem, to pair with your current keyboard."
+      }
+    ],
+    "sources": [
+      {
+        "label": "VSDinside — K1 Pro official product page",
+        "url": "https://www.vsdinside.com/products/vsdinside-k1-pro"
+      },
+      {
+        "label": "Amazon US — VSD K1 Pro, White (B0FVLVG99M)",
+        "url": "https://www.amazon.com/dp/B0FVLVG99M"
+      },
+      {
+        "label": "Amazon US — VSD K1 Pro, Black (B0FVLWP6YJ)",
+        "url": "https://www.amazon.com/dp/B0FVLWP6YJ"
+      },
+      {
+        "label": "SpecPicks — VSDINSIDE K1 Pro specifications",
+        "url": "https://specpicks.com/product/B0FVLWP6YJ"
+      },
+      {
+        "label": "Elgato — Stream Deck Neo",
+        "url": "https://www.elgato.com/us/en/p/stream-deck-neo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "title": "VSDinside K1 Pro：内置 Stream Deck 的 TKL 机械键盘，6 个 LCD 键和 3 个旋钮",
+  "summary": "VSDinside K1 Pro 是一把 87 键有线机械键盘，右上角集成了由 6 个 LCD 键和 3 个铝制旋钮组成的控制区，作用类似迷你 Stream Deck，同时具备 Gasket 结构、3/5 脚热插拔和海木红轴。代价是外壳为 ABS 塑料、暂无独立评测，且各来源有几项参数不一致。",
+  "description": "## 适合谁？\n\n- 想在键盘上直接使用图标快捷键的主播和视频创作者。\n- 想用一台设备取代“键盘 + 独立宏键盘”的人。\n- 同时使用 Windows 和 macOS 的人。\n\n## 为什么值得考虑？\n\n- 6 个可显示图标/GIF 的 LCD 键和 3 个铝制旋钮，页面数量不限。\n- Gasket 结构、多层消音和 3/5 脚热插拔。\n- VSD Craft 软件支持 Windows 和 macOS，VSDinside 官方商店售价约 79 美元。",
+  "specs": [
+    {
+      "label": "配列",
+      "value": "87 键 TKL（亚马逊商品页）；VSDinside 称为“80% 配列”。6 个 LCD 键和 3 个旋钮位于右侧方向键区上方"
+    },
+    {
+      "label": "控制区",
+      "value": "6 个可显示图标、图片或 GIF（JPG、PNG、GIF）的 LCD 键和 3 个铝制旋钮；页面数量不限，每页 6 键 + 3 旋钮（VSDinside、亚马逊商品页）"
+    },
+    {
+      "label": "连接",
+      "value": "有线，USB-C；USB 2.0（兼容 3.0），1000 Hz 回报率（VSDinside）。亚马逊商品页标注供电方式为“Corded Electric”，未提及 2.4GHz 或蓝牙"
+    },
+    {
+      "label": "结构",
+      "value": "Gasket 结构；多层消音：EVA、IXPE 轴下垫、PET、底部棉（VSDinside）。铝制定位板，ABS 塑料外壳（亚马逊商品页）"
+    },
+    {
+      "label": "轴体",
+      "value": "预润海木红轴线性轴（VSDinside）：触发压力 47±5 gf，触发行程 2.0±0.5 mm，总行程 3.6±0.3 mm。Newegg 一个商品页标注 45 gf"
+    },
+    {
+      "label": "热插拔",
+      "value": "支持，兼容 3 脚和 5 脚轴；附赠 3 颗备用轴和拔键/拔轴器"
+    },
+    {
+      "label": "灯光",
+      "value": "RGB 1680 万色，可通过 LCD 键、软件或快捷键调节（亚马逊商品页）"
+    },
+    {
+      "label": "软件",
+      "value": "VSD Craft（商品页写作“VSD Craf”），支持 Windows 10 及以上和 macOS 11 及以上；另有网页版宏设置工具。LCD 图片/GIF 和时间同步需要安装软件并有线连接"
+    },
+    {
+      "label": "脚撑",
+      "value": "3°、6°、13° 三档角度；防滑橡胶脚垫（VSDinside、亚马逊商品页）"
+    },
+    {
+      "label": "尺寸",
+      "value": "15.2 × 5.75 × 1.69 英寸（约 386 × 146 × 43 毫米，据亚马逊商品页）；未公布重量"
+    },
+    { "label": "按键寿命", "value": "5000 万次（亚马逊商品页）" },
+    {
+      "label": "包装内容",
+      "value": "USB-A 转 USB-C 线、3 颗备用轴、拔键器、说明书；不含 USB-C 转 USB-C 线"
+    },
+    { "label": "颜色", "value": "白色和黑色——每种颜色是单独的亚马逊商品页" },
+    { "label": "保修", "value": "12 个月（亚马逊商品页）；因地区和卖家而异" },
+    {
+      "label": "参考价格",
+      "value": "VSDinside 官方商店约 79 美元（2026 年 12 月）；亚马逊价格会变动，请点击按钮查看"
+    }
+  ],
+  "sections": [
+    {
+      "title": "VSDinside K1 Pro 是什么键盘？",
+      "content": "VSDinside 是一家中国品牌，主要做 Stream Deck 类控制器（品牌称之为 **Stream Dock**）。K1 Pro 是一把 **87 键**有线机械键盘（TKL，VSDinside 称为“80% 配列”），在右上角额外加了一个控制区：**6 个 LCD 键**可显示图标、图片或 GIF，以及 **3 个铝制旋钮**。\n\n它的思路是把两台设备合二为一：你仍然得到一把 Gasket 结构、热插拔、RGB 的机械键盘，但不需要在桌上再放一个独立宏键盘来打开应用、静音麦克风、调节音量或切换 OBS 场景。\n\n在美国亚马逊上，它以 **VSD K1 Pro Programmable Macro Keyboard** 的名称销售（制造商标注为 Shenzhen An Rui Xin Technology）。VSDinside 官方商店的白色和黑色版本售价均约 79 美元（2026 年 12 月）。"
+    },
+    {
+      "title": "6 个 LCD 键、3 个旋钮和 VSD Craft 软件",
+      "content": "这是选择 K1 Pro 的主要理由。根据 VSDinside 和亚马逊商品页：\n\n- **6 个 LCD 键**：每个键可显示你选择的图标、JPG/PNG 图片或 GIF，方便记住每个键的用途。每个键可绑定单个操作或一串操作（打开应用、打开网页、快捷键、宏、媒体控制）。\n- **3 个铝制旋钮**：默认控制系统音量、RGB 灯效和 Windows/Mac 模式切换，可在软件中重新设定。\n- **页面**：软件支持**无限页面**，每页 6 键 + 3 旋钮。官方图片展示了 Favorite Web、Info Board（时间、天气、日历）、Music Console 和 Keyboard（Ins/Home/PgUp/Del/End/PgDn）等示例页面。\n\n软件名为 **VSD Craft**（亚马逊商品页写作“VSD Craf”），界面与 VSDinside 的 Stream Dock 软件相似，并有自己的插件商店。商品页要求 **Windows 10 或 macOS 11 Big Sur 及以上**，另有网页版工具可为所有按键设置宏。商品页本身给出两点提示：LCD 图片/GIF 和时间同步**需要安装软件并有线连接**；重装或更新软件后应重置键盘。\n\n尚不明确的是：VSDinside 没有说明 K1 Pro 是否兼容 **Elgato Stream Deck 插件**，也没有提到 **VIA/QMK**。由于软件是品牌自有的，请预留时间熟悉和设置页面。"
+    },
+    {
+      "title": "打字手感：Gasket 结构、海木红轴和热插拔",
+      "content": "VSDinside 介绍的 **Gasket 结构**包含多层：定位板、EVA、IXPE 轴下垫、PET 消音片、PCB、底部消音棉和硅胶脚垫。亚马逊商品页还提到加长一体硅胶垫、PCB 单键开槽和预润卫星轴，目标是更柔软、有弹性的手感并减少腔音。\n\n出厂轴体为预润的**海木红轴**线性轴。官方参数图标注：初始压力最低 30 gf，触发压力 **47±5 gf**，触底压力最高 55 gf，触发行程 2.0±0.5 mm，总行程 3.6±0.3 mm。Newegg 一个商品页标注触发压力 45 gf，仍在官方 ±5 gf 的误差范围内。这是偏轻的轴，适合快速打字和游戏；如果你喜欢更重或段落轴，**3/5 脚热插拔**让你无需焊接即可更换（附赠 3 颗备用轴）。\n\nZero Reviews **尚未亲自试打** K1 Pro，也没有找到独立的实测评测，因此这里的手感描述仅基于厂商说明。\n\n据亚马逊商品页，外壳为 **ABS 塑料**，定位板为铝制。脚撑有 3°、6°、13° 三档，键帽为凹面设计。"
+    },
+    {
+      "title": "版本、连接方式，以及 K1 Pro 没有的功能",
+      "content": "**颜色：**白色和黑色，各自是单独的亚马逊商品页——白色 ASIN 为 **B0FVLVG99M**（本文链接），黑色为 **B0FVLWP6YJ**。两个商品页的参数相同，下单前选对颜色即可。\n\n**别搞混名称：**Keychron 和 GravaStar（Mercury K1 Pro）也有名为“K1 Pro”的键盘，它们都没有 LCD 键，请认准标题中的 **VSD/VSDinside**。\n\n**连接：**VSDinside 和亚马逊商品页都将 K1 Pro 描述为 USB-C **有线**键盘，回报率 1000 Hz。不过各来源并不完全一致：\n\n- 亚马逊商品页的一条要点提到用旋钮切换“连接模式”。\n- 官方图片显示 USB-C 接口旁有一个 **ON/OFF 开关**，但品牌没有说明其用途。\n- manuals.plus 上一份关联黑色 ASIN 的说明书被搜索结果概括为支持三模（有线、2.4GHz、蓝牙）和 81 键；我们无法打开该页面核实。\n\n由于亚马逊商品页明确标注 **Corded Electric**，且亚马逊和 Newegg 的标题都是有线版本，请把 K1 Pro 当作纯有线键盘；如果你需要无线，就不要购买。\n\n**没有的功能：**没有数字键区、没有手托，也不含 USB-C 转 USB-C 线。VSDinside 未公布重量，也未公布 LCD 键的尺寸和分辨率。"
+    },
+    {
+      "title": "与 Womier SK80、RK R75 和 Elgato Stream Deck Neo 对比",
+      "content": "- **[Womier SK80](/reviews/womier-sk80)**：75% 有线键盘，同样有可显示 GIF 的彩色屏幕，约 50–60 美元。SK80 的屏幕主要用于装饰和显示状态；K1 Pro 则有 6 个可按的 LCD 键和 3 个旋钮用于控制应用。Womier 软件仅支持 Windows，而 VSD Craft 支持 Windows 和 macOS。\n- **[Royal Kludge R75](/reviews/royal-kludge-r75)**：75% 有线、Gasket、热插拔、一个音量旋钮，并在所有系统上支持 VIA，约 60 美元。R75 更紧凑，用 VIA 改键也更常见；如果你想要带图标的快捷键，K1 Pro 明显更合适。\n- **[Razer BlackWidow V4 75%](/reviews/razer-blackwidow-v4-75)**：铝制上盖、8000 Hz 回报率和 Synapse 软件，售价 189.99 美元。适合优先考虑做工和游戏的用户，没有 LCD 键。\n- **Elgato Stream Deck Neo**（Elgato 官方商店 99.99 美元）：独立的 8 个 LCD 键控制器，插件生态最大。如果你已有满意的键盘，Stream Deck Neo 加上现有键盘在软件方面更稳妥；K1 Pro 把两者合一，更便宜也更省桌面空间。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合你，如果你：**\n\n- 做直播、剪视频或设计，想要带图标的快捷键（OBS、Photoshop、Premiere），又不想多放一个宏键盘。\n- 想要一把有 Gasket、热插拔和轻线性轴的 TKL 键盘，预算约 80 美元以内。\n- 同时使用 Windows 和 macOS，需要两个系统都能用的软件。\n- 键盘固定放在桌上并一直插线使用。\n\n**不适合你，如果你：**\n\n- 需要给笔记本或平板用的无线连接。\n- 想要铝制外壳或打算深度改装（换卫星轴、拆壳）。\n- 依赖 Elgato Stream Deck 插件，或想用 VIA/QMK 改键。\n- 需要数字键区，或想要更小的 75% 键盘——LCD 控制区让 K1 Pro 宽约 386 毫米（15.2 英寸）。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **尚未亲自使用** VSDinside K1 Pro。本文汇总并分析了以下来源：\n\n- VSDinside 官方商店（vsdinside.com）的产品页和宣传图：键数、配列、Gasket 结构、海木红轴参数、1000 Hz 回报率、铝制旋钮和价格。\n- 美国亚马逊白色（B0FVLVG99M）和黑色（B0FVLWP6YJ）版本的商品页：功能、尺寸、配件、系统要求和保修。\n- Newegg 商品页和 SpecPicks 参数页；用于对比的 Elgato Stream Deck Neo 页面。\n\n信息更新于 2026 年 12 月。我们没有找到 K1 Pro 的独立评测，因此关于手感的描述均基于厂商说明。文中图片为 VSDinside 官方产品图。"
+    },
+    {
+      "title": "VSDinside K1 Pro 值得买吗？",
+      "content": "如果你想要一把自带“迷你 Stream Deck”的 TKL 机械键盘——用 6 个 LCD 键和 3 个旋钮打开应用、控制 OBS 或音乐——同时具备 Gasket、热插拔以及支持 Windows 和 macOS 的软件，价格约 79 美元，那么 K1 Pro 值得考虑，而且比分别购买键盘和 Stream Deck 更便宜。\n\n缺点是塑料外壳、仅支持有线、自有软件未说明是否支持 Elgato 插件或 VIA、暂无独立评测，以及几项参数在各来源间不一致。7.4/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n如果你只想要带装饰屏幕的键盘，Womier SK80 更便宜；如果你需要庞大的插件生态，可以考虑 Elgato Stream Deck Neo 搭配你现有的键盘。"
+    }
+  ],
+  "pros": [
+    "机械键盘与 Stream Deck 合二为一：6 个可显示图标/GIF 的 LCD 键和 3 个铝制旋钮，无需另购宏键盘。",
+    "页面数量不限，每页 6 键 + 3 旋钮，足以按应用分页（OBS、Photoshop、音乐、浏览器）。",
+    "据 VSDinside 介绍，采用 Gasket 结构、多层消音（EVA、IXPE、PET、底部棉）和预润卫星轴。",
+    "3/5 脚热插拔并附赠 3 颗备用轴；海木红轴参数公布清楚。",
+    "软件支持 Windows 和 macOS，另有网页版宏工具；所有按键都可设置宏。",
+    "VSDinside 官方商店约 79 美元，低于分别购买键盘和 Stream Deck Neo（99.99 美元）。"
+  ],
+  "cons": [
+    "据亚马逊商品页仅支持有线；LCD 图片、GIF 和时间同步需要软件和数据线。",
+    "ABS 塑料外壳；只有定位板和旋钮是铝制。",
+    "只附带 USB-A 转 USB-C 线；只有 USB-C 接口的笔记本需另购线材或转接头。",
+    "暂无独立评测；不清楚是否支持 VIA/QMK 或 Elgato Stream Deck 插件。",
+    "各来源参数不一：触发压力 45 还是 47 gf；一份说明书被概括为 81 键和三模连接；官方图片中的 ON/OFF 开关用途不明。",
+    "没有数字键区和手托；VSDinside 未公布重量和 LCD 键尺寸。"
+  ],
+  "buying_advice": "内置迷你 Stream Deck 的 TKL 键盘",
+  "faq": [
+    {
+      "question": "VSDinside K1 Pro 有多少个 LCD 键和旋钮？",
+      "answer": "每页有 6 个 LCD 键和 3 个铝制旋钮。VSD Craft 支持无限页面，因此可绑定的操作远多于 6 个。"
+    },
+    {
+      "question": "VSDinside K1 Pro 支持无线吗？",
+      "answer": "亚马逊商品页和 VSDinside 商店都将它描述为 USB-C 有线键盘。manuals.plus 上一份说明书被概括为支持三模，官方图片中也有用途不明的 ON/OFF 开关，但没有官方来源确认支持无线——如果需要无线，请不要购买。"
+    },
+    {
+      "question": "K1 Pro 能取代 Elgato Stream Deck 吗？",
+      "answer": "打开应用、快捷键、宏、媒体和 OBS 控制等基础操作可以。但它每页只有 6 个 LCD 键（Stream Deck Neo 有 8 个），并使用 VSDinside 自有的 VSD Craft 软件；品牌没有说明是否支持 Elgato 插件。"
+    },
+    {
+      "question": "VSDinside K1 Pro 能在 Mac 上用吗？",
+      "answer": "可以。亚马逊商品页要求 macOS 11 Big Sur 及以上，官方图片也显示有 Mac/Windows 模式。更换 LCD 图片/GIF 和同步时间需要使用 VSD Craft。"
+    },
+    {
+      "question": "K1 Pro 用的是什么轴，能换吗？",
+      "answer": "预润海木红轴线性轴，据 VSDinside 触发压力为 47±5 gf（Newegg 一个商品页标注 45 gf）。键盘支持 3/5 脚热插拔并附赠 3 颗备用轴，无需焊接即可换轴。"
+    },
+    {
+      "question": "VSDinside K1 Pro 和 Womier SK80 选哪个？",
+      "answer": "如果你想要可按的图标快捷键和用来控制应用的旋钮，并需要同时支持 Windows 和 macOS 的软件，选 K1 Pro。如果你只想要一把更便宜（约 50–60 美元）、带装饰屏幕的 75% 键盘且使用 Windows，选 Womier SK80。"
+    }
+  ],
+  "seo_title": "VSDinside K1 Pro 评测：内置 Stream Deck 的键盘值得买吗？",
+  "seo_description": "VSDinside K1 Pro：87 键有线 TKL、6 个 LCD 键、3 个铝制旋钮、Gasket、热插拔、海木红轴，约 79 美元。优缺点、与 Stream Deck Neo 对比及适合人群。",
+  "verdict_summary": "约 79 美元的 87 键有线 TKL 键盘，内置 6 个 LCD 键和 3 个旋钮组成的迷你 Stream Deck，并有 Gasket、热插拔以及支持 Windows 和 macOS 的软件。对主播和创作者很方便，但外壳是塑料、仅支持有线，且暂无独立评测。",
+  "extras": {
+    "productName": "VSD K1 Pro Programmable Macro Keyboard",
+    "regionalNote": "以 VSD K1 Pro 或 VSDinside K1 Pro 的名称销售，有白色和黑色两个独立商品页。Keychron K1 Pro 和 GravaStar Mercury K1 Pro 是不同的键盘，没有 LCD 键。",
+    "bestFor": [
+      "想在键盘上使用图标快捷键的主播和创作者",
+      "把键盘和宏键盘合二为一以节省桌面空间",
+      "同时使用 Windows 和 macOS 的用户"
+    ],
+    "notFor": [
+      "需要无线连接的人",
+      "依赖 Elgato Stream Deck 插件或 VIA/QMK 的用户",
+      "想要铝制外壳或数字键区的人"
+    ],
+    "alternatives": [
+      {
+        "name": "Womier SK80",
+        "slug": "womier-sk80",
+        "note": "更便宜的 75% 有线键盘，带装饰性彩色 GIF 屏幕；软件仅支持 Windows。"
+      },
+      {
+        "name": "RK Royal Kludge R75",
+        "slug": "royal-kludge-r75",
+        "note": "紧凑的 75% 有线键盘，带音量旋钮，并在所有系统上支持 VIA。"
+      },
+      {
+        "name": "Razer BlackWidow V4 75%",
+        "slug": "razer-blackwidow-v4-75",
+        "note": "铝制上盖、8000 Hz 回报率和 Synapse 软件，约 190 美元；没有 LCD 键。"
+      },
+      {
+        "name": "Elgato Stream Deck Neo",
+        "note": "独立的 8 个 LCD 键控制器（99.99 美元），插件生态最大，可搭配你现有的键盘。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "VSDinside — K1 Pro 官方产品页",
+        "url": "https://www.vsdinside.com/products/vsdinside-k1-pro"
+      },
+      {
+        "label": "美国亚马逊 — VSD K1 Pro 白色（B0FVLVG99M）",
+        "url": "https://www.amazon.com/dp/B0FVLVG99M"
+      },
+      {
+        "label": "美国亚马逊 — VSD K1 Pro 黑色（B0FVLWP6YJ）",
+        "url": "https://www.amazon.com/dp/B0FVLWP6YJ"
+      },
+      {
+        "label": "SpecPicks — VSDINSIDE K1 Pro 参数",
+        "url": "https://specpicks.com/product/B0FVLWP6YJ"
+      },
+      {
+        "label": "Elgato — Stream Deck Neo",
+        "url": "https://www.elgato.com/us/en/p/stream-deck-neo"
+      }
+    ]
+  }
+}

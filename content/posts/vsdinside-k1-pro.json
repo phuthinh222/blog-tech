@@ -1,0 +1,196 @@
+{
+  "slug": "vsdinside-k1-pro",
+  "title": "VSDinside K1 Pro: Bàn Phím Cơ Tích Hợp Stream Deck, 6 Phím LCD Và 3 Núm Xoay",
+  "excerpt": "VSDinside K1 Pro là bàn phím cơ 87 phím có dây, gắn thêm cụm 6 phím LCD và 3 núm xoay nhôm hoạt động như một Stream Deck thu nhỏ, kèm gasket mount, hot-swap 3/5 pin và switch Haimu Red. Đổi lại, vỏ bằng nhựa ABS, chưa có review độc lập và vài thông số giữa các nguồn chưa khớp.",
+  "category": "gaming-gear",
+  "author": "Zero Reviews",
+  "publishedAt": "2026-12-07",
+  "reviewMethod": "compiled",
+  "coverImage": "/images/products/vsdinside-k1-pro/cover.jpg",
+  "images": [
+    "/images/products/vsdinside-k1-pro/ban-den-6-phim-lcd-3-num.jpg",
+    "/images/products/vsdinside-k1-pro/num-xoay-1000hz.jpg",
+    "/images/products/vsdinside-k1-pro/phan-mem-stream-dock.jpg",
+    "/images/products/vsdinside-k1-pro/cau-truc-gasket-nhieu-lop.jpg",
+    "/images/products/vsdinside-k1-pro/switch-haimu-red-hot-swap.jpg",
+    "/images/products/vsdinside-k1-pro/cong-usb-c-num-nhom.jpg"
+  ],
+  "rating": {
+    "overall": 7.4,
+    "design": 7.8,
+    "performance": 7.3,
+    "battery": 6.8,
+    "value": 8
+  },
+  "specs": [
+    {
+      "label": "Layout",
+      "value": "87 phím TKL (listing Amazon), VSDinside gọi là \"layout 80%\"; cụm 6 phím LCD và 3 núm xoay nằm phía trên cụm phím mũi tên, bên phải"
+    },
+    {
+      "label": "Cụm điều khiển",
+      "value": "6 phím LCD hiển thị icon/ảnh/GIF (JPG, PNG, GIF) và 3 núm xoay nhôm; tạo được không giới hạn trang, mỗi trang 6 phím + 3 núm (VSDinside, listing Amazon)"
+    },
+    {
+      "label": "Kết nối",
+      "value": "Có dây, cổng USB-C; USB 2.0 (tương thích 3.0), polling rate 1000 Hz (VSDinside). Listing Amazon ghi nguồn điện \"Corded Electric\", không nhắc 2.4GHz hay Bluetooth"
+    },
+    {
+      "label": "Kết cấu",
+      "value": "Gasket mount; nhiều lớp tiêu âm: EVA, IXPE switch pad, PET, foam đáy (VSDinside). Tấm plate nhôm, vỏ nhựa ABS (listing Amazon)"
+    },
+    {
+      "label": "Switch",
+      "value": "Haimu Red linear lube sẵn (VSDinside): lực kích hoạt 47±5 gf, hành trình kích hoạt 2,0±0,5 mm, tổng hành trình 3,6±0,3 mm. Một listing Newegg ghi 45 gf"
+    },
+    {
+      "label": "Hot-swap",
+      "value": "Có, nhận switch 3 pin và 5 pin; kèm 3 switch dự phòng và dụng cụ nhổ keycap/switch"
+    },
+    {
+      "label": "Đèn LED",
+      "value": "RGB 16,8 triệu màu, chỉnh qua phím LCD, phần mềm hoặc tổ hợp phím (listing Amazon)"
+    },
+    {
+      "label": "Phần mềm",
+      "value": "VSD Craft (listing ghi \"VSD Craf\") trên Windows 10 trở lên và macOS 11 trở lên; trang web cấu hình macro. Ảnh/GIF và đồng bộ giờ cần cài phần mềm và cắm dây"
+    },
+    {
+      "label": "Chân kê",
+      "value": "3 nấc 3°, 6°, 13°; chân cao su chống trượt (VSDinside, listing Amazon)"
+    },
+    {
+      "label": "Kích thước",
+      "value": "15,2 × 5,75 × 1,69 inch (khoảng 386 × 146 × 43 mm) theo listing Amazon; trọng lượng chưa được công bố"
+    },
+    { "label": "Độ bền phím", "value": "50 triệu lần nhấn (listing Amazon)" },
+    {
+      "label": "Phụ kiện",
+      "value": "Cáp USB-A sang USB-C, 3 switch dự phòng, dụng cụ nhổ keycap, sách hướng dẫn; không kèm cáp USB-C sang USB-C"
+    },
+    { "label": "Màu", "value": "Trắng và Đen — mỗi màu một listing Amazon riêng" },
+    { "label": "Bảo hành", "value": "12 tháng (listing Amazon); tùy nơi bán và khu vực" },
+    {
+      "label": "Giá tham khảo",
+      "value": "Khoảng 79 USD trên store chính hãng VSDinside (12/2026); giá Amazon thay đổi, xem khi bấm nút sang Amazon"
+    }
+  ],
+  "pros": [
+    "Gộp bàn phím cơ và Stream Deck vào một thiết bị: 6 phím LCD hiện icon/GIF và 3 núm xoay nhôm, không phải mua thêm macro pad riêng.",
+    "Không giới hạn số trang, mỗi trang 6 phím + 3 núm — đủ để chia theo từng app (OBS, Photoshop, nhạc, trình duyệt).",
+    "Gasket mount, nhiều lớp tiêu âm (EVA, IXPE, PET, foam đáy) và stabilizer lube sẵn theo mô tả của hãng.",
+    "Hot-swap 3/5 pin, kèm 3 switch dự phòng; switch Haimu Red linear có thông số công bố rõ.",
+    "Phần mềm có bản Windows và macOS, kèm trang web cấu hình macro; tất cả phím đều gán macro được.",
+    "Giá khoảng 79 USD trên store chính hãng — thấp hơn mua riêng một bàn phím cơ và một Stream Deck Neo (99,99 USD)."
+  ],
+  "cons": [
+    "Chỉ có dây theo listing Amazon; ảnh, GIF và đồng bộ giờ trên phím LCD cần cài phần mềm và cắm dây.",
+    "Vỏ nhựa ABS; chỉ tấm plate và núm xoay là nhôm.",
+    "Chỉ kèm cáp USB-A sang USB-C; laptop chỉ có cổng USB-C phải tự mua thêm cáp hoặc adapter.",
+    "Chưa có review độc lập; chưa rõ có hỗ trợ VIA/QMK hay plugin của Elgato Stream Deck không.",
+    "Thông số giữa các nguồn chưa khớp: lực switch 45 hay 47 gf; một trang hướng dẫn được tóm tắt là có 81 phím và 3 chế độ kết nối; ảnh của hãng có công tắc ON/OFF chưa rõ chức năng.",
+    "Không có cụm phím số, không có kê tay; hãng không công bố trọng lượng và kích thước màn hình phím LCD."
+  ],
+  "sections": [
+    {
+      "title": "VSDinside K1 Pro là bàn phím gì?",
+      "content": "VSDinside là thương hiệu Trung Quốc chuyên các bộ điều khiển kiểu Stream Deck (họ gọi là **Stream Dock**). K1 Pro là bàn phím cơ có dây **87 phím** (TKL, VSDinside gọi là \"layout 80%\") được gắn thêm một cụm điều khiển ở góc phải: **6 phím LCD** hiển thị icon, ảnh hoặc GIF và **3 núm xoay nhôm**.\n\nÝ tưởng là gộp hai thiết bị thành một: bạn vẫn có một bàn phím cơ gasket mount, hot-swap, đèn RGB, nhưng không cần đặt thêm một macro pad riêng trên bàn để mở app, bật/tắt mic, chỉnh âm lượng hay chuyển cảnh OBS.\n\nTrên Amazon Mỹ, sản phẩm được bán với tên **VSD K1 Pro Programmable Macro Keyboard** (hãng sản xuất ghi là Shenzhen An Rui Xin Technology). Store chính hãng VSDinside bán bản Trắng và Đen cùng giá khoảng 79 USD (12/2026)."
+    },
+    {
+      "title": "6 phím LCD, 3 núm xoay và phần mềm VSD Craft",
+      "content": "Đây là lý do chính để chọn K1 Pro. Theo VSDinside và listing Amazon:\n\n- **6 phím LCD**: mỗi phím hiện một icon, ảnh JPG/PNG hoặc GIF bạn tự chọn, nên dễ nhớ phím nào làm gì. Mỗi phím gán được một thao tác hoặc một chuỗi thao tác (mở app, mở trang web, phím tắt, macro, điều khiển nhạc).\n- **3 núm xoay nhôm**: chỉnh âm lượng hệ thống, hiệu ứng đèn RGB, chuyển chế độ Windows/Mac; trong phần mềm có thể gán lại chức năng.\n- **Trang (page)**: phần mềm tạo được **không giới hạn trang**, mỗi trang gồm 6 phím + 3 núm. Ảnh của hãng minh họa các trang mẫu như Favorite Web, Info Board (giờ, thời tiết, lịch), Music Console và Keyboard (Ins/Home/PgUp/Del/End/PgDn).\n\nPhần mềm tên **VSD Craft** (listing Amazon ghi \"VSD Craf\"), giao diện giống phần mềm Stream Dock của hãng, có kho plugin riêng. Listing ghi yêu cầu **Windows 10 hoặc macOS 11 Big Sur trở lên**; ngoài ra có trang web để cấu hình macro cho toàn bộ phím. Hai lưu ý từ chính listing: ảnh/GIF trên phím LCD và đồng bộ giờ **cần cài phần mềm và cắm dây**, và nên reset bàn phím sau khi cài lại hoặc cập nhật phần mềm.\n\nNhững điều chưa rõ: VSDinside không ghi K1 Pro có dùng được **plugin của Elgato Stream Deck** hay không, và không nhắc tới **VIA/QMK**. Vì phần mềm là của riêng hãng, hãy dự trù thời gian làm quen để thiết lập các trang theo ý mình."
+    },
+    {
+      "title": "Gõ phím: gasket mount, switch Haimu Red và hot-swap",
+      "content": "VSDinside công bố cấu trúc **gasket mount** với nhiều lớp: tấm plate, EVA, IXPE switch pad, tấm tiêu âm PET, PCB, foam đáy và chân silicone. Listing Amazon mô tả thêm gasket silicone kéo dài, PCB xẻ rãnh từng phím và stabilizer lube sẵn, với mục tiêu gõ mềm, nảy và giảm tiếng vang trong vỏ.\n\nSwitch đi kèm là **Haimu Red** linear lube sẵn. Thông số trong ảnh của hãng: lực ban đầu tối thiểu 30 gf, lực kích hoạt **47±5 gf**, lực chạm đáy tối đa 55 gf, hành trình kích hoạt 2,0±0,5 mm, tổng hành trình 3,6±0,3 mm. Một listing trên Newegg ghi lực kích hoạt 45 gf — vẫn nằm trong sai số ±5 gf của hãng. Đây là mức nhẹ, hợp gõ nhanh và chơi game; nếu thích switch nặng hoặc tactile, nhờ **hot-swap 3/5 pin** bạn có thể tự thay mà không cần hàn (hãng kèm 3 switch dự phòng).\n\nZero Reviews **chưa trực tiếp gõ thử** K1 Pro và chưa tìm thấy review đo đạc độc lập, nên phần cảm giác gõ ở đây chỉ dựa trên mô tả của hãng.\n\nVỏ bàn phím bằng **nhựa ABS**, tấm plate bằng nhôm theo listing Amazon. Chân kê có 3 nấc 3°, 6° và 13°, keycap mặt lõm."
+    },
+    {
+      "title": "Phiên bản, kết nối và những thứ K1 Pro không có",
+      "content": "**Màu sắc:** Trắng và Đen, mỗi màu là một listing Amazon riêng — bản Trắng có ASIN **B0FVLVG99M** (link trong bài), bản Đen là **B0FVLWP6YJ**. Thông số trên hai listing giống nhau; hãy chọn đúng màu trước khi đặt.\n\n**Đừng nhầm tên:** \"K1 Pro\" còn là tên bàn phím của Keychron và GravaStar (Mercury K1 Pro). Hai mẫu đó không có phím LCD; hãy tìm đúng chữ **VSD/VSDinside**.\n\n**Kết nối:** VSDinside và listing Amazon mô tả K1 Pro là bàn phím **có dây** qua USB-C, polling rate 1000 Hz. Tuy vậy các nguồn chưa hoàn toàn thống nhất:\n\n- Một bullet trên listing Amazon nhắc tới việc đổi \"chế độ kết nối\" bằng núm xoay.\n- Ảnh của hãng cho thấy một **công tắc ON/OFF** cạnh cổng USB-C, nhưng hãng không giải thích công tắc này dùng để làm gì.\n- Một trang hướng dẫn sử dụng gắn với ASIN bản Đen trên manuals.plus được kết quả tìm kiếm tóm tắt là có 3 chế độ (có dây, 2.4GHz, Bluetooth) và 81 phím; Zero Reviews không mở được trang này để kiểm tra.\n\nVì listing Amazon ghi rõ **Corded Electric** và tiêu đề trên Amazon/Newegg đều là bản có dây, hãy coi K1 Pro là bàn phím có dây; đừng mua nếu bạn cần không dây.\n\n**Những thứ không có:** không có cụm phím số, không có kê tay, không kèm cáp USB-C sang USB-C. Hãng không công bố trọng lượng, kích thước hay độ phân giải của phím LCD."
+    },
+    {
+      "title": "So sánh với Womier SK80, RK R75 và Elgato Stream Deck Neo",
+      "content": "- **[Womier SK80](/reviews/womier-sk80)**: bàn phím 75% có dây, cũng có màn hình màu hiện GIF, giá khoảng 50–60 USD. Màn hình của SK80 chủ yếu để trang trí và xem trạng thái; K1 Pro có 6 phím LCD bấm được và 3 núm xoay để điều khiển app. Phần mềm Womier chỉ chạy trên Windows, còn VSD Craft có cả Windows và macOS.\n- **[Royal Kludge R75](/reviews/royal-kludge-r75)**: 75% có dây, gasket, hot-swap, một núm volume và hỗ trợ VIA trên mọi hệ điều hành, giá khoảng 60 USD. R75 gọn hơn và tùy biến phím qua VIA quen thuộc hơn; K1 Pro hơn hẳn nếu bạn cần phím tắt có hình.\n- **[Razer BlackWidow V4 75%](/reviews/razer-blackwidow-v4-75)**: vỏ nhôm, polling 8000 Hz, phần mềm Synapse, giá 189,99 USD. Phù hợp người ưu tiên chất lượng hoàn thiện và game, không có phím LCD.\n- **Elgato Stream Deck Neo** (99,99 USD trên store Elgato): macro pad riêng với 8 phím LCD, hệ sinh thái plugin lớn nhất. Nếu bạn đã có bàn phím ưng ý, Stream Deck Neo cộng bàn phím hiện tại vẫn là lựa chọn an toàn hơn về phần mềm; K1 Pro rẻ hơn và gọn bàn hơn vì gộp hai thứ làm một."
+    },
+    {
+      "title": "Ai nên mua và ai không nên mua?",
+      "content": "**Nên mua nếu bạn:**\n\n- Livestream, làm video hoặc thiết kế và muốn có phím tắt hiện hình (OBS, Photoshop, Premiere) mà không đặt thêm macro pad.\n- Muốn một bàn phím TKL có gasket, hot-swap và switch linear nhẹ, giá dưới khoảng 80 USD.\n- Dùng cả Windows và Mac, cần phần mềm chạy được trên cả hai.\n- Để bàn phím cố định trên bàn, cắm dây thường xuyên.\n\n**Không nên mua nếu bạn:**\n\n- Cần không dây cho laptop hoặc tablet.\n- Muốn vỏ nhôm hoặc mod sâu (thay stabilizer, tháo vỏ).\n- Phụ thuộc vào plugin của Elgato Stream Deck hoặc muốn chỉnh phím bằng VIA/QMK.\n- Cần cụm phím số, hoặc muốn bàn phím 75% gọn hơn — cụm LCD làm bàn phím rộng khoảng 386 mm."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** VSDinside K1 Pro. Bài viết tổng hợp và phân tích từ:\n\n- Trang sản phẩm và ảnh quảng cáo trên store chính hãng VSDinside (vsdinside.com): số phím, layout, cấu trúc gasket, thông số switch Haimu Red, polling rate 1000 Hz, núm nhôm, giá.\n- Listing Amazon Mỹ bản Trắng (B0FVLVG99M) và bản Đen (B0FVLWP6YJ): mô tả tính năng, kích thước, phụ kiện, yêu cầu hệ điều hành, bảo hành.\n- Listing trên Newegg và trang thông số của SpecPicks; trang Elgato Stream Deck Neo để so sánh.\n\nThông tin cập nhật tháng 12/2026. Chưa tìm thấy review độc lập nào cho K1 Pro, nên các nhận định về cảm giác gõ đều dựa trên mô tả của hãng. Ảnh trong bài là ảnh sản phẩm chính thức của VSDinside."
+    },
+    {
+      "title": "Có nên mua VSDinside K1 Pro?",
+      "content": "Nếu bạn muốn một bàn phím cơ TKL có sẵn \"Stream Deck mini\" — 6 phím LCD và 3 núm xoay để mở app, điều khiển OBS hay nhạc — kèm gasket, hot-swap và phần mềm cho cả Windows lẫn macOS với giá khoảng 79 USD, K1 Pro là lựa chọn đáng cân nhắc và rẻ hơn mua riêng bàn phím cộng Stream Deck.\n\nĐiểm trừ là vỏ nhựa, chỉ có dây, phần mềm riêng chưa rõ tương thích plugin Elgato hay VIA, chưa có review độc lập và vài thông số giữa các nguồn chưa khớp. Điểm 7,4/10 là nhận định biên tập dựa trên thông số và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nNếu chỉ cần bàn phím có màn hình để trang trí, Womier SK80 rẻ hơn; nếu cần hệ sinh thái plugin lớn, hãy cân nhắc Elgato Stream Deck Neo đi kèm bàn phím bạn đang dùng."
+    }
+  ],
+  "faq": [
+    {
+      "question": "VSDinside K1 Pro có bao nhiêu phím LCD và núm xoay?",
+      "answer": "Mỗi trang có 6 phím LCD và 3 núm xoay nhôm. Phần mềm VSD Craft cho tạo không giới hạn trang, nên tổng số thao tác gán được nhiều hơn 6 phím rất nhiều."
+    },
+    {
+      "question": "VSDinside K1 Pro có kết nối không dây không?",
+      "answer": "Listing Amazon và store VSDinside mô tả K1 Pro là bàn phím có dây qua USB-C. Một trang hướng dẫn trên manuals.plus được tóm tắt là có 3 chế độ, và ảnh của hãng có công tắc ON/OFF chưa rõ chức năng, nhưng chưa có nguồn chính thức xác nhận không dây — đừng mua nếu bạn cần không dây."
+    },
+    {
+      "question": "K1 Pro có thay được Elgato Stream Deck không?",
+      "answer": "Với các thao tác cơ bản như mở app, phím tắt, macro, điều khiển nhạc hay OBS thì có thể. Nhưng K1 Pro chỉ có 6 phím LCD mỗi trang (Stream Deck Neo có 8) và dùng phần mềm VSD Craft riêng; hãng không ghi có hỗ trợ plugin của Elgato."
+    },
+    {
+      "question": "VSDinside K1 Pro có dùng được trên Mac không?",
+      "answer": "Có. Listing Amazon ghi yêu cầu macOS 11 Big Sur trở lên và ảnh của hãng có chế độ Mac/Windows. Phần mềm VSD Craft cần thiết để đổi ảnh/GIF trên phím LCD và đồng bộ giờ."
+    },
+    {
+      "question": "VSDinside K1 Pro dùng switch gì, có thay được không?",
+      "answer": "Switch Haimu Red linear lube sẵn, lực kích hoạt 47±5 gf theo VSDinside (một listing Newegg ghi 45 gf). Bàn phím hot-swap 3/5 pin và kèm 3 switch dự phòng, nên bạn có thể tự thay switch không cần hàn."
+    },
+    {
+      "question": "Nên chọn VSDinside K1 Pro hay Womier SK80?",
+      "answer": "Chọn K1 Pro nếu bạn cần phím tắt bấm được có hình và núm xoay để điều khiển app, cùng phần mềm chạy trên cả Windows và Mac. Chọn Womier SK80 nếu bạn chỉ muốn một bàn phím 75% có màn hình trang trí, giá rẻ hơn (khoảng 50–60 USD) và dùng Windows."
+    }
+  ],
+  "verdict": {
+    "summary": "Bàn phím cơ TKL 87 phím có dây, giá khoảng 79 USD, tích hợp cụm 6 phím LCD và 3 núm xoay như một Stream Deck thu nhỏ, có gasket, hot-swap và phần mềm cho Windows lẫn macOS — tiện cho streamer và người làm nội dung, nhưng vỏ nhựa, chỉ có dây và chưa có review độc lập.",
+    "recommendation": "Đáng cân nhắc nếu bạn muốn gộp bàn phím cơ và Stream Deck vào một thiết bị với giá thấp; cần plugin Elgato thì chọn Stream Deck Neo, chỉ cần màn hình trang trí thì Womier SK80 rẻ hơn."
+  },
+  "seo": {
+    "metaTitle": "Bàn Phím Cơ Tích Hợp Stream Deck VSDinside K1 Pro: Có Đáng Mua?",
+    "metaDescription": "Đánh giá VSDinside K1 Pro: 87 phím có dây, 6 phím LCD, 3 núm nhôm, gasket, hot-swap, switch Haimu Red, khoảng 79 USD. Ưu nhược điểm, so với Stream Deck, ai nên mua.",
+    "keywords": [
+      "VSDinside K1 Pro",
+      "VSD K1 Pro",
+      "đánh giá VSDinside K1 Pro",
+      "bàn phím cơ tích hợp stream deck",
+      "bàn phím có phím LCD",
+      "bàn phím macro có núm xoay",
+      "VSDinside K1 Pro vs Stream Deck"
+    ]
+  },
+  "productName": "VSD K1 Pro Programmable Macro Keyboard",
+  "contentType": "review",
+  "tags": [
+    "vsdinside",
+    "mechanical-keyboard",
+    "tkl",
+    "stream-deck",
+    "macro-keyboard",
+    "gasket-mount",
+    "hot-swap",
+    "wired"
+  ],
+  "targetUsers": [
+    "Streamer, người làm video muốn phím tắt có hình ngay trên bàn phím.",
+    "Người muốn gộp bàn phím cơ và macro pad để gọn bàn.",
+    "Người dùng cả Windows và Mac cần phần mềm chạy được trên cả hai.",
+    "Game thủ thích switch linear nhẹ và hot-swap."
+  ],
+  "buyReasons": [
+    "6 phím LCD hiện icon/GIF và 3 núm xoay nhôm, không giới hạn trang.",
+    "Gasket mount, nhiều lớp tiêu âm.",
+    "Hot-swap 3/5 pin, switch Haimu Red lube sẵn.",
+    "Phần mềm VSD Craft cho Windows và macOS.",
+    "Giá khoảng 79 USD, rẻ hơn mua riêng bàn phím và Stream Deck."
+  ]
+}
