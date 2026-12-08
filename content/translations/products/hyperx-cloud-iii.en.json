@@ -172,7 +172,8 @@
       },
       {
         "name": "Razer BlackShark V2 X",
-        "note": "Popular budget wired rival, lighter and cheaper, without a detachable mic."
+        "note": "Popular budget wired rival, lighter and cheaper, without a detachable mic.",
+        "slug": "razer-blackshark-v2-x"
       }
     ],
     "sources": [

@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (18 bài)
+## 3. Bài review (19 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -36,6 +36,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `razer-basilisk-v3`                     | razer basilisk v3 review          | basilisk v3 vs basilisk v3 35k, basilisk v3 vs g502 x, basilisk v3 weight, basilisk v3 scroll wheel                                                           | đánh giá razer basilisk v3          | Trung bình–Cao |
 | `razer-blackwidow-v4-75`                | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 switches                                                                          | đánh giá razer blackwidow v4 75%    | Trung bình–Cao |
 | `hyperx-cloud-iii`                      | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                                                              | đánh giá hyperx cloud iii           | Trung bình–Cao |
+| `razer-blackshark-v2-x`                 | razer blackshark v2 x review      | blackshark v2 x vs hyperx cloud iii, blackshark v2 x 7.1 surround, blackshark v2 x vs blackshark v2, blackshark v2 x ps5, budget wired gaming headset         | đánh giá razer blackshark v2 x      | Trung bình–Cao |
 | `royal-kludge-r75`                      | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs womier sk80                                                                | đánh giá royal kludge r75           | **Thấp**       |
 | `womier-sk80`                           | womier sk80 review                | womier s-k80, sk80 vs sk80 pro, womier sk80 screen gif, womier sk80 software mac, sk80 vs rk r75                                                              | đánh giá womier sk80                | **Thấp**       |
 | `moondrop-space-travel-2`               | moondrop space travel 2 review    | moondrop space travel 2 anc, space travel 2 eq, space travel 2 vs redmi buds 8 lite, space travel 2 vs space travel                                           | đánh giá moondrop space travel 2    | Thấp–TB        |
