@@ -5,7 +5,7 @@
   "specs": [
     {
       "label": "Layout",
-      "value": "87-key TKL (Amazon listing); VSDinside calls it an \"80% layout\". The 6 LCD keys and 3 knobs sit above the arrow cluster on the right"
+      "value": "87-key TKL (Amazon listing); VSDinside calls it an \"80% layout\". The 6 LCD keys and 3 knobs sit above the arrows, where a standard TKL's Ins/Home/PgUp/Del/End/PgDn block would be — VSDinside's images don't show those keys physically"
     },
     {
       "label": "Control panel",
@@ -43,12 +43,18 @@
       "label": "Size",
       "value": "15.2 × 5.75 × 1.69 in (about 386 × 146 × 43 mm) per the Amazon listing; weight not published"
     },
-    { "label": "Key lifespan", "value": "50 million keystrokes (Amazon listing)" },
+    {
+      "label": "Key lifespan",
+      "value": "50 million keystrokes (Amazon listing)"
+    },
     {
       "label": "In the box",
       "value": "USB-A to USB-C cable, 3 spare switches, keycap puller, manual; no USB-C to USB-C cable"
     },
-    { "label": "Colors", "value": "White and Black — each color is a separate Amazon listing" },
+    {
+      "label": "Colors",
+      "value": "White and Black — each color is a separate Amazon listing"
+    },
     {
       "label": "Warranty",
       "value": "12 months (Amazon listing); varies by region and seller"
@@ -73,7 +79,7 @@
     },
     {
       "title": "Versions, connectivity and what the K1 Pro doesn't have",
-      "content": "**Colors:** White and Black, each a separate Amazon listing — White is ASIN **B0FVLVG99M** (the link on this page), Black is **B0FVLWP6YJ**. The specs on both listings are the same; just pick the right color.\n\n**Don't mix up the name:** Keychron and GravaStar (Mercury K1 Pro) also sell keyboards called \"K1 Pro\". Neither has LCD keys, so look for **VSD/VSDinside** in the title.\n\n**Connectivity:** VSDinside and the Amazon listing describe the K1 Pro as a **wired** USB-C keyboard with 1000 Hz polling. Sources aren't fully consistent, though:\n\n- One Amazon bullet mentions switching \"connection modes\" with the knob.\n- VSDinside's images show an **ON/OFF switch** next to the USB-C port, without explaining what it does.\n- A user manual linked to the Black ASIN on manuals.plus is summarized by search results as listing three modes (wired, 2.4GHz, Bluetooth) and 81 keys; we couldn't open that page to verify it.\n\nBecause the Amazon listing clearly says **Corded Electric** and the Amazon and Newegg titles describe a wired keyboard, treat the K1 Pro as wired-only; don't buy it if you need wireless.\n\n**What it doesn't have:** no number pad, no wrist rest and no USB-C to USB-C cable. VSDinside doesn't publish the weight or the size and resolution of the LCD keys."
+      "content": "**Colors:** White and Black, each a separate Amazon listing — White is ASIN **B0FVLVG99M** (the link on this page), Black is **B0FVLWP6YJ**. The specs on both listings are the same; just pick the right color.\n\n**Don't mix up the name:** Keychron and GravaStar (Mercury K1 Pro) also sell keyboards called \"K1 Pro\". Neither has LCD keys, so look for **VSD/VSDinside** in the title.\n\n**Connectivity:** VSDinside and the Amazon listing describe the K1 Pro as a **wired** USB-C keyboard with 1000 Hz polling. Sources aren't fully consistent, though:\n\n- One Amazon bullet mentions switching \"connection modes\" with the knob.\n- VSDinside's images show an **ON/OFF switch** next to the USB-C port, without explaining what it does.\n- A user manual linked to the Black ASIN on manuals.plus is summarized by search results as listing three modes (wired, 2.4GHz, Bluetooth) and 81 keys; we couldn't open that page to verify it.\n\nBecause the Amazon listing clearly says **Corded Electric** and the Amazon and Newegg titles describe a wired keyboard, treat the K1 Pro as wired-only; don't buy it if you need wireless.\n\n**What it doesn't have:** no number pad, no wrist rest and no USB-C to USB-C cable. Worth noting for coders: in VSDinside's product images, the Ins/Home/PgUp/Del/End/PgDn block of a standard TKL is replaced by the 6 LCD keys and 3 knobs, and we couldn't find dedicated Home, End or Delete keys. VSDinside shows a sample \"Keyboard\" LCD page with those keys, and the software can remap keys. See our [75% vs TKL keyboard comparison for coding](/guides/75-vs-tkl-keyboard-for-coding-and-gaming). VSDinside doesn't publish the weight or the size and resolution of the LCD keys."
     },
     {
       "title": "Compared with the Womier SK80, RK R75 and Elgato Stream Deck Neo",
@@ -106,7 +112,7 @@
     "Ships with a USB-A to USB-C cable only; USB-C-only laptops need another cable or an adapter.",
     "No independent reviews yet; unclear whether VIA/QMK or Elgato Stream Deck plugins are supported.",
     "Specs differ between sources: 45 vs 47 gf actuation, a manual summarized as 81 keys with three connection modes, and an unexplained ON/OFF switch in VSDinside's images.",
-    "No number pad or wrist rest; VSDinside doesn't publish the weight or LCD key size."
+    "No number pad or wrist rest; VSDinside's images show no physical Home/End/Delete/PgUp/PgDn keys (the LCD panel sits there); weight isn't published."
   ],
   "buying_advice": "TKL keyboard with a built-in mini Stream Deck",
   "faq": [
@@ -194,5 +200,6 @@
         "url": "https://www.elgato.com/us/en/p/stream-deck-neo"
       }
     ]
-  }
+  },
+  "updatedAt": "2026-12-08"
 }

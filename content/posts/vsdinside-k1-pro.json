@@ -5,6 +5,7 @@
   "category": "gaming-gear",
   "author": "Zero Reviews",
   "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/vsdinside-k1-pro/cover.jpg",
   "images": [
@@ -25,7 +26,7 @@
   "specs": [
     {
       "label": "Layout",
-      "value": "87 phím TKL (listing Amazon), VSDinside gọi là \"layout 80%\"; cụm 6 phím LCD và 3 núm xoay nằm phía trên cụm phím mũi tên, bên phải"
+      "value": "87 phím TKL (listing Amazon), VSDinside gọi là \"layout 80%\"; cụm 6 phím LCD và 3 núm xoay nằm phía trên cụm phím mũi tên, đúng chỗ cụm Ins/Home/PgUp/Del/End/PgDn của TKL thông thường — ảnh của hãng không cho thấy các phím này dạng vật lý"
     },
     {
       "label": "Cụm điều khiển",
@@ -63,13 +64,22 @@
       "label": "Kích thước",
       "value": "15,2 × 5,75 × 1,69 inch (khoảng 386 × 146 × 43 mm) theo listing Amazon; trọng lượng chưa được công bố"
     },
-    { "label": "Độ bền phím", "value": "50 triệu lần nhấn (listing Amazon)" },
+    {
+      "label": "Độ bền phím",
+      "value": "50 triệu lần nhấn (listing Amazon)"
+    },
     {
       "label": "Phụ kiện",
       "value": "Cáp USB-A sang USB-C, 3 switch dự phòng, dụng cụ nhổ keycap, sách hướng dẫn; không kèm cáp USB-C sang USB-C"
     },
-    { "label": "Màu", "value": "Trắng và Đen — mỗi màu một listing Amazon riêng" },
-    { "label": "Bảo hành", "value": "12 tháng (listing Amazon); tùy nơi bán và khu vực" },
+    {
+      "label": "Màu",
+      "value": "Trắng và Đen — mỗi màu một listing Amazon riêng"
+    },
+    {
+      "label": "Bảo hành",
+      "value": "12 tháng (listing Amazon); tùy nơi bán và khu vực"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 79 USD trên store chính hãng VSDinside (12/2026); giá Amazon thay đổi, xem khi bấm nút sang Amazon"
@@ -89,7 +99,7 @@
     "Chỉ kèm cáp USB-A sang USB-C; laptop chỉ có cổng USB-C phải tự mua thêm cáp hoặc adapter.",
     "Chưa có review độc lập; chưa rõ có hỗ trợ VIA/QMK hay plugin của Elgato Stream Deck không.",
     "Thông số giữa các nguồn chưa khớp: lực switch 45 hay 47 gf; một trang hướng dẫn được tóm tắt là có 81 phím và 3 chế độ kết nối; ảnh của hãng có công tắc ON/OFF chưa rõ chức năng.",
-    "Không có cụm phím số, không có kê tay; hãng không công bố trọng lượng và kích thước màn hình phím LCD."
+    "Không có cụm phím số, không có kê tay; ảnh của hãng không cho thấy phím Home/End/Delete/PgUp/PgDn vật lý (cụm LCD nằm ở chỗ đó); hãng không công bố trọng lượng."
   ],
   "sections": [
     {
@@ -106,7 +116,7 @@
     },
     {
       "title": "Phiên bản, kết nối và những thứ K1 Pro không có",
-      "content": "**Màu sắc:** Trắng và Đen, mỗi màu là một listing Amazon riêng — bản Trắng có ASIN **B0FVLVG99M** (link trong bài), bản Đen là **B0FVLWP6YJ**. Thông số trên hai listing giống nhau; hãy chọn đúng màu trước khi đặt.\n\n**Đừng nhầm tên:** \"K1 Pro\" còn là tên bàn phím của Keychron và GravaStar (Mercury K1 Pro). Hai mẫu đó không có phím LCD; hãy tìm đúng chữ **VSD/VSDinside**.\n\n**Kết nối:** VSDinside và listing Amazon mô tả K1 Pro là bàn phím **có dây** qua USB-C, polling rate 1000 Hz. Tuy vậy các nguồn chưa hoàn toàn thống nhất:\n\n- Một bullet trên listing Amazon nhắc tới việc đổi \"chế độ kết nối\" bằng núm xoay.\n- Ảnh của hãng cho thấy một **công tắc ON/OFF** cạnh cổng USB-C, nhưng hãng không giải thích công tắc này dùng để làm gì.\n- Một trang hướng dẫn sử dụng gắn với ASIN bản Đen trên manuals.plus được kết quả tìm kiếm tóm tắt là có 3 chế độ (có dây, 2.4GHz, Bluetooth) và 81 phím; Zero Reviews không mở được trang này để kiểm tra.\n\nVì listing Amazon ghi rõ **Corded Electric** và tiêu đề trên Amazon/Newegg đều là bản có dây, hãy coi K1 Pro là bàn phím có dây; đừng mua nếu bạn cần không dây.\n\n**Những thứ không có:** không có cụm phím số, không có kê tay, không kèm cáp USB-C sang USB-C. Hãng không công bố trọng lượng, kích thước hay độ phân giải của phím LCD."
+      "content": "**Màu sắc:** Trắng và Đen, mỗi màu là một listing Amazon riêng — bản Trắng có ASIN **B0FVLVG99M** (link trong bài), bản Đen là **B0FVLWP6YJ**. Thông số trên hai listing giống nhau; hãy chọn đúng màu trước khi đặt.\n\n**Đừng nhầm tên:** \"K1 Pro\" còn là tên bàn phím của Keychron và GravaStar (Mercury K1 Pro). Hai mẫu đó không có phím LCD; hãy tìm đúng chữ **VSD/VSDinside**.\n\n**Kết nối:** VSDinside và listing Amazon mô tả K1 Pro là bàn phím **có dây** qua USB-C, polling rate 1000 Hz. Tuy vậy các nguồn chưa hoàn toàn thống nhất:\n\n- Một bullet trên listing Amazon nhắc tới việc đổi \"chế độ kết nối\" bằng núm xoay.\n- Ảnh của hãng cho thấy một **công tắc ON/OFF** cạnh cổng USB-C, nhưng hãng không giải thích công tắc này dùng để làm gì.\n- Một trang hướng dẫn sử dụng gắn với ASIN bản Đen trên manuals.plus được kết quả tìm kiếm tóm tắt là có 3 chế độ (có dây, 2.4GHz, Bluetooth) và 81 phím; Zero Reviews không mở được trang này để kiểm tra.\n\nVì listing Amazon ghi rõ **Corded Electric** và tiêu đề trên Amazon/Newegg đều là bản có dây, hãy coi K1 Pro là bàn phím có dây; đừng mua nếu bạn cần không dây.\n\n**Những thứ không có:** không có cụm phím số, không có kê tay, không kèm cáp USB-C sang USB-C. Đáng chú ý với người lập trình: trong ảnh sản phẩm của VSDinside, cụm Ins/Home/PgUp/Del/End/PgDn của TKL thông thường được thay bằng 6 phím LCD và 3 núm xoay, và chúng tôi không thấy phím Home, End hay Delete riêng. Hãng có trang LCD mẫu \"Keyboard\" chứa các phím này, và phần mềm cho đổi phím. Xem thêm [so sánh bàn phím 75% và TKL cho lập trình](/guides/75-vs-tkl-keyboard-for-coding-and-gaming). Hãng không công bố trọng lượng, kích thước hay độ phân giải của phím LCD."
     },
     {
       "title": "So sánh với Womier SK80, RK R75 và Elgato Stream Deck Neo",

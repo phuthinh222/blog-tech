@@ -5,7 +5,7 @@
   "specs": [
     {
       "label": "配列",
-      "value": "87 键 TKL（亚马逊商品页）；VSDinside 称为“80% 配列”。6 个 LCD 键和 3 个旋钮位于右侧方向键区上方"
+      "value": "87 键 TKL（亚马逊商品页）；VSDinside 称为“80% 配列”。6 个 LCD 键和 3 个旋钮位于方向键上方，正是标准 TKL 的 Ins/Home/PgUp/Del/End/PgDn 区域——官方图片未显示这些实体按键"
     },
     {
       "label": "控制区",
@@ -43,13 +43,22 @@
       "label": "尺寸",
       "value": "15.2 × 5.75 × 1.69 英寸（约 386 × 146 × 43 毫米，据亚马逊商品页）；未公布重量"
     },
-    { "label": "按键寿命", "value": "5000 万次（亚马逊商品页）" },
+    {
+      "label": "按键寿命",
+      "value": "5000 万次（亚马逊商品页）"
+    },
     {
       "label": "包装内容",
       "value": "USB-A 转 USB-C 线、3 颗备用轴、拔键器、说明书；不含 USB-C 转 USB-C 线"
     },
-    { "label": "颜色", "value": "白色和黑色——每种颜色是单独的亚马逊商品页" },
-    { "label": "保修", "value": "12 个月（亚马逊商品页）；因地区和卖家而异" },
+    {
+      "label": "颜色",
+      "value": "白色和黑色——每种颜色是单独的亚马逊商品页"
+    },
+    {
+      "label": "保修",
+      "value": "12 个月（亚马逊商品页）；因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "VSDinside 官方商店约 79 美元（2026 年 12 月）；亚马逊价格会变动，请点击按钮查看"
@@ -70,7 +79,7 @@
     },
     {
       "title": "版本、连接方式，以及 K1 Pro 没有的功能",
-      "content": "**颜色：**白色和黑色，各自是单独的亚马逊商品页——白色 ASIN 为 **B0FVLVG99M**（本文链接），黑色为 **B0FVLWP6YJ**。两个商品页的参数相同，下单前选对颜色即可。\n\n**别搞混名称：**Keychron 和 GravaStar（Mercury K1 Pro）也有名为“K1 Pro”的键盘，它们都没有 LCD 键，请认准标题中的 **VSD/VSDinside**。\n\n**连接：**VSDinside 和亚马逊商品页都将 K1 Pro 描述为 USB-C **有线**键盘，回报率 1000 Hz。不过各来源并不完全一致：\n\n- 亚马逊商品页的一条要点提到用旋钮切换“连接模式”。\n- 官方图片显示 USB-C 接口旁有一个 **ON/OFF 开关**，但品牌没有说明其用途。\n- manuals.plus 上一份关联黑色 ASIN 的说明书被搜索结果概括为支持三模（有线、2.4GHz、蓝牙）和 81 键；我们无法打开该页面核实。\n\n由于亚马逊商品页明确标注 **Corded Electric**，且亚马逊和 Newegg 的标题都是有线版本，请把 K1 Pro 当作纯有线键盘；如果你需要无线，就不要购买。\n\n**没有的功能：**没有数字键区、没有手托，也不含 USB-C 转 USB-C 线。VSDinside 未公布重量，也未公布 LCD 键的尺寸和分辨率。"
+      "content": "**颜色：**白色和黑色，各自是单独的亚马逊商品页——白色 ASIN 为 **B0FVLVG99M**（本文链接），黑色为 **B0FVLWP6YJ**。两个商品页的参数相同，下单前选对颜色即可。\n\n**别搞混名称：**Keychron 和 GravaStar（Mercury K1 Pro）也有名为“K1 Pro”的键盘，它们都没有 LCD 键，请认准标题中的 **VSD/VSDinside**。\n\n**连接：**VSDinside 和亚马逊商品页都将 K1 Pro 描述为 USB-C **有线**键盘，回报率 1000 Hz。不过各来源并不完全一致：\n\n- 亚马逊商品页的一条要点提到用旋钮切换“连接模式”。\n- 官方图片显示 USB-C 接口旁有一个 **ON/OFF 开关**，但品牌没有说明其用途。\n- manuals.plus 上一份关联黑色 ASIN 的说明书被搜索结果概括为支持三模（有线、2.4GHz、蓝牙）和 81 键；我们无法打开该页面核实。\n\n由于亚马逊商品页明确标注 **Corded Electric**，且亚马逊和 Newegg 的标题都是有线版本，请把 K1 Pro 当作纯有线键盘；如果你需要无线，就不要购买。\n\n**没有的功能：**没有数字键区、没有手托，也不含 USB-C 转 USB-C 线。程序员需要注意：在 VSDinside 的产品图中，标准 TKL 的 Ins/Home/PgUp/Del/End/PgDn 区域被 6 个 LCD 键和 3 个旋钮取代，我们没有找到独立的 Home、End 或 Delete 键。VSDinside 提供了包含这些键的“Keyboard”LCD 示例页面，软件也支持改键。另见我们的 [75% 与 TKL 键盘编程对比](/guides/75-vs-tkl-keyboard-for-coding-and-gaming)。VSDinside 未公布重量，也未公布 LCD 键的尺寸和分辨率。"
     },
     {
       "title": "与 Womier SK80、RK R75 和 Elgato Stream Deck Neo 对比",
@@ -103,7 +112,7 @@
     "只附带 USB-A 转 USB-C 线；只有 USB-C 接口的笔记本需另购线材或转接头。",
     "暂无独立评测；不清楚是否支持 VIA/QMK 或 Elgato Stream Deck 插件。",
     "各来源参数不一：触发压力 45 还是 47 gf；一份说明书被概括为 81 键和三模连接；官方图片中的 ON/OFF 开关用途不明。",
-    "没有数字键区和手托；VSDinside 未公布重量和 LCD 键尺寸。"
+    "没有数字键区和手托；官方图片未显示实体 Home/End/Delete/PgUp/PgDn 键（该位置是 LCD 面板）；未公布重量。"
   ],
   "buying_advice": "内置迷你 Stream Deck 的 TKL 键盘",
   "faq": [
@@ -191,5 +200,6 @@
         "url": "https://www.elgato.com/us/en/p/stream-deck-neo"
       }
     ]
-  }
+  },
+  "updatedAt": "2026-12-08"
 }
