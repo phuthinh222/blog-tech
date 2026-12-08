@@ -84,6 +84,7 @@ Ghi chú:
 | `75-vs-tkl-keyboard-for-coding-and-gaming`        | 75% vs tkl keyboard for coding and gaming | bàn phím 75% hay TKL                    | RK R75, VSDinside K1 Pro                                          |
 | `1080p-240hz-vs-1440p-240hz-monitor`              | 1080p 240hz vs 1440p 240hz                | màn hình 1080p 240hz hay 1440p 240hz    | ASUS VG259QM5A, AOC Q27G41ZE, Sceptre E275W-FW100T                |
 | `best-budget-monitor-for-work-from-home`          | best budget monitor for work from home    | màn hình giá rẻ cho làm việc tại nhà    | Sceptre E275W-FW100T, AOC Q27G41ZE, ASUS VG259QM5A                |
+| `wired-gaming-headset-under-100`                  | wired gaming headset under 100            | tai nghe gaming có dây dưới 100 USD     | Razer BlackShark V2 X, HyperX Cloud III                           |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 
