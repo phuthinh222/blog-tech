@@ -62,18 +62,22 @@ Ghi chú:
 
 ## 4. Bài hướng dẫn (guides)
 
-| Guide (slug hiện tại)                             | Keyword chính (en)                      | Keyword chính (vi)                      | Review liên kết tới                             |
-| ------------------------------------------------- | --------------------------------------- | --------------------------------------- | ----------------------------------------------- |
-| `is-a-monitor-arm-worth-it`                       | is a monitor arm worth it               | có nên mua giá treo màn hình            | WALI GSMP001N                                   |
-| `best-mouse-for-programmers`                      | best mouse for programmers              | chuột cho lập trình viên                | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3 |
-| `quiet-mechanical-keyboard-for-office`            | quiet mechanical keyboard for office    | bàn phím cơ yên tĩnh văn phòng          | RK R75, Razer BlackWidow V4 75%                 |
-| `mid-range-laptop-for-programming`                | mid-range laptop for programming        | laptop lập trình tầm trung              | (chưa có review laptop)                         |
-| `gaming-gifts`                                    | gaming gifts under $80                  | quà tặng gaming                         | G305 X SUPERLIGHT                               |
-| `cyber-monday-budget-desk-gear`                   | cyber monday budget desk gear           | đồ setup bàn giá rẻ cyber monday        | RK R75, Cloud III, WALI GSMP001N                |
-| `how-to-choose-a-gaming-mouse`                    | how to choose a gaming mouse            | cách chọn chuột gaming                  | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3 |
-| `palm-vs-claw-vs-fingertip-grip`                  | palm vs claw vs fingertip grip          | kiểu cầm chuột palm claw fingertip      | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3 |
-| `best-75-percent-keyboards-for-coding-and-gaming` | best 75% keyboard for coding and gaming | bàn phím 75% cho lập trình và chơi game | RK R75, Razer BlackWidow V4 75%, Womier S-K80   |
-| `what-is-mouse-dpi`                               | what is mouse dpi                       | dpi chuột là gì                         | G502 X LIGHTSPEED, Razer Basilisk V3            |
+| Guide (slug hiện tại)                             | Keyword chính (en)                        | Keyword chính (vi)                      | Review liên kết tới                                               |
+| ------------------------------------------------- | ----------------------------------------- | --------------------------------------- | ----------------------------------------------------------------- |
+| `is-a-monitor-arm-worth-it`                       | is a monitor arm worth it                 | có nên mua giá treo màn hình            | WALI GSMP001N                                                     |
+| `best-mouse-for-programmers`                      | best mouse for programmers                | chuột cho lập trình viên                | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3                   |
+| `quiet-mechanical-keyboard-for-office`            | quiet mechanical keyboard for office      | bàn phím cơ yên tĩnh văn phòng          | RK R75, Razer BlackWidow V4 75%                                   |
+| `mid-range-laptop-for-programming`                | mid-range laptop for programming          | laptop lập trình tầm trung              | (chưa có review laptop)                                           |
+| `gaming-gifts`                                    | gaming gifts under $80                    | quà tặng gaming                         | G305 X SUPERLIGHT                                                 |
+| `cyber-monday-budget-desk-gear`                   | cyber monday budget desk gear             | đồ setup bàn giá rẻ cyber monday        | RK R75, Cloud III, WALI GSMP001N                                  |
+| `how-to-choose-a-gaming-mouse`                    | how to choose a gaming mouse              | cách chọn chuột gaming                  | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3                   |
+| `palm-vs-claw-vs-fingertip-grip`                  | palm vs claw vs fingertip grip            | kiểu cầm chuột palm claw fingertip      | G305 LIGHTSPEED, G502 X LIGHTSPEED, Basilisk V3                   |
+| `best-75-percent-keyboards-for-coding-and-gaming` | best 75% keyboard for coding and gaming   | bàn phím 75% cho lập trình và chơi game | RK R75, Razer BlackWidow V4 75%, Womier S-K80                     |
+| `what-is-mouse-dpi`                               | what is mouse dpi                         | dpi chuột là gì                         | G502 X LIGHTSPEED, Razer Basilisk V3                              |
+| `small-desk-setup-for-gaming-and-coding`          | small desk setup for gaming and coding    | setup bàn nhỏ chơi game và lập trình    | WALI GSMP001N, Quntis ScreenLinear Pro, KDD 7-in-1, NB SmooVex A5 |
+| `budget-vs-midrange-anc-earbuds`                  | budget vs midrange anc earbuds            | tai nghe chống ồn giá rẻ hay tầm trung  | SoundPEATS T3 Pro, Redmi Buds 8 Lite, Beats Studio Buds+          |
+| `2-0-vs-2-1-computer-speakers`                    | 2.0 vs 2.1 computer speakers              | loa vi tính 2.0 hay 2.1                 | Edifier MR3, Logitech Z533                                        |
+| `75-vs-tkl-keyboard-for-coding-and-gaming`        | 75% vs tkl keyboard for coding and gaming | bàn phím 75% hay TKL                    | RK R75, VSDinside K1 Pro                                          |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 
