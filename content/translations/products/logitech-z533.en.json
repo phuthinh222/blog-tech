@@ -1,0 +1,178 @@
+{
+  "title": "Logitech Z533: A 2.1 PC Speaker System With a Subwoofer for Movies and Games",
+  "summary": "The Logitech Z533 is a wired 2.1 PC speaker system with a front-firing 5.25-inch subwoofer, 60 W RMS (120 W peak), a desktop control pod for volume and bass, a headphone jack and up to three inputs. The trade-offs: no Bluetooth, no optical or USB input, and an older AppleInsider review found the highs lacking clarity when the bass is turned up.",
+  "description": "## Who is it for?\n\n- PC users who want a 2.1 setup with real bass for movies, games and music.\n- Anyone who wants volume, bass and a headphone jack on the desk.\n- People who connect a PC, a TV or console and a phone to one set of speakers.\n\n## Why consider it?\n\n- Dedicated 5.25-inch subwoofer and 60 W RMS (Logitech).\n- Control pod with volume, bass, headphone jack and an AUX input.\n- Up to three inputs: RCA, 3.5 mm and AUX.",
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Wired 2.1 PC speakers: two satellites + subwoofer, with a wired control pod"
+    },
+    {
+      "label": "Power",
+      "value": "60 W RMS, 120 W peak (Logitech). Newegg lists 2 × 15 W for the satellites (8Ω) and 30 W for the subwoofer (4Ω)"
+    },
+    {
+      "label": "Drivers",
+      "value": "Satellites 66 mm (2.6 in); front-firing, fabric-lined 133 mm (5.25 in) subwoofer (Logitech)"
+    },
+    {
+      "label": "Frequency response",
+      "value": "55Hz–20kHz; max SPL >97 dBA; SNR 80 dB (A-weighted) (Logitech)"
+    },
+    {
+      "label": "Inputs",
+      "value": "RCA and 3.5 mm on the back of the subwoofer, plus a 3.5 mm AUX on the control pod — up to three devices connected (Logitech)"
+    },
+    { "label": "Outputs", "value": "3.5 mm headphone jack on the control pod" },
+    {
+      "label": "Controls",
+      "value": "Control pod: power, volume knob, bass knob; white power LED (Logitech)"
+    },
+    { "label": "Not included", "value": "Bluetooth, optical input, USB audio, remote, app or EQ" },
+    { "label": "Power", "value": "AC 100–240V (50/60Hz); 2 m power cable" },
+    {
+      "label": "Cable lengths",
+      "value": "Each satellite to subwoofer 1.85 m; control pod cable 1.7 m (Logitech)"
+    },
+    {
+      "label": "Size / weight",
+      "value": "Satellites 170 × 100 × 85 mm, 525 g each; subwoofer 265 × 255 × 195 mm, 4 kg; control pod 55 × 72 × 72 mm, 200 g (Logitech)"
+    },
+    {
+      "label": "In the box",
+      "value": "Two satellites, subwoofer (with control pod), 3.5 mm to 3.5 mm cable, documentation (Amazon listing). No RCA cable listed"
+    },
+    { "label": "Model", "value": "980-001053 (Amazon ASIN B011O613W2)" },
+    {
+      "label": "Warranty",
+      "value": "1-year limited hardware warranty (Amazon listing); varies by region"
+    },
+    {
+      "label": "Reference price",
+      "value": "$179.99 list price at Logitech's US store (December 2026); check the current Amazon price via the button"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is the Logitech Z533?",
+      "content": "The Logitech Z533 is a **wired 2.1 speaker system**: two small satellites for either side of your monitor, a **5.25-inch subwoofer** for under the desk and a round **control pod** for volume and bass. Logitech rates it at **60 W RMS (120 W peak)** with a 55Hz–20kHz frequency response.\n\nIt has been on sale since 2015 and is still listed on Logitech's US store at **$179.99** (December 2026). The link on this page is the **black** version on Amazon US (model 980-001053, ASIN B011O613W2), sold through Logitech's Amazon storefront.\n\nThis review replaces our earlier Microlab M105 review: the M105 is sold mainly in Asia, while the Z533 is an easy-to-find 2.1 system with a subwoofer in the US."
+    },
+    {
+      "title": "Sound: bass from a 5.25-inch sub, highs are the weak spot",
+      "content": "The Z533's strength is its **dedicated, front-firing 5.25-inch subwoofer** with a fabric-lined front. Because the sub handles the low end, the 2.6-inch satellites only need to cover mids and highs — a setup that gives much fuller bass than small 2.0 speakers for movies, games and EDM. Logitech lists a max SPL of **over 97 dBA**, enough for a bedroom or home office.\n\nThe **55Hz–20kHz** response shows the sub doesn't dig very deep: this is \"full\" desktop bass, not floor-shaking home-theater bass.\n\nOn the downside, **AppleInsider's review (November 2015)** praised the bass and the price, but found the highs **lacking clarity** and noted that turning the bass up **muffles some frequencies**. Zero Reviews has **not listened to** the Z533, and we found no recent independent measurements, so the sound comments here are based on that review and Logitech's specs."
+    },
+    {
+      "title": "Control pod and connections",
+      "content": "The **control pod** is the handiest part: a 200 g puck on your desk that you rotate for **volume**, with a separate **bass** knob, a power button, a **headphone jack** and a **3.5 mm AUX input** for quickly plugging in a phone. The pod cable is 1.7 m long. AppleInsider liked the idea but felt the pod could be better designed.\n\nThe back of the subwoofer has an **RCA input** and a **3.5 mm input**, plus RCA outputs to the satellites. That means you can connect **up to three sources** at once — say, a PC over 3.5 mm, a TV or console over RCA and a phone through the pod's AUX — and Logitech says you can leave them all connected.\n\nNote: according to the Amazon listing, the box includes only a **3.5 mm to 3.5 mm cable**; you'll need your own cable to connect a TV or console over RCA."
+    },
+    {
+      "title": "What the Z533 doesn't have",
+      "content": "Many buyers assume new speakers have Bluetooth, so to be clear:\n\n- **No Bluetooth.** Logitech's Bluetooth version is the **Z537** — check the model name before you buy.\n- **No optical or USB audio input** — newer TVs with only optical or HDMI ARC will need a converter.\n- **No remote, app or EQ** — bass is adjusted with the pod's knob.\n- **The sub needs space:** it weighs 4 kg and measures 265 × 255 × 195 mm, so plan for room under the desk.\n- **AC power only** — no battery or USB power.\n\n**Similar model names:** the Z523 is the previous generation, the Z623 is a larger THX-certified 2.1 system and the Z537 is the Bluetooth version. This review covers the **Z533** only."
+    },
+    {
+      "title": "Compared with the Edifier MR3",
+      "content": "We've reviewed the **[Edifier MR3](/reviews/edifier-mr3)** — a 2.0 pair of studio monitors listed at $149.99.\n\n- **Pick the Z533** if you mostly **watch movies, play games or listen to bass-heavy music**, want a dedicated sub and a desktop control pod, and need to connect several sources such as a PC, TV and console.\n- **Pick the Edifier MR3** if you want **accurate sound** for video editing or music production, need **Bluetooth 5.4** and balanced TRS inputs, and don't want a sub under the desk. The MR3 has been measured by independent reviewers, while the Z533 mostly has older reviews.\n\nThey serve different needs: the Z533 is for entertainment with full bass, the MR3 for accurate listening and audio work."
+    },
+    {
+      "title": "Who should buy it — and who shouldn't",
+      "content": "**Buy it if you:**\n\n- Want to upgrade to 2.1 PC speakers with a sub for movies, games and bass-heavy music.\n- Like adjusting volume and bass and plugging in headphones on the desk via the control pod.\n- Need to connect a PC, a TV or console and a phone to one speaker system.\n- Have room for a subwoofer under the desk.\n\n**Skip it if you:**\n\n- Need Bluetooth (look at the Z537) or an optical input for your TV.\n- Need accurate sound for editing or music production (look at the Edifier MR3).\n- Have a small desk with no room for a 4 kg sub.\n- Want a recently launched product with recent measured reviews."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews has **not used** the Logitech Z533 in person. This review is a research roundup based on:\n\n- The Z533 product page on Logitech's US store: features, list price, control pod and inputs.\n- Logitech Support's Z533 technical specifications: RMS power, drivers, frequency response, SPL, SNR, dimensions, weights and cable lengths.\n- The Amazon US listing (ASIN B011O613W2): box contents, warranty and model number.\n- A Newegg listing: how power is split between the satellites and the subwoofer.\n- AppleInsider's review (November 2015): comments on bass, highs and the control pod.\n\nChecked December 2026. Comments on sound are quoted from AppleInsider, not our own measurements. Images are official Logitech product photos."
+    },
+    {
+      "title": "Should you buy the Logitech Z533?",
+      "content": "If you want a 2.1 PC speaker system with a sub for movies and games, a handy control pod and support for several sources, the Logitech Z533 is a sensible choice from a major brand that's easy to buy in the US.\n\nThe downsides: no Bluetooth or optical input, highs that AppleInsider found lacking clarity, a sub that takes up space, and a 2015 launch that means few recent reviews. The 7.8/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nIf you need Bluetooth, look at the Z537; for accurate sound for work, look at the Edifier MR3."
+    }
+  ],
+  "pros": [
+    "Dedicated front-firing 5.25-inch subwoofer for full bass in movies and games — hard to match with 2.0 speakers at this price.",
+    "Desktop control pod with volume, bass, power and a headphone jack, so you don't reach behind the speakers.",
+    "Up to three inputs (RCA and 3.5 mm on the sub, AUX on the pod) for a PC, a TV or console and a phone at once.",
+    "60 W RMS and >97 dBA max SPL per Logitech — enough to fill a small room.",
+    "Major brand with a 1-year warranty and an official Amazon listing.",
+    "1.85 m satellite cables make it easy to place them either side of a monitor."
+  ],
+  "cons": [
+    "No Bluetooth — for wireless playback from a phone, look at the Logitech Z537 or other speakers.",
+    "No optical input, USB audio or remote; no EQ or app.",
+    "AppleInsider (November 2015) found the highs lacking clarity and said turning up the bass muffles some frequencies.",
+    "The 4 kg, 25.5 cm-wide subwoofer takes up space under the desk.",
+    "Launched in 2015; professional reviews are mostly old, with no recent independent measurements.",
+    "Only a 3.5 mm cable in the box per the Amazon listing; connecting a TV or console over RCA needs your own cable."
+  ],
+  "buying_advice": "2.1 desktop speakers with a sub for movies and games",
+  "faq": [
+    {
+      "question": "Does the Logitech Z533 have Bluetooth?",
+      "answer": "No. The Z533 connects only by wire over RCA and 3.5 mm. Logitech's Bluetooth version is the Z537, so check the model name before buying."
+    },
+    {
+      "question": "How powerful is the Logitech Z533?",
+      "answer": "Logitech rates it at 60 W RMS and 120 W peak. A Newegg listing breaks that down as 2 × 15 W for the satellites and 30 W for the subwoofer. Max SPL is over 97 dBA according to Logitech."
+    },
+    {
+      "question": "How many devices can I connect to the Z533?",
+      "answer": "Up to three: the RCA and 3.5 mm inputs on the back of the subwoofer, plus the 3.5 mm AUX input on the control pod. For example, a PC, a TV or console and a phone can all stay connected."
+    },
+    {
+      "question": "Can I connect the Logitech Z533 to a TV?",
+      "answer": "Yes, if your TV has a 3.5 mm or RCA audio output. TVs with only optical or HDMI ARC need a converter, because the Z533 has no optical input. Only a 3.5 mm cable is in the box per the Amazon listing."
+    },
+    {
+      "question": "What's on the Z533 control pod?",
+      "answer": "A power button, a volume knob, a bass knob, a 3.5 mm headphone jack and a 3.5 mm AUX input. The pod is wired to the subwoofer with a 1.7 m cable."
+    },
+    {
+      "question": "Logitech Z533 or Edifier MR3?",
+      "answer": "Pick the Z533 if you mostly watch movies and play games and want full bass from a dedicated sub. Pick the Edifier MR3 if you need accurate sound for editing or music, plus Bluetooth and balanced inputs."
+    }
+  ],
+  "seo_title": "Logitech Z533 Review: Is This 2.1 PC Speaker System Worth It?",
+  "seo_description": "Logitech Z533: 2.1 PC speakers with a 5.25-inch sub, 60 W RMS, control pod, three inputs, no Bluetooth. Pros, cons, vs Edifier MR3, and who should buy.",
+  "verdict_summary": "A wired 2.1 PC speaker system with a 5.25-inch subwoofer, 60 W RMS, a control pod for volume and bass and up to three inputs — good for movies and games at the desk, but there's no Bluetooth or optical input and the highs have been criticized for lacking clarity.",
+  "extras": {
+    "productName": "Logitech Z533 2.1 Speaker System with Subwoofer",
+    "regionalNote": "Sold as the Logitech Z533 (model 980-001053). The Z537 is the Bluetooth version, the Z523 the previous generation and the Z623 a larger THX-certified system.",
+    "bestFor": [
+      "Movies, games and bass-heavy music at the desk",
+      "Connecting a PC, TV or console and a phone at once",
+      "Desktop volume and bass control via the pod"
+    ],
+    "notFor": [
+      "Anyone who needs Bluetooth or an optical input",
+      "Accurate monitoring for editing or music production",
+      "Small desks with no room for a 4 kg subwoofer"
+    ],
+    "alternatives": [
+      {
+        "name": "Edifier MR3",
+        "slug": "edifier-mr3",
+        "note": "2.0 studio monitors with Bluetooth 5.4 and balanced inputs for accurate sound; no subwoofer."
+      },
+      {
+        "name": "Logitech Z537",
+        "note": "Similar Logitech 2.1 system with Bluetooth."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Logitech — Z533 speaker system (US store)",
+        "url": "https://www.logitech.com/en-us/shop/p/z533-multimedia-speaker-system"
+      },
+      {
+        "label": "Logitech Support — Z533 technical specifications",
+        "url": "https://support.logi.com/hc/en-ca/articles/360023304494-Z533-Multimedia-Speaker-System-Technical-Specifications"
+      },
+      {
+        "label": "Amazon US — Logitech Z533 (B011O613W2)",
+        "url": "https://www.amazon.com/dp/B011O613W2"
+      },
+      {
+        "label": "AppleInsider — Logitech Z533 review (Nov 2015)",
+        "url": "https://appleinsider.com/articles/15/11/01/review-logitechs-z533-computer-speakers-deliver-bang-for-the-buck"
+      }
+    ]
+  }
+}

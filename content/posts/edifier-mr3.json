@@ -5,7 +5,7 @@
   "category": "audio-video",
   "author": "Zero Reviews",
   "publishedAt": "2026-10-28",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/edifier-mr3/cover.jpg",
   "images": [
@@ -128,8 +128,8 @@
       "content": "Cổng **TRS 6,35 mm cân bằng** là lý do người mới làm nhạc chọn MR3 thay vì loa vi tính thường: khi nối với sound card (audio interface) hay mixer, nó chống nhiễu tốt khi chạy dây dài. **RCA** và **AUX 3,5 mm** dùng cho máy tính, đầu đĩa than (có preamp phono) và TV có ngõ ra analog; Edifier cho biết RCA và AUX có thể cắm cùng lúc hai nguồn. Bluetooth 5.4 kết nối cùng lúc **2 thiết bị**, nên điện thoại và laptop dùng chung loa mà không phải ghép nối lại.\n\nGiới hạn cũng cần nói rõ:\n\n- Bluetooth **chỉ có SBC**, không có AAC, aptX hay LDAC — nghe nghiêm túc hãy cắm dây.\n- **Không có** cổng quang, USB audio, XLR hay cổng ra sub. TV chỉ có ngõ quang cần thêm một bộ DAC nhỏ.\n- Một số tiêu đề listing nhà bán lẻ từng ghi \"optical input\", nhưng bảng thông số chính thức của Edifier không có cổng này — hãy tin thông số của hãng."
     },
     {
-      "title": "MR3, MR4, MR5 hay Microlab M105: nên chọn loa nào?",
-      "content": "**Chọn đúng sản phẩm trên Amazon:** listing trong bài là MR3 **màu đen**; bản trắng có cùng thông số. Trên Amazon, MR3, MR4 và MR5 có tên và ảnh khá giống nhau — kiểm tra chữ **MR3** và thông số 18W × 2, 3,5 inch trước khi đặt.\n\n**MR4** (Edifier ghi 21W + 21W, bass 4 inch, 60Hz–20kHz) có củ bass lớn hơn một chút, nhưng trang Edifier không nhắc tới Bluetooth, và Erin's Audio Corner thấy MR3 đời mới hơn cho kết quả tốt hơn. Trừ khi MR4 rẻ hơn hẳn, MR3 là gói đầy đủ hơn.\n\n**MR5** thuộc phân khúc khác: 3 đường tiếng với bass 5 inch, mid 3,75 inch, tweeter 1 inch, 110W RMS, 46Hz–40kHz, 101 dB, có cổng XLR, và trang Edifier toàn cầu ghi Bluetooth 6.0 có LDAC. Đổi lại cả cặp nặng 10,38 kg (so với 3,85 kg) và sâu tới 280 mm, cần bàn rộng hoặc chân loa, giá cũng cao hơn đáng kể. Chọn MR5 nếu phòng rộng, muốn bass sâu hoặc cần XLR; chọn MR3 nếu loa đặt trên bàn làm việc bình thường.\n\nTrên site, **[Microlab M105](/reviews/microlab-m105)** là lựa chọn tiết kiệm: bộ 2.1 có dây khoảng 10W với loa sub nhỏ. M105 nghe nhiều bass hơn ngay khi cắm, hợp xem phim, chơi game, nhưng không có Bluetooth, cổng cân bằng, cổng tai nghe và không hướng tới độ trung thực. Nếu bạn dựng audio/video, MR3 đáng đồng tiền thêm; nếu chỉ cần bass hơn loa laptop để xem YouTube, M105 là đủ."
+      "title": "MR3, MR4, MR5 hay Logitech Z533: nên chọn loa nào?",
+      "content": "**Chọn đúng sản phẩm trên Amazon:** listing trong bài là MR3 **màu đen**; bản trắng có cùng thông số. Trên Amazon, MR3, MR4 và MR5 có tên và ảnh khá giống nhau — kiểm tra chữ **MR3** và thông số 18W × 2, 3,5 inch trước khi đặt.\n\n**MR4** (Edifier ghi 21W + 21W, bass 4 inch, 60Hz–20kHz) có củ bass lớn hơn một chút, nhưng trang Edifier không nhắc tới Bluetooth, và Erin's Audio Corner thấy MR3 đời mới hơn cho kết quả tốt hơn. Trừ khi MR4 rẻ hơn hẳn, MR3 là gói đầy đủ hơn.\n\n**MR5** thuộc phân khúc khác: 3 đường tiếng với bass 5 inch, mid 3,75 inch, tweeter 1 inch, 110W RMS, 46Hz–40kHz, 101 dB, có cổng XLR, và trang Edifier toàn cầu ghi Bluetooth 6.0 có LDAC. Đổi lại cả cặp nặng 10,38 kg (so với 3,85 kg) và sâu tới 280 mm, cần bàn rộng hoặc chân loa, giá cũng cao hơn đáng kể. Chọn MR5 nếu phòng rộng, muốn bass sâu hoặc cần XLR; chọn MR3 nếu loa đặt trên bàn làm việc bình thường.\n\nTrên site, **[Logitech Z533](/reviews/logitech-z533)** là hướng khác hẳn: bộ 2.1 có dây 60W RMS với sub 5,25 inch và control pod chỉnh bass. Z533 nghe nhiều bass hơn, hợp xem phim, chơi game và cắm được tới 3 nguồn, nhưng không có Bluetooth, cổng cân bằng và không hướng tới độ trung thực. Nếu bạn dựng audio/video, MR3 hợp hơn; nếu chủ yếu giải trí và muốn bass dày, Z533 hợp hơn."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
@@ -166,13 +166,13 @@
       "answer": "Không có LDAC hay aptX — Edifier chỉ ghi codec SBC, nên nghe chất lượng cao nhất hãy cắm dây. Nhưng MR3 kết nối cùng lúc được 2 thiết bị Bluetooth."
     },
     {
-      "question": "Nên chọn Edifier MR3 hay Microlab M105?",
-      "answer": "Microlab M105 là bộ 2.1 có dây rẻ hơn nhiều, có sub nhỏ nên nhiều bass khi xem phim, chơi game, nhưng không có Bluetooth hay cổng cân bằng. MR3 hợp hơn nếu cần âm thanh trung thực, dựng video/làm nhạc và nhiều cổng kết nối."
+      "question": "Nên chọn Edifier MR3 hay Logitech Z533?",
+      "answer": "Logitech Z533 là bộ 2.1 có dây với sub 5,25 inch nên nhiều bass khi xem phim, chơi game, nhưng không có Bluetooth hay cổng cân bằng. MR3 hợp hơn nếu cần âm thanh trung thực, dựng video/làm nhạc, Bluetooth và cổng cân bằng."
     }
   ],
   "verdict": {
     "summary": "Cặp loa kiểm âm khoảng 150 USD với chất âm trung tính được phép đo độc lập xác nhận, cổng TRS/RCA/AUX, Bluetooth 5.4 kết nối 2 thiết bị, cổng tai nghe và bù âm theo phòng — rất đáng tiền cho góc làm việc và người mới làm nhạc, nhưng bass và độ to có giới hạn, Bluetooth chỉ SBC.",
-    "recommendation": "Đáng mua cho góc bàn làm việc và người mới làm nhạc; phòng rộng hoặc cần bass sâu thì chọn MR5, chỉ cần bass giá rẻ thì xem Microlab M105."
+    "recommendation": "Đáng mua cho góc bàn làm việc và người mới làm nhạc; phòng rộng hoặc cần bass sâu thì chọn MR5, chủ yếu xem phim, chơi game và muốn có sub thì xem Logitech Z533."
   },
   "seo": {
     "metaTitle": "Loa Kiểm Âm Edifier MR3: Có Đáng Mua Hay Nên Chọn MR5?",

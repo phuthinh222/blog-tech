@@ -90,8 +90,8 @@
       "content": "The **balanced ¼-inch TRS** inputs are why beginner producers pick the MR3 over ordinary PC speakers: connected to an audio interface or mixer, they reject noise over longer cable runs. **RCA** and **3.5 mm AUX** cover computers, turntables (with a phono preamp) and TVs with an analog output, and Edifier says RCA and AUX can stay connected to two sources at once. Bluetooth 5.4 connects **two devices** simultaneously, so a phone and a laptop can share the speakers without re-pairing.\n\nThe limits are worth stating plainly:\n\n- Bluetooth is **SBC only** — no AAC, aptX or LDAC — so plug in for critical listening.\n- There's **no** optical, USB audio, XLR or subwoofer output. A TV with only an optical output needs a small DAC.\n- Some retailer listing titles have mentioned an \"optical input\", but Edifier's official spec sheet has none — trust the manufacturer's specs."
     },
     {
-      "title": "MR3 vs MR4, MR5 and the Microlab M105",
-      "content": "**Pick the right listing on Amazon:** the listing covered here is the **black** MR3; the white version has the same specs. The MR3, MR4 and MR5 have similar names and photos on Amazon, so check for **MR3** and the 18 W × 2 / 3.5-inch specs before ordering.\n\n**MR4** (Edifier lists 21 W + 21 W, a 4-inch woofer and 60 Hz–20 kHz) has a slightly bigger woofer, but Edifier's page doesn't mention Bluetooth, and Erin's Audio Corner found the newer MR3 performs better. Unless the MR4 is clearly cheaper, the MR3 is the more complete package.\n\n**MR5** is a different class: a 3-way design with a 5-inch woofer, 3.75-inch midrange and 1-inch tweeter, 110 W RMS, 46 Hz–40 kHz, 101 dB, XLR inputs, and Bluetooth 6.0 with LDAC according to Edifier's global site. In exchange the pair weighs 10.38 kg (vs 3.85 kg), is 280 mm deep, costs considerably more and needs a deep desk or stands. Choose the MR5 for a larger room, deeper bass or XLR; choose the MR3 for a normal desk.\n\nOn this site, the **[Microlab M105](/reviews/microlab-m105)** is the budget alternative: a wired 2.1 set of around 10 W with a small subwoofer. It sounds bassier out of the box and suits movies and games, but has no Bluetooth, balanced inputs or headphone jack and isn't aimed at accuracy. For audio or video work the MR3 is worth the extra money; for a bit more bass than laptop speakers while watching YouTube, the M105 is enough."
+      "title": "MR3 vs MR4, MR5 and the Logitech Z533",
+      "content": "**Pick the right listing on Amazon:** the listing covered here is the **black** MR3; the white version has the same specs. The MR3, MR4 and MR5 have similar names and photos on Amazon, so check for **MR3** and the 18 W × 2 / 3.5-inch specs before ordering.\n\n**MR4** (Edifier lists 21 W + 21 W, a 4-inch woofer and 60 Hz–20 kHz) has a slightly bigger woofer, but Edifier's page doesn't mention Bluetooth, and Erin's Audio Corner found the newer MR3 performs better. Unless the MR4 is clearly cheaper, the MR3 is the more complete package.\n\n**MR5** is a different class: a 3-way design with a 5-inch woofer, 3.75-inch midrange and 1-inch tweeter, 110 W RMS, 46 Hz–40 kHz, 101 dB, XLR inputs, and Bluetooth 6.0 with LDAC according to Edifier's global site. In exchange the pair weighs 10.38 kg (vs 3.85 kg), is 280 mm deep, costs considerably more and needs a deep desk or stands. Choose the MR5 for a larger room, deeper bass or XLR; choose the MR3 for a normal desk.\n\nOn this site, the **[Logitech Z533](/reviews/logitech-z533)** takes a different approach: a wired 2.1 system with 60 W RMS, a 5.25-inch subwoofer and a control pod with a bass knob. It's bassier, suits movies and games and accepts up to three sources, but has no Bluetooth or balanced inputs and isn't aimed at accuracy. For audio or video work the MR3 fits better; for entertainment with full bass, the Z533 does."
     },
     {
       "title": "Who should buy it — and who shouldn't",
@@ -145,8 +145,8 @@
       "answer": "No LDAC or aptX — Edifier lists SBC only, so plug in for the best quality. It does connect to two Bluetooth devices at the same time."
     },
     {
-      "question": "Edifier MR3 or Microlab M105?",
-      "answer": "The Microlab M105 is a much cheaper wired 2.1 set with a small subwoofer, so it's bassier for movies and games, but it has no Bluetooth or balanced inputs. The MR3 is the better choice for accurate sound, video or music work and more connectivity."
+      "question": "Edifier MR3 or Logitech Z533?",
+      "answer": "The Logitech Z533 is a wired 2.1 system with a 5.25-inch subwoofer, so it's bassier for movies and games, but it has no Bluetooth or balanced inputs. The MR3 is the better choice for accurate sound, video or music work, Bluetooth and balanced inputs."
     }
   ],
   "seo_title": "Edifier MR3 Review: Budget Bluetooth Studio Monitors Worth It?",
@@ -175,9 +175,9 @@
         "note": "Slightly larger woofer and Monitor/Music modes, but no Bluetooth listed; reviewers prefer the MR3."
       },
       {
-        "name": "Microlab M105",
-        "slug": "microlab-m105",
-        "note": "Much cheaper wired 2.1 set with a subwoofer, tuned for entertainment rather than accuracy."
+        "name": "Logitech Z533",
+        "slug": "logitech-z533",
+        "note": "Wired 2.1 system with a 5.25-inch subwoofer and control pod, tuned for movies and games rather than accuracy; no Bluetooth."
       }
     ],
     "sources": [

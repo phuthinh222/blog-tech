@@ -1,0 +1,182 @@
+{
+  "slug": "logitech-z533",
+  "title": "Logitech Z533: Loa Vi Tính 2.1 Có Sub Cho Góc Bàn Xem Phim, Chơi Game",
+  "excerpt": "Logitech Z533 là bộ loa vi tính 2.1 có dây với sub 5,25 inch đặt trước, công suất 60W RMS (120W đỉnh), control pod chỉnh âm lượng và bass, cổng tai nghe và tới 3 nguồn vào. Đổi lại, loa không có Bluetooth, không có cổng quang hay USB, và một review cũ của AppleInsider chê dải cao thiếu rõ khi tăng bass.",
+  "category": "audio-video",
+  "author": "Zero Reviews",
+  "publishedAt": "2026-12-07",
+  "reviewMethod": "compiled",
+  "coverImage": "/images/products/logitech-z533/cover.jpg",
+  "images": [
+    "/images/products/logitech-z533/loa-sub-va-control-pod.jpg",
+    "/images/products/logitech-z533/loa-ve-tinh-driver.jpg",
+    "/images/products/logitech-z533/control-pod.jpg",
+    "/images/products/logitech-z533/cong-ket-noi-rca-3-5mm.jpg",
+    "/images/products/logitech-z533/setup-ban-lam-viec.jpg"
+  ],
+  "rating": {
+    "overall": 7.8,
+    "design": 7.6,
+    "performance": 7.8,
+    "battery": 7.2,
+    "value": 8.2
+  },
+  "specs": [
+    {
+      "label": "Loại loa",
+      "value": "Loa vi tính 2.1 có dây: 2 loa vệ tinh + 1 sub, kèm control pod có dây"
+    },
+    {
+      "label": "Công suất",
+      "value": "60W RMS, 120W đỉnh (Logitech). Newegg ghi chia 2 × 15W cho loa vệ tinh (8Ω) và 30W cho sub (4Ω)"
+    },
+    {
+      "label": "Củ loa",
+      "value": "Loa vệ tinh 66 mm (2,6 inch); sub 133 mm (5,25 inch) đặt trước, bọc vải (Logitech)"
+    },
+    {
+      "label": "Đáp tuyến tần số",
+      "value": "55Hz–20kHz; SPL tối đa >97 dBA; SNR 80 dB (A-weighted) (Logitech)"
+    },
+    {
+      "label": "Cổng vào",
+      "value": "RCA và 3,5 mm ở sau sub, thêm 1 cổng AUX 3,5 mm trên control pod — tối đa 3 thiết bị cùng cắm (Logitech)"
+    },
+    { "label": "Cổng ra", "value": "Jack tai nghe 3,5 mm trên control pod" },
+    {
+      "label": "Điều khiển",
+      "value": "Control pod: bật/tắt, núm âm lượng, núm bass; đèn nguồn trắng (Logitech)"
+    },
+    {
+      "label": "Không có",
+      "value": "Bluetooth, cổng quang (optical), USB audio, remote, app hay EQ"
+    },
+    { "label": "Nguồn", "value": "Điện AC 100–240V (50/60Hz); dây nguồn 2 m" },
+    {
+      "label": "Chiều dài dây",
+      "value": "Mỗi loa vệ tinh tới sub 1,85 m; dây control pod 1,7 m (Logitech)"
+    },
+    {
+      "label": "Kích thước / trọng lượng",
+      "value": "Loa vệ tinh 170 × 100 × 85 mm, 525 g mỗi chiếc; sub 265 × 255 × 195 mm, 4 kg; control pod 55 × 72 × 72 mm, 200 g (Logitech)"
+    },
+    {
+      "label": "Trong hộp",
+      "value": "2 loa vệ tinh, sub (kèm control pod), cáp 3,5 mm sang 3,5 mm, tài liệu (listing Amazon). Không ghi có cáp RCA"
+    },
+    { "label": "Mã sản phẩm", "value": "980-001053 (Amazon ASIN B011O613W2)" },
+    { "label": "Bảo hành", "value": "1 năm phần cứng có giới hạn (listing Amazon); tùy khu vực" },
+    {
+      "label": "Giá tham khảo",
+      "value": "Giá niêm yết 179,99 USD trên store Logitech Mỹ (12/2026); giá Amazon thay đổi, xem khi bấm nút sang Amazon"
+    }
+  ],
+  "pros": [
+    "Có sub 5,25 inch riêng đặt trước, cho bass dày khi xem phim, chơi game — thứ loa 2.0 cùng tầm giá khó có.",
+    "Control pod đặt trên bàn có núm âm lượng, núm bass, nút nguồn và jack tai nghe, không phải với ra sau loa.",
+    "Tới 3 nguồn vào (RCA, 3,5 mm sau sub, AUX trên pod), cắm cùng lúc PC, TV/console và điện thoại.",
+    "Công suất 60W RMS, SPL tối đa >97 dBA theo Logitech — đủ lấp một phòng nhỏ.",
+    "Thương hiệu lớn, bảo hành 1 năm, có listing Amazon chính hãng.",
+    "Dây loa vệ tinh dài 1,85 m, dễ bố trí hai bên màn hình."
+  ],
+  "cons": [
+    "Không có Bluetooth — muốn phát từ điện thoại không dây phải chọn Logitech Z537 hoặc loa khác.",
+    "Không có cổng quang, USB audio hay remote; không có EQ hay app.",
+    "AppleInsider (11/2015) nhận xét dải cao thiếu độ rõ và tăng bass làm đục một số tần số.",
+    "Sub nặng 4 kg, rộng 25,5 cm, chiếm chỗ dưới gầm bàn.",
+    "Mẫu ra mắt năm 2015; review chuyên nghiệp chủ yếu đã cũ, chưa có số đo độc lập gần đây.",
+    "Hộp chỉ kèm cáp 3,5 mm theo listing Amazon; cắm TV hay console qua RCA cần tự mua cáp."
+  ],
+  "sections": [
+    {
+      "title": "Logitech Z533 là loa gì?",
+      "content": "Logitech Z533 là bộ loa vi tính **2.1 có dây**: hai loa vệ tinh nhỏ đặt hai bên màn hình, một **sub 5,25 inch** đặt dưới bàn và một **control pod** tròn để chỉnh âm lượng, bass. Logitech công bố công suất **60W RMS (120W đỉnh)**, đáp tuyến 55Hz–20kHz.\n\nĐây là mẫu đã bán từ năm 2015 và vẫn có trên store Logitech Mỹ với giá niêm yết **179,99 USD** (12/2026). Link trong bài là bản **màu đen** trên Amazon Mỹ (mã 980-001053, ASIN B011O613W2), do store Logitech trên Amazon bán.\n\nBài này thay cho bài Microlab M105 trước đây trên Zero Reviews: M105 chủ yếu bán ở châu Á, còn Z533 là bộ 2.1 có sub dễ mua ở Mỹ."
+    },
+    {
+      "title": "Âm thanh: bass từ sub 5,25 inch, dải cao là điểm yếu",
+      "content": "Điểm mạnh của Z533 là **sub riêng 5,25 inch** đặt hướng trước, bọc vải. Sub lo dải trầm nên hai loa vệ tinh 2,6 inch chỉ cần xử lý trung và cao — cách làm giúp bộ loa có bass dày hơn hẳn loa 2.0 nhỏ khi xem phim, chơi game hay nghe EDM. Logitech ghi SPL tối đa **trên 97 dBA**, đủ lớn cho phòng ngủ hoặc phòng làm việc.\n\nĐáp tuyến **55Hz–20kHz** cho thấy sub không xuống quá sâu; đây là bass \"đầy\" cho bàn máy tính, không phải bass rung sàn như dàn home theater.\n\nVề nhược điểm, review của **AppleInsider (11/2015)** khen bass và giá, nhưng nhận xét dải cao **thiếu độ rõ** và khi vặn bass lên cao thì **một số tần số bị đục**. Zero Reviews **chưa trực tiếp nghe thử** Z533, và chưa tìm thấy bài đo đạc độc lập gần đây, nên nhận xét âm thanh ở đây dựa trên review đó và thông số của Logitech."
+    },
+    {
+      "title": "Control pod và cổng kết nối",
+      "content": "**Control pod** là phần tiện nhất: một khối tròn nặng 200 g đặt trên bàn, xoay để chỉnh **âm lượng**, có núm **bass** riêng, nút nguồn, **jack tai nghe** và một cổng **AUX 3,5 mm** để cắm nhanh điện thoại. Dây pod dài 1,7 m. AppleInsider coi pod là ý hay nhưng vẫn có thể thiết kế tốt hơn.\n\nPhía sau sub có **cổng vào RCA** và **cổng vào 3,5 mm**, cùng cổng RCA ra loa vệ tinh. Như vậy bạn có thể cắm cùng lúc **tối đa 3 nguồn** — ví dụ PC qua 3,5 mm, TV hoặc console qua RCA, điện thoại qua AUX trên pod — và Logitech cho biết có thể để tất cả cùng cắm.\n\nLưu ý: theo listing Amazon, hộp chỉ kèm **cáp 3,5 mm sang 3,5 mm**; muốn cắm TV hay console qua RCA bạn cần tự mua thêm cáp phù hợp."
+    },
+    {
+      "title": "Những gì Z533 không có",
+      "content": "Người mua hay mặc định loa mới phải có Bluetooth, nên cần nói rõ:\n\n- **Không có Bluetooth.** Logitech bán bản có Bluetooth là **Z537** — kiểm tra kỹ tên model trước khi mua.\n- **Không có cổng quang (optical) hay USB audio** — TV đời mới chỉ có cổng quang/HDMI ARC sẽ cần bộ chuyển đổi.\n- **Không có remote, app hay EQ** — chỉnh bass bằng núm trên pod.\n- **Sub cần chỗ:** sub nặng 4 kg, kích thước 265 × 255 × 195 mm, nên tính trước chỗ dưới gầm bàn.\n- **Chạy điện AC** — không dùng pin hay nguồn USB.\n\n**Các model gần tên:** Z523 là đời trước, Z623 là bộ 2.1 lớn hơn có chứng nhận THX, Z537 là bản có Bluetooth. Bài này chỉ nói về **Z533**."
+    },
+    {
+      "title": "So sánh với Edifier MR3",
+      "content": "Trên Zero Reviews đã có **[Edifier MR3](/reviews/edifier-mr3)** — cặp loa kiểm âm 2.0 (studio monitor) giá niêm yết 149,99 USD.\n\n- **Chọn Z533** nếu bạn chủ yếu **xem phim, chơi game, nghe nhạc nhiều bass**, muốn có sub riêng và control pod để chỉnh nhanh, và cần cắm nhiều nguồn như PC, TV, console.\n- **Chọn Edifier MR3** nếu bạn muốn **âm thanh trung thực** để dựng video, làm nhạc, cần **Bluetooth 5.4**, cổng TRS cân bằng, và không muốn đặt sub dưới bàn. MR3 đã được các trang đo đạc độc lập đánh giá, còn Z533 chủ yếu chỉ có review cũ.\n\nHai bộ loa phục vụ hai nhu cầu khác nhau: Z533 cho giải trí với bass dày, MR3 cho nghe chính xác và làm việc với âm thanh."
+    },
+    {
+      "title": "Ai nên mua và ai không nên mua?",
+      "content": "**Nên mua nếu bạn:**\n\n- Muốn nâng cấp loa PC lên 2.1 có sub để xem phim, chơi game, nghe nhạc nhiều bass.\n- Thích chỉnh âm lượng, bass và cắm tai nghe ngay trên bàn qua control pod.\n- Cần cắm cùng lúc PC, TV/console và điện thoại vào một bộ loa.\n- Có chỗ đặt sub dưới bàn.\n\n**Không nên mua nếu bạn:**\n\n- Cần Bluetooth (chọn Z537) hoặc cổng quang để cắm TV.\n- Cần âm thanh trung thực cho dựng video, làm nhạc (chọn Edifier MR3).\n- Bàn nhỏ, không có chỗ cho sub 4 kg.\n- Muốn mua sản phẩm mới ra mắt, có review đo đạc gần đây."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** Logitech Z533. Bài viết tổng hợp và phân tích từ:\n\n- Trang sản phẩm Z533 trên store Logitech Mỹ: mô tả tính năng, giá niêm yết, control pod, cổng kết nối.\n- Trang thông số kỹ thuật Z533 trên Logitech Support: công suất RMS, củ loa, đáp tuyến, SPL, SNR, kích thước, trọng lượng, chiều dài dây.\n- Listing Amazon Mỹ (ASIN B011O613W2): phụ kiện trong hộp, bảo hành, mã sản phẩm.\n- Listing Newegg: cách chia công suất giữa loa vệ tinh và sub.\n- Review của AppleInsider (11/2015): nhận xét về bass, dải cao và control pod.\n\nThông tin cập nhật tháng 12/2026. Nhận xét về âm thanh được trích từ AppleInsider, không phải phép đo của chúng tôi. Ảnh trong bài là ảnh sản phẩm chính thức của Logitech."
+    },
+    {
+      "title": "Có nên mua Logitech Z533?",
+      "content": "Nếu bạn muốn một bộ loa vi tính 2.1 có sub để xem phim, chơi game với bass dày, có control pod tiện tay và cắm được nhiều nguồn, Logitech Z533 là lựa chọn hợp lý từ một thương hiệu lớn, dễ mua ở Mỹ.\n\nĐiểm trừ là không có Bluetooth hay cổng quang, dải cao bị AppleInsider chê thiếu rõ, sub chiếm chỗ và sản phẩm đã ra mắt từ 2015 nên ít review mới. Điểm 7,8/10 là nhận định biên tập dựa trên thông số và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nCần Bluetooth, hãy xem Z537; cần âm thanh trung thực cho làm việc, hãy xem Edifier MR3."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Logitech Z533 có Bluetooth không?",
+      "answer": "Không. Z533 chỉ kết nối có dây qua RCA và 3,5 mm. Logitech bán bản có Bluetooth là Z537; hãy kiểm tra đúng tên model trước khi mua."
+    },
+    {
+      "question": "Logitech Z533 công suất bao nhiêu?",
+      "answer": "Logitech công bố 60W RMS và 120W đỉnh. Listing Newegg chia ra 2 × 15W cho hai loa vệ tinh và 30W cho sub. SPL tối đa trên 97 dBA theo Logitech."
+    },
+    {
+      "question": "Z533 cắm được bao nhiêu thiết bị cùng lúc?",
+      "answer": "Tối đa 3: cổng RCA và cổng 3,5 mm phía sau sub, cộng cổng AUX 3,5 mm trên control pod. Ví dụ PC, TV/console và điện thoại có thể cắm cùng lúc."
+    },
+    {
+      "question": "Có cắm Logitech Z533 vào TV được không?",
+      "answer": "Được nếu TV có cổng ra 3,5 mm hoặc RCA. TV chỉ có cổng quang hoặc HDMI ARC sẽ cần bộ chuyển đổi, vì Z533 không có cổng quang. Hộp chỉ kèm cáp 3,5 mm theo listing Amazon."
+    },
+    {
+      "question": "Control pod của Z533 có những gì?",
+      "answer": "Nút nguồn, núm âm lượng, núm bass, jack tai nghe 3,5 mm và một cổng AUX 3,5 mm. Pod nối dây với sub, dây dài 1,7 m."
+    },
+    {
+      "question": "Nên chọn Logitech Z533 hay Edifier MR3?",
+      "answer": "Chọn Z533 nếu chủ yếu xem phim, chơi game và muốn bass dày từ sub riêng. Chọn Edifier MR3 nếu cần âm thanh trung thực cho dựng video, làm nhạc, cần Bluetooth và cổng cân bằng."
+    }
+  ],
+  "verdict": {
+    "summary": "Bộ loa vi tính 2.1 có dây với sub 5,25 inch, 60W RMS, control pod chỉnh âm lượng và bass, tới 3 nguồn vào — hợp góc bàn xem phim, chơi game, nhưng không có Bluetooth hay cổng quang và dải cao bị chê thiếu rõ.",
+    "recommendation": "Đáng mua cho người cần loa PC có sub, bass dày và nhiều cổng vào; cần Bluetooth chọn Z537, cần âm thanh trung thực chọn Edifier MR3."
+  },
+  "seo": {
+    "metaTitle": "Loa Vi Tính 2.1 Logitech Z533: Có Đáng Mua?",
+    "metaDescription": "Đánh giá Logitech Z533: loa 2.1 có sub 5,25 inch, 60W RMS, control pod, 3 nguồn vào, không Bluetooth. Ưu nhược điểm, so với Edifier MR3, ai nên mua.",
+    "keywords": [
+      "Logitech Z533",
+      "đánh giá Logitech Z533",
+      "loa vi tính 2.1 có sub",
+      "loa máy tính có subwoofer",
+      "Logitech Z533 vs Z537",
+      "Logitech Z533 vs Edifier MR3"
+    ]
+  },
+  "productName": "Logitech Z533 2.1 Speaker System with Subwoofer",
+  "contentType": "review",
+  "tags": ["logitech", "pc-speakers", "2-1-speakers", "subwoofer", "wired"],
+  "targetUsers": [
+    "Người muốn loa PC 2.1 có sub để xem phim, chơi game.",
+    "Người cần cắm cùng lúc PC, TV/console và điện thoại.",
+    "Người thích chỉnh âm lượng, bass trên bàn qua control pod.",
+    "Người có chỗ đặt sub dưới bàn."
+  ],
+  "buyReasons": [
+    "Sub 5,25 inch riêng, bass dày.",
+    "Control pod có núm bass, âm lượng, jack tai nghe.",
+    "Tới 3 nguồn vào: RCA, 3,5 mm, AUX.",
+    "60W RMS, SPL >97 dBA theo Logitech.",
+    "Thương hiệu lớn, bảo hành 1 năm."
+  ]
+}
