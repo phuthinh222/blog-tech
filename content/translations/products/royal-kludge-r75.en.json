@@ -3,7 +3,10 @@
   "summary": "The wired RK Royal Kludge R75 is a 75% gasket-mount mechanical keyboard with hot-swap sockets, MDA-profile PBT keycaps, an aluminum volume knob and QMK/VIA support for about $60. It's wired-only, has a plastic case and very few independent reviews, so here's what RK lists, where listings disagree and who it suits.",
   "description": "## Who is it for?\n\n- First-time mechanical keyboard buyers on a roughly $60 budget.\n- PC gamers who keep the keyboard on one desk and don't need wireless.\n- Tinkerers who want to swap switches and remap keys in VIA.\n\n## Why consider it?\n\n- Gasket mount, aluminum plate and layered dampening foam.\n- Hot-swap 3/5-pin sockets with 4 spare switches.\n- Aluminum volume knob and QMK/VIA support.",
   "specs": [
-    { "label": "Layout", "value": "75%, 81 keys plus a volume knob (RK)" },
+    {
+      "label": "Layout",
+      "value": "75%, 81 keys plus a volume knob (RK)"
+    },
     {
       "label": "Connection",
       "value": "Wired only, detachable USB-C cable. No 2.4GHz or Bluetooth (the R75 Wireless is a separate model)"
@@ -16,9 +19,18 @@
       "label": "Switches",
       "value": "Pre-lubed linear. The Amazon US listing for Black (ASIN B0CWGR5KM9) names \"Silver Switch Pro\" with shorter travel; RK's store images show a Cream switch: 45±10 gf, 3.4±0.4 mm travel, 50M keystrokes"
     },
-    { "label": "Hot-swap", "value": "Yes, 3-pin and 5-pin switches (RK)" },
-    { "label": "Stabilizers", "value": "Factory pre-lubed (RK)" },
-    { "label": "Keycaps", "value": "Double-shot PBT, MDA profile (RK)" },
+    {
+      "label": "Hot-swap",
+      "value": "Yes, 3-pin and 5-pin switches (RK)"
+    },
+    {
+      "label": "Stabilizers",
+      "value": "Factory pre-lubed (RK)"
+    },
+    {
+      "label": "Keycaps",
+      "value": "Double-shot PBT, MDA profile (RK)"
+    },
     {
       "label": "Lighting",
       "value": "RGB: 18 effects, 8 single-color modes, 5 brightness and 5 speed levels (RK)"
@@ -27,8 +39,14 @@
       "label": "Software",
       "value": "QMK/VIA for remapping, macros and lighting (RK); Mac mode indicator on the board"
     },
-    { "label": "Knob", "value": "CNC aluminum: turn for volume, press to mute (RK)" },
-    { "label": "Feet", "value": "Two-stage feet, three heights (RK)" },
+    {
+      "label": "Knob",
+      "value": "CNC aluminum: turn for volume, press to mute (RK)"
+    },
+    {
+      "label": "Feet",
+      "value": "Two-stage feet, three heights (RK)"
+    },
     {
       "label": "Size / weight",
       "value": "12.71 × 5.59 × 1.65 in (about 323 × 142 × 42 mm) and 771 g per the Amazon listing; it's unclear whether that includes packaging"
@@ -69,7 +87,7 @@
     },
     {
       "title": "Royal Kludge R75 vs AULA F75 Pro vs Razer BlackWidow V4 75%",
-      "content": "We've covered two other 75% gasket keyboards:\n\n- **AULA F75 Pro**: also gasket-mounted with hot-swap and PBT keycaps, but it has **three connection modes** (wired, 2.4GHz, Bluetooth) and a 4000 mAh battery. If you want wireless or share the keyboard with a laptop or tablet, the F75 Pro is the better fit.\n- **Razer BlackWidow V4 75%**: wired-only like the R75, but with an aluminum top case, up to 8000Hz polling, Razer Synapse with Snap Tap and a wrist rest. At $189.99 it costs about three times as much.\n\nThe wired R75 makes the most sense if you want gasket mount, hot-swap and VIA for the lowest price and don't mind a cable and plastic case."
+      "content": "Two other 75% gasket keyboards to compare (we've reviewed the Razer BlackWidow V4 75%):\n\n- **AULA F75 Pro**: also gasket-mounted with hot-swap and PBT keycaps, but it has **three connection modes** (wired, 2.4GHz, Bluetooth) and a 4000 mAh battery. If you want wireless or share the keyboard with a laptop or tablet, the F75 Pro is the better fit.\n- **Razer BlackWidow V4 75%**: wired-only like the R75, but with an aluminum top case, up to 8000Hz polling, Razer Synapse with Snap Tap and a wrist rest. At $189.99 it costs about three times as much.\n\nThe wired R75 makes the most sense if you want gasket mount, hot-swap and VIA for the lowest price and don't mind a cable and plastic case."
     },
     {
       "title": "Who should buy it and who shouldn't?",
@@ -146,7 +164,6 @@
     "alternatives": [
       {
         "name": "AULA F75 Pro",
-        "slug": "aula-f75-pro",
         "note": "Similar gasket, hot-swap design with wired, 2.4GHz and Bluetooth plus a 4000 mAh battery."
       },
       {

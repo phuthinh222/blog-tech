@@ -23,7 +23,10 @@
       "label": "轴体",
       "value": "预润 POM 线性轴（Womier）：触发压力 55±5 gf，预行程 2±0.2 mm，总行程 3.8±0.2 mm。部分批次可能使用其他轴体"
     },
-    { "label": "热插拔", "value": "支持，兼容 3 针和 5 针轴体（零售商页面）" },
+    {
+      "label": "热插拔",
+      "value": "支持，兼容 3 针和 5 针轴体（零售商页面）"
+    },
     {
       "label": "键帽",
       "value": "PBT 热升华，Cherry 高度，主题图案；侧刻副字符可透光（零售商页面、Womier）"
@@ -36,8 +39,14 @@
       "label": "软件",
       "value": "Womier 自家软件：灯效、宏、改键、上传 GIF、同步时间。Womier 表示驱动目前仅支持 Windows；不支持 VIA/QMK"
     },
-    { "label": "回报率", "value": "我们找到的页面中 Womier 均未公布" },
-    { "label": "脚撑", "value": "两段式脚撑；多方向走线槽（零售商页面）" },
+    {
+      "label": "回报率",
+      "value": "我们找到的页面中 Womier 均未公布"
+    },
+    {
+      "label": "脚撑",
+      "value": "两段式脚撑；多方向走线槽（零售商页面）"
+    },
     {
       "label": "尺寸 / 重量",
       "value": "12.8 × 5.31 × 1.38 英寸（约 325 × 135 × 35 mm），1.96 磅（约 890 g），据 Newegg 黑色神奈川版页面"
@@ -46,7 +55,10 @@
       "label": "版本",
       "value": "多种主题/配色：黑色神奈川、白色神奈川、Coffee、Pink、Green、Black…；无线版 SK80 Pro 为另一型号"
     },
-    { "label": "保修", "value": "1 年有限保修（Micro Center 页面）；因地区和卖家而异" },
+    {
+      "label": "保修",
+      "value": "1 年有限保修（Micro Center 页面）；因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "约 50–60 美元，因配色和促销而异（Best Buy、美国亚马逊，2026 年 11 月）"
@@ -75,7 +87,7 @@
     },
     {
       "title": "Womier SK80 对比 RK R75、AULA F75 Pro 和 Razer BlackWidow V4 75%",
-      "content": "Zero Reviews 已评测过另外三款 75% 键盘：\n\n- **Royal Kludge R75**：价格相近（约 60 美元），同为有线、Gasket、热插拔。R75 有铝合金音量旋钮，在任意系统上支持 VIA；SK80 有彩色屏幕和主题键帽，但软件仅支持 Windows。\n- **AULA F75 Pro**：Gasket、热插拔，支持三种连接方式，4000 mAh 电池。如果需要无线，F75 Pro 比有线 SK80 更合适。\n- **Razer BlackWidow V4 75%**：有线，铝合金上盖，回报率最高 8000Hz，配 Synapse 软件，售价 189.99 美元，约为 SK80 的 3 倍。\n\n如果你想用较少的钱买一把外观出众、带屏幕和漂亮主题的键盘，SK80 最合适。"
+      "content": "另外三款 75% 键盘可供对比（本站已评测 RK R75 和 Razer BlackWidow V4 75%）：\n\n- **Royal Kludge R75**：价格相近（约 60 美元），同为有线、Gasket、热插拔。R75 有铝合金音量旋钮，在任意系统上支持 VIA；SK80 有彩色屏幕和主题键帽，但软件仅支持 Windows。\n- **AULA F75 Pro**：Gasket、热插拔，支持三种连接方式，4000 mAh 电池。如果需要无线，F75 Pro 比有线 SK80 更合适。\n- **Razer BlackWidow V4 75%**：有线，铝合金上盖，回报率最高 8000Hz，配 Synapse 软件，售价 189.99 美元，约为 SK80 的 3 倍。\n\n如果你想用较少的钱买一把外观出众、带屏幕和漂亮主题的键盘，SK80 最合适。"
     },
     {
       "title": "谁适合买，谁不适合？",
@@ -157,7 +169,6 @@
       },
       {
         "name": "AULA F75 Pro",
-        "slug": "aula-f75-pro",
         "note": "Gasket、热插拔 75% 键盘，支持有线、2.4GHz 和蓝牙，4000 mAh 电池。"
       },
       {

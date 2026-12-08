@@ -23,7 +23,10 @@
       "label": "Switches",
       "value": "Pre-lubed POM linear (Womier): 55±5 gf, 2±0.2 mm pre-travel, 3.8±0.2 mm total travel. Some batches may ship with different switches"
     },
-    { "label": "Hot-swap", "value": "Yes, 3-pin and 5-pin switches (retailer listings)" },
+    {
+      "label": "Hot-swap",
+      "value": "Yes, 3-pin and 5-pin switches (retailer listings)"
+    },
     {
       "label": "Keycaps",
       "value": "Dye-sublimated PBT, Cherry profile, themed artwork; front-printed secondary legends for shine-through (listings, Womier)"
@@ -36,8 +39,14 @@
       "label": "Software",
       "value": "Womier's own app: lighting, macros, remapping, GIF upload, time sync. Womier says its drivers are Windows-only; no VIA/QMK"
     },
-    { "label": "Polling rate", "value": "Not listed by Womier on any page we found" },
-    { "label": "Feet", "value": "Two-stage feet; multi-direction cable channel (listings)" },
+    {
+      "label": "Polling rate",
+      "value": "Not listed by Womier on any page we found"
+    },
+    {
+      "label": "Feet",
+      "value": "Two-stage feet; multi-direction cable channel (listings)"
+    },
     {
       "label": "Size / weight",
       "value": "12.8 × 5.31 × 1.38 in (about 325 × 135 × 35 mm) and 1.96 lb (about 890 g) per Newegg's Black Kanagawa listing"
@@ -78,7 +87,7 @@
     },
     {
       "title": "Womier SK80 vs RK R75 vs AULA F75 Pro vs Razer BlackWidow V4 75%",
-      "content": "We've covered three other 75% keyboards:\n\n- **Royal Kludge R75**: same price range (about $60), also wired with a gasket mount and hot-swap. The R75 has an aluminum volume knob and VIA support on any OS; the SK80 has a color screen and themed keycaps but Windows-only software.\n- **AULA F75 Pro**: gasket mount, hot-swap, three connection modes and a 4000 mAh battery. If you want wireless, the F75 Pro is a better fit than the wired SK80.\n- **Razer BlackWidow V4 75%**: wired, aluminum top case, up to 8000Hz polling and Synapse software, at $189.99 — about three times the SK80's price.\n\nThe SK80 makes the most sense if you want a keyboard that stands out visually, with a screen and a nice theme, for little money."
+      "content": "Three other 75% keyboards to compare (we've reviewed the RK R75 and Razer BlackWidow V4 75%):\n\n- **Royal Kludge R75**: same price range (about $60), also wired with a gasket mount and hot-swap. The R75 has an aluminum volume knob and VIA support on any OS; the SK80 has a color screen and themed keycaps but Windows-only software.\n- **AULA F75 Pro**: gasket mount, hot-swap, three connection modes and a 4000 mAh battery. If you want wireless, the F75 Pro is a better fit than the wired SK80.\n- **Razer BlackWidow V4 75%**: wired, aluminum top case, up to 8000Hz polling and Synapse software, at $189.99 — about three times the SK80's price.\n\nThe SK80 makes the most sense if you want a keyboard that stands out visually, with a screen and a nice theme, for little money."
     },
     {
       "title": "Who should buy it and who shouldn't?",
@@ -160,7 +169,6 @@
       },
       {
         "name": "AULA F75 Pro",
-        "slug": "aula-f75-pro",
         "note": "Gasket, hot-swap 75% with wired, 2.4GHz and Bluetooth plus a 4000 mAh battery."
       },
       {

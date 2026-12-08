@@ -4,6 +4,7 @@
   "excerpt": "75% 键盘保留了 F 键行、方向键和导航列——程序员整天都要用到的按键——同时为游戏时的鼠标腾出桌面空间。本文对比我们评测过的三款有线 75% 键盘：RK Royal Kludge R75、Razer BlackWidow V4 75% 和 Womier S-K80，并说明哪款更适合编程、游戏或两者兼顾。",
   "category": "gaming-gear",
   "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "hideBestPick": true,
   "sections": [
     {
@@ -32,7 +33,7 @@
     },
     {
       "title": "编程和游戏分别要注意什么？",
-      "content": "- **轴体类型**：线性轴（R75、S-K80）顺滑快速，游戏玩家常用；段落轴（Razer 橙轴）有段落感，很多打字用户喜欢。较轻的轴（约 45 g）长时间打字不易疲劳；较重的轴（50–55 g）不易误触。有热插拔，之后也能更换。\n- **改键和系统支持**：如果你在 Windows、macOS 和 Linux 之间切换，VIA（R75）最便携。Synapse 和 Womier 软件需要 Windows 才能完整设置。\n- **噪音**：在共享办公室里，三款的声音都可能被同事听到。我们的[安静机械键盘指南](/guides/quiet-mechanical-keyboard-for-office)介绍了轴体和消音。\n- **无线**：三款都没有。如果你经常带笔记本外出编程，可以看看 [AULA F75 Pro](/reviews/aula-f75-pro)，一款支持有线、2.4GHz 和蓝牙的 Gasket 75% 键盘。"
+      "content": "- **轴体类型**：线性轴（R75、S-K80）顺滑快速，游戏玩家常用；段落轴（Razer 橙轴）有段落感，很多打字用户喜欢。较轻的轴（约 45 g）长时间打字不易疲劳；较重的轴（50–55 g）不易误触。有热插拔，之后也能更换。\n- **改键和系统支持**：如果你在 Windows、macOS 和 Linux 之间切换，VIA（R75）最便携。Synapse 和 Womier 软件需要 Windows 才能完整设置。\n- **噪音**：在共享办公室里，三款的声音都可能被同事听到。我们的[安静机械键盘指南](/guides/quiet-mechanical-keyboard-for-office)介绍了轴体和消音。\n- **无线**：三款都没有。如果你经常带笔记本外出编程，可以看看 R75 Wireless 或 AULA F75 Pro 等无线型号（后者是支持有线、2.4GHz 和蓝牙的 Gasket 75% 键盘，本站暂无评测）。"
     },
     {
       "title": "购买 75% 键盘的常见误区",

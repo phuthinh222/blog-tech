@@ -5,6 +5,7 @@
   "category": "gaming-gear",
   "author": "Zero Reviews",
   "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/womier-sk80/cover.jpg",
   "images": [
@@ -42,7 +43,10 @@
       "label": "Switch",
       "value": "POM linear lube sẵn (Womier): lực nhấn 55±5 gf, hành trình kích hoạt 2±0,2 mm, tổng hành trình 3,8±0,2 mm. Một số đợt hàng có thể dùng switch khác"
     },
-    { "label": "Hot-swap", "value": "Có, nhận switch 3 pin và 5 pin (listing nhà bán lẻ)" },
+    {
+      "label": "Hot-swap",
+      "value": "Có, nhận switch 3 pin và 5 pin (listing nhà bán lẻ)"
+    },
     {
       "label": "Keycap",
       "value": "PBT in nhiệt (dye-sub), profile Cherry theo chủ đề; ký tự phụ in mặt trước cho đèn xuyên qua (listing, Womier)"
@@ -59,7 +63,10 @@
       "label": "Polling rate",
       "value": "Womier không công bố trên các listing chúng tôi tìm được"
     },
-    { "label": "Chân kê", "value": "Chân kê 2 nấc; rãnh đi dây nhiều hướng (listing)" },
+    {
+      "label": "Chân kê",
+      "value": "Chân kê 2 nấc; rãnh đi dây nhiều hướng (listing)"
+    },
     {
       "label": "Kích thước / trọng lượng",
       "value": "12,8 × 5,31 × 1,38 inch (khoảng 325 × 135 × 35 mm), 1,96 lb (khoảng 890 g) theo listing Newegg bản Black Kanagawa"
@@ -68,7 +75,10 @@
       "label": "Phiên bản",
       "value": "Nhiều chủ đề/màu: Black Kanagawa, White Kanagawa, Coffee, Pink, Green, Black…; SK80 Pro không dây là model khác"
     },
-    { "label": "Bảo hành", "value": "1 năm có giới hạn (listing Micro Center); tùy nơi bán" },
+    {
+      "label": "Bảo hành",
+      "value": "1 năm có giới hạn (listing Micro Center); tùy nơi bán"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 50–60 USD tùy màu và đợt giảm giá tại Best Buy, Amazon Mỹ (11/2026). Chưa thấy nhà bán lẻ lớn tại Việt Nam niêm yết"
@@ -113,7 +123,7 @@
     },
     {
       "title": "So sánh với RK R75, AULA F75 Pro và Razer BlackWidow V4 75%",
-      "content": "Trên Zero Reviews đã có ba bàn phím 75% để so sánh:\n\n- **Royal Kludge R75**: cùng tầm giá (khoảng 60 USD), cùng có dây, gasket và hot-swap. R75 có núm volume nhôm và hỗ trợ VIA trên mọi hệ điều hành; SK80 có màn hình màu và keycap chủ đề nhưng phần mềm chỉ chạy trên Windows.\n- **AULA F75 Pro**: gasket, hot-swap, có 3 chế độ kết nối và pin 4000 mAh. Nếu cần không dây, F75 Pro hợp hơn SK80 có dây.\n- **Razer BlackWidow V4 75%**: có dây, vỏ trên bằng nhôm, polling rate tới 8000Hz và phần mềm Synapse, giá 189,99 USD — gấp khoảng 3 lần SK80.\n\nSK80 hợp nhất khi bạn muốn một bàn phím nổi bật về ngoại hình, có màn hình và chủ đề đẹp, với giá thấp."
+      "content": "Ba bàn phím 75% khác để so sánh (RK R75 và Razer BlackWidow V4 75% đã có bài trên Zero Reviews):\n\n- **Royal Kludge R75**: cùng tầm giá (khoảng 60 USD), cùng có dây, gasket và hot-swap. R75 có núm volume nhôm và hỗ trợ VIA trên mọi hệ điều hành; SK80 có màn hình màu và keycap chủ đề nhưng phần mềm chỉ chạy trên Windows.\n- **AULA F75 Pro**: gasket, hot-swap, có 3 chế độ kết nối và pin 4000 mAh. Nếu cần không dây, F75 Pro hợp hơn SK80 có dây.\n- **Razer BlackWidow V4 75%**: có dây, vỏ trên bằng nhôm, polling rate tới 8000Hz và phần mềm Synapse, giá 189,99 USD — gấp khoảng 3 lần SK80.\n\nSK80 hợp nhất khi bạn muốn một bàn phím nổi bật về ngoại hình, có màn hình và chủ đề đẹp, với giá thấp."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",

@@ -5,6 +5,7 @@
   "category": "gaming-gear",
   "author": "Zero Reviews",
   "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/royal-kludge-r75/cover.jpg",
   "images": [
@@ -25,7 +26,10 @@
     "value": 8.7
   },
   "specs": [
-    { "label": "Layout", "value": "75%, 81 phím + núm xoay volume (RK)" },
+    {
+      "label": "Layout",
+      "value": "75%, 81 phím + núm xoay volume (RK)"
+    },
     {
       "label": "Kết nối",
       "value": "Chỉ có dây, cổng USB-C với cáp tháo rời. Không có 2.4GHz, không Bluetooth (bản R75 Wireless là model riêng)"
@@ -38,9 +42,18 @@
       "label": "Switch",
       "value": "Linear lube sẵn. Listing Amazon bản Black (ASIN B0CWGR5KM9) ghi \"Silver Switch Pro\", hành trình ngắn; ảnh trên store RK ghi switch Cream: lực 45±10 gf, hành trình 3,4±0,4 mm, độ bền 50 triệu lần nhấn"
     },
-    { "label": "Hot-swap", "value": "Có, nhận switch 3 pin và 5 pin (RK)" },
-    { "label": "Stabilizer", "value": "Lube sẵn từ nhà máy (RK)" },
-    { "label": "Keycap", "value": "PBT doubleshot, profile MDA (RK)" },
+    {
+      "label": "Hot-swap",
+      "value": "Có, nhận switch 3 pin và 5 pin (RK)"
+    },
+    {
+      "label": "Stabilizer",
+      "value": "Lube sẵn từ nhà máy (RK)"
+    },
+    {
+      "label": "Keycap",
+      "value": "PBT doubleshot, profile MDA (RK)"
+    },
     {
       "label": "Đèn LED",
       "value": "RGB: 18 hiệu ứng, 8 chế độ một màu, 5 mức sáng, 5 mức tốc độ (RK)"
@@ -49,8 +62,14 @@
       "label": "Phần mềm",
       "value": "QMK/VIA: đổi phím, macro, chỉnh đèn (RK). Đèn báo chế độ Mac trên bàn phím"
     },
-    { "label": "Núm xoay", "value": "Nhôm CNC: xoay chỉnh âm lượng, nhấn để tắt/bật tiếng (RK)" },
-    { "label": "Chân kê", "value": "Chân kê 2 nấc, 3 độ cao (RK)" },
+    {
+      "label": "Núm xoay",
+      "value": "Nhôm CNC: xoay chỉnh âm lượng, nhấn để tắt/bật tiếng (RK)"
+    },
+    {
+      "label": "Chân kê",
+      "value": "Chân kê 2 nấc, 3 độ cao (RK)"
+    },
     {
       "label": "Kích thước / trọng lượng",
       "value": "12,71 × 5,59 × 1,65 inch (khoảng 323 × 142 × 42 mm), 771 g theo listing Amazon — chưa rõ có tính hộp hay không"
@@ -63,7 +82,10 @@
       "label": "Phiên bản",
       "value": "Nhiều màu, mỗi màu một mã riêng trên Amazon (Black, Pure Black, Purple, Green, Red, Pink…); switch có thể khác theo màu/đợt hàng"
     },
-    { "label": "Bảo hành", "value": "1 năm (listing Amazon); tùy nơi bán" },
+    {
+      "label": "Bảo hành",
+      "value": "1 năm (listing Amazon); tùy nơi bán"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 60 USD — 59,99 USD niêm yết trên store RK (11/2026). Chưa thấy nhà bán lẻ lớn tại Việt Nam niêm yết bản có dây"
@@ -104,7 +126,7 @@
     },
     {
       "title": "So sánh với AULA F75 Pro và Razer BlackWidow V4 75%",
-      "content": "Trên Zero Reviews đã có hai bàn phím 75% gasket để so sánh:\n\n- **AULA F75 Pro**: cũng gasket, hot-swap, keycap PBT, nhưng có **3 chế độ kết nối** (có dây, 2.4GHz, Bluetooth) và pin 4000 mAh. Nếu cần không dây hoặc dùng chung với laptop/tablet, F75 Pro đáng cân nhắc hơn.\n- **Razer BlackWidow V4 75%**: chỉ có dây như R75, nhưng có vỏ trên bằng nhôm, polling rate tối đa 8000Hz, phần mềm Razer Synapse với Snap Tap và kê tay đi kèm. Giá 189,99 USD, gấp khoảng 3 lần R75.\n\nR75 có dây hợp nhất khi bạn muốn trải nghiệm gasket + hot-swap + VIA với chi phí thấp nhất, chấp nhận dây cáp và vỏ nhựa."
+      "content": "Hai bàn phím 75% gasket khác để so sánh (Razer BlackWidow V4 75% đã có bài trên Zero Reviews):\n\n- **AULA F75 Pro**: cũng gasket, hot-swap, keycap PBT, nhưng có **3 chế độ kết nối** (có dây, 2.4GHz, Bluetooth) và pin 4000 mAh. Nếu cần không dây hoặc dùng chung với laptop/tablet, F75 Pro đáng cân nhắc hơn.\n- **Razer BlackWidow V4 75%**: chỉ có dây như R75, nhưng có vỏ trên bằng nhôm, polling rate tối đa 8000Hz, phần mềm Razer Synapse với Snap Tap và kê tay đi kèm. Giá 189,99 USD, gấp khoảng 3 lần R75.\n\nR75 có dây hợp nhất khi bạn muốn trải nghiệm gasket + hot-swap + VIA với chi phí thấp nhất, chấp nhận dây cáp và vỏ nhựa."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",

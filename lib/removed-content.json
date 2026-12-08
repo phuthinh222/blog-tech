@@ -7,7 +7,9 @@
     "xiaomi-gaming-monitor-g24i-ela5625eu-180hz",
     "man-hinh-vsp-ip2705f-ip2706sg-27-inch-fhd-120hz-ips-1ms",
     "dell-15-dc15250-i7-1355u-16gb-1tb",
-    "iphone-16-128gb"
+    "iphone-16-128gb",
+    "aula-f75-pro",
+    "aula-f75-pro-ban-phim-co-khong-day-3-mode"
   ],
   "guides": [
     "how-to-choose-24-inch-gaming-monitor",
@@ -17,6 +19,8 @@
   ],
   "category": "pc-laptop",
   "destinations": {
-    "iphone-16-128gb": "/categories"
+    "iphone-16-128gb": "/categories",
+    "aula-f75-pro": "/categories/gaming-gear",
+    "aula-f75-pro-ban-phim-co-khong-day-3-mode": "/categories/gaming-gear"
   }
 }
