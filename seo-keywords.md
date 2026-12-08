@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (21 bài)
+## 3. Bài review (22 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -37,6 +37,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `razer-blackwidow-v4-75`                | razer blackwidow v4 75 review     | blackwidow v4 75 vs v4 pro 75, blackwidow v4 75 barebones, blackwidow v4 75 switches                                                                          | đánh giá razer blackwidow v4 75%    | Trung bình–Cao |
 | `hyperx-cloud-iii`                      | hyperx cloud iii review           | hyperx cloud iii vs cloud ii, cloud iii vs cloud iii wireless, cloud iii mic, cloud iii ps5/xbox                                                              | đánh giá hyperx cloud iii           | Trung bình–Cao |
 | `razer-blackshark-v2-x`                 | razer blackshark v2 x review      | blackshark v2 x vs hyperx cloud iii, blackshark v2 x 7.1 surround, blackshark v2 x vs blackshark v2, blackshark v2 x ps5, budget wired gaming headset         | đánh giá razer blackshark v2 x      | Trung bình–Cao |
+| `logitech-g432`                         | logitech g432 review              | g432 vs blackshark v2 x, g432 vs cloud iii, logitech g432 dts, g432 mic, g432 ps5                                                                             | đánh giá logitech g432              | Trung bình     |
 | `royal-kludge-r75`                      | royal kludge r75 review           | rk r75 wired vs wireless, rk r75 switches (silver vs cream), rk r75 via, rk r75 vs womier sk80                                                                | đánh giá royal kludge r75           | **Thấp**       |
 | `womier-sk80`                           | womier sk80 review                | womier s-k80, sk80 vs sk80 pro, womier sk80 screen gif, womier sk80 software mac, sk80 vs rk r75                                                              | đánh giá womier sk80                | **Thấp**       |
 | `moondrop-space-travel-2`               | moondrop space travel 2 review    | moondrop space travel 2 anc, space travel 2 eq, space travel 2 vs redmi buds 8 lite, space travel 2 vs space travel                                           | đánh giá moondrop space travel 2    | Thấp–TB        |
@@ -84,7 +85,7 @@ Ghi chú:
 | `75-vs-tkl-keyboard-for-coding-and-gaming`        | 75% vs tkl keyboard for coding and gaming | bàn phím 75% hay TKL                    | RK R75, VSDinside K1 Pro                                          |
 | `1080p-240hz-vs-1440p-240hz-monitor`              | 1080p 240hz vs 1440p 240hz                | màn hình 1080p 240hz hay 1440p 240hz    | ASUS VG259QM5A, AOC Q27G41ZE, Sceptre E275W-FW100T                |
 | `best-budget-monitor-for-work-from-home`          | best budget monitor for work from home    | màn hình giá rẻ cho làm việc tại nhà    | Sceptre E275W-FW100T, AOC Q27G41ZE, ASUS VG259QM5A                |
-| `wired-gaming-headset-under-100`                  | wired gaming headset under 100            | tai nghe gaming có dây dưới 100 USD     | Razer BlackShark V2 X, HyperX Cloud III                           |
+| `wired-gaming-headset-under-100`                  | wired gaming headset under 100            | tai nghe gaming có dây dưới 100 USD     | Razer BlackShark V2 X, HyperX Cloud III, Logitech G432            |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 
