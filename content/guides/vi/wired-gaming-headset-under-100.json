@@ -32,7 +32,7 @@
     },
     {
       "title": "Chọn theo tình huống",
-      "content": "- **Chơi FPS trên PC, ngân sách thấp nhất:** BlackShark V2 X — nhẹ, rẻ; cắm vào jack trên máy hoặc dùng cáp tách mic/tai nghe đi kèm.\n- **Chơi trên PS5 hoặc Xbox:** cả hai đều cắm vào tay cầm. V2 X nhẹ và rẻ hơn; Cloud III có thêm dongle USB cho PS5 (Xbox vẫn phải dùng 3,5 mm).\n- **Đeo 4–8 tiếng mỗi ngày, dùng nhiều năm:** Cloud III — khung nhôm, mic tháo rời, bảo hành 2 năm.\n- **Vừa chơi game vừa họp online trên PC:** Cloud III có dongle USB, đèn báo tắt mic và EQ trên Windows.\n- **Hay mang tai nghe đi lại:** Cloud III chắc hơn; V2 X bị chê khung dễ cong.\n- **Phòng nóng, hay ra mồ hôi:** cân nhắc kỹ đệm da của Cloud III.\n- **Muốn USB DAC + DTS trên PC mà không tới giá Cloud III, hoặc cần chụp tai xoay phẳng:** Logitech G432.\n- **Dưới 35 USD:** bài review Cloud III nhắc **HyperX Cloud Stinger 2 Core** (khoảng 30 USD, nhẹ khoảng 272 g, khung nhựa, mic liền, chỉ 3,5 mm). Zero Reviews chưa có bài review riêng cho mẫu này.\n\nNếu bạn cũng cần chuột cho game, xem [cách chọn chuột gaming](/guides/how-to-choose-a-gaming-mouse)."
+      "content": "- **Chơi FPS trên PC, ngân sách thấp nhất:** BlackShark V2 X — nhẹ, rẻ; cắm vào jack trên máy hoặc dùng cáp tách mic/tai nghe đi kèm.\n- **Chơi trên PS5 hoặc Xbox:** cả hai đều cắm vào tay cầm. V2 X nhẹ và rẻ hơn; Cloud III có thêm dongle USB cho PS5 (Xbox vẫn phải dùng 3,5 mm).\n- **Đeo 4–8 tiếng mỗi ngày, dùng nhiều năm:** Cloud III — khung nhôm, mic tháo rời, bảo hành 2 năm.\n- **Vừa chơi game vừa họp online trên PC:** Cloud III có dongle USB, đèn báo tắt mic và EQ trên Windows.\n- **Hay mang tai nghe đi lại:** Cloud III chắc hơn; V2 X bị chê khung dễ cong.\n- **Phòng nóng, hay ra mồ hôi:** cân nhắc kỹ đệm da của Cloud III.\n- **Muốn USB DAC + DTS trên PC mà không tới giá Cloud III, hoặc cần chụp tai xoay phẳng:** Logitech G432.\n- **Ngân sách khoảng 30–40 USD hoặc đeo kính:** [HyperX Cloud Stinger 2 Core](/reviews/hyperx-cloud-stinger-2-core) (HyperX niêm yết 39,99 USD, khoảng 272 g, kẹp nhẹ, mic gạt lên tắt tiếng, chỉ 3,5 mm). Đổi lại khung nhựa ọp ẹp, bass yếu hơn khi kẹp lỏng và Gadget Pilipinas thấy mic thu khá nhỏ.\n\nNếu bạn cũng cần chuột cho game, xem [cách chọn chuột gaming](/guides/how-to-choose-a-gaming-mouse)."
     },
     {
       "title": "Những sai lầm thường gặp",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Nguồn thông tin của bài viết",
-      "content": "Zero Reviews **chưa trực tiếp sử dụng** các tai nghe này. Bài viết tóm tắt các bài review tổng hợp trên site về Razer BlackShark V2 X, HyperX Cloud III và Logitech G432 — dựa trên trang thông số của Razer và HyperX, listing Amazon Mỹ, và các bài review của Tom's Hardware, TechRadar, SoundGuys, MobileSyrup, Tom's Guide và RTINGS được dẫn trong từng bài, cập nhật tháng 12/2026. Nhận xét về âm thanh và mic là trích từ các nguồn đó, không phải đo kiểm của chúng tôi. Giá thay đổi thường xuyên; bảo hành tùy khu vực."
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** các tai nghe này. Bài viết tóm tắt các bài review tổng hợp trên site về Razer BlackShark V2 X, HyperX Cloud III, Logitech G432 và HyperX Cloud Stinger 2 Core — dựa trên trang thông số của Razer và HyperX, listing Amazon Mỹ, và các bài review của Tom's Hardware, TechRadar, SoundGuys, MobileSyrup, Tom's Guide, Gadget Pilipinas và RTINGS được dẫn trong từng bài, cập nhật tháng 12/2026. Nhận xét về âm thanh và mic là trích từ các nguồn đó, không phải đo kiểm của chúng tôi. Giá thay đổi thường xuyên; bảo hành tùy khu vực."
     }
   ],
   "faq": [
@@ -69,7 +69,12 @@
       "answer": "Đủ cho Discord, đánh rank và họp online, nhưng không thay được mic rời. Các bài review đánh giá mic của Cloud III và V2 X ở mức tốt cho tai nghe gaming; với stream hoặc podcast, mic để bàn sẽ rõ hơn."
     }
   ],
-  "relatedPosts": ["razer-blackshark-v2-x", "hyperx-cloud-iii", "logitech-g432"],
+  "relatedPosts": [
+    "razer-blackshark-v2-x",
+    "hyperx-cloud-iii",
+    "logitech-g432",
+    "hyperx-cloud-stinger-2-core"
+  ],
   "seo": {
     "metaTitle": "Tai Nghe Gaming Có Dây Dưới 100 USD: Chọn Thế Nào?",
     "metaDescription": "Chọn tai nghe gaming có dây dưới 100 USD: 3,5 mm hay USB, độ thoải mái, mic, 7.1/DTS và độ bền — so sánh Razer BlackShark V2 X và HyperX Cloud III.",

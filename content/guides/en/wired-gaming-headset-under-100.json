@@ -32,7 +32,7 @@
     },
     {
       "title": "Which one for which player?",
-      "content": "- **PC FPS on the tightest budget:** BlackShark V2 X — light and cheap; plug into your PC's jack or use the included mic/headphone splitter.\n- **PS5 or Xbox:** both plug into the controller. The V2 X is lighter and cheaper; the Cloud III adds a USB dongle for PS5 (Xbox still needs 3.5 mm).\n- **4–8 hours a day, for years:** Cloud III — aluminum frame, detachable mic, 2-year warranty.\n- **Gaming plus video calls on a PC:** Cloud III, for the USB dongle, mute LED and EQ on Windows.\n- **You carry your headset around:** the Cloud III is sturdier; the V2 X's frame was flagged as easy to bend.\n- **Hot room or sweaty sessions:** think twice about the Cloud III's leatherette pads.\n- **USB DAC plus DTS on PC for less than the Cloud III, or ear cups that swivel flat:** Logitech G432.\n- **Under $35:** our Cloud III review mentions the **HyperX Cloud Stinger 2 Core** (about $30, about 272 g, plastic frame, fixed mic, 3.5 mm only). Zero Reviews hasn't reviewed it separately.\n\nShopping for a mouse too? See [how to choose a gaming mouse](/guides/how-to-choose-a-gaming-mouse)."
+      "content": "- **PC FPS on the tightest budget:** BlackShark V2 X — light and cheap; plug into your PC's jack or use the included mic/headphone splitter.\n- **PS5 or Xbox:** both plug into the controller. The V2 X is lighter and cheaper; the Cloud III adds a USB dongle for PS5 (Xbox still needs 3.5 mm).\n- **4–8 hours a day, for years:** Cloud III — aluminum frame, detachable mic, 2-year warranty.\n- **Gaming plus video calls on a PC:** Cloud III, for the USB dongle, mute LED and EQ on Windows.\n- **You carry your headset around:** the Cloud III is sturdier; the V2 X's frame was flagged as easy to bend.\n- **Hot room or sweaty sessions:** think twice about the Cloud III's leatherette pads.\n- **USB DAC plus DTS on PC for less than the Cloud III, or ear cups that swivel flat:** Logitech G432.\n- **About $30–40, or you wear glasses:** the [HyperX Cloud Stinger 2 Core](/reviews/hyperx-cloud-stinger-2-core) ($39.99 list, about 272 g, light clamp, flip-to-mute mic, 3.5 mm only). The trade-offs: a flimsy plastic frame, weaker bass with the light clamp, and a mic Gadget Pilipinas found quiet.\n\nShopping for a mouse too? See [how to choose a gaming mouse](/guides/how-to-choose-a-gaming-mouse)."
     },
     {
       "title": "Common mistakes",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Sources for this guide",
-      "content": "Zero Reviews has **not used** these headsets in person. This guide summarizes our research reviews of the Razer BlackShark V2 X, HyperX Cloud III and Logitech G432 — based on Razer and HyperX spec pages, Amazon US listings, and the Tom's Hardware, TechRadar, SoundGuys, MobileSyrup, Tom's Guide and RTINGS reviews cited in each, checked December 2026. Comments on sound and mics are quoted from those sources, not our own measurements. Prices change often; warranty varies by region."
+      "content": "Zero Reviews has **not used** these headsets in person. This guide summarizes our research reviews of the Razer BlackShark V2 X, HyperX Cloud III, Logitech G432 and HyperX Cloud Stinger 2 Core — based on Razer and HyperX spec pages, Amazon US listings, and the Tom's Hardware, TechRadar, SoundGuys, MobileSyrup, Tom's Guide, Gadget Pilipinas and RTINGS reviews cited in each, checked December 2026. Comments on sound and mics are quoted from those sources, not our own measurements. Prices change often; warranty varies by region."
     }
   ],
   "faq": [
@@ -69,7 +69,12 @@
       "answer": "It's good enough for Discord, ranked games and video calls, but it won't replace a standalone mic. Reviewers rate the Cloud III and V2 X mics as good for gaming headsets; for streaming or podcasts, a desk mic sounds clearer."
     }
   ],
-  "relatedPosts": ["razer-blackshark-v2-x", "hyperx-cloud-iii", "logitech-g432"],
+  "relatedPosts": [
+    "razer-blackshark-v2-x",
+    "hyperx-cloud-iii",
+    "logitech-g432",
+    "hyperx-cloud-stinger-2-core"
+  ],
   "seo": {
     "metaTitle": "Wired Gaming Headset Under $100: How to Choose",
     "metaDescription": "Choosing a wired gaming headset under $100: 3.5 mm vs USB, comfort, mics, 7.1/DTS and durability — Razer BlackShark V2 X vs HyperX Cloud III compared.",

@@ -175,6 +175,11 @@
         "name": "Logitech G432",
         "slug": "logitech-g432",
         "note": "280 g with a USB DAC and DTS Headphone:X 2.0 in the box and 90° swiveling ear cups; plasticky, with warm leatherette."
+      },
+      {
+        "name": "HyperX Cloud Stinger 2 Core",
+        "slug": "hyperx-cloud-stinger-2-core",
+        "note": "About $10–20 cheaper ($39.99 list), light clamp for glasses wearers; plastic frame, 40 mm drivers and a quiet mic per one review."
       }
     ],
     "sources": [

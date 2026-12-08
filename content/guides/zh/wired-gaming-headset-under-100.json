@@ -32,7 +32,7 @@
     },
     {
       "title": "按玩家类型选择",
-      "content": "- **预算最紧的 PC FPS 玩家：** BlackShark V2 X——轻、便宜；插在电脑接口上，或使用附带的麦克风/耳机分线。\n- **PS5 或 Xbox：** 两者都插手柄使用。V2 X 更轻更便宜；Cloud III 多一个可用于 PS5 的 USB 接收器（Xbox 仍需 3.5 毫米）。\n- **每天 4–8 小时、用好几年：** Cloud III——铝框、可拆卸麦克风、2 年保修。\n- **在 PC 上边玩游戏边开会：** Cloud III，有 USB 接收器、静音指示灯和 Windows 上的 EQ。\n- **经常携带耳机：** Cloud III 更结实；V2 X 的框架被指容易弯。\n- **房间热或容易出汗：** 慎重考虑 Cloud III 的皮革耳垫。\n- **想以低于 Cloud III 的价格在 PC 上获得 USB DAC 和 DTS，或需要可转平的耳罩：** Logitech G432。\n- **35 美元以下：** 本站 Cloud III 评测提到 **HyperX Cloud Stinger 2 Core**（约 30 美元，约 272 克，塑料框架，固定麦克风，仅 3.5 毫米）。Zero Reviews 尚未单独评测这款。\n\n还在挑鼠标？请看 [如何选择游戏鼠标](/guides/how-to-choose-a-gaming-mouse)。"
+      "content": "- **预算最紧的 PC FPS 玩家：** BlackShark V2 X——轻、便宜；插在电脑接口上，或使用附带的麦克风/耳机分线。\n- **PS5 或 Xbox：** 两者都插手柄使用。V2 X 更轻更便宜；Cloud III 多一个可用于 PS5 的 USB 接收器（Xbox 仍需 3.5 毫米）。\n- **每天 4–8 小时、用好几年：** Cloud III——铝框、可拆卸麦克风、2 年保修。\n- **在 PC 上边玩游戏边开会：** Cloud III，有 USB 接收器、静音指示灯和 Windows 上的 EQ。\n- **经常携带耳机：** Cloud III 更结实；V2 X 的框架被指容易弯。\n- **房间热或容易出汗：** 慎重考虑 Cloud III 的皮革耳垫。\n- **想以低于 Cloud III 的价格在 PC 上获得 USB DAC 和 DTS，或需要可转平的耳罩：** Logitech G432。\n- **预算约 30–40 美元或戴眼镜：** [HyperX Cloud Stinger 2 Core](/reviews/hyperx-cloud-stinger-2-core)（标价 39.99 美元，约 272 克，夹持力轻，翻起静音麦克风，仅 3.5 毫米）。代价是塑料框架单薄、夹持松时低频偏弱，Gadget Pilipinas 还发现麦克风收音偏小。\n\n还在挑鼠标？请看 [如何选择游戏鼠标](/guides/how-to-choose-a-gaming-mouse)。"
     },
     {
       "title": "常见误区",
@@ -40,7 +40,7 @@
     },
     {
       "title": "本文信息来源",
-      "content": "Zero Reviews **尚未亲自使用**这些耳机。本文汇总了本站对 Razer BlackShark V2 X、HyperX Cloud III 和 Logitech G432 的研究型评测——基于雷蛇和 HyperX 的规格页、美国亚马逊商品页，以及各评测引用的 Tom's Hardware、TechRadar、SoundGuys、MobileSyrup、Tom's Guide 和 RTINGS 评测，更新于 2026 年 12 月。关于音质和麦克风的评价引自上述来源，并非我们的实测。价格经常变化；保修因地区而异。"
+      "content": "Zero Reviews **尚未亲自使用**这些耳机。本文汇总了本站对 Razer BlackShark V2 X、HyperX Cloud III、Logitech G432 和 HyperX Cloud Stinger 2 Core 的研究型评测——基于雷蛇和 HyperX 的规格页、美国亚马逊商品页，以及各评测引用的 Tom's Hardware、TechRadar、SoundGuys、MobileSyrup、Tom's Guide、Gadget Pilipinas 和 RTINGS 评测，更新于 2026 年 12 月。关于音质和麦克风的评价引自上述来源，并非我们的实测。价格经常变化；保修因地区而异。"
     }
   ],
   "faq": [
@@ -69,7 +69,12 @@
       "answer": "Discord、排位赛和视频通话够用，但替代不了独立麦克风。评测认为 Cloud III 和 V2 X 的麦克风在游戏耳机中表现不错；直播或播客用桌面麦克风会更清晰。"
     }
   ],
-  "relatedPosts": ["razer-blackshark-v2-x", "hyperx-cloud-iii", "logitech-g432"],
+  "relatedPosts": [
+    "razer-blackshark-v2-x",
+    "hyperx-cloud-iii",
+    "logitech-g432",
+    "hyperx-cloud-stinger-2-core"
+  ],
   "seo": {
     "metaTitle": "100 美元以下有线游戏耳机怎么选？",
     "metaDescription": "选购 100 美元以下有线游戏耳机：3.5 毫米还是 USB、舒适度、麦克风、7.1/DTS 和耐用性——对比 Razer BlackShark V2 X 和 HyperX Cloud III。",
