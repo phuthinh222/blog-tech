@@ -1,0 +1,174 @@
+{
+  "title": "Moondrop Space Travel 2：约 30 美元、可深度调 EQ 的降噪耳机",
+  "summary": "水月雨 Moondrop Space Travel 2（太空漫游 2）是一款约 25–30 美元的真无线耳机，具备前馈降噪、通透模式、13 毫米镀铍振膜单元、蓝牙 6.0，以及在这个价位少见的参数 EQ App。代价是 SoundGuys 实测开降噪续航仅约 4 小时 20 分钟、充电盒没有盖子、没有防水等级，且各来源对双设备连接说法不一。",
+  "description": "## 适合谁？\n\n- 喜欢用参数 EQ 或社区预设调音的人。\n- 想用约 25–30 美元买到降噪和通透模式的人。\n- 耳道小、喜欢浅入耳佩戴的人。\n\n## 为什么值得考虑？\n\n- Moondrop Link App 提供参数 EQ、一键目标 EQ 和预设分享。\n- 前馈降噪、通透模式、蓝牙 6.0、55 毫秒游戏模式（水月雨）。\n- 13 毫米镀铍振膜动圈单元。",
+  "specs": [
+    { "label": "类型", "value": "真无线入耳式，带柄，浅入耳；型号 MD-TWS-046（水月雨）" },
+    {
+      "label": "单元",
+      "value": "13 毫米动圈，复合振膜加镀铍球顶，CCAW 音圈，N52 磁铁（水月雨）"
+    },
+    {
+      "label": "降噪",
+      "value": "宽频前馈降噪（非混合/反馈式）；通透模式和普通模式（水月雨）。未公布分贝数"
+    },
+    { "label": "麦克风", "value": "内置 NPU 运行 AI ENC 通话降噪（水月雨）" },
+    {
+      "label": "连接",
+      "value": "蓝牙 6.0，A2DP/AVRCP/HFP/HSP，10 米范围；SBC 和 AAC（水月雨）。双设备连接：水月雨标注支持，SoundGuys 称不支持——各来源说法不一"
+    },
+    { "label": "延迟", "value": "据水月雨，游戏模式 55 毫秒，四击切换" },
+    {
+      "label": "续航",
+      "value": "单耳 35 mAh，充电盒 380 mAh。AAC 下耳机约 7 小时、配合充电盒约 24 小时——水月雨未说明是否开降噪。SoundGuys 实测开降噪 4 小时 20 分钟"
+    },
+    { "label": "充电", "value": "有线 5V–1A；水月雨未标注无线充电" },
+    {
+      "label": "App",
+      "value": "Moondrop Link：参数 EQ（滤波器类型、频率、增益、Q 值）、一键目标 EQ、社区预设分享、自定义触控、降噪开关"
+    },
+    {
+      "label": "防水",
+      "value": "水月雨未公布；SoundGuys 称没有 IP 等级（亚马逊商品页写“Water Resistant”——各来源说法不一）"
+    },
+    {
+      "label": "充电盒",
+      "value": "透明塑料充电盒，没有盖子（SoundGuys）；充电口在底部，充电时需侧放"
+    },
+    { "label": "包装内容", "value": "耳机、充电线、S/M/L 耳塞、说明书及售后/指导卡（水月雨）" },
+    { "label": "颜色", "value": "白橙配色（本文链接）和黑绿配色" },
+    { "label": "保修", "value": "据亚马逊商品页为 1 年厂商保修；因地区和卖家而异" },
+    {
+      "label": "参考价格",
+      "value": "约 25–30 美元：首发价 29.99 美元（Notebookcheck、SoundGuys），Linsoul 标价 25.49 美元（2026 年 12 月）；请点击按钮查看亚马逊价格"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Moondrop Space Travel 2 是什么耳机？",
+      "content": "水月雨（Moondrop）是在发烧友圈子里以有线入耳式耳机（IEM）闻名的中国品牌。Space Travel 2（太空漫游 2，型号 MD-TWS-046）是 2025 年年中发布的平价真无线耳机，接替初代 Space Travel。它的特别之处在于把发烧友式的调音工具带到了约 **25–30 美元**：App 有**参数 EQ**、一键目标 EQ 和社区预设库。\n\n据水月雨介绍，它具备**宽频前馈降噪**、通透模式、**13 毫米镀铍单元**、蓝牙 6.0 和 55 毫秒游戏模式。本文链接是美国亚马逊上的**白橙**版本（ASIN B0FGDFR8CM），由水月雨亚马逊店铺销售；另有黑绿版本。\n\n本文取代了本站之前的 SoundPEATS T3 Pro 评测，因为 T3 Pro 在美国亚马逊没有商品页。"
+    },
+    {
+      "title": "前馈降噪：够用，但别期待太高",
+      "content": "大多数降噪耳机采用**混合**方案（外部和耳内麦克风）。水月雨选择**纯前馈**（只用外部麦克风），称这种方案更难调校，但不会影响播放音质。品牌没有公布分贝数。\n\n独立评测的结论：\n\n- **SoundGuys** 给降噪打 7.1/10（低于平均），感知响度平均降低约 71%，并指出降噪会**放大风噪**。评测者认为很多有线 IEM 隔音更好。\n- **AudioReviews** 认为降噪尚可：对稳定噪音有效，但对过往车辆等变化的噪音帮助不大；用手持吸尘器测试时，与初代没有区别。\n\n简单来说，它能应付风扇、空调和稳定的路噪，但降噪不是购买它的主要理由。"
+    },
+    {
+      "title": "音质和 EQ App：真正的购买理由",
+      "content": "水月雨标称 **13 毫米**动圈单元采用复合振膜、镀铍球顶、CCAW 音圈和 N52 磁铁，按其 VDSF 5128 目标曲线调音，全链路失真低于 0.05%。\n\n评测对默认音色看法不一：**SoundGuys** 认为声音偏压缩，**AudioReviews** 则形容其连贯、耐听。两者都认可的是 **EQ 工具**。**Moondrop Link** App 提供：\n\n- **参数 EQ**：滤波器类型、频率、增益和 Q 值。\n- **一键 EQ**：基于内置目标曲线。\n- **社区预设**：下载其他用户的配置或分享自己的。\n\nSoundGuys 的结论是：如果你会调 EQ，光是这些工具就值回票价；如果想开箱即好听，建议选上一代。AudioReviews 提到 App 仍有 bug，最高增益档时声音可能发毛。\n\n编码只有 **SBC 和 AAC**——不支持 LDAC。"
+    },
+    {
+      "title": "续航、充电盒和防水",
+      "content": "水月雨标注单耳 35 mAh、充电盒 380 mAh，AAC 下单次约 **7 小时**、总计约 **24 小时**——但**没有说明是否开降噪**。\n\n- **SoundGuys** 实测**开降噪 4 小时 20 分钟**，续航打 4/10，估计配合充电盒总计约 12 小时。\n- **AudioReviews** 记录连续播放约 7 小时，未说明是否开降噪。\n\n如果整天开着降噪，请按约 4 小时来规划。\n\n**充电盒**是太空舱风格的透明外壳，但 SoundGuys 指出它**没有盖子**，充电口在底部，需要侧放充电。放在口袋里容易进灰。\n\n**防水：**水月雨没有公布等级，SoundGuys 称**没有 IP 等级**，尽管亚马逊商品页写着“Water Resistant”。运动或下雨时请当作不防水。"
+    },
+    {
+      "title": "连接、游戏模式以及各来源不一致的地方",
+      "content": "耳机采用**蓝牙 6.0**，据水月雨有 **55 毫秒游戏模式**（四击切换）。SoundGuys 发现看视频时延迟很明显，开游戏模式后好一些但仍能察觉——55 毫秒是厂商数据，不是测量值。\n\n**双设备连接**是各来源说法不一的地方：\n\n- 水月雨和 Linsoul 页面标注可同时连接两台设备，并通过 App 切换。\n- AudioReviews 的参数表列出两台设备。\n- SoundGuys（2025 年 8 月）称**不支持**多点连接。\n\n可能是固件更新后新增或改变了，但我们无法核实。如果多点连接对你很重要，请在收货后、退货期内在 App 中确认。\n\n耳机从盒中取出会**自动回连**，也可以**单耳使用**。触控可自定义，通话由 AI ENC 降噪；SoundGuys 给麦克风打 7.7/10，短板是风噪。\n\n**别搞混名称：**初代 Space Travel 和更贵的 **Space Travel 2 Ultra**（平板单元）是不同型号。"
+    },
+    {
+      "title": "与 Redmi Buds 8 Lite 和 Beats Studio Buds+ 对比",
+      "content": "- **[Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite)**：同为平价；小米标称最高 42 dB 混合降噪、双设备连接、IP54 和 8/36 小时续航（关降噪），但暂无独立评测。Space Travel 2 的 EQ 深得多，并有 SoundGuys 和 AudioReviews 的评测；Buds 8 Lite 有防水，纸面续航也更好。\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)**（标价 169.99 美元）：SoundGuys 给的降噪评分更高（8.0/10），开降噪续航更好（SoundGuys 测试 8 小时 22 分钟），有查找功能和 IPX4，但 App 没有 EQ。\n\nSpace Travel 2 适合预算最少、喜欢自己调音的人；不适合需要强降噪或长续航的人。"
+    },
+    {
+      "title": "谁适合买，谁不适合？",
+      "content": "**适合你，如果你：**\n\n- 喜欢用参数 EQ 或社区预设调音。\n- 想用约 25–30 美元买到降噪和通透模式。\n- 耳道小、喜欢浅入耳佩戴。\n- 用 iPhone（AAC）或安卓，主要在家或办公室听。\n\n**不适合你，如果你：**\n\n- 坐飞机或乘嘈杂地铁需要强降噪。\n- 整天开降噪，需要长续航。\n- 运动时需要防水。\n- 必须要多点连接——各来源说法不一。\n- 想开箱即好听、不想调音。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **尚未亲自使用** Moondrop Space Travel 2。本文汇总并分析了以下来源：\n\n- 水月雨官网（moondroplab.com）Space Travel 2 产品页：参数、续航、编码、包装内容和 App 功能。\n- Linsoul（国际零售商）产品页：功能介绍和价格。\n- 美国亚马逊白色版本商品页（ASIN B0FGDFR8CM）：型号、颜色和保修。\n- SoundGuys 评测（2025 年 8 月）：续航测量、降噪和麦克风评分、关于充电盒、多点连接和防水的说明。\n- AudioReviews 评测（2025 年 8 月，样机由卖家提供）和 Notebookcheck 发布新闻（2025 年 7 月）。\n\n信息更新于 2026 年 12 月。关于音质、降噪和麦克风的评价引用自上述来源，并非我们的实测。文中图片为水月雨官方产品图。"
+    },
+    {
+      "title": "Moondrop Space Travel 2 值得买吗？",
+      "content": "约 25–30 美元的 Moondrop Space Travel 2 值得买，主要是因为**参数 EQ App**——这在同价位很少见——再加上降噪、通透模式、蓝牙 6.0 和 13 毫米单元。如果你喜欢调音，它非常超值。\n\n另一方面，开降噪续航较短（SoundGuys 测试 4 小时 20 分钟），降噪只是尚可，充电盒没有盖子，没有防水，多点连接信息也不一致。7.6/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n想要纸面上的防水和多点连接，可以看 Redmi Buds 8 Lite；想要经过验证的更好降噪和续航，可以看 Beats Studio Buds+。"
+    }
+  ],
+  "pros": [
+    "约 25–30 美元就有降噪、通透模式和蓝牙 6.0。",
+    "Moondrop Link App 提供完整参数 EQ（频率、增益、Q）、一键 EQ 和社区预设——SoundGuys 认为光 EQ 工具就值回票价。",
+    "13 毫米镀铍单元；水月雨标称全链路失真低于 0.05%。",
+    "据水月雨，游戏模式 55 毫秒，四击切换。",
+    "浅入耳适合小耳道；支持单耳使用，取出即自动回连。",
+    "支持 AAC，适合 iPhone；SoundGuys 给麦克风打 7.7/10。"
+  ],
+  "cons": [
+    "开降噪续航短：SoundGuys 实测 4 小时 20 分钟，远低于水月雨标注的 7 小时（未说明是否开降噪）。",
+    "降噪只是尚可：SoundGuys 打 7.1/10；AudioReviews 认为对稳定噪音有效，对过往车辆较弱；降噪会放大风噪。",
+    "充电盒没有盖子，充电口在底部——放口袋里容易进灰（SoundGuys）。",
+    "据 SoundGuys，没有防水等级。",
+    "双设备连接说法不一：水月雨和 AudioReviews 标注支持，SoundGuys 称不支持。",
+    "SoundGuys 认为默认声音偏压缩；AudioReviews 提到 Moondrop Link App 仍有 bug，最高增益时声音可能发毛。"
+  ],
+  "buying_advice": "适合喜欢调 EQ 的人的平价降噪耳机",
+  "faq": [
+    {
+      "question": "Moondrop Space Travel 2 有主动降噪吗？",
+      "answer": "有。水月雨采用宽频前馈降噪，并有通透模式。SoundGuys 给降噪打 7.1/10，感知响度约降低 71%；AudioReviews 认为对稳定噪音有效，但对过往车辆较弱。"
+    },
+    {
+      "question": "Moondrop Space Travel 2 续航多久？",
+      "answer": "水月雨标注 AAC 下单次约 7 小时、配合充电盒约 24 小时，未说明是否开降噪。SoundGuys 实测开降噪 4 小时 20 分钟。"
+    },
+    {
+      "question": "Moondrop Space Travel 2 支持多点连接吗？",
+      "answer": "各来源说法不一：水月雨页面和 AudioReviews 标注支持双设备连接，SoundGuys（2025 年 8 月）称不支持。如果需要，请在收货后、退货期内在 App 中确认。"
+    },
+    {
+      "question": "Moondrop Space Travel 2 防水吗？",
+      "answer": "水月雨没有公布等级，SoundGuys 称没有 IP 等级，尽管亚马逊商品页写着“Water Resistant”。请当作不防水。"
+    },
+    {
+      "question": "Moondrop Link App 能调什么？",
+      "answer": "参数 EQ（滤波器类型、频率、增益、Q）、一键目标 EQ、下载或分享社区预设、触控设置，以及降噪/通透开关。"
+    },
+    {
+      "question": "Moondrop Space Travel 2 和 Redmi Buds 8 Lite 选哪个？",
+      "answer": "喜欢用参数 EQ 调音、想要有独立评测的产品，选 Space Travel 2。需要 IP54、双设备连接和小米标称的更长续航，选 Redmi Buds 8 Lite。"
+    }
+  ],
+  "seo_title": "Moondrop Space Travel 2 评测：平价降噪耳机值得买吗？",
+  "seo_description": "Moondrop Space Travel 2：前馈降噪、13 毫米单元、蓝牙 6.0、参数 EQ App，约 25–30 美元。续航、优缺点及与 Redmi Buds 8 Lite 对比。",
+  "verdict_summary": "约 25–30 美元，具备降噪、通透模式、蓝牙 6.0、13 毫米单元和同价位少见的参数 EQ App——喜欢调音的人会觉得非常超值，但开降噪续航短、降噪尚可、充电盒没有盖子且不防水。",
+  "extras": {
+    "productName": "Moondrop Space Travel 2 Noise-Canceling Wireless Earphones",
+    "regionalNote": "以 Moondrop Space Travel 2（太空漫游 2，型号 MD-TWS-046）销售，有白橙和黑绿两种配色。初代 Space Travel 和 Space Travel 2 Ultra（平板单元）是不同型号。",
+    "bestFor": ["喜欢调 EQ 的人", "极低预算下的降噪和通透模式", "小耳道和浅入耳佩戴"],
+    "notFor": ["需要强降噪的人", "整天开降噪又要长续航", "运动或雨天（无 IP 等级）"],
+    "alternatives": [
+      {
+        "name": "Redmi Buds 8 Lite",
+        "slug": "redmi-buds-8-lite",
+        "note": "平价降噪，小米标称 IP54 和双设备连接；暂无独立评测。"
+      },
+      {
+        "name": "Beats Studio Buds+",
+        "slug": "beats-studio-buds-plus",
+        "note": "标价 169.99 美元；降噪和续航评分更好，有查找功能和 IPX4，但没有 EQ。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "水月雨 — Space Travel 2 产品页",
+        "url": "https://moondroplab.com/en/products/space-travel-2"
+      },
+      {
+        "label": "Linsoul — Moondrop Space Travel 2",
+        "url": "https://www.linsoul.com/products/moondrop-space-travel-2"
+      },
+      {
+        "label": "美国亚马逊 — Moondrop Space Travel 2 白色（B0FGDFR8CM）",
+        "url": "https://www.amazon.com/dp/B0FGDFR8CM"
+      },
+      {
+        "label": "SoundGuys — Moondrop Space Travel 2 评测",
+        "url": "https://www.soundguys.com/moondrop-space-travel-2-review-a-fomo-update-to-good-earbuds-142735/"
+      },
+      {
+        "label": "AudioReviews — Moondrop Space Travel 2 评测",
+        "url": "https://www.audioreviews.org/moondrop-space-travel-2-tws-review-back-on-the-moon/"
+      },
+      {
+        "label": "Notebookcheck — Space Travel 2 发布新闻",
+        "url": "https://www.notebookcheck.net/Moondrop-Space-Travel-2-launch-with-beryllium-drivers-ANC-and-Bluetooth-6-0-for-29.1049862.0.html"
+      }
+    ]
+  }
+}

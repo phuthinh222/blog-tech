@@ -1,0 +1,191 @@
+{
+  "title": "Moondrop Space Travel 2: Noise-Cancelling Earbuds for About $30 With Deep EQ Control",
+  "summary": "The Moondrop Space Travel 2 are true wireless earbuds for about $25–30 with feedforward ANC, a transparency mode, a 13 mm beryllium-plated driver, Bluetooth 6.0 and a parametric EQ app that's rare at this price. The catch: SoundGuys measured only about 4 hours 20 minutes with ANC on, the case has no lid, there's no water-resistance rating, and sources disagree on dual-device connection.",
+  "description": "## Who is it for?\n\n- Listeners who like to tune their sound with a parametric EQ or community presets.\n- Anyone who wants ANC and transparency for about $25–30.\n- People with small ears who prefer a shallow fit.\n\n## Why consider it?\n\n- Moondrop Link app with parametric EQ, one-tap target EQ and preset sharing.\n- Feedforward ANC, transparency mode, Bluetooth 6.0, 55 ms game mode (Moondrop).\n- 13 mm beryllium-plated dynamic driver.",
+  "specs": [
+    {
+      "label": "Type",
+      "value": "True wireless, in-ear with stems, shallow fit; model MD-TWS-046 (Moondrop)"
+    },
+    {
+      "label": "Driver",
+      "value": "13 mm dynamic, composite diaphragm with beryllium-plated dome, CCAW voice coil, N52 magnet (Moondrop)"
+    },
+    {
+      "label": "Noise control",
+      "value": "Wide-band feedforward ANC (not hybrid/feedback); transparency and normal modes (Moondrop). No dB figure published"
+    },
+    { "label": "Microphones", "value": "AI ENC call noise reduction on a built-in NPU (Moondrop)" },
+    {
+      "label": "Connectivity",
+      "value": "Bluetooth 6.0, A2DP/AVRCP/HFP/HSP, 10 m range; SBC and AAC (Moondrop). Dual-device: Moondrop lists it, SoundGuys says no — sources disagree"
+    },
+    { "label": "Latency", "value": "55 ms game mode per Moondrop, toggled with four taps" },
+    {
+      "label": "Battery",
+      "value": "35 mAh per earbud, 380 mAh case. About 7 h (earbuds) and 24 h (with case) on AAC — Moondrop doesn't say whether ANC is on. SoundGuys measured 4 h 20 min with ANC on"
+    },
+    { "label": "Charging", "value": "Wired, 5V–1A; Moondrop doesn't list wireless charging" },
+    {
+      "label": "App",
+      "value": "Moondrop Link: parametric EQ (filter type, frequency, gain, Q), one-tap target EQ, community preset sharing, custom touch controls, ANC toggles"
+    },
+    {
+      "label": "Water resistance",
+      "value": "Not published by Moondrop; SoundGuys says there's no IP rating (the Amazon listing says \"Water Resistant\" — sources disagree)"
+    },
+    {
+      "label": "Case",
+      "value": "Clear plastic case with no lid (SoundGuys); charging port on the bottom, so it charges lying on its side"
+    },
+    {
+      "label": "In the box",
+      "value": "Earbuds, charging cable, S/M/L ear tips, manual and service/guide cards (Moondrop)"
+    },
+    { "label": "Colors", "value": "White/orange (the link on this page) and black/green" },
+    {
+      "label": "Warranty",
+      "value": "1-year manufacturer warranty per the Amazon listing; varies by region and seller"
+    },
+    {
+      "label": "Reference price",
+      "value": "About $25–30: $29.99 at launch (Notebookcheck, SoundGuys), $25.49 at Linsoul (December 2026); check Amazon via the button"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What are the Moondrop Space Travel 2?",
+      "content": "Moondrop is a Chinese audio brand known among audiophiles for its wired in-ear monitors (IEMs). The Space Travel 2 (model MD-TWS-046) are budget true wireless earbuds launched in mid-2025 to replace the original Space Travel. What sets them apart is how much audiophile-style tuning Moondrop brings down to about **$25–30**: the app has a **parametric EQ**, one-tap target EQ and a community preset library.\n\nAccording to Moondrop, they offer **wide-band feedforward ANC**, a transparency mode, a **13 mm beryllium-plated driver**, Bluetooth 6.0 and a 55 ms game mode. The link on this page is the **white/orange** version on Amazon US (ASIN B0FGDFR8CM), sold by Moondrop's Amazon store; there's also a black/green version.\n\nThis review replaces our earlier SoundPEATS T3 Pro review, since the T3 Pro has no Amazon US listing."
+    },
+    {
+      "title": "Feedforward ANC: useful, but keep expectations modest",
+      "content": "Most ANC earbuds use a **hybrid** design (outer and inner microphones). Moondrop chose **pure feedforward** (outer mics only), which it says is harder to tune but doesn't affect playback quality. It doesn't publish a dB figure.\n\nWhat independent reviewers found:\n\n- **SoundGuys** scored the ANC 7.1/10 (below average), with an average 71% reduction in perceived loudness, and noted that ANC **amplifies wind noise**. The reviewer said many wired IEMs isolate better.\n- **AudioReviews** called the ANC decent: good with steady noise but of little help with changing noise like passing cars, and no different from the original model in a handheld-vacuum test.\n\nIn short, the ANC handles fans, air conditioning and steady road noise, but it isn't the main reason to buy these earbuds."
+    },
+    {
+      "title": "Sound and the EQ app: the real reason to buy",
+      "content": "Moondrop lists a **13 mm** dynamic driver with a composite diaphragm, beryllium-plated dome, CCAW voice coil and N52 magnet, tuned to its VDSF 5128 target, with full-chain distortion under 0.05%.\n\nReviewers disagree on the default sound: **SoundGuys** called it compressed, while **AudioReviews** described it as cohesive and easy to listen to. What they agree on is the **EQ tooling**. The **Moondrop Link** app offers:\n\n- **Parametric EQ**: filter type, frequency, gain and Q.\n- **One-tap EQ** based on built-in target responses.\n- **Community presets**: download other users' profiles or share your own.\n\nSoundGuys concluded that if you know how to EQ, the tools alone make the Space Travel 2 worth it; if you want great sound out of the box, it suggests the previous model instead. AudioReviews noted the app is still buggy and the sound can get scratchy at the highest gain setting.\n\nCodecs are **SBC and AAC** only — no LDAC."
+    },
+    {
+      "title": "Battery, case and water resistance",
+      "content": "Moondrop lists 35 mAh per earbud and a 380 mAh case, for about **7 hours** per charge and **24 hours** total on AAC — but it **doesn't say whether ANC is on**.\n\n- **SoundGuys** measured **4 hours 20 minutes with ANC on** and scored battery 4/10, estimating about 12 hours total with the case.\n- **AudioReviews** reported about 7 hours of continuous play, without saying whether ANC was on.\n\nIf you run ANC all day, plan around roughly 4 hours.\n\nThe **case** is a clear, spaceship-style shell, but SoundGuys notes it has **no lid**, and the charging port is on the bottom, so the case charges lying on its side. In a pocket, that means dust can get in.\n\n**Water resistance:** Moondrop doesn't publish a rating, and SoundGuys says there's **no IP rating**, even though the Amazon listing says \"Water Resistant\". Treat them as not water resistant for workouts or rain."
+    },
+    {
+      "title": "Connectivity, game mode and what sources disagree on",
+      "content": "The earbuds use **Bluetooth 6.0** and a **55 ms game mode** per Moondrop (four taps to toggle). SoundGuys found the delay very noticeable with video; game mode helps but is still noticeable — 55 ms is the manufacturer's figure, not a measurement.\n\n**Dual-device connection** is where sources disagree:\n\n- Moondrop's and Linsoul's pages list connecting to two devices at once, switched via the app.\n- AudioReviews' spec table lists two devices.\n- SoundGuys (August 2025) says there's **no** multipoint.\n\nIt may have been added or changed by firmware, but we couldn't verify it. If multipoint matters to you, check it in the app after delivery, within the return window.\n\nThe earbuds also **auto-reconnect** when taken out of the case and work **in mono** with one bud. Touch controls are customizable, and AI ENC handles call noise; SoundGuys rated the mics 7.7/10, with wind as the weak spot.\n\n**Don't mix up the names:** the original Space Travel and the pricier **Space Travel 2 Ultra** (planar driver) are different models."
+    },
+    {
+      "title": "Compared with the Redmi Buds 8 Lite and Beats Studio Buds+",
+      "content": "- **[Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite)**: also budget-priced; Xiaomi lists hybrid ANC up to 42 dB, dual-device connection, IP54 and 8/36-hour battery (ANC off), but there are no independent reviews yet. The Space Travel 2 has far deeper EQ and has been reviewed by SoundGuys and AudioReviews; the Buds 8 Lite have water resistance and better battery figures on paper.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** ($169.99 list): ANC rated higher by SoundGuys (8.0/10), better ANC-on battery (8 h 22 min in SoundGuys' test), Find My and IPX4, but no EQ in the app.\n\nThe Space Travel 2 suit people who like to tune their own sound on the smallest budget; they don't suit anyone who needs strong ANC or long battery life."
+    },
+    {
+      "title": "Who should buy them — and who shouldn't",
+      "content": "**Buy them if you:**\n\n- Like tuning your sound with a parametric EQ or community presets.\n- Want ANC and transparency for about $25–30.\n- Have small ears and prefer a shallow fit.\n- Use an iPhone (AAC) or Android and listen mostly at home or in the office.\n\n**Skip them if you:**\n\n- Need strong ANC for flights or loud trains.\n- Run ANC all day and need long battery life.\n- Need water resistance for workouts.\n- Need guaranteed multipoint — sources disagree.\n- Want great sound out of the box without tuning."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews has **not used** the Moondrop Space Travel 2 in person. This review is a research roundup based on:\n\n- Moondrop's Space Travel 2 product page (moondroplab.com): specs, battery, codecs, box contents and app features.\n- Linsoul's product page (international retailer): feature descriptions and price.\n- The Amazon US listing for the white version (ASIN B0FGDFR8CM): model, color and warranty.\n- SoundGuys' review (August 2025): battery measurement, ANC and mic scores, notes on the case, multipoint and water resistance.\n- AudioReviews' review (August 2025, sample provided by the seller) and Notebookcheck's launch news (July 2025).\n\nChecked December 2026. Comments on sound, ANC and mics are quoted from those sources, not our own measurements. Images are official Moondrop product photos."
+    },
+    {
+      "title": "Should you buy the Moondrop Space Travel 2?",
+      "content": "For about $25–30, the Moondrop Space Travel 2 are worth buying mainly for the **parametric EQ app** — rare at this price — plus ANC, transparency, Bluetooth 6.0 and a 13 mm driver. If you enjoy tuning your sound, they're excellent value.\n\nOn the other hand, ANC-on battery life is short (4 h 20 min in SoundGuys' test), the ANC is only decent, the case has no lid, there's no water resistance and multipoint information is inconsistent. The 7.6/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nFor water resistance and multipoint on paper, look at the Redmi Buds 8 Lite; for better verified ANC and battery life, look at the Beats Studio Buds+."
+    }
+  ],
+  "pros": [
+    "About $25–30 with ANC, transparency mode and Bluetooth 6.0.",
+    "Moondrop Link app with a full parametric EQ (frequency, gain, Q), one-tap EQ and community presets — SoundGuys says the EQ tools alone make them worth it.",
+    "13 mm beryllium-plated driver; Moondrop claims full-chain distortion under 0.05%.",
+    "55 ms game mode per Moondrop, toggled with four taps.",
+    "Shallow fit suits small ears; mono use and auto-reconnect when taken out of the case.",
+    "AAC for iPhone; SoundGuys rated the mics 7.7/10."
+  ],
+  "cons": [
+    "Short battery with ANC on: SoundGuys measured 4 h 20 min, well below the 7 hours Moondrop lists (without saying whether ANC is on).",
+    "ANC is only decent: 7.1/10 from SoundGuys; AudioReviews found it good with steady noise but weak with passing cars; ANC amplifies wind.",
+    "The case has no lid and charges from the bottom — easy to collect dust in a pocket (SoundGuys).",
+    "No water-resistance rating, per SoundGuys.",
+    "Sources disagree on dual-device connection: Moondrop and AudioReviews list it, SoundGuys says no.",
+    "SoundGuys found the default sound compressed; AudioReviews notes the Moondrop Link app is still buggy and sound can get scratchy at maximum gain."
+  ],
+  "buying_advice": "Budget ANC earbuds for people who like to EQ",
+  "faq": [
+    {
+      "question": "Do the Moondrop Space Travel 2 have active noise cancellation?",
+      "answer": "Yes. Moondrop uses wide-band feedforward ANC plus a transparency mode. SoundGuys scored the ANC 7.1/10 with about a 71% reduction in perceived loudness; AudioReviews found it effective on steady noise but weak with passing cars."
+    },
+    {
+      "question": "How long does the Moondrop Space Travel 2 battery last?",
+      "answer": "Moondrop lists about 7 hours per charge and 24 hours with the case on AAC, without saying whether ANC is on. SoundGuys measured 4 hours 20 minutes with ANC on."
+    },
+    {
+      "question": "Do the Moondrop Space Travel 2 support multipoint?",
+      "answer": "Sources disagree: Moondrop's page and AudioReviews list dual-device connection, while SoundGuys (August 2025) says there's none. If you need it, check in the app after delivery, within the return window."
+    },
+    {
+      "question": "Are the Moondrop Space Travel 2 water resistant?",
+      "answer": "Moondrop doesn't publish a rating and SoundGuys says there's no IP rating, even though the Amazon listing says \"Water Resistant\". Treat them as not water resistant."
+    },
+    {
+      "question": "What can you adjust in the Moondrop Link app?",
+      "answer": "A parametric EQ (filter type, frequency, gain, Q), one-tap target EQ, community presets to download or share, touch controls, and ANC/transparency toggles."
+    },
+    {
+      "question": "Moondrop Space Travel 2 or Redmi Buds 8 Lite?",
+      "answer": "Pick the Space Travel 2 if you like tuning with a parametric EQ and want a pair with independent reviews. Pick the Redmi Buds 8 Lite if you need IP54, dual-device connection and longer battery life on Xiaomi's specs."
+    }
+  ],
+  "seo_title": "Moondrop Space Travel 2 Review: Budget ANC Earbuds Worth It?",
+  "seo_description": "Moondrop Space Travel 2: feedforward ANC, 13 mm driver, Bluetooth 6.0, parametric EQ app, about $25–30. Battery, pros and cons, vs Redmi Buds 8 Lite.",
+  "verdict_summary": "About $25–30 earbuds with ANC, transparency, Bluetooth 6.0, a 13 mm driver and a parametric EQ app that's rare at this price — great value if you like to tune your sound, but ANC-on battery is short, the ANC is only decent, the case has no lid and there's no water resistance.",
+  "extras": {
+    "productName": "Moondrop Space Travel 2 Noise-Canceling Wireless Earphones",
+    "regionalNote": "Sold as the Moondrop Space Travel 2 (model MD-TWS-046) in white/orange and black/green. The original Space Travel and the Space Travel 2 Ultra (planar driver) are different models.",
+    "bestFor": [
+      "Listeners who like to EQ",
+      "ANC and transparency on a tiny budget",
+      "Small ears and shallow fit"
+    ],
+    "notFor": [
+      "Anyone who needs strong ANC",
+      "All-day ANC use with long battery life",
+      "Workouts or rain (no IP rating)"
+    ],
+    "alternatives": [
+      {
+        "name": "Redmi Buds 8 Lite",
+        "slug": "redmi-buds-8-lite",
+        "note": "Budget ANC with IP54 and dual-device connection on Xiaomi's specs; no independent reviews yet."
+      },
+      {
+        "name": "Beats Studio Buds+",
+        "slug": "beats-studio-buds-plus",
+        "note": "$169.99 list; better-rated ANC and battery, Find My and IPX4, but no EQ."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moondrop — Space Travel 2 product page",
+        "url": "https://moondroplab.com/en/products/space-travel-2"
+      },
+      {
+        "label": "Linsoul — Moondrop Space Travel 2",
+        "url": "https://www.linsoul.com/products/moondrop-space-travel-2"
+      },
+      {
+        "label": "Amazon US — Moondrop Space Travel 2, White (B0FGDFR8CM)",
+        "url": "https://www.amazon.com/dp/B0FGDFR8CM"
+      },
+      {
+        "label": "SoundGuys — Moondrop Space Travel 2 review",
+        "url": "https://www.soundguys.com/moondrop-space-travel-2-review-a-fomo-update-to-good-earbuds-142735/"
+      },
+      {
+        "label": "AudioReviews — Moondrop Space Travel 2 review",
+        "url": "https://www.audioreviews.org/moondrop-space-travel-2-tws-review-back-on-the-moon/"
+      },
+      {
+        "label": "Notebookcheck — Space Travel 2 launch",
+        "url": "https://www.notebookcheck.net/Moondrop-Space-Travel-2-launch-with-beryllium-drivers-ANC-and-Bluetooth-6-0-for-29.1049862.0.html"
+      }
+    ]
+  }
+}

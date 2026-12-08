@@ -1,0 +1,186 @@
+{
+  "slug": "moondrop-space-travel-2",
+  "title": "Moondrop Space Travel 2: Tai Nghe Chống Ồn Khoảng 30 USD Có EQ Chuyên Sâu",
+  "excerpt": "Moondrop Space Travel 2 là tai nghe true wireless giá khoảng 25–30 USD với chống ồn feedforward, chế độ xuyên âm, driver 13 mm phủ beryllium, Bluetooth 6.0 và app EQ tham số (PEQ) hiếm thấy ở tầm giá này. Đổi lại, SoundGuys đo pin chỉ khoảng 4 giờ 20 phút khi bật ANC, hộp sạc không có nắp, không có chuẩn chống nước, và các nguồn ghi khác nhau về kết nối 2 thiết bị.",
+  "category": "audio-video",
+  "author": "Zero Reviews",
+  "publishedAt": "2026-12-08",
+  "reviewMethod": "compiled",
+  "coverImage": "/images/products/moondrop-space-travel-2/cover.jpg",
+  "images": [
+    "/images/products/moondrop-space-travel-2/poster-space-travel-2.jpg",
+    "/images/products/moondrop-space-travel-2/driver-13mm-beryllium.jpg",
+    "/images/products/moondrop-space-travel-2/anc-feedforward.jpg",
+    "/images/products/moondrop-space-travel-2/app-peq-dsp.jpg",
+    "/images/products/moondrop-space-travel-2/ket-noi-2-thiet-bi.jpg",
+    "/images/products/moondrop-space-travel-2/thong-so-chinh-hang.jpg"
+  ],
+  "rating": {
+    "overall": 7.6,
+    "design": 7.3,
+    "performance": 7.6,
+    "battery": 6.8,
+    "value": 8.8
+  },
+  "specs": [
+    {
+      "label": "Kiểu tai nghe",
+      "value": "True wireless in-ear, có thân, dáng nông (shallow fit); model MD-TWS-046 (Moondrop)"
+    },
+    {
+      "label": "Củ loa",
+      "value": "Driver động 13 mm, màng composite với vòm phủ beryllium, cuộn dây CCAW, nam châm N52 (Moondrop)"
+    },
+    {
+      "label": "Chống ồn",
+      "value": "ANC feedforward dải rộng (không dùng hybrid/feedback); chế độ xuyên âm và chế độ thường (Moondrop). Moondrop không công bố số dB"
+    },
+    { "label": "Micro", "value": "Giảm ồn cuộc gọi AI ENC chạy trên nhân NPU tích hợp (Moondrop)" },
+    {
+      "label": "Kết nối",
+      "value": "Bluetooth 6.0, A2DP/AVRCP/HFP/HSP, tầm 10 m; codec SBC và AAC (Moondrop). Kết nối 2 thiết bị: Moondrop có ghi, SoundGuys nói không có — các nguồn ghi khác nhau"
+    },
+    { "label": "Độ trễ", "value": "Chế độ game 55 ms theo Moondrop, bật bằng 4 lần chạm" },
+    {
+      "label": "Pin",
+      "value": "Tai nghe 35 mAh, hộp 380 mAh. Khoảng 7 giờ (tai nghe) và 24 giờ (tổng với hộp) khi dùng AAC — Moondrop không ghi bật hay tắt ANC. SoundGuys đo 4 giờ 20 phút khi bật ANC"
+    },
+    { "label": "Sạc", "value": "Sạc có dây 5V–1A; Moondrop không ghi có sạc không dây" },
+    {
+      "label": "App",
+      "value": "Moondrop Link: EQ tham số (loại bộ lọc, tần số, gain, Q), EQ một chạm theo đường đích, cộng đồng chia sẻ preset, đổi thao tác chạm, bật/tắt ANC"
+    },
+    {
+      "label": "Chống nước",
+      "value": "Moondrop không công bố; SoundGuys ghi không có chuẩn IP (listing Amazon ghi \"Water Resistant\" — các nguồn ghi khác nhau)"
+    },
+    {
+      "label": "Hộp sạc",
+      "value": "Hộp nhựa trong suốt không có nắp đậy (SoundGuys); cổng sạc ở đáy nên phải đặt nằm ngang khi sạc"
+    },
+    {
+      "label": "Trong hộp",
+      "value": "Tai nghe, cáp sạc, nút tai S/M/L, sách hướng dẫn, các thẻ bảo hành/hướng dẫn (Moondrop)"
+    },
+    { "label": "Màu", "value": "Trắng–cam (link trong bài) và Đen–xanh lá" },
+    {
+      "label": "Bảo hành",
+      "value": "1 năm từ nhà sản xuất theo listing Amazon; tùy khu vực và nơi bán"
+    },
+    {
+      "label": "Giá tham khảo",
+      "value": "Khoảng 25–30 USD: giá ra mắt 29,99 USD (Notebookcheck, SoundGuys), Linsoul niêm yết 25,49 USD (12/2026); xem giá Amazon khi bấm nút"
+    }
+  ],
+  "pros": [
+    "Giá khoảng 25–30 USD mà vẫn có ANC, chế độ xuyên âm và Bluetooth 6.0.",
+    "App Moondrop Link có EQ tham số đầy đủ (tần số, gain, Q), EQ một chạm và kho preset cộng đồng — SoundGuys cho rằng riêng công cụ EQ đã đáng tiền.",
+    "Driver 13 mm vòm phủ beryllium; Moondrop công bố méo tiếng toàn chuỗi dưới 0,05%.",
+    "Chế độ game 55 ms theo hãng, bật nhanh bằng 4 lần chạm.",
+    "Dáng nông (shallow fit) hợp tai nhỏ; dùng được một bên tai, tự kết nối lại khi lấy ra khỏi hộp.",
+    "Có codec AAC cho iPhone; SoundGuys đánh giá mic ở mức khá (7,7/10)."
+  ],
+  "cons": [
+    "Pin ngắn khi bật ANC: SoundGuys đo 4 giờ 20 phút, thấp hơn nhiều so với con số 7 giờ hãng ghi (không nói rõ bật ANC hay không).",
+    "ANC chỉ ở mức khá: SoundGuys chấm 7,1/10, AudioReviews thấy giảm tốt tiếng ồn đều nhưng yếu với tiếng xe chạy qua; ANC làm to tiếng gió.",
+    "Hộp sạc không có nắp, cổng sạc ở đáy — dễ bám bụi khi bỏ túi (SoundGuys).",
+    "Không có chuẩn chống nước theo SoundGuys.",
+    "Các nguồn ghi khác nhau về kết nối 2 thiết bị: Moondrop và AudioReviews ghi có, SoundGuys nói không.",
+    "SoundGuys chê âm thanh mặc định bị nén; AudioReviews ghi app Moondrop Link còn lỗi và tiếng có thể rè ở mức gain cao nhất."
+  ],
+  "sections": [
+    {
+      "title": "Moondrop Space Travel 2 là tai nghe gì?",
+      "content": "Moondrop là hãng tai nghe Trung Quốc nổi tiếng trong giới audiophile với tai nghe in-ear (IEM). Space Travel 2 (model MD-TWS-046) là mẫu true wireless giá rẻ ra mắt giữa năm 2025, thay cho Space Travel đời đầu. Điểm khác biệt là cách Moondrop mang công cụ chỉnh âm của dân audio xuống tầm giá khoảng **25–30 USD**: app có **EQ tham số (PEQ)**, EQ một chạm theo đường đích và kho preset cộng đồng.\n\nTheo Moondrop, tai nghe có **chống ồn feedforward dải rộng**, chế độ xuyên âm, **driver 13 mm vòm phủ beryllium**, Bluetooth 6.0 và chế độ game 55 ms. Link trong bài là bản **Trắng–cam** trên Amazon Mỹ (ASIN B0FGDFR8CM), do store Moondrop trên Amazon bán; còn có bản Đen–xanh lá.\n\nBài này thay cho bài SoundPEATS T3 Pro trước đây trên Zero Reviews, vì T3 Pro không có listing trên Amazon Mỹ."
+    },
+    {
+      "title": "Chống ồn feedforward: đủ dùng, đừng kỳ vọng quá",
+      "content": "Đa số tai nghe ANC dùng kiểu **hybrid** (micro ngoài và micro trong tai). Moondrop chọn **feedforward thuần** (chỉ micro ngoài) và nói cách này khó chỉnh hơn nhưng không làm ảnh hưởng chất âm khi phát nhạc. Hãng không công bố số dB.\n\nKết quả từ các bên độc lập:\n\n- **SoundGuys** chấm ANC 7,1/10 (dưới trung bình), giảm trung bình khoảng 71% độ ồn cảm nhận, và ghi nhận ANC làm **to tiếng gió**. Người viết cho rằng nhiều tai nghe IEM có dây cách âm còn tốt hơn.\n- **AudioReviews** thấy ANC ở mức khá: giảm tốt tiếng ồn đều nhưng gần như không tác dụng với tiếng ồn thay đổi như xe chạy qua; so với đời đầu khi thử với máy hút bụi cầm tay thì không thấy khác biệt.\n\nNói cách khác, ANC của Space Travel 2 đủ cho tiếng quạt, điều hòa, tiếng ồn đều trên xe, nhưng không phải lý do chính để mua mẫu này."
+    },
+    {
+      "title": "Âm thanh và app EQ: lý do thật để mua",
+      "content": "Moondrop công bố driver động **13 mm** với màng composite, vòm phủ beryllium, cuộn dây CCAW và nam châm N52, chỉnh theo đường đích VDSF 5128 của hãng, méo tiếng toàn chuỗi dưới 0,05%.\n\nCác bên review đánh giá chất âm mặc định khác nhau: **SoundGuys** chê âm thanh bị nén, còn **AudioReviews** gọi là liền mạch, dễ nghe. Điểm cả hai đồng ý là **công cụ EQ**. App **Moondrop Link** có:\n\n- **EQ tham số**: chỉnh loại bộ lọc, tần số, gain và hệ số Q.\n- **EQ một chạm** theo các đường đích có sẵn.\n- **Cộng đồng chia sẻ preset**: tải về cấu hình của người khác hoặc chia sẻ của mình.\n\nSoundGuys kết luận nếu bạn biết chỉnh EQ, riêng công cụ này đã đáng tiền; nếu muốn tai nghe nghe hay ngay khi mở hộp, họ khuyên chọn đời trước. AudioReviews lưu ý app còn lỗi và âm có thể rè ở mức gain cao nhất.\n\nTai nghe chỉ có **SBC và AAC**, không có LDAC."
+    },
+    {
+      "title": "Pin, hộp sạc và chống nước",
+      "content": "Moondrop ghi pin tai nghe 35 mAh, hộp 380 mAh, khoảng **7 giờ** mỗi lần sạc và **24 giờ** tổng khi dùng AAC — nhưng **không ghi bật hay tắt ANC**.\n\n- **SoundGuys** đo được **4 giờ 20 phút khi bật ANC** và chấm pin 4/10; người viết ước tổng cùng hộp khoảng 12 giờ.\n- **AudioReviews** ghi khoảng 7 giờ nghe liên tục, không nói rõ có bật ANC.\n\nNếu bạn bật ANC cả ngày, hãy tính theo con số khoảng 4 giờ.\n\n**Hộp sạc** bằng nhựa trong suốt theo phong cách \"tàu vũ trụ\", nhưng theo SoundGuys **không có nắp đậy**, và cổng sạc nằm ở đáy nên phải đặt hộp nằm ngang khi sạc. Bỏ túi quần sẽ dễ bám bụi.\n\n**Chống nước:** Moondrop không công bố; SoundGuys ghi **không có chuẩn IP**, dù listing Amazon có dòng \"Water Resistant\". Hãy coi như không chống nước khi tập thể dục hay đi mưa."
+    },
+    {
+      "title": "Kết nối, chế độ game và những gì chưa thống nhất",
+      "content": "Tai nghe dùng **Bluetooth 6.0**, có **chế độ game 55 ms** theo Moondrop (chạm 4 lần để bật). SoundGuys thấy khi xem video độ trễ khá rõ, bật chế độ game thì đỡ hơn nhưng vẫn còn cảm nhận được — con số 55 ms là thông số của hãng, không phải số đo.\n\n**Kết nối 2 thiết bị** là điểm các nguồn ghi khác nhau:\n\n- Trang Moondrop và Linsoul ghi có kết nối 2 thiết bị cùng lúc, chuyển qua app.\n- AudioReviews ghi trong bảng thông số là có 2 thiết bị.\n- SoundGuys (8/2025) ghi **không có** multipoint.\n\nCó thể tính năng được bổ sung hoặc thay đổi qua firmware, nhưng chúng tôi chưa xác minh được. Nếu multipoint quan trọng với bạn, hãy kiểm tra trong app sau khi nhận hàng và trong thời hạn đổi trả.\n\nTai nghe còn **tự kết nối lại** khi lấy khỏi hộp và **dùng được một bên tai**. Có điều khiển cảm ứng tùy chỉnh và AI ENC giảm ồn khi gọi; SoundGuys chấm mic 7,7/10, điểm yếu là tiếng gió.\n\n**Đừng nhầm tên:** Space Travel (đời đầu) và **Space Travel 2 Ultra** (driver planar, đắt hơn) là các mẫu khác."
+    },
+    {
+      "title": "So sánh với Redmi Buds 8 Lite và Beats Studio Buds+",
+      "content": "- **[Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite)**: cùng nhóm giá rẻ, Xiaomi công bố ANC hybrid tới 42 dB, kết nối 2 thiết bị, IP54 và pin 8/36 giờ (tắt ANC), nhưng chưa có review độc lập. Space Travel 2 có EQ tham số mạnh hơn hẳn và đã được SoundGuys, AudioReviews đánh giá; Buds 8 Lite có chống nước và thông số pin tốt hơn trên giấy.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** (niêm yết 169,99 USD): ANC được SoundGuys chấm cao hơn (8,0/10), pin bật ANC tốt hơn (SoundGuys đo 8 giờ 22 phút), có Find My và IPX4, nhưng không có EQ trong app.\n\nSpace Travel 2 hợp nhất với người thích tự chỉnh âm và muốn chi ít nhất; không hợp với người cần ANC mạnh hay pin dài."
+    },
+    {
+      "title": "Ai nên mua và ai không nên mua?",
+      "content": "**Nên mua nếu bạn:**\n\n- Thích tự chỉnh âm bằng EQ tham số hoặc tải preset từ cộng đồng.\n- Muốn tai nghe có ANC và xuyên âm với giá khoảng 25–30 USD.\n- Có tai nhỏ, hợp dáng đeo nông.\n- Dùng iPhone (có AAC) hoặc Android, chủ yếu nghe trong nhà, văn phòng.\n\n**Không nên mua nếu bạn:**\n\n- Cần ANC mạnh cho máy bay, tàu điện ồn.\n- Bật ANC cả ngày và cần pin dài.\n- Cần chống nước khi tập thể dục.\n- Cần chắc chắn có kết nối 2 thiết bị — các nguồn chưa thống nhất.\n- Muốn tai nghe nghe hay ngay mà không cần chỉnh."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** Moondrop Space Travel 2. Bài viết tổng hợp và phân tích từ:\n\n- Trang sản phẩm Space Travel 2 trên moondroplab.com: thông số, pin, codec, phụ kiện, tính năng app.\n- Trang sản phẩm của Linsoul (nhà bán lẻ quốc tế): mô tả tính năng và giá.\n- Listing Amazon Mỹ bản Trắng (ASIN B0FGDFR8CM): model, màu, bảo hành.\n- Review của SoundGuys (8/2025): đo pin, chấm ANC, mic, nhận xét về hộp sạc, multipoint và chống nước.\n- Review của AudioReviews (8/2025, mẫu do người bán cung cấp) và tin ra mắt của Notebookcheck (7/2025).\n\nThông tin cập nhật tháng 12/2026. Nhận xét về âm thanh, ANC và mic được trích từ các nguồn trên, không phải phép đo của chúng tôi. Ảnh trong bài là ảnh sản phẩm chính thức của Moondrop."
+    },
+    {
+      "title": "Có nên mua Moondrop Space Travel 2?",
+      "content": "Với khoảng 25–30 USD, Moondrop Space Travel 2 đáng mua chủ yếu vì **app EQ tham số** — thứ hiếm có ở tai nghe cùng giá — cộng thêm ANC, xuyên âm, Bluetooth 6.0 và driver 13 mm. Nếu bạn thích tự chỉnh âm, đây là lựa chọn rất đáng tiền.\n\nĐổi lại, pin khi bật ANC ngắn (SoundGuys đo 4 giờ 20 phút), ANC chỉ ở mức khá, hộp sạc không có nắp, không có chống nước và thông tin multipoint chưa thống nhất. Điểm 7,6/10 là nhận định biên tập dựa trên thông số và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nCần chống nước và multipoint theo thông số hãng, hãy xem Redmi Buds 8 Lite; cần ANC và pin đã kiểm chứng tốt hơn, hãy xem Beats Studio Buds+."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Moondrop Space Travel 2 có chống ồn chủ động không?",
+      "answer": "Có. Moondrop dùng ANC feedforward dải rộng và có chế độ xuyên âm. SoundGuys chấm ANC 7,1/10, giảm khoảng 71% độ ồn cảm nhận; AudioReviews thấy hiệu quả với tiếng ồn đều nhưng yếu với tiếng xe chạy qua."
+    },
+    {
+      "question": "Pin Moondrop Space Travel 2 dùng được bao lâu?",
+      "answer": "Moondrop ghi khoảng 7 giờ mỗi lần sạc và 24 giờ với hộp khi dùng AAC, không nói rõ bật ANC hay không. SoundGuys đo được 4 giờ 20 phút khi bật ANC."
+    },
+    {
+      "question": "Moondrop Space Travel 2 có kết nối 2 thiết bị không?",
+      "answer": "Các nguồn ghi khác nhau: trang Moondrop và AudioReviews ghi có kết nối 2 thiết bị, còn SoundGuys (8/2025) nói không có. Nếu cần tính năng này, hãy kiểm tra trong app sau khi nhận hàng, trong thời hạn đổi trả."
+    },
+    {
+      "question": "Moondrop Space Travel 2 có chống nước không?",
+      "answer": "Moondrop không công bố chuẩn chống nước và SoundGuys ghi không có chuẩn IP, dù listing Amazon có dòng \"Water Resistant\". Nên coi như không chống nước."
+    },
+    {
+      "question": "App Moondrop Link chỉnh được gì?",
+      "answer": "EQ tham số (loại bộ lọc, tần số, gain, Q), EQ một chạm theo đường đích, tải và chia sẻ preset cộng đồng, đổi thao tác chạm và bật/tắt ANC, xuyên âm."
+    },
+    {
+      "question": "Nên chọn Moondrop Space Travel 2 hay Redmi Buds 8 Lite?",
+      "answer": "Chọn Space Travel 2 nếu bạn thích tự chỉnh âm bằng EQ tham số và muốn mẫu đã có review độc lập. Chọn Redmi Buds 8 Lite nếu cần chống nước IP54, kết nối 2 thiết bị và pin dài hơn theo thông số Xiaomi."
+    }
+  ],
+  "verdict": {
+    "summary": "Tai nghe khoảng 25–30 USD có ANC, xuyên âm, Bluetooth 6.0, driver 13 mm và app EQ tham số hiếm thấy ở tầm giá — rất đáng tiền cho người thích chỉnh âm, nhưng pin bật ANC ngắn, ANC chỉ ở mức khá, hộp sạc không nắp và không chống nước.",
+    "recommendation": "Đáng mua cho người thích tự chỉnh âm với ngân sách thấp; cần chống nước và multipoint chọn Redmi Buds 8 Lite, cần ANC và pin tốt hơn chọn Beats Studio Buds+."
+  },
+  "seo": {
+    "metaTitle": "Tai Nghe Chống Ồn Moondrop Space Travel 2: Có Đáng Mua?",
+    "metaDescription": "Đánh giá Moondrop Space Travel 2: ANC feedforward, driver 13 mm, Bluetooth 6.0, app EQ tham số, giá khoảng 25–30 USD. Pin, ưu nhược điểm, so với Redmi Buds 8 Lite.",
+    "keywords": [
+      "Moondrop Space Travel 2",
+      "đánh giá Moondrop Space Travel 2",
+      "tai nghe chống ồn giá rẻ",
+      "tai nghe có EQ tham số",
+      "Moondrop Space Travel 2 vs Redmi Buds 8 Lite"
+    ]
+  },
+  "productName": "Moondrop Space Travel 2 Noise-Canceling Wireless Earphones",
+  "contentType": "review",
+  "tags": ["moondrop", "true-wireless", "anc", "bluetooth-earbuds", "budget", "eq"],
+  "targetUsers": [
+    "Người thích tự chỉnh âm bằng EQ tham số.",
+    "Người muốn tai nghe ANC giá khoảng 25–30 USD.",
+    "Người có tai nhỏ, hợp dáng đeo nông.",
+    "Người nghe chủ yếu trong nhà, văn phòng."
+  ],
+  "buyReasons": [
+    "App EQ tham số và preset cộng đồng.",
+    "ANC feedforward và chế độ xuyên âm.",
+    "Driver 13 mm vòm phủ beryllium.",
+    "Bluetooth 6.0, chế độ game 55 ms theo hãng.",
+    "Giá khoảng 25–30 USD."
+  ]
+}
