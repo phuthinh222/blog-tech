@@ -1,56 +1,56 @@
 {
   "slug": "budget-vs-midrange-anc-earbuds",
   "title": "平价与中端降噪耳机：多花的钱值在哪？",
-  "excerpt": "如今的平价降噪耳机标注的功能，过去要花三倍价钱才能买到。本文以 SoundPEATS T3 Pro、Redmi Buds 8 Lite 和 Beats Studio Buds+ 为例，说明通勤、学习和工作时，在 iPhone 或安卓上多花的钱到底买到了什么——以及为什么不该按包装上的分贝数给降噪排名。",
+  "excerpt": "如今的平价降噪耳机标注的功能，过去要花三倍价钱才能买到。本文以 Moondrop Space Travel 2、Redmi Buds 8 Lite 和 Beats Studio Buds+ 为例，说明通勤、学习和工作时，在 iPhone 或安卓上多花的钱到底买到了什么——以及为什么不该按包装上的分贝数给降噪排名。",
   "category": "audio-video",
   "publishedAt": "2026-12-08",
   "hideBestPick": true,
   "sections": [
     {
       "title": "简短回答",
-      "content": "中端价位多花的钱，主要买的是**经过验证的表现和生态功能**，而不是更长的参数表：\n\n| | [SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro) | [Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite) | [Beats Studio Buds+](/reviews/beats-studio-buds-plus) |\n|---|---|---|---|\n| 价格 | 约 49 美元（SoundPEATS 官方商店） | 平价；小米没有美国官方商店，请看亚马逊 | 标价 169.99 美元（Beats 官方商店） |\n| 厂商降噪标称 | 最高 35 dB | 混合降噪，最高 42 dB——据小米仅在特定频段 | 最高为初代 Studio Buds 的 1.6 倍 |\n| 独立降噪测试 | 仅有上手体验（Sforum） | 未找到 | SoundGuys：8.0/10 |\n| 续航（关降噪） | 7 小时 / 28 小时 | 8 小时 / 36 小时 | 9 小时 / 36 小时 |\n| 续航（开降噪） | 未公布 | 未公布 | 6 小时 / 24 小时（Beats）；SoundGuys 实测 8 小时 22 分钟 |\n| 多点连接 | 未标注 | 有（双设备） | 未标注 |\n| 自定义 EQ | 有（PeatsAudio App） | 有（5 种预设 + 自定义） | 无 |\n| 查找耳机 | 无 | 未标注 | 有，iPhone 和安卓均支持 |\n| 防水 | IPX4 | IP54（耳机） | IPX4（耳机） |\n\nZero Reviews 尚未亲自使用这些耳机。数据来自本站的资料整理型评测及其引用的来源，更新于 2026 年 12 月。"
+      "content": "中端价位多花的钱，主要买的是**经过验证的表现和生态功能**，而不是更长的参数表：\n\n| | [Moondrop Space Travel 2](/reviews/moondrop-space-travel-2) | [Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite) | [Beats Studio Buds+](/reviews/beats-studio-buds-plus) |\n|---|---|---|---|\n| 价格 | 约 25–30 美元（首发价 29.99 美元） | 平价；小米没有美国官方商店，请看亚马逊 | 标价 169.99 美元（Beats 官方商店） |\n| 厂商降噪标称 | 宽频前馈；未给分贝数 | 混合降噪，最高 42 dB——据小米仅在特定频段 | 最高为初代 Studio Buds 的 1.6 倍 |\n| 独立降噪测试 | SoundGuys：7.1/10 | 未找到 | SoundGuys：8.0/10 |\n| 续航（关降噪） | AAC 下约 7 小时 / 24 小时（水月雨未说明是否开降噪） | 8 小时 / 36 小时 | 9 小时 / 36 小时 |\n| 续航（开降噪） | SoundGuys 实测 4 小时 20 分钟 | 未公布 | 6 小时 / 24 小时（Beats）；SoundGuys 实测 8 小时 22 分钟 |\n| 多点连接 | 水月雨标注支持；SoundGuys 称不支持 | 有（双设备） | 未标注 |\n| 自定义 EQ | 有——完整参数 EQ | 有（5 种预设 + 自定义） | 无 |\n| 查找耳机 | 无 | 未标注 | 有，iPhone 和安卓均支持 |\n| 防水 | 无 IP 等级（SoundGuys） | IP54（耳机） | IPX4（耳机） |\n\nZero Reviews 尚未亲自使用这些耳机。数据来自本站的资料整理型评测及其引用的来源，更新于 2026 年 12 月。"
     },
     {
       "title": "为什么不该按分贝数给降噪排名",
-      "content": "很容易把“42 dB”理解成比“35 dB”更好。别这样：\n\n- **各品牌测法不同。**这些数字背后没有统一的标准测试，而且都是厂商自己的数据。\n- **“最高”指峰值，不是平均值。**小米脚注写明 Redmi Buds 8 Lite 仅在特定频段达到 42 dB，人声和高频噪音会比宣传数字暗示的透进来更多。\n- **Beats 根本没给分贝数。**它只说 Studio Buds+ 的降噪最高是初代 Studio Buds 的 1.6 倍——这是相对说法。\n\n三款中只有 Studio Buds+ 有可引用的独立降噪评分（SoundGuys 8.0/10，并认为 AirPods Pro 更好）。对两款平价耳机，诚实的比较方式是功能和局限，而不是降噪强度。"
+      "content": "很容易把“42 dB”理解成比没写数字的产品更好。别这样：\n\n- **各品牌测法不同。**这些数字背后没有统一的标准测试，而且都是厂商自己的数据。\n- **“最高”指峰值，不是平均值。**小米脚注写明 Redmi Buds 8 Lite 仅在特定频段达到 42 dB，人声和高频噪音会比宣传数字暗示的透进来更多。\n- **有的品牌根本不给分贝数。**Beats 只说 Studio Buds+ 的降噪最高是初代的 1.6 倍；水月雨描述为“宽频前馈”降噪，没有给出数字。\n\n三款中有两款有 SoundGuys 的独立降噪评分：Studio Buds+ 8.0/10（并认为 AirPods Pro 更好），Space Travel 2 7.1/10。Redmi Buds 8 Lite 暂无独立评测，对它来说，诚实的比较方式是功能和局限，而不是降噪强度。"
     },
     {
       "title": "多花的钱买到什么，又买不到什么",
-      "content": "**Beats 比两款平价耳机多了什么：**\n\n- **独立测试。**降噪、续航和麦克风表现经过第三方测量，意外更少。\n- **公布了开降噪续航**（Beats 标称 6 小时，SoundGuys 测试 8 小时 22 分钟）。两款平价耳机都没有公布。\n- **iPhone 和安卓都能用“查找”**，还有 iCloud 一键配对和 Google Fast Pair。\n- **大品牌支持**：在美国容易买到，保修渠道清晰。\n\n**买不到的：**自定义 EQ、多点连接和无线充电——Studio Buds+ 都没有。纸面上，Redmi Buds 8 Lite 以低得多的价格标注了更多功能（多点连接、EQ、IP54）；它缺的是独立验证。"
+      "content": "**Beats 比两款平价耳机多了什么：**\n\n- **更强且经过验证的降噪和续航。**SoundGuys 给 Studio Buds+ 的降噪评分高于 Space Travel 2，实测开降噪续航 8 小时 22 分钟，而水月雨为 4 小时 20 分钟。\n- **公布了开降噪续航**（Beats 标称 6 小时）。两款平价耳机都没有公布。\n- **iPhone 和安卓都能用“查找”**，还有 iCloud 一键配对和 Google Fast Pair。\n- **大品牌支持和 IPX4**：在美国容易买到，保修渠道清晰。\n\n**买不到的：**自定义 EQ、多点连接和无线充电——Studio Buds+ 都没有。Space Travel 2 以约 25–30 美元提供三款中最深的 EQ，Redmi Buds 8 Lite 纸面上有多点连接和 IP54；Redmi 缺的是独立验证。"
     },
     {
       "title": "通勤场景",
-      "content": "在公交、地铁或繁忙街道上，最重要的是三点：\n\n- **开降噪时的续航。**通勤族整天开着降噪，但只有 Beats 公布了开降噪续航。请把两款平价耳机的 28 小时和 36 小时当作关降噪的数字。\n- **贴合度。**合适耳塞带来的被动隔音对每款都很重要。Studio Buds+ 附带四种尺寸（XS–L）。\n- **风和天气。**小米标注 Buds 8 Lite 抗风噪最高 6 m/s、IP54；T3 Pro 和 Studio Buds+ 为 IPX4。\n\n舒适度提示：Sforum 作者开着 T3 Pro 降噪约 20 分钟后感到轻微头晕。有些人对任何降噪耳机都会感到耳压，建议只在需要时开启。"
+      "content": "在公交、地铁或繁忙街道上，最重要的是三点：\n\n- **开降噪时的续航。**通勤族整天开着降噪，但只有 Beats 公布了开降噪续航。请把两款平价耳机的 28 小时和 36 小时当作关降噪的数字。\n- **贴合度。**合适耳塞带来的被动隔音对每款都很重要。Studio Buds+ 附带四种尺寸（XS–L）。\n- **风和天气。**小米标注 Buds 8 Lite 抗风噪最高 6 m/s、IP54；Studio Buds+ 为 IPX4，SoundGuys 称 Space Travel 2 没有 IP 等级——而且其降噪会放大风噪。\n\n续航提示：SoundGuys 实测 Space Travel 2 开降噪仅 4 小时 20 分钟，如果通勤全程开降噪，请准备中途充电。有些人对任何降噪耳机都会感到耳压，建议只在需要时开启。"
     },
     {
       "title": "学习和工作场景",
-      "content": "- **同时用笔记本和手机？**多点连接很重要。Redmi Buds 8 Lite 标注支持双设备连接并自动切换来电；Studio Buds+ 和 T3 Pro 都没有标注。Beats 在安卓上的 Audio Switch 是在设备间切换音频，不是同时连接。\n- **通话。**Beats 标注了更大的人声拾音麦克风，但 SoundGuys 发现它会收进周围噪音。两款平价耳机的麦克风尚无独立测量。\n- **通透模式。**三款都有，无需摘下耳机就能听到广播或同事说话。\n- **调音。**长时间学习想压低低音的话，T3 Pro 和 Buds 8 Lite 的 App 都有 EQ；Beats App 没有。"
+      "content": "- **同时用笔记本和手机？**多点连接很重要。Redmi Buds 8 Lite 标注支持双设备连接并自动切换来电；水月雨标注 Space Travel 2 支持，但 SoundGuys 称没有；Studio Buds+ 没有标注。Beats 在安卓上的 Audio Switch 是在设备间切换音频，不是同时连接。\n- **通话。**Beats 标注了更大的人声拾音麦克风，但 SoundGuys 发现它会收进周围噪音。两款平价耳机的麦克风尚无独立测量。\n- **通透模式。**三款都有，无需摘下耳机就能听到广播或同事说话。\n- **调音。**长时间学习想压低低音的话，Space Travel 2（参数 EQ）和 Buds 8 Lite 的 App 都有 EQ；Beats App 没有。"
     },
     {
       "title": "iPhone 还是安卓",
-      "content": "| | iPhone | 安卓 |\n|---|---|---|\n| SoundPEATS T3 Pro | AAC 支持不明确（各来源说法不一）；PeatsAudio App | 未标注 Fast Pair；不支持 LDAC |\n| Redmi Buds 8 Lite | AAC；Xiaomi Earbuds App 支持 iOS 14+ | Google Fast Pair；HyperOS 3 蓝牙设置中也可调 EQ；不支持 LDAC |\n| Beats Studio Buds+ | AAC、iCloud 一键配对、嘿 Siri、查找 | Google Fast Pair、Audio Switch、Find My Device、Beats App；不支持 LDAC |\n\n**iPhone 用户**能从 Studio Buds+ 获得最多（或 AirPods，本站尚未评测）。预算有限的**安卓用户**，纸面参数最好的是 Redmi Buds 8 Lite。三款都不支持 LDAC 或 aptX。"
+      "content": "| | iPhone | 安卓 |\n|---|---|---|\n| Moondrop Space Travel 2 | AAC；Moondrop Link App | 未标注 Fast Pair；不支持 LDAC |\n| Redmi Buds 8 Lite | AAC；Xiaomi Earbuds App 支持 iOS 14+ | Google Fast Pair；HyperOS 3 蓝牙设置中也可调 EQ；不支持 LDAC |\n| Beats Studio Buds+ | AAC、iCloud 一键配对、嘿 Siri、查找 | Google Fast Pair、Audio Switch、Find My Device、Beats App；不支持 LDAC |\n\n**iPhone 用户**能从 Studio Buds+ 获得最多（或 AirPods，本站尚未评测）。预算有限的**安卓用户**，纸面参数最好的是 Redmi Buds 8 Lite。三款都不支持 LDAC 或 aptX。"
     },
     {
       "title": "常见误区",
-      "content": "- **把“36H”当成开降噪续航。**Redmi 和 Beats 的 36 小时都是关降噪时的数字。\n- **跨品牌比较分贝数。**如上所述，这些数字不能直接比。\n- **默认有多点连接。**三款中只有 Redmi Buds 8 Lite 标注了。\n- **买错版本。**T3 与 **T3 Pro**、Redmi Buds 8 与 **Buds 8 Lite**、初代 Studio Buds 与 **Studio Buds+** 是参数不同的不同产品。\n- **期待无线充电。**三款都没有标注。"
+      "content": "- **把“36H”当成开降噪续航。**Redmi 和 Beats 的 36 小时都是关降噪时的数字。\n- **跨品牌比较分贝数。**如上所述，这些数字不能直接比。\n- **默认有多点连接。**三款中只有 Redmi Buds 8 Lite 标注了。\n- **买错版本。**Space Travel 2 与更贵的 **Space Travel 2 Ultra**、Redmi Buds 8 与 **Buds 8 Lite**、初代 Studio Buds 与 **Studio Buds+** 是参数不同的不同产品。\n- **期待无线充电。**三款都没有标注。"
     },
     {
       "title": "本文信息来源",
-      "content": "Zero Reviews **尚未亲自使用**这些耳机。本文总结了本站对 SoundPEATS T3 Pro、Redmi Buds 8 Lite 和 Beats Studio Buds+ 的资料整理型评测，来源包括厂商页面（SoundPEATS、小米、Beats）、零售商商品页、SoundGuys 的 Studio Buds+ 评测和 Sforum 的 T3 Pro 上手文章，更新于 2026 年 12 月。降噪评价引用自这些来源，并非我们的实测。价格经常变动；保修因地区而异。"
+      "content": "Zero Reviews **尚未亲自使用**这些耳机。本文总结了本站对 Moondrop Space Travel 2、Redmi Buds 8 Lite 和 Beats Studio Buds+ 的资料整理型评测，来源包括厂商页面（水月雨、小米、Beats）、零售商商品页、SoundGuys 对 Studio Buds+ 和 Space Travel 2 的评测，以及 AudioReviews 的 Space Travel 2 评测，更新于 2026 年 12 月。降噪评价引用自这些来源，并非我们的实测。价格经常变动；保修因地区而异。"
     }
   ],
   "faq": [
     {
       "question": "中端降噪耳机比平价的值得吗？",
-      "answer": "如果你需要经过验证的降噪和续航数据、查找功能和大品牌支持，值得。如果主要想在有限预算内获得多点连接和 EQ 等功能，Redmi Buds 8 Lite 等平价耳机以低得多的价格标注了更多功能，但没有独立测试。"
+      "answer": "如果你需要经过验证的降噪和续航数据、查找功能和大品牌支持，值得。如果主要想在有限预算内获得 EQ 和多点连接等功能，Moondrop Space Travel 2（深度 EQ）和 Redmi Buds 8 Lite（纸面上的多点连接和 IP54）以低得多的价格提供更多。"
     },
     {
-      "question": "42 dB 降噪一定比 35 dB 好吗？",
-      "answer": "不一定。各品牌测法不同，公布的是峰值；小米写明 42 dB 仅在特定频段达到。有独立评测时，请看评测而不是包装上的数字。"
+      "question": "分贝数越高，降噪就越好吗？",
+      "answer": "不一定。各品牌测法不同，公布的是峰值；小米写明 42 dB 仅在特定频段达到，水月雨和 Beats 则根本没给分贝数。有独立评测时，请看评测而不是包装上的数字。"
     },
     {
       "question": "哪款开降噪续航最好？",
-      "answer": "只有 Beats 公布了：单次 6 小时、总计 24 小时，SoundGuys 实测 8 小时 22 分钟。SoundPEATS 和小米只公布了关降噪的数字。"
+      "answer": "只有 Beats 公布了：单次 6 小时、总计 24 小时，SoundGuys 实测 8 小时 22 分钟。小米只公布了关降噪的数字，水月雨未说明是否开降噪；SoundGuys 实测 Space Travel 2 开降噪 4 小时 20 分钟。"
     },
     {
       "question": "哪款降噪耳机能同时连接笔记本和手机？",
@@ -58,17 +58,17 @@
     },
     {
       "question": "哪款最适合 iPhone？",
-      "answer": "Beats Studio Buds+，因为有 AAC、iCloud 一键配对和查找功能。Redmi Buds 8 Lite 也支持 AAC 并有 iOS App；T3 Pro 的 AAC 支持不明确。"
+      "answer": "Beats Studio Buds+，因为有 AAC、iCloud 一键配对和查找功能。Redmi Buds 8 Lite 也支持 AAC 并有 iOS App；Space Travel 2 也支持 AAC，并有 Moondrop Link App。"
     },
     {
       "question": "有哪款支持无线充电或 LDAC 吗？",
       "answer": "没有。三款都没有标注无线充电，编码也都只有 SBC 和 AAC。"
     }
   ],
-  "relatedPosts": ["soundpeats-t3-pro", "redmi-buds-8-lite", "beats-studio-buds-plus"],
+  "relatedPosts": ["moondrop-space-travel-2", "redmi-buds-8-lite", "beats-studio-buds-plus"],
   "seo": {
     "metaTitle": "平价与中端降噪耳机：多花的钱值在哪？",
-    "metaDescription": "平价与中端降噪耳机对比：SoundPEATS T3 Pro、Redmi Buds 8 Lite 与 Beats Studio Buds+ 的降噪标称、续航、多点连接、EQ 及 iPhone 与安卓体验。",
+    "metaDescription": "平价与中端降噪耳机对比：Moondrop Space Travel 2、Redmi Buds 8 Lite 与 Beats Studio Buds+ 的降噪标称、续航、多点连接、EQ 及 iPhone 与安卓体验。",
     "keywords": [
       "平价降噪耳机",
       "中端降噪耳机",
@@ -76,5 +76,6 @@
       "降噪耳机 iPhone 安卓",
       "降噪耳机对比"
     ]
-  }
+  },
+  "updatedAt": "2026-12-08"
 }
