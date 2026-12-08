@@ -1,0 +1,81 @@
+{
+  "slug": "1080p-240hz-vs-1440p-240hz-monitor",
+  "title": "Màn Hình 1080p 240Hz Hay 1440p 240Hz: Nên Chọn Loại Nào?",
+  "excerpt": "Hai loại màn hình 240Hz giờ có giá gần như nhau, nhưng 1080p 24,5 inch và 1440p 27 inch hợp với người dùng rất khác nhau. Dùng ASUS TUF VG259QM5A và AOC Q27G41ZE làm ví dụ, bài này so sánh độ nét, yêu cầu card đồ họa, game bắn súng cạnh tranh, lập trình và console — để bạn biết 240Hz có thật sự chạy được trên máy của mình hay không.",
+  "category": "pc-laptop",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "Trả lời nhanh",
+      "content": "| | 1080p 240Hz — [ASUS TUF VG259QM5A](/reviews/asus-tuf-gaming-vg259qm5a) | 1440p 240Hz — [AOC Q27G41ZE](/reviews/aoc-q27g41ze) |\n|---|---|---|\n| Kích thước, độ phân giải | 24,5 inch, 1920 × 1080 | 27 inch, 2560 × 1440 |\n| Mật độ điểm ảnh | Khoảng 90 PPI | Khoảng 109 PPI |\n| Số điểm ảnh card phải vẽ | Khoảng 2,1 triệu | Khoảng 3,7 triệu (gấp khoảng 1,8 lần) |\n| Tấm nền, tần số | Fast IPS, 240Hz | Fast IPS, 240Hz (ép xung 260Hz) |\n| 240Hz qua HDMI | Có (ASUS) | Không — HDMI tối đa 144Hz (AOC) |\n| Loa | 2 × 2W | Không |\n| Giá tham khảo (Mỹ) | Khoảng 180 USD | Khoảng 150–170 USD |\n\n**Chọn 1080p 240Hz** nếu bạn chơi game bắn súng cạnh tranh là chính, card đồ họa tầm trung, và muốn chắc chắn đạt FPS gần 240. **Chọn 1440p 240Hz** nếu bạn vừa chơi game vừa làm việc, lập trình hay đọc chữ nhiều, và card đồ họa đủ mạnh cho 1440p. Hai màn có giá gần nhau, nên **chi phí thật nằm ở card đồ họa**, không phải ở màn hình.\n\nZero Reviews chưa trực tiếp sử dụng hai màn hình này. Thông số lấy từ các bài review tổng hợp trên site, dựa trên trang của hãng, cập nhật tháng 12/2026."
+    },
+    {
+      "title": "Độ nét và kích thước: 109 PPI so với 90 PPI",
+      "content": "![Kích thước màn 24,5 inch 1080p và 27 inch 1440p theo tỉ lệ, kèm minh họa mật độ điểm ảnh](/images/guides/1080p-240hz-vs-1440p-240hz-monitor/kich-thuoc-va-mat-do-diem-anh.png)\n\n- **24,5 inch 1080p** có khoảng 90 điểm ảnh mỗi inch. Ở khoảng cách 60–70 cm, chữ và giao diện vẫn rõ, nhưng nhìn kỹ sẽ thấy viền chữ hơi răng cưa.\n- **27 inch 1440p** có khoảng 109 điểm ảnh mỗi inch: chữ mịn hơn, và quan trọng hơn là **nhiều không gian hơn khoảng 78%** — đủ đặt hai cửa sổ code, hoặc trình duyệt cạnh tài liệu, mà không phải thu nhỏ chữ.\n- **27 inch 1080p** (như các màn văn phòng giá rẻ) chỉ khoảng 82 PPI — vừa to vừa kém nét. Nếu đã lên 27 inch, 1440p là độ phân giải hợp lý.\n\nMàn 27 inch rộng hơn màn 24,5 inch khoảng 2 inch (khoảng 5 cm). Trên bàn sâu dưới 60 cm, màn 27 inch có thể quá gần mắt; một arm màn hình giúp đẩy màn ra sau.\n\nHình minh họa do Zero Reviews vẽ: khung màn hình theo đúng tỉ lệ, lưới ô chỉ thể hiện mật độ điểm ảnh tương đối."
+    },
+    {
+      "title": "Card đồ họa: 240Hz chỉ có ý nghĩa khi đạt gần 240 FPS",
+      "content": "Màn 240Hz hiển thị tối đa 240 khung hình mỗi giây, nhưng **card đồ họa phải vẽ được ngần ấy khung hình** thì bạn mới thấy hết lợi ích. Đây là khác biệt lớn nhất giữa hai loại:\n\n- **1440p có khoảng 1,8 lần số điểm ảnh của 1080p.** Trong game nặng về đồ họa (game AAA thế giới mở, đồ họa cao), FPS ở 1440p giảm rõ so với 1080p trên cùng một card.\n- **Game eSports nhẹ** (Valorant, CS2, Overwatch 2, Fortnite ở thiết lập thấp) thường dễ đạt FPS cao hơn, nên chênh lệch giữa 1080p và 1440p nhỏ hơn — nhiều khi CPU mới là giới hạn.\n- **FreeSync / G-SYNC Compatible** trên cả hai màn giúp hình mượt và không xé khi FPS dao động dưới 240, nên bạn không cần đạt đúng 240 FPS mới chơi được.\n\nCách tự kiểm tra trước khi mua: bật bộ đếm FPS trong game bạn chơi nhiều nhất ở thiết lập bạn thích. Nếu card của bạn hiện chạy 1080p trên 200 FPS, nó có cơ hội đạt khoảng 150–240 FPS ở 1440p tùy game. Nếu ở 1080p bạn chỉ được khoảng 100–140 FPS, màn 1440p 240Hz sẽ hiếm khi chạy hết tần số.\n\nZero Reviews không đo FPS; hãy tham khảo bài benchmark của card đồ họa bạn đang dùng ở cả hai độ phân giải."
+    },
+    {
+      "title": "Game bắn súng cạnh tranh: vì sao nhiều người vẫn chọn 24,5 inch",
+      "content": "Với game FPS cạnh tranh, màn **24–25 inch 1080p** vẫn rất phổ biến, vì ba lý do:\n\n- **Nhìn trọn màn hình mà không đảo mắt.** Ở khoảng cách bàn bình thường, màn nhỏ giúp bạn thấy minimap, máu và tâm ngắm cùng lúc.\n- **Dễ đạt FPS cao ổn định** với card tầm trung, giữ độ trễ thấp.\n- **Kích thước quen thuộc** ở các giải đấu và phòng net.\n\nĐổi lại, ở 1440p, đối thủ ở xa được vẽ bằng nhiều điểm ảnh hơn nên rõ hơn — có ích với game bản đồ rộng hoặc game bắn tỉa, nếu card đủ mạnh để giữ FPS cao.\n\nVề tính năng: ASUS VG259QM5A có ELMB Sync (giảm nhòe chuyển động khi bật đồng bộ khung hình), AOC Q27G41ZE có MBR Sync tương tự cùng Low Input Lag. Cả hai đều là Fast IPS, hãng ghi 1ms GtG. Khác biệt cảm nhận được chủ yếu đến từ FPS và kích thước, không phải từ các con số phản hồi."
+    },
+    {
+      "title": "Làm việc và lập trình: 1440p thắng rõ",
+      "content": "Nếu màn hình cũng dùng để làm việc, 1440p là lựa chọn dễ hơn:\n\n- **Hai cửa sổ cạnh nhau** ở 1440p mỗi cửa sổ rộng 1280 điểm ảnh — đủ cho code và trình duyệt. Ở 1080p, mỗi nửa chỉ 960 điểm ảnh, dòng code dài bị cắt hoặc phải cuộn ngang.\n- **Nhiều dòng code hơn** theo chiều dọc (1440 so với 1080 điểm ảnh), ít phải cuộn khi đọc file dài.\n- **Chữ nét hơn** khi đọc tài liệu, email hay bảng tính cả ngày.\n\nNếu bạn dùng Windows với tỉ lệ 100% trên màn 27 inch 1440p, chữ hơi nhỏ với một số người; tăng lên 110–125% vẫn còn nhiều không gian hơn 1080p. Màn 24,5 inch 1080p dùng tốt ở 100%."
+    },
+    {
+      "title": "Console, cổng kết nối và những thứ khác cần biết",
+      "content": "- **PS5 và Xbox Series X|S** xuất tối đa 120Hz, nên tần số 240Hz không quan trọng khi chơi console. Cả hai màn đều nhận 120Hz qua HDMI. Theo AOC, Q27G41ZE còn nhận tín hiệu 4K 60Hz từ console và hiển thị ở 1440p.\n- **HDMI:** ASUS ghi VG259QM5A chạy 240Hz qua cả DisplayPort lẫn HDMI và có 2 cổng HDMI. AOC Q27G41ZE chỉ có 1 HDMI giới hạn 144Hz ở 1440p — muốn 240Hz phải dùng DisplayPort.\n- **Loa:** ASUS có loa 2 × 2W; AOC không có loa.\n- **Chân đế:** cả hai chỉ nghiêng, không chỉnh cao. Cả hai có ngàm VESA 100 × 100 mm, gắn được arm như [WALI GSMP001N](/reviews/wali-gsmp001n-monitor-arm) hoặc [NB SmooVex A5](/reviews/nb-smoovex-a5-monitor-arm).\n- **Nếu bạn không cần 240Hz:** màn 27 inch 100Hz giá rẻ như [Sceptre E275W-FW100T](/reviews/sceptre-e275w-fw100t) (khoảng 85–130 USD) đủ cho làm việc và chơi game nhẹ, nhưng chỉ 1080p trên 27 inch nên chữ kém nét hơn cả hai màn trên."
+    },
+    {
+      "title": "Những sai lầm thường gặp",
+      "content": "- **Mua 1440p 240Hz cho card yếu.** Màn sẽ hiếm khi chạy hết 240Hz trong game nặng; tiền chênh nên dồn cho card đồ họa.\n- **Cắm HDMI rồi tưởng màn bị lỗi.** Với AOC Q27G41ZE, HDMI chỉ tới 144Hz; hãy dùng cáp DisplayPort và chọn 240Hz trong cài đặt màn hình của Windows.\n- **Quên chỉnh tần số trong Windows.** Màn mới thường chạy 60Hz mặc định; vào Cài đặt → Hiển thị → Hiển thị nâng cao để chọn 240Hz.\n- **Chọn 27 inch 1080p để tiết kiệm.** Rẻ hơn, nhưng kém nét hơn cả 24,5 inch 1080p lẫn 27 inch 1440p.\n- **Mua màn 240Hz chỉ để chơi console.** PS5 và Xbox chỉ xuất 120Hz.\n- **Nhầm model.** Hãy kiểm tra đúng mã sản phẩm (VG259QM5A, Q27G41ZE) vì nhiều model tên gần giống có thông số khác."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** các màn hình này. Bài viết tóm tắt các bài review tổng hợp trên site về ASUS TUF Gaming VG259QM5A, AOC Q27G41ZE và Sceptre E275W-FW100T — dựa trên trang thông số, hướng dẫn sử dụng của ASUS, AOC, Sceptre và các listing được dẫn trong từng bài, cập nhật tháng 12/2026. Mật độ điểm ảnh (PPI) và số điểm ảnh được Zero Reviews tính từ kích thước và độ phân giải. Bài không có số đo FPS; mức FPS thực tế tùy card đồ họa, CPU, game và thiết lập. Giá thay đổi thường xuyên; bảo hành tùy khu vực."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Màn 1080p 240Hz hay 1440p 240Hz tốt hơn cho chơi game?",
+      "answer": "Tùy card đồ họa và loại game. Với game bắn súng cạnh tranh và card tầm trung, 1080p 240Hz (như ASUS TUF VG259QM5A) dễ đạt FPS cao hơn. Với card mạnh, hoặc nếu bạn chơi cả game đẹp lẫn làm việc, 1440p 240Hz (như AOC Q27G41ZE) cho hình nét và rộng hơn."
+    },
+    {
+      "question": "Card đồ họa của tôi có chạy được 1440p 240Hz không?",
+      "answer": "Hãy bật bộ đếm FPS trong game bạn chơi nhiều nhất ở 1080p. 1440p có khoảng 1,8 lần số điểm ảnh, nên FPS trong game nặng sẽ giảm rõ. Nếu ở 1080p card đạt trên 200 FPS, 1440p 240Hz đáng cân nhắc; nếu chỉ khoảng 100–140 FPS, màn 1440p sẽ hiếm khi chạy hết 240Hz."
+    },
+    {
+      "question": "27 inch 1440p có tốt cho lập trình không?",
+      "answer": "Có. Khoảng 109 PPI cho chữ nét, và độ phân giải 2560 × 1440 cho khoảng 78% không gian nhiều hơn 1080p — đủ đặt hai cửa sổ code hoặc code cạnh trình duyệt. Nếu chữ hơi nhỏ, tăng tỉ lệ Windows lên 110–125%."
+    },
+    {
+      "question": "Màn 240Hz có đáng mua cho PS5 hoặc Xbox không?",
+      "answer": "Không cần thiết. PS5 và Xbox Series X|S xuất tối đa 120Hz. Cả ASUS VG259QM5A và AOC Q27G41ZE đều nhận 120Hz qua HDMI, nhưng nếu chỉ chơi console thì màn 120–165Hz là đủ."
+    },
+    {
+      "question": "Vì sao AOC Q27G41ZE không lên 240Hz khi cắm HDMI?",
+      "answer": "Theo hướng dẫn sử dụng của AOC, cổng HDMI của Q27G41ZE tối đa 144Hz ở 1440p. Muốn 240Hz (hoặc 260Hz ép xung) và G-SYNC Compatible, bạn phải dùng DisplayPort. ASUS VG259QM5A thì chạy 240Hz qua cả HDMI lẫn DisplayPort."
+    },
+    {
+      "question": "Có nên mua màn 27 inch 1080p thay vì 1440p cho rẻ?",
+      "answer": "Chỉ khi ngân sách rất hạn chế và bạn chủ yếu làm việc văn phòng, xem phim. 27 inch 1080p chỉ khoảng 82 PPI, kém nét hơn cả 24,5 inch 1080p. Ví dụ Sceptre E275W-FW100T 100Hz có giá khoảng 85–130 USD, trong khi AOC Q27G41ZE 1440p 240Hz chỉ đắt hơn khoảng 50–80 USD."
+    }
+  ],
+  "relatedPosts": ["asus-tuf-gaming-vg259qm5a", "aoc-q27g41ze", "sceptre-e275w-fw100t"],
+  "seo": {
+    "metaTitle": "Màn Hình 1080p 240Hz Hay 1440p 240Hz: Nên Chọn Loại Nào?",
+    "metaDescription": "So sánh màn hình 1080p 240Hz và 1440p 240Hz: độ nét, card đồ họa cần có, game FPS, lập trình và console, với ASUS VG259QM5A và AOC Q27G41ZE.",
+    "keywords": [
+      "1080p 240Hz hay 1440p 240Hz",
+      "màn hình 1440p 240Hz",
+      "màn hình 1080p 240Hz",
+      "màn hình 24 inch hay 27 inch",
+      "màn hình 2K cho lập trình"
+    ]
+  },
+  "updatedAt": "2026-12-08"
+}
