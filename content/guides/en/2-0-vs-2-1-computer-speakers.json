@@ -1,0 +1,80 @@
+{
+  "slug": "2-0-vs-2-1-computer-speakers",
+  "title": "2.0 vs. 2.1 Computer Speakers: Which Setup Fits Your Desk?",
+  "excerpt": "A pair of 2.0 desktop monitors and a 2.1 system with a subwoofer solve different problems. Using the Edifier MR3 and Logitech Z533 we've reviewed, this guide compares desk space, where the subwoofer goes, connections and what each setup is best for — music, games or movies — with layout diagrams for a small desk and a desk with room for a sub.",
+  "category": "audio-video",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "The short answer",
+      "content": "| | [Edifier MR3](/reviews/edifier-mr3) (2.0) | [Logitech Z533](/reviews/logitech-z533) (2.1) |\n|---|---|---|\n| What you get | Two powered studio monitors | Two small satellites + a 5.25-in subwoofer + a control pod |\n| List price | $149.99 (Edifier US store) | $179.99 (Logitech US store) |\n| Power | 18 W + 18 W RMS (Edifier) | 60 W RMS, 120 W peak (Logitech) |\n| Frequency response | 52 Hz–40 kHz (Edifier) | 55 Hz–20 kHz (Logitech) |\n| Inputs | Bluetooth 5.4, balanced TRS, RCA, 3.5 mm AUX | RCA and 3.5 mm on the sub, 3.5 mm AUX on the pod — no Bluetooth |\n| Headphone jack | Front of the active speaker | On the control pod |\n| Best for | Music, editing and accurate listening | Movies, games and bass-heavy music |\n\nPick the **MR3** if your desk is small and you care about accuracy or Bluetooth. Pick the **Z533** if you have floor space under the desk and want fuller bass for entertainment.\n\nZero Reviews hasn't used either system. Specs and listening comments come from our research reviews and the sources they cite, checked December 2026."
+    },
+    {
+      "title": "What 2.0 and 2.1 mean",
+      "content": "- **2.0** = two speakers, left and right, each covering the full range they can. The MR3 pairs a 3.5-inch woofer with a 1-inch tweeter in each cabinet.\n- **2.1** = two smaller satellites plus one subwoofer (the \".1\") that handles low bass. The Z533's satellites use 66 mm drivers and its subwoofer a 133 mm (5.25-inch) driver.\n\nSplitting the bass off lets the satellites stay small, but you need somewhere to put the subwoofer. With 2.0 speakers, everything sits on the desk, but bass is limited by the cabinet size."
+    },
+    {
+      "title": "Layout: a small desk vs. a desk with room for a sub",
+      "content": "![Small desk with 2.0 speakers on either side of the monitor](/images/guides/2-0-vs-2-1-computer-speakers/ban-nho-loa-2-0.png)\n![Desk with 2.1 speakers, a subwoofer under the desk and a control pod](/images/guides/2-0-vs-2-1-computer-speakers/ban-co-cho-dat-sub-loa-2-1.png)\n\n**Left — small desk, 2.0 (Edifier MR3):**\n\n1. Speakers on either side of the monitor, ideally with the tweeters near ear height.\n2. A common starting point is a rough triangle between the two speakers and your head.\n3. Your listening position.\n\n**Right — desk with room for a sub, 2.1 (Logitech Z533):**\n\n1. Satellites on either side of the monitor.\n2. Subwoofer on the floor under the desk (shown dashed).\n3. Control pod within reach for volume and bass.\n4. Your listening position.\n\nThe diagrams are illustrations by Zero Reviews, not to scale."
+    },
+    {
+      "title": "Desk space and cables",
+      "content": "**On the desk.** Each MR3 cabinet measures 125.5 × 220 mm and up to 185 mm deep (Edifier). The Z533 satellites are smaller at 100 × 170 × 85 mm, and its control pod is 72 mm across (Logitech). So the 2.1 system actually takes **less desk surface** — as long as the subwoofer has somewhere to go.\n\n**Under the desk.** The Z533's subwoofer is 265 × 255 × 195 mm and weighs 4 kg (Logitech). Check for space between the desk legs, cable trays or a PC tower before you buy.\n\n**Cables.** Each Z533 satellite connects to the subwoofer with a 1.85 m cable, and the pod cable is 1.7 m (Logitech). The MR3's active speaker links to the passive one with a speaker cable, and you power only the active speaker."
+    },
+    {
+      "title": "Connections: Bluetooth, TVs and consoles",
+      "content": "- **Bluetooth:** the MR3 has Bluetooth 5.4 with two-device connection (SBC only). The Z533 has **no Bluetooth** — Logitech's Bluetooth sibling is the Z537.\n- **Balanced inputs for audio interfaces:** only the MR3 (¼-inch TRS).\n- **Several wired sources at once:** the Z533 accepts up to three (RCA, 3.5 mm and the pod's AUX), handy for a PC, a console and a phone. The MR3 has TRS, RCA and AUX plus Bluetooth.\n- **TV with only optical or HDMI ARC:** neither has an optical input, so you'd need a converter.\n- **Cables in the box:** the Z533 ships with a 3.5 mm cable only, per the Amazon listing; RCA needs your own cable."
+    },
+    {
+      "title": "Music, games or movies?",
+      "content": "- **Music listening and editing:** independent measurements back up the MR3's neutral tuning, but also show limited bass and volume — Erin's Audio Corner puts usable maximum output nearer 86 dB, below Edifier's 92.5 dB figure. Good for near-field listening at a desk, not for filling a room.\n- **Games and movies:** the Z533's subwoofer adds the low end that explosions and soundtracks need, and Logitech lists max SPL above 97 dBA. AppleInsider's (2015) review praised the bass but found the highs lacking clarity, and said turning the bass up muffles some frequencies.\n- **Shared walls:** bass from a floor-standing subwoofer carries through floors and walls more easily than sound from small desk speakers, so keep the bass knob in mind if you have neighbors.\n- **Want both?** The MR3 has no subwoofer output, so you can't add a sub to it later."
+    },
+    {
+      "title": "Common mistakes",
+      "content": "- **Expecting Bluetooth on the Z533.** It's wired only; the Z537 is the Bluetooth version.\n- **Pushing 2.0 speakers behind the monitor or flat on a low desk.** Bring them forward and closer to ear height.\n- **Forgetting the subwoofer's footprint.** 265 × 255 mm on the floor, plus cable reach to the satellites.\n- **Assuming more watts means better sound.** The Z533 has more power on paper; the MR3 is tuned for accuracy. They're built for different jobs.\n- **Planning a TV connection without checking outputs.** Neither has an optical input."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "Zero Reviews has **not used** these speakers in person. This guide summarizes our research reviews of the Edifier MR3 and Logitech Z533, which compile Edifier's and Logitech's spec pages, retailer listings, Erin's Audio Corner's MR3 measurements and AppleInsider's Z533 review, checked December 2026. Listening comments are quoted from those sources, not our own measurements. Prices change often; warranty varies by region."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are 2.1 speakers better than 2.0 for a computer?",
+      "answer": "Not better, different. A 2.1 system like the Logitech Z533 gives fuller bass for movies and games but needs floor space for the subwoofer. A 2.0 pair like the Edifier MR3 keeps everything on the desk and is tuned for accuracy, with less bass."
+    },
+    {
+      "question": "Which is better for a small desk?",
+      "answer": "If there's no room under the desk, a 2.0 pair such as the Edifier MR3. If there is, the Z533's satellites and pod actually take less desk surface than the MR3 cabinets."
+    },
+    {
+      "question": "Where should I put the subwoofer?",
+      "answer": "On the floor under or near the desk, within cable reach of the satellites (1.85 m each on the Z533). Check space between desk legs and around a PC tower first."
+    },
+    {
+      "question": "Can I add a subwoofer to the Edifier MR3 later?",
+      "answer": "No. The MR3 has no subwoofer output. If you know you want more bass later, look at a 2.1 system or a speaker pair with a sub out."
+    },
+    {
+      "question": "Which has Bluetooth?",
+      "answer": "Only the Edifier MR3 (Bluetooth 5.4, two devices at once, SBC). The Logitech Z533 is wired only; Logitech's Bluetooth version is the Z537."
+    },
+    {
+      "question": "Which is better for music production?",
+      "answer": "The Edifier MR3: it's a studio monitor with balanced TRS inputs and a tuning that independent measurements describe as neutral. The Z533 is aimed at entertainment."
+    }
+  ],
+  "relatedPosts": ["edifier-mr3", "logitech-z533"],
+  "seo": {
+    "metaTitle": "2.0 vs 2.1 Computer Speakers: Which Fits Your Desk?",
+    "metaDescription": "2.0 vs 2.1 computer speakers: Edifier MR3 vs Logitech Z533 compared on desk space, subwoofer placement, connections, music, games and movies, with layout diagrams.",
+    "keywords": [
+      "2.0 vs 2.1 computer speakers",
+      "2.1 speakers vs 2.0",
+      "computer speakers with subwoofer",
+      "desktop speakers for small desk",
+      "edifier mr3 vs logitech z533"
+    ]
+  }
+}
