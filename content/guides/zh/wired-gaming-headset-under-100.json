@@ -1,0 +1,85 @@
+{
+  "slug": "wired-gaming-headset-under-100",
+  "title": "100 美元以下有线游戏耳机：怎么选才对？",
+  "excerpt": "在 100 美元以下，有线游戏耳机比同价无线耳机给得更多：没有电池、没有延迟，钱都花在单元、麦克风和框架上。本文以 Razer BlackShark V2 X 和 HyperX Cloud III 为例，比较 3.5 毫米与 USB 连接、舒适度、麦克风、虚拟环绕声和耐用性——帮你为 PC 或主机选对耳机。",
+  "category": "gaming-gear",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "简短回答",
+      "content": "| | [Razer BlackShark V2 X](/reviews/razer-blackshark-v2-x) | [HyperX Cloud III](/reviews/hyperx-cloud-iii) |\n|---|---|---|\n| 美国常见价格 | 约 35–50 美元（雷蛇标价 59.99 美元） | 约 58–70 美元（HyperX 标价 99.99 美元） |\n| 重量 | 240 克（雷蛇） | 不含麦克风约 304 克，含麦克风约 318 克（HyperX） |\n| 连接 | 仅 3.5 毫米 | 3.5 毫米 + USB 接收器（USB-C，附 USB-A 转接头） |\n| 麦克风 | 固定，可弯折 | 可拆卸，带红色静音指示灯 |\n| 虚拟环绕声 | Windows 上的 7.1；需 USB 连接（不附带） | 通过接收器在 Windows 上使用 DTS Headphone:X |\n| 框架 | 金属叉架，外露连线 | 铝制框架 |\n| Zero Reviews 评分 | 7.8 | 8.4 |\n\n想要最轻、最便宜、能插任何设备、主要在固定桌面使用，**选 BlackShark V2 X**。每天长时间佩戴、想要更结实的框架、可拆卸麦克风以及用于 PC 和 PS5 的 USB 接收器，**选 Cloud III**。两者都是纯有线，没有蓝牙，也没有主动降噪（ANC）。\n\nZero Reviews 尚未亲自使用这两款耳机。参数和评价来自本站基于厂商页面及所引评测的研究型评测，更新于 2026 年 12 月。评分为编辑判断，并非实测。"
+    },
+    {
+      "title": "为什么 100 美元以下选有线？",
+      "content": "同样的价格，无线耳机要把钱花在电池、无线芯片和接收器上。有线耳机不需要这些，所以通常：\n\n- **同样的单元和麦克风更便宜。** Cloud III Wireless 与有线 Cloud III 同属一个系列，但价格更高。\n- **永远不会在比赛中没电。**\n- **不用担心无线延迟或干扰**——这对射击游戏很重要。\n- **通过 3.5 毫米几乎到处可用：** PS5 和 Xbox 手柄、Switch、Steam Deck、笔记本和带耳机孔的手机。\n\n代价是线材：如果经常起身或离设备较远，线会碍事。如果在沙发上玩或在房间里走动，可以考虑预算更高的无线耳机。"
+    },
+    {
+      "title": "3.5 毫米还是 USB：连接方式决定功能",
+      "content": "这是最容易被忽略的区别：\n\n- **3.5 毫米**是模拟连接——由电脑（或手柄）的声卡处理声音。几乎到处可用，但**没有软件**：没有 EQ、没有麦克风调节、没有品牌的虚拟环绕声。\n- **USB（接收器或声卡）**有独立的音频硬件，品牌软件才能运行：EQ、虚拟环绕声和麦克风设置。\n\n具体到这两款：\n\n- **BlackShark V2 X 只有 3.5 毫米。** 据 Tom's Hardware，Razer Synapse 无法识别它；为了使用 7.1 环绕声软件（用包装内的激活码激活），他们只能通过第三方 USB 适配器连接。雷蛇目前称 7.1 仅支持 Windows 11。\n- **Cloud III 附带 USB 接收器。** 在 Windows 电脑上通过接收器可以使用 NGENUITY 的 10 段 EQ 和 DTS Headphone:X。Tom's Hardware 指出 Xbox 只能通过 3.5 毫米使用。\n\n**在主机上**，两者都插入手柄的 3.5 毫米接口，以立体声（或主机自带的空间音频）运行。雷蛇的 7.1 和 HyperX 的 DTS 都不支持 PS5 或 Xbox。"
+    },
+    {
+      "title": "长时间佩戴的舒适度与耐用性",
+      "content": "每天戴几个小时的耳机，舒适度和做工比音频参数更重要：\n\n- **重量：** 雷蛇标称 BlackShark V2 X 重 240 克，明显轻于 Cloud III（HyperX 标称约 304–318 克）。Tom's Hardware 说戴上 V2 X 几乎感觉不到。\n- **耳垫：** 两者都是记忆海绵。Cloud III 为人造皮革包覆——TechRadar 提醒**容易闷热**；Tom's Hardware 认为足够柔软，适合戴眼镜的人。V2 X 贴耳的一面是织物。\n- **框架：** Cloud III 为铝制框架，Tom's Hardware 认为夹持力“恰到好处”。V2 X 使用金属叉架和外露连线——Tom's Hardware 担心框架容易弯、连线容易被勾住，不适合塞进背包。\n- **线材：** 两者都是**不可拆卸线材**，损坏只能维修或更换。V2 X 的线是软塑料，不是编织线。\n- **两者耳罩都不能转平**，挂在脖子上有点别扭。\n- **保修：** HyperX 在美国提供 2 年保修；V2 X 的亚马逊商品页标注 2 年厂商保修。"
+    },
+    {
+      "title": "麦克风：Discord 够用，替代不了独立麦克风",
+      "content": "- **Cloud III：** 10 毫米电容麦克风，**可拆卸**，静音时麦克风上的**红色指示灯**会亮。TechRadar 称它是用过的游戏耳机中最好的麦克风之一；Tom's Hardware 认为“还行”，但即使增益开到最大声音也偏小。\n- **BlackShark V2 X：** **固定式** HyperClear 心形麦克风，只能弯到一边。Tom's Hardware 认为它能很好地过滤电视和打字声，人声略带鼻音；MobileSyrup 说在会议和 Discord 中对方总能听清。\n\n共同点：Tom's Hardware 在两款耳机上按静音键时都听到了**“咚”或咔嗒声**。两者都足以应付游戏、Discord 和视频通话；如果要直播或录播客，请另购独立麦克风。"
+    },
+    {
+      "title": "音质：适合游戏，不是音乐耳机",
+      "content": "两者都为游戏调校：低频清楚、脚步声容易听到，但不如同价位的音乐耳机均衡。\n\n- **Cloud III（53 毫米倾斜单元）：** Tom's Hardware 称赞低频深沉、游戏声音细节丰富、层次分明，但中频略凹、高频有时接近刺耳；SoundGuys 认为音质是它最弱的一环。\n- **BlackShark V2 X（TriForce 50 毫米）：** Tom's Hardware 和 MobileSyrup 都听到扎实的低频，但高频略闷。\n\n**虚拟环绕声**对两者来说都只是小加分：TechRadar 认为 Cloud III 的 DTS 效果轻微；Tom's Hardware 认为 V2 X 的 7.1 有帮助，MobileSyrup 却觉得游戏声音更浑。不要因为包装上的“7.1”或“DTS”选择耳机。\n\n**隔音：** 两者都是封闭式，被动隔音。Tom's Hardware 指出 V2 X **漏音比较明显**。"
+    },
+    {
+      "title": "按玩家类型选择",
+      "content": "- **预算最紧的 PC FPS 玩家：** BlackShark V2 X——轻、便宜；插在电脑接口上，或使用附带的麦克风/耳机分线。\n- **PS5 或 Xbox：** 两者都插手柄使用。V2 X 更轻更便宜；Cloud III 多一个可用于 PS5 的 USB 接收器（Xbox 仍需 3.5 毫米）。\n- **每天 4–8 小时、用好几年：** Cloud III——铝框、可拆卸麦克风、2 年保修。\n- **在 PC 上边玩游戏边开会：** Cloud III，有 USB 接收器、静音指示灯和 Windows 上的 EQ。\n- **经常携带耳机：** Cloud III 更结实；V2 X 的框架被指容易弯。\n- **房间热或容易出汗：** 慎重考虑 Cloud III 的皮革耳垫。\n- **35 美元以下：** 本站 Cloud III 评测提到 **HyperX Cloud Stinger 2 Core**（约 30 美元，约 272 克，塑料框架，固定麦克风，仅 3.5 毫米）。Zero Reviews 尚未单独评测这款。\n\n还在挑鼠标？请看 [如何选择游戏鼠标](/guides/how-to-choose-a-gaming-mouse)。"
+    },
+    {
+      "title": "常见误区",
+      "content": "- **买错版本。** BlackShark V2 X 不同于 V2 X USB 和 BlackShark V2；有线 Cloud III 不同于 Cloud III Wireless 和 Cloud III S Wireless。请仔细核对商品标题。\n- **期待主机上有 7.1 或 DTS。** 两者都只在 Windows 电脑上通过 USB 使用。\n- **把 Cloud III 的 USB 接收器插到 Xbox 上。** Xbox 只能通过手柄的 3.5 毫米接口使用。\n- **把隔音当成降噪。** 两款都没有 ANC；商品页上的“noise cancellation”指被动隔音或麦克风降噪。\n- **电脑耳机和麦克风接口分开却不用分线。** V2 X 附带分线；Cloud III 可改用 USB 接收器。\n- **指望耳机麦克风代替直播麦克风。** Discord 够用，专业内容不够。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **尚未亲自使用**这些耳机。本文汇总了本站对 Razer BlackShark V2 X 和 HyperX Cloud III 的研究型评测——基于雷蛇和 HyperX 的规格页、美国亚马逊商品页，以及各评测引用的 Tom's Hardware、TechRadar、SoundGuys、MobileSyrup 和 RTINGS 评测，更新于 2026 年 12 月。关于音质和麦克风的评价引自上述来源，并非我们的实测。价格经常变化；保修因地区而异。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "100 美元以下有哪些值得买的有线游戏耳机？",
+      "answer": "两款热门选择是 Razer BlackShark V2 X（约 35–50 美元）和 HyperX Cloud III（约 58–70 美元）。V2 X 更轻更便宜；Cloud III 更结实，有可拆卸麦克风和 USB 接收器。两者都可通过 3.5 毫米用于 PC、PS5、Xbox 和 Switch。"
+    },
+    {
+      "question": "玩游戏有线耳机比无线好吗？",
+      "answer": "在 100 美元以下，有线耳机因为不用为电池和无线芯片付钱，通常单元、麦克风和框架更好，也不会没电或有延迟。如果在沙发上玩或经常走动，无线更方便。"
+    },
+    {
+      "question": "需要 USB 接收器或声卡吗？",
+      "answer": "不需要。3.5 毫米足够玩游戏和语音。USB 接收器（如 Cloud III 附带的）可在 Windows 电脑上提供 EQ 和虚拟环绕声。BlackShark V2 X 不附带 USB，在 PC 上使用 7.1 需要另购 USB 适配器。"
+    },
+    {
+      "question": "哪款更适合 PS5 和 Xbox？",
+      "answer": "两者都插在 PS5 和 Xbox 手柄的 3.5 毫米接口上。Cloud III 的 USB 接收器也可用于 PS5，但 Xbox 只能用 3.5 毫米。雷蛇的 7.1 和 HyperX 的 DTS 都不支持主机。"
+    },
+    {
+      "question": "BlackShark V2 X 和 Cloud III 哪个更舒适？",
+      "answer": "V2 X 更轻（240 克对约 304–318 克），Tom's Hardware 说戴上几乎感觉不到。Cloud III 更重，但夹持力受到评测称赞，耳垫柔软适合戴眼镜的人；皮革耳垫可能闷热。"
+    },
+    {
+      "question": "游戏耳机的麦克风够直播用吗？",
+      "answer": "Discord、排位赛和视频通话够用，但替代不了独立麦克风。评测认为 Cloud III 和 V2 X 的麦克风在游戏耳机中表现不错；直播或播客用桌面麦克风会更清晰。"
+    }
+  ],
+  "relatedPosts": ["razer-blackshark-v2-x", "hyperx-cloud-iii"],
+  "seo": {
+    "metaTitle": "100 美元以下有线游戏耳机怎么选？",
+    "metaDescription": "选购 100 美元以下有线游戏耳机：3.5 毫米还是 USB、舒适度、麦克风、7.1/DTS 和耐用性——对比 Razer BlackShark V2 X 和 HyperX Cloud III。",
+    "keywords": [
+      "100 美元以下有线游戏耳机",
+      "有线游戏耳机推荐",
+      "平价游戏耳机",
+      "BlackShark V2 X 和 Cloud III",
+      "PS5 有线游戏耳机"
+    ]
+  },
+  "updatedAt": "2026-12-08"
+}

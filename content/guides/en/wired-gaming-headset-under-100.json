@@ -1,0 +1,85 @@
+{
+  "slug": "wired-gaming-headset-under-100",
+  "title": "Wired Gaming Headset Under $100: How to Choose the Right One",
+  "excerpt": "Under $100, a wired gaming headset gets you more than a wireless one at the same price: no battery, no latency, and more of the money goes into the drivers, mic and frame. Using the Razer BlackShark V2 X and HyperX Cloud III as examples, this guide compares 3.5 mm vs. USB, comfort, mics, virtual surround and durability — so you pick the right one for PC or console.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "The short answer",
+      "content": "| | [Razer BlackShark V2 X](/reviews/razer-blackshark-v2-x) | [HyperX Cloud III](/reviews/hyperx-cloud-iii) |\n|---|---|---|\n| Typical US price | About $35–50 (Razer lists $59.99) | About $58–70 (HyperX lists $99.99) |\n| Weight | 240 g (Razer) | About 304 g without mic, 318 g with mic (HyperX) |\n| Connection | 3.5 mm only | 3.5 mm + USB dongle (USB-C, with USB-A adapter) |\n| Mic | Fixed, bendable | Detachable, red mute LED |\n| Virtual surround | 7.1 on Windows; needs a USB connection (not included) | DTS Headphone:X via the dongle on Windows |\n| Frame | Metal forks, exposed wire | Aluminum |\n| Zero Reviews score | 7.8 | 8.4 |\n\n**Choose the BlackShark V2 X** for the lightest, cheapest headset that plugs into anything, mostly used at one desk. **Choose the Cloud III** if you wear it for hours every day and want a sturdier frame, a detachable mic and a USB dongle for PC and PS5. Both are wired only, with no Bluetooth and no active noise cancellation (ANC).\n\nZero Reviews hasn't used these headsets in person. Specs and impressions come from our research reviews, based on manufacturer pages and the reviews they cite, checked December 2026. Scores are editorial judgments, not measurements."
+    },
+    {
+      "title": "Why go wired on a sub-$100 budget?",
+      "content": "At the same price, a wireless headset has to spend money on a battery, a wireless chip and a receiver. A wired headset doesn't, so it usually:\n\n- **Costs less for the same drivers and mic.** The Cloud III Wireless is in the same family as the wired Cloud III, but costs more.\n- **Never runs out of battery** mid-match.\n- **Has no wireless latency or interference** to worry about — which matters in shooters.\n- **Works almost anywhere over 3.5 mm:** PS5 and Xbox controllers, Switch, Steam Deck, laptops and phones with a jack.\n\nThe trade-off is the cable, which gets in the way if you stand up a lot or sit far from your setup. If you play from the couch or move around the room, consider a wireless headset at a higher budget."
+    },
+    {
+      "title": "3.5 mm or USB: the connection decides the features",
+      "content": "This is the difference most people overlook:\n\n- **3.5 mm** is analog — your PC's (or controller's) sound hardware does the work. It works almost everywhere, but there's **no software**: no EQ, no mic tuning, no brand virtual surround.\n- **USB (a dongle or sound card)** has its own audio hardware, so the brand's software can run: EQ, virtual surround and mic settings.\n\nFor these two headsets:\n\n- **The BlackShark V2 X is 3.5 mm only.** According to Tom's Hardware, Razer Synapse didn't recognize it, and to use the 7.1 surround app (activated with a code in the box) they had to connect through a third-party USB adapter. Razer now says 7.1 works on Windows 11 only.\n- **The Cloud III includes a USB dongle.** Through it on a Windows PC, you get a 10-band EQ in NGENUITY and DTS Headphone:X. Tom's Hardware notes Xbox works over 3.5 mm only.\n\n**On consoles**, both plug into the controller's 3.5 mm jack and run in stereo (or the console's own spatial audio). Razer's 7.1 and HyperX's DTS don't work on PS5 or Xbox."
+    },
+    {
+      "title": "Comfort and durability for long sessions",
+      "content": "For a headset you wear for hours a day, comfort and build matter more than sound specs:\n\n- **Weight:** the BlackShark V2 X is 240 g per Razer, clearly lighter than the Cloud III (about 304–318 g per HyperX). Tom's Hardware said you can almost forget you're wearing the V2 X.\n- **Pads:** both use memory foam. The Cloud III's are leatherette — TechRadar warns they **run warm**; Tom's Hardware found them soft enough for glasses wearers. The V2 X's ear-facing surface is fabric.\n- **Frame:** the Cloud III has an aluminum frame with clamping force Tom's Hardware called \"perfect\". The V2 X uses metal forks with an exposed wire — Tom's Hardware worried the frame could bend and the wire could snag, so it's not one to toss in a backpack.\n- **Cable:** both have **attached cables**, so damage means repair or replacement. The V2 X's cable is soft plastic, not braided.\n- **Neither earcup swivels flat**, so both are a bit awkward around your neck.\n- **Warranty:** HyperX gives 2 years in the US; the V2 X's Amazon listing says 2 years from the manufacturer."
+    },
+    {
+      "title": "Mics: fine for Discord, not a replacement for a standalone mic",
+      "content": "- **Cloud III:** a 10 mm condenser mic that's **detachable**, with a **red LED** on the mic when muted. TechRadar called it one of the best mics it had used on a gaming headset; Tom's Hardware found it \"fine\" but quiet even at maximum gain.\n- **BlackShark V2 X:** a **fixed** HyperClear cardioid mic that only bends out of the way. Tom's Hardware found it rejected TV and typing noise well, with a slightly nasal voice; MobileSyrup said people always heard them clearly in meetings and Discord.\n\nIn common: Tom's Hardware heard a **thump or click when pressing mute** on both. Both are fine for gaming, Discord and video calls; if you stream or record podcasts, buy a standalone mic."
+    },
+    {
+      "title": "Sound: good for games, not music headphones",
+      "content": "Both are tuned for games: clear bass and easy-to-hear footsteps, but not as balanced as music headphones at the same price.\n\n- **Cloud III (angled 53 mm drivers):** Tom's Hardware praised deep bass and detailed, well-layered game audio, but noted slightly recessed mids and highs that can get close to harsh; SoundGuys rated sound as its weakest area.\n- **BlackShark V2 X (TriForce 50 mm):** Tom's Hardware and MobileSyrup both heard solid bass but slightly muffled highs.\n\n**Virtual surround** is a minor extra on both: TechRadar found the Cloud III's DTS subtle; Tom's Hardware found the V2 X's 7.1 helpful, while MobileSyrup found it made games sound muddier. Don't choose a headset for the \"7.1\" or \"DTS\" on the box.\n\n**Isolation:** both are closed-back with passive isolation. Tom's Hardware notes the V2 X **leaks sound** noticeably."
+    },
+    {
+      "title": "Which one for which player?",
+      "content": "- **PC FPS on the tightest budget:** BlackShark V2 X — light and cheap; plug into your PC's jack or use the included mic/headphone splitter.\n- **PS5 or Xbox:** both plug into the controller. The V2 X is lighter and cheaper; the Cloud III adds a USB dongle for PS5 (Xbox still needs 3.5 mm).\n- **4–8 hours a day, for years:** Cloud III — aluminum frame, detachable mic, 2-year warranty.\n- **Gaming plus video calls on a PC:** Cloud III, for the USB dongle, mute LED and EQ on Windows.\n- **You carry your headset around:** the Cloud III is sturdier; the V2 X's frame was flagged as easy to bend.\n- **Hot room or sweaty sessions:** think twice about the Cloud III's leatherette pads.\n- **Under $35:** our Cloud III review mentions the **HyperX Cloud Stinger 2 Core** (about $30, about 272 g, plastic frame, fixed mic, 3.5 mm only). Zero Reviews hasn't reviewed it separately.\n\nShopping for a mouse too? See [how to choose a gaming mouse](/guides/how-to-choose-a-gaming-mouse)."
+    },
+    {
+      "title": "Common mistakes",
+      "content": "- **Buying the wrong version.** The BlackShark V2 X differs from the V2 X USB and BlackShark V2; the wired Cloud III differs from the Cloud III Wireless and Cloud III S Wireless. Check the listing title carefully.\n- **Expecting 7.1 or DTS on a console.** Both only work on a Windows PC over USB.\n- **Plugging the Cloud III's USB dongle into an Xbox.** Xbox works only through the controller's 3.5 mm jack.\n- **Confusing isolation with ANC.** Neither has ANC; \"noise cancellation\" on listings means passive isolation or a noise-rejecting mic.\n- **Using a PC with separate headphone and mic jacks without a splitter.** The V2 X includes a splitter; the Cloud III can use its USB dongle instead.\n- **Expecting a headset mic to replace a streaming mic.** Fine for Discord, not for professional content."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "Zero Reviews has **not used** these headsets in person. This guide summarizes our research reviews of the Razer BlackShark V2 X and HyperX Cloud III — based on Razer and HyperX spec pages, Amazon US listings, and the Tom's Hardware, TechRadar, SoundGuys, MobileSyrup and RTINGS reviews cited in each, checked December 2026. Comments on sound and mics are quoted from those sources, not our own measurements. Prices change often; warranty varies by region."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What's a good wired gaming headset under $100?",
+      "answer": "Two popular choices are the Razer BlackShark V2 X (about $35–50) and the HyperX Cloud III (about $58–70). The V2 X is lighter and cheaper; the Cloud III is sturdier, with a detachable mic and a USB dongle. Both work with PC, PS5, Xbox and Switch over 3.5 mm."
+    },
+    {
+      "question": "Is a wired headset better than wireless for gaming?",
+      "answer": "Under $100, wired headsets usually have better drivers, mics and frames for the money because you're not paying for a battery and wireless chip, and there's no battery to die or latency to worry about. Wireless is more convenient if you play from the couch or move around."
+    },
+    {
+      "question": "Do I need a USB dongle or sound card?",
+      "answer": "No. A 3.5 mm jack is enough for gaming and chat. A USB dongle (like the Cloud III's) adds EQ and virtual surround on a Windows PC. The BlackShark V2 X doesn't include USB, so you'd need a separate USB adapter to use its 7.1 on PC."
+    },
+    {
+      "question": "Which works better with PS5 and Xbox?",
+      "answer": "Both plug into the 3.5 mm jack on PS5 and Xbox controllers. The Cloud III's USB dongle also works on PS5, but Xbox works over 3.5 mm only. Razer's 7.1 and HyperX's DTS don't work on consoles."
+    },
+    {
+      "question": "Is the BlackShark V2 X or Cloud III more comfortable?",
+      "answer": "The V2 X is lighter (240 g vs. about 304–318 g), and Tom's Hardware said you can almost forget you're wearing it. The Cloud III is heavier but has clamping force reviewers praised and soft pads that suit glasses wearers; its leatherette can run warm."
+    },
+    {
+      "question": "Is a gaming headset mic good enough for streaming?",
+      "answer": "It's good enough for Discord, ranked games and video calls, but it won't replace a standalone mic. Reviewers rate the Cloud III and V2 X mics as good for gaming headsets; for streaming or podcasts, a desk mic sounds clearer."
+    }
+  ],
+  "relatedPosts": ["razer-blackshark-v2-x", "hyperx-cloud-iii"],
+  "seo": {
+    "metaTitle": "Wired Gaming Headset Under $100: How to Choose",
+    "metaDescription": "Choosing a wired gaming headset under $100: 3.5 mm vs USB, comfort, mics, 7.1/DTS and durability — Razer BlackShark V2 X vs HyperX Cloud III compared.",
+    "keywords": [
+      "wired gaming headset under 100",
+      "best wired gaming headset",
+      "budget gaming headset",
+      "blackshark v2 x vs cloud iii",
+      "gaming headset for ps5 wired"
+    ]
+  },
+  "updatedAt": "2026-12-08"
+}
