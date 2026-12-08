@@ -82,6 +82,7 @@ Ghi chú:
 | `budget-vs-midrange-anc-earbuds`                  | budget vs midrange anc earbuds            | tai nghe chống ồn giá rẻ hay tầm trung  | Moondrop Space Travel 2, Redmi Buds 8 Lite, Beats Studio Buds+    |
 | `2-0-vs-2-1-computer-speakers`                    | 2.0 vs 2.1 computer speakers              | loa vi tính 2.0 hay 2.1                 | Edifier MR3, Logitech Z533                                        |
 | `75-vs-tkl-keyboard-for-coding-and-gaming`        | 75% vs tkl keyboard for coding and gaming | bàn phím 75% hay TKL                    | RK R75, VSDinside K1 Pro                                          |
+| `1080p-240hz-vs-1440p-240hz-monitor`              | 1080p 240hz vs 1440p 240hz                | màn hình 1080p 240hz hay 1440p 240hz    | ASUS VG259QM5A, AOC Q27G41ZE, Sceptre E275W-FW100T                |
 
 Tránh tranh keyword: guide nhắm "how to choose / is it worth it", review nhắm "<sản phẩm> review" — không đặt tên sản phẩm cụ thể lên title guide.
 
