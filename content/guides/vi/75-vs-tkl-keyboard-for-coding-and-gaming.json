@@ -1,0 +1,80 @@
+{
+  "slug": "75-vs-tkl-keyboard-for-coding-and-gaming",
+  "title": "Bàn Phím Nào Tốt Hơn Cho Lập Trình Và Chơi Game? So Sánh 75% Và TKL",
+  "excerpt": "Bàn phím 75% và TKL đều bỏ cụm phím số, nhưng xử lý Home, End, Delete rất khác nhau — và điều đó quan trọng với lập trình hơn cả loại switch. Dùng RK R75 (75%) và VSDinside K1 Pro (cỡ TKL), bài này so sánh cụm phím điều hướng, chỗ di chuột và phím tắt, kèm sơ đồ phía bên phải của từng layout.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "Trả lời nhanh",
+      "content": "| | 75% — [RK Royal Kludge R75](/reviews/royal-kludge-r75) | TKL tiêu chuẩn | Cỡ TKL — [VSDinside K1 Pro](/reviews/vsdinside-k1-pro) |\n|---|---|---|---|\n| Phím điều hướng | Một cột: Del, Home, PgUp, PgDn; End nằm ở layer | Đủ cụm 6 phím: Ins, Home, PgUp, Del, End, PgDn | Không có cụm vật lý — thay bằng 6 phím LCD và 3 núm xoay |\n| Chiều rộng | 323 mm (listing Amazon) | Tùy mẫu | 386 mm (listing Amazon) |\n| Đổi phím | QMK/VIA trên trình duyệt, mọi hệ điều hành | Tùy mẫu | Phần mềm VSD Craft, Windows và macOS |\n| Hợp với | Lập trình và chơi game trên bàn nhỏ | Soạn thảo, di chuyển con trỏ nhiều | Streamer, người làm nội dung cần phím tắt có hình |\n\n**Với đa số người vừa code vừa chơi game, 75% là lựa chọn cân bằng hơn**: vẫn giữ hàng F và phím mũi tên, có thêm cột điều hướng và chừa nhiều chỗ cho chuột hơn. Chọn **TKL tiêu chuẩn** nếu bạn dùng Home, End, Insert cả ngày và không muốn học layer. **K1 Pro** là trường hợp đặc biệt — cỡ TKL nhưng cụm điều hướng bị thay bằng phím LCD lập trình được.\n\nZero Reviews chưa trực tiếp sử dụng các bàn phím này. Chi tiết layout lấy từ ảnh của hãng và các listing được dẫn trong bài review, cập nhật tháng 12/2026."
+    },
+    {
+      "title": "So sánh phía bên phải bàn phím",
+      "content": "![Phía bên phải của bàn phím 75%, TKL tiêu chuẩn và VSDinside K1 Pro](/images/guides/75-vs-tkl-keyboard-for-coding-and-gaming/cum-phim-dieu-huong-75-tkl-k1-pro.png)\n\n- **75%** dồn phím điều hướng thành một cột cạnh Backspace, Enter, Shift, phím mũi tên nằm ngay bên dưới. Trên RK R75, cột đó là Del, Home, PgUp, PgDn.\n- **TKL tiêu chuẩn** giữ cụm quen thuộc: PrtSc/ScrLk/Pause, rồi Ins/Home/PgUp trên Del/End/PgDn, phím mũi tên tách riêng phía dưới.\n- **VSDinside K1 Pro** đặt 3 núm xoay và 6 phím LCD vào chỗ của cụm đó. Trong ảnh sản phẩm chính thức của VSDinside, chúng tôi không thấy phím Insert, Home, End, Page Up, Page Down hay Delete riêng.\n\nSơ đồ là hình minh họa của Zero Reviews dựa trên ảnh của hãng, không theo tỷ lệ."
+    },
+    {
+      "title": "Home, End và Delete: bài test cho lập trình",
+      "content": "Người viết code dùng phím điều hướng liên tục: Home/End để nhảy đầu/cuối dòng, Shift+Home/End để bôi đen, Ctrl+Home/End để nhảy đầu/cuối file, Delete để xóa ký tự phía sau.\n\n- **TKL tiêu chuẩn:** mỗi thao tác là một phím riêng, nên thói quen từ bàn phím full-size giữ nguyên.\n- **75% (RK R75):** Del, Home, PgUp và PgDn có phím riêng, nhưng End thì không — kiểm tra layer Fn, hoặc dùng **VIA** để đặt End (hay một phím layer) vào chỗ bạn muốn. VIA chạy trên trình duyệt và hoạt động như nhau trên Windows, macOS và Linux, nên layout đi theo bạn sang máy khác.\n- **VSDinside K1 Pro:** không có cụm điều hướng vật lý trong ảnh của hãng, nên phải dựa vào phần mềm. VSDinside có trang LCD mẫu tên \"Keyboard\" với Ins, Home, PgUp, Del, End, PgDn, và phần mềm cho đổi phím. Điểm trừ: nếu các phím này nằm trên một trang LCD, chúng chỉ bấm được một lần khi trang đó đang mở.\n\nNếu bạn soạn thảo cả ngày và bấm Home/End/Delete theo phản xạ, TKL tiêu chuẩn hoặc bàn 75% đã đổi phím bằng VIA là lựa chọn an toàn hơn."
+    },
+    {
+      "title": "Chỗ di chuột: bài test cho chơi game",
+      "content": "Bàn phím rộng thêm mỗi milimét là chuột mất đi bấy nhiêu chỗ — và người chơi FPS để DPI thấp vẩy chuột rất xa.\n\n- **RK R75** rộng 323 mm theo listing Amazon.\n- **VSDinside K1 Pro** rộng 386 mm theo listing Amazon — **rộng hơn khoảng 63 mm**, vì cụm LCD cộng thêm vào thân cỡ TKL.\n\nVới bàn nhỏ, khoảng chênh này là lý do chính để game thủ chọn 75%. Nếu bàn đủ rộng để chuột không bao giờ đụng bàn phím, chênh lệch này ít quan trọng hơn nhiều. Xem thêm [hướng dẫn setup bàn nhỏ](/guides/small-desk-setup-for-gaming-and-coding) để có thêm chiều sâu mặt bàn."
+    },
+    {
+      "title": "Phím tắt và macro",
+      "content": "- **RK R75:** QMK/VIA cho tạo layer và macro trên mọi phím, lưu ngay trên bàn phím nên dùng được cả khi không chạy phần mềm. Có thêm núm volume nhôm.\n- **VSDinside K1 Pro:** mỗi trang 6 phím LCD và 3 núm xoay, không giới hạn số trang trong VSD Craft. Mỗi phím LCD hiện được icon hoặc GIF và chạy một app, một phím tắt hay một chuỗi macro — gần với Stream Deck tích hợp hơn là TKL thông thường. VSD Craft chạy trên Windows và macOS; VSDinside không nhắc tới VIA/QMK hay plugin của Elgato.\n- **TKL tiêu chuẩn:** tùy mẫu; nhiều mẫu dùng phần mềm riêng của hãng thay vì VIA.\n\nVới phím tắt lập trình cần dùng ở mọi máy, layer VIA lưu trên bàn phím là cách linh hoạt nhất. Với cảnh OBS, mở app và điều khiển nhạc muốn nhìn là biết, phím LCD của K1 Pro trực quan hơn."
+    },
+    {
+      "title": "Nên chọn loại nào?",
+      "content": "| Nếu bạn… | Chọn |\n|---|---|\n| Vừa code vừa chơi game trên bàn nhỏ | Bàn 75% như RK R75, đổi phím End bằng VIA nếu cần |\n| Dùng Home, End, Insert, Delete liên tục, bàn rộng | TKL tiêu chuẩn có đủ cụm điều hướng |\n| Livestream, dựng video, muốn phím tắt có hình ngay trên bàn phím | VSDinside K1 Pro — chấp nhận không có cụm điều hướng vật lý |\n| Đã chắc chắn chọn 75% và cần so các mẫu | Xem bài [bàn phím 75% tốt nhất cho lập trình và chơi game](/guides/best-75-percent-keyboards-for-coding-and-gaming), so sánh ba mẫu 75% |\n\nCả ba layout đều bỏ cụm phím số. Nếu hay nhập số, hãy cân nhắc mua thêm bàn phím số rời thay vì bàn phím full-size."
+    },
+    {
+      "title": "Những sai lầm thường gặp",
+      "content": "- **Nghĩ bàn phím \"87 phím\" nào cũng có đủ cụm điều hướng.** Listing của K1 Pro ghi 87 phím, nhưng ảnh sản phẩm cho thấy phím LCD ở chỗ lẽ ra là Home, End, Delete. Hãy xem ảnh, đừng chỉ xem số phím.\n- **Không để ý phím End nằm đâu trên bàn 75%.** Thường nằm ở layer Fn; kiểm tra layout hoặc tính trước việc đổi phím.\n- **Quên chiều rộng bàn phím khi bàn nhỏ.** Bàn phím rộng hơn lấy thẳng vào chỗ di chuột.\n- **Chọn switch trước tiên.** Với lập trình, layout phím điều hướng ảnh hưởng mỗi phút; còn switch thường thay được sau trên bàn phím hot-swap như cả hai mẫu này."
+    },
+    {
+      "title": "Nguồn thông tin của bài viết",
+      "content": "Zero Reviews **chưa trực tiếp sử dụng** các bàn phím này. Bài viết tóm tắt các bài review tổng hợp trên site về RK Royal Kludge R75 và VSDinside K1 Pro, dựa trên trang và ảnh của hãng, cùng listing Amazon Mỹ cho kích thước từng bàn phím, cập nhật tháng 12/2026. Sơ đồ layout là hình minh họa của Zero Reviews, không theo tỷ lệ. Giá thay đổi thường xuyên; bảo hành tùy khu vực."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Lập trình nên dùng bàn phím 75% hay TKL?",
+      "answer": "TKL tiêu chuẩn dễ nhất nếu bạn dùng Home, End, Insert, Delete liên tục, vì mỗi phím có chỗ riêng. Bàn 75% như RK R75 hợp đa số lập trình viên sau khi đổi phím End hoặc quen dùng layer Fn, và tiết kiệm chỗ trên bàn."
+    },
+    {
+      "question": "Chơi game nên dùng 75% hay TKL?",
+      "answer": "Thường là 75%, vì thân hẹp hơn chừa nhiều chỗ cho chuột. Theo listing Amazon, RK R75 rộng 323 mm, còn VSDinside K1 Pro rộng 386 mm."
+    },
+    {
+      "question": "RK R75 có phím Home và End không?",
+      "answer": "Có phím Home riêng ở cột bên phải cùng Del, PgUp, PgDn. End không có phím riêng; kiểm tra layer Fn hoặc đổi phím bằng VIA."
+    },
+    {
+      "question": "VSDinside K1 Pro có phải TKL thật không?",
+      "answer": "Cỡ TKL và listing ghi 87 phím, nhưng ảnh của VSDinside cho thấy 6 phím LCD và 3 núm xoay ở chỗ cụm Ins/Home/PgUp/Del/End/PgDn. Phím điều hướng có thể đặt trên một trang LCD hoặc đổi phím trong VSD Craft."
+    },
+    {
+      "question": "Bàn phím 75% có đổi phím được không?",
+      "answer": "Với RK R75 thì được: QMK/VIA chạy trên trình duyệt ở Windows, macOS, Linux và lưu layout ngay trên bàn phím."
+    },
+    {
+      "question": "Nên mua bàn phím 75% nào?",
+      "answer": "Xem bài bàn phím 75% tốt nhất cho lập trình và chơi game trên site, so sánh RK R75, Razer BlackWidow V4 75% và Womier S-K80."
+    }
+  ],
+  "relatedPosts": ["royal-kludge-r75", "vsdinside-k1-pro"],
+  "seo": {
+    "metaTitle": "Bàn Phím 75% Hay TKL Cho Lập Trình Và Chơi Game?",
+    "metaDescription": "So sánh bàn phím 75% và TKL cho lập trình và chơi game: phím Home, End, Delete, chỗ di chuột và phím tắt với RK R75 và VSDinside K1 Pro, kèm sơ đồ layout.",
+    "keywords": [
+      "bàn phím 75% hay TKL",
+      "bàn phím 75% cho lập trình",
+      "bàn phím TKL cho lập trình",
+      "layout bàn phím cho lập trình viên",
+      "so sánh 75% và TKL"
+    ]
+  }
+}

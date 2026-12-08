@@ -4,7 +4,7 @@
   "excerpt": "A 75% keyboard keeps the F-row, arrows and a navigation column — the keys coders use all day — while freeing desk space for your mouse in games. We compare three wired 75% boards we've covered: the RK Royal Kludge R75, the Razer BlackWidow V4 75% and the Womier S-K80, and explain which one fits coding, gaming or both.",
   "category": "gaming-gear",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "hideBestPick": true,
   "sections": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "title": "Why a 75% layout works for both coding and gaming",
-      "content": "A 75% keyboard drops the number pad but keeps almost everything else, squeezed tightly together:\n\n- **F1–F12 row**: debugging shortcuts (step over, step into, run), refactoring and IDE commands all live here. 65% and 60% boards hide them behind Fn.\n- **Dedicated arrow keys**: essential for moving through code and for many games.\n- **A navigation column** on the right (Del, PgUp, PgDn and Insert or Home, depending on the model).\n\nFor gaming, losing the numpad moves your mouse hand several centimeters closer to the keyboard, which gives you more room for low-sensitivity aiming and a more natural shoulder position.\n\nThe trade-off: **Home and End usually move to an Fn layer**, and the exact layout of the navigation column differs between brands. If you jump to line start/end constantly, check where those keys sit — or pick a board you can remap."
+      "content": "A 75% keyboard drops the number pad but keeps almost everything else, squeezed tightly together:\n\n- **F1–F12 row**: debugging shortcuts (step over, step into, run), refactoring and IDE commands all live here. 65% and 60% boards hide them behind Fn.\n- **Dedicated arrow keys**: essential for moving through code and for many games.\n- **A navigation column** on the right (Del, PgUp, PgDn and Insert or Home, depending on the model).\n\nFor gaming, losing the numpad moves your mouse hand several centimeters closer to the keyboard, which gives you more room for low-sensitivity aiming and a more natural shoulder position.\n\nThe trade-off: **Home and End usually move to an Fn layer**, and the exact layout of the navigation column differs between brands. If you jump to line start/end constantly, check where those keys sit — or pick a board you can remap.\n\nNot sure whether you want a 75% or a TKL at all? See our [75% vs TKL keyboard comparison for coding and gaming](/guides/75-vs-tkl-keyboard-for-coding-and-gaming), which focuses on Home, End, Delete and mouse space."
     },
     {
       "title": "Side-by-side: RK R75 vs Razer BlackWidow V4 75% vs Womier S-K80",

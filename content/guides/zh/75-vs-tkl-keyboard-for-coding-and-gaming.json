@@ -1,0 +1,80 @@
+{
+  "slug": "75-vs-tkl-keyboard-for-coding-and-gaming",
+  "title": "编程和游戏用哪种键盘更好？75% 与 TKL 键盘对比",
+  "excerpt": "75% 和 TKL 键盘都去掉了数字键区，但对 Home、End 和 Delete 的处理大不相同——对编程来说，这比选什么轴更重要。本文以 RK R75（75%）和 TKL 尺寸的 VSDinside K1 Pro 为例，比较导航键、鼠标空间和快捷键，并附各布局右侧的示意图。",
+  "category": "gaming-gear",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "简短回答",
+      "content": "| | 75%——[RK Royal Kludge R75](/reviews/royal-kludge-r75) | 标准 TKL | TKL 尺寸——[VSDinside K1 Pro](/reviews/vsdinside-k1-pro) |\n|---|---|---|---|\n| 导航键 | 一列：Del、Home、PgUp、PgDn；End 在功能层 | 完整 6 键区：Ins、Home、PgUp、Del、End、PgDn | 没有实体导航区——由 6 个 LCD 键和 3 个旋钮取代 |\n| 宽度 | 323 毫米（亚马逊商品页） | 因型号而异 | 386 毫米（亚马逊商品页） |\n| 改键 | 浏览器中的 QMK/VIA，任意系统 | 因型号而异 | VSD Craft 软件，Windows 和 macOS |\n| 适合 | 小桌面上编程加游戏 | 大量文本编辑和光标移动 | 想要图标快捷键的主播和创作者 |\n\n**对大多数既写代码又玩游戏的人来说，75% 更均衡**：保留 F 行和方向键，多一列导航键，还给鼠标留出更多空间。如果你整天用 Home、End、Insert，又不想学功能层，选**标准 TKL**。**K1 Pro** 比较特殊——TKL 尺寸，但导航区被可编程 LCD 键取代。\n\nZero Reviews 尚未亲自使用这些键盘。布局细节来自厂商图片和本站评测中引用的商品页，更新于 2026 年 12 月。"
+    },
+    {
+      "title": "对比键盘右侧",
+      "content": "![75% 键盘、标准 TKL 和 VSDinside K1 Pro 的右侧布局](/images/guides/75-vs-tkl-keyboard-for-coding-and-gaming/cum-phim-dieu-huong-75-tkl-k1-pro.png)\n\n- **75%** 把导航键压成一列，放在 Backspace、Enter、Shift 旁边，方向键紧贴在下方。RK R75 的这一列是 Del、Home、PgUp、PgDn。\n- **标准 TKL** 保留经典布局：PrtSc/ScrLk/Pause，下面是 Ins/Home/PgUp 和 Del/End/PgDn，方向键在更下方单独一组。\n- **VSDinside K1 Pro** 在这个位置放了 3 个旋钮和 6 个 LCD 键。在 VSDinside 官方产品图中，我们没有找到独立的 Insert、Home、End、Page Up、Page Down 或 Delete 键。\n\n示意图由 Zero Reviews 根据厂商图片绘制，未按比例。"
+    },
+    {
+      "title": "Home、End 和 Delete：编程测试",
+      "content": "写代码时导航键用得很频繁：Home/End 跳到行首行尾，Shift+Home/End 选中，Ctrl+Home/End 跳到文件首尾，Delete 删除光标后的字符。\n\n- **标准 TKL：**每个操作都有独立按键，从全尺寸键盘养成的肌肉记忆可以直接沿用。\n- **75%（RK R75）：**Del、Home、PgUp 和 PgDn 有独立按键，但 End 没有——请查看 Fn 层，或用 **VIA** 把 End（或功能层键）放到你想要的位置。VIA 在浏览器中运行，在 Windows、macOS 和 Linux 上效果相同，布局可以跟着你换电脑。\n- **VSDinside K1 Pro：**官方图片中没有实体导航区，只能依靠软件。VSDinside 展示了一个名为“Keyboard”的 LCD 示例页面，包含 Ins、Home、PgUp、Del、End、PgDn，软件也支持改键。问题在于：如果这些键放在 LCD 页面上，只有该页面处于激活状态时才能一键按到。\n\n如果你整天编辑文本、下意识地按 Home/End/Delete，标准 TKL 或用 VIA 改过键的 75% 更稳妥。"
+    },
+    {
+      "title": "鼠标空间：游戏测试",
+      "content": "键盘每宽一毫米，鼠标就少一毫米空间——低灵敏度的 FPS 玩家甩鼠标的幅度很大。\n\n- **RK R75** 据亚马逊商品页宽 323 毫米。\n- **VSDinside K1 Pro** 据亚马逊商品页宽 386 毫米——**宽了约 63 毫米**，因为 LCD 面板加在 TKL 尺寸的机身上。\n\n在小桌面上，这个差距是游戏玩家选 75% 的主要理由。如果桌子够宽、鼠标从不碰到键盘，影响就小得多。想腾出更多桌面纵深，可参考我们的[小桌面布置指南](/guides/small-desk-setup-for-gaming-and-coding)。"
+    },
+    {
+      "title": "快捷键和宏",
+      "content": "- **RK R75：**QMK/VIA 可以在任意按键上建立功能层和宏，并保存在键盘里，不运行软件也能用。另有铝制音量旋钮。\n- **VSDinside K1 Pro：**每页 6 个 LCD 键和 3 个旋钮，VSD Craft 中页面数量不限。每个 LCD 键可显示图标或 GIF，运行应用、快捷键或多步宏——更像内置的 Stream Deck，而不是普通 TKL。VSD Craft 支持 Windows 和 macOS；VSDinside 没有提到 VIA/QMK 或 Elgato 插件支持。\n- **标准 TKL：**因型号而异，很多依赖厂商软件而不是 VIA。\n\n需要在任何电脑上都能用的编程快捷键，保存在键盘里的 VIA 功能层最方便。想一眼看清的 OBS 场景、应用启动和媒体控制，K1 Pro 的 LCD 键更直观。"
+    },
+    {
+      "title": "该选哪种？",
+      "content": "| 如果你… | 选择 |\n|---|---|\n| 在小桌面上既写代码又玩游戏 | RK R75 这样的 75%，需要的话用 VIA 设置 End |\n| 频繁使用 Home、End、Insert、Delete，桌子够大 | 带完整导航区的标准 TKL |\n| 做直播或剪视频，想在键盘上有图标快捷键 | VSDinside K1 Pro——接受它没有实体导航区 |\n| 已确定要 75%，需要在型号间挑选 | 参考我们的[最适合编程和游戏的 75% 键盘](/guides/best-75-percent-keyboards-for-coding-and-gaming)指南，对比了三款 75% 键盘 |\n\n这三种布局都没有数字键区。经常输入数字的话，可以考虑单独的数字小键盘，而不是全尺寸键盘。"
+    },
+    {
+      "title": "常见误区",
+      "content": "- **以为所有“87 键”键盘都有完整导航区。**K1 Pro 商品页写 87 键，但产品图显示 Home、End、Delete 的位置是 LCD 键。要看图片，而不只是看键数。\n- **忽略 75% 键盘上 End 的位置。**它通常在 Fn 层；先查看布局或计划改键。\n- **小桌面上忘了键盘宽度。**键盘越宽，鼠标空间越少。\n- **先挑轴体。**对编程来说，导航键布局每分钟都在影响你；而这两款都支持热插拔，轴体之后还能换。"
+    },
+    {
+      "title": "本文信息来源",
+      "content": "Zero Reviews **尚未亲自使用**这些键盘。本文总结了本站对 RK Royal Kludge R75 和 VSDinside K1 Pro 的资料整理型评测，来源包括厂商页面和图片，以及美国亚马逊商品页上的键盘尺寸，更新于 2026 年 12 月。布局示意图由 Zero Reviews 绘制，未按比例。价格经常变动；保修因地区而异。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "编程用 75% 还是 TKL 键盘？",
+      "answer": "如果你频繁使用 Home、End、Insert、Delete，标准 TKL 最省心，因为每个键都有独立位置。RK R75 这样的 75% 在设置好 End 或习惯 Fn 层后适合大多数程序员，而且更省桌面空间。"
+    },
+    {
+      "question": "游戏用 75% 还是 TKL？",
+      "answer": "通常是 75%，因为机身更窄，给鼠标留出更多空间。据亚马逊商品页，RK R75 宽 323 毫米，VSDinside K1 Pro 宽 386 毫米。"
+    },
+    {
+      "question": "RK R75 有 Home 和 End 键吗？",
+      "answer": "右侧一列有独立的 Home 键，另有 Del、PgUp、PgDn。End 没有独立按键；请查看 Fn 层或用 VIA 改键。"
+    },
+    {
+      "question": "VSDinside K1 Pro 是真正的 TKL 吗？",
+      "answer": "它是 TKL 尺寸，商品页写 87 键，但 VSDinside 的图片显示 Ins/Home/PgUp/Del/End/PgDn 的位置是 6 个 LCD 键和 3 个旋钮。导航键可以设置在 LCD 页面上，或在 VSD Craft 中改键。"
+    },
+    {
+      "question": "75% 键盘能改键吗？",
+      "answer": "RK R75 可以：QMK/VIA 在 Windows、macOS、Linux 的浏览器中运行，并把布局保存在键盘里。"
+    },
+    {
+      "question": "应该买哪款 75% 键盘？",
+      "answer": "请参考本站的最适合编程和游戏的 75% 键盘指南，对比了 RK R75、Razer BlackWidow V4 75% 和 Womier S-K80。"
+    }
+  ],
+  "relatedPosts": ["royal-kludge-r75", "vsdinside-k1-pro"],
+  "seo": {
+    "metaTitle": "编程和游戏用 75% 还是 TKL 键盘？",
+    "metaDescription": "75% 与 TKL 键盘对比：以 RK R75 和 VSDinside K1 Pro 为例，比较 Home、End、Delete、鼠标空间和快捷键，附布局示意图。",
+    "keywords": [
+      "75% 还是 TKL 键盘",
+      "75% 键盘 编程",
+      "TKL 键盘 编程",
+      "程序员键盘布局",
+      "75% 与 TKL 对比"
+    ]
+  }
+}

@@ -4,7 +4,7 @@
   "excerpt": "Bàn phím 75% giữ hàng F, phím mũi tên và cột điều hướng — những phím lập trình viên dùng cả ngày — mà vẫn chừa chỗ cho chuột khi chơi game. Bài này so sánh ba bàn phím 75% có dây đã có review trên Zero Reviews: RK Royal Kludge R75, Razer BlackWidow V4 75% và Womier S-K80, và chỉ ra mẫu nào hợp lập trình, chơi game hay cả hai.",
   "category": "gaming-gear",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "hideBestPick": true,
   "sections": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "title": "Vì sao layout 75% hợp cả lập trình lẫn chơi game?",
-      "content": "Bàn phím 75% bỏ cụm phím số nhưng giữ gần như mọi phím còn lại, xếp sát nhau:\n\n- **Hàng F1–F12**: phím tắt debug (step over, step into, run), refactor và lệnh IDE đều nằm ở đây. Bàn phím 65% và 60% phải bấm qua Fn.\n- **Phím mũi tên riêng**: cần thiết khi di chuyển trong code và trong nhiều game.\n- **Cột điều hướng** bên phải (Del, PgUp, PgDn và Insert hoặc Home, tùy model).\n\nKhi chơi game, bỏ cụm phím số giúp tay cầm chuột gần bàn phím hơn vài centimet, có thêm chỗ để aim ở độ nhạy thấp và vai ở tư thế tự nhiên hơn.\n\nĐổi lại, **Home và End thường phải bấm qua lớp Fn**, và bố cục cột điều hướng khác nhau giữa các hãng. Nếu bạn hay nhảy về đầu/cuối dòng, hãy xem kỹ vị trí các phím này — hoặc chọn bàn phím đổi phím được."
+      "content": "Bàn phím 75% bỏ cụm phím số nhưng giữ gần như mọi phím còn lại, xếp sát nhau:\n\n- **Hàng F1–F12**: phím tắt debug (step over, step into, run), refactor và lệnh IDE đều nằm ở đây. Bàn phím 65% và 60% phải bấm qua Fn.\n- **Phím mũi tên riêng**: cần thiết khi di chuyển trong code và trong nhiều game.\n- **Cột điều hướng** bên phải (Del, PgUp, PgDn và Insert hoặc Home, tùy model).\n\nKhi chơi game, bỏ cụm phím số giúp tay cầm chuột gần bàn phím hơn vài centimet, có thêm chỗ để aim ở độ nhạy thấp và vai ở tư thế tự nhiên hơn.\n\nĐổi lại, **Home và End thường phải bấm qua lớp Fn**, và bố cục cột điều hướng khác nhau giữa các hãng. Nếu bạn hay nhảy về đầu/cuối dòng, hãy xem kỹ vị trí các phím này — hoặc chọn bàn phím đổi phím được.\n\nChưa chắc nên chọn 75% hay TKL? Xem bài [so sánh bàn phím 75% và TKL cho lập trình và chơi game](/guides/75-vs-tkl-keyboard-for-coding-and-gaming), tập trung vào Home, End, Delete và chỗ di chuột."
     },
     {
       "title": "So sánh nhanh: RK R75 vs Razer BlackWidow V4 75% vs Womier S-K80",

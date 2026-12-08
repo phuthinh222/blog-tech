@@ -1,0 +1,80 @@
+{
+  "slug": "75-vs-tkl-keyboard-for-coding-and-gaming",
+  "title": "Which Keyboard Is Better for Coding and Gaming? 75% vs. TKL Keyboards Compared",
+  "excerpt": "75% and TKL keyboards both drop the number pad, but they handle Home, End and Delete very differently — and that matters more for coding than switch choice. Using the RK R75 (75%) and the TKL-sized VSDinside K1 Pro, this guide compares the navigation keys, mouse space and shortcut options, with a diagram of the right-hand side of each layout.",
+  "category": "gaming-gear",
+  "publishedAt": "2026-12-08",
+  "hideBestPick": true,
+  "sections": [
+    {
+      "title": "The short answer",
+      "content": "| | 75% — [RK Royal Kludge R75](/reviews/royal-kludge-r75) | Standard TKL | TKL-sized — [VSDinside K1 Pro](/reviews/vsdinside-k1-pro) |\n|---|---|---|---|\n| Navigation keys | One column: Del, Home, PgUp, PgDn; End on a layer | Full 6-key block: Ins, Home, PgUp, Del, End, PgDn | No physical block — 6 LCD keys and 3 knobs in its place |\n| Width | 323 mm (Amazon listing) | Varies by model | 386 mm (Amazon listing) |\n| Remapping | QMK/VIA in a browser, any OS | Varies by model | VSD Craft software, Windows and macOS |\n| Best for | Coding and gaming on a small desk | Heavy text editing and navigation | Streamers and creators who want icon shortcuts |\n\n**For most coders who also game, a 75% board is the better balance**: it keeps the F-row and arrows, adds a navigation column and leaves more room for the mouse. Pick a **standard TKL** if you rely on Home, End and Insert all day and don't want to learn a layer. The **K1 Pro** is a special case — TKL-sized, but its navigation block is replaced by programmable LCD keys.\n\nZero Reviews hasn't used these keyboards. Layout details come from manufacturer images and the listings cited in our reviews, checked December 2026."
+    },
+    {
+      "title": "The right-hand side, compared",
+      "content": "![Right-hand side of a 75% keyboard, a standard TKL and the VSDinside K1 Pro](/images/guides/75-vs-tkl-keyboard-for-coding-and-gaming/cum-phim-dieu-huong-75-tkl-k1-pro.png)\n\n- **75%** squeezes the navigation keys into one column next to Backspace, Enter and Shift, with the arrows tucked underneath. On the RK R75, that column is Del, Home, PgUp and PgDn.\n- **Standard TKL** keeps the classic block: PrtSc/ScrLk/Pause, then Ins/Home/PgUp over Del/End/PgDn, with the arrows separated below.\n- **VSDinside K1 Pro** puts three knobs and six LCD keys where that block would be. In VSDinside's official product images we couldn't find dedicated Insert, Home, End, Page Up, Page Down or Delete keys.\n\nThe diagram is an illustration by Zero Reviews based on manufacturer images, not to scale."
+    },
+    {
+      "title": "Home, End and Delete: the coding test",
+      "content": "Coders use navigation keys constantly: Home/End to jump within a line, Shift+Home/End to select, Ctrl+Home/End to jump through a file, and Delete to remove forward.\n\n- **Standard TKL:** every one of those is a single dedicated key, so muscle memory from a full-size keyboard carries over unchanged.\n- **75% (RK R75):** Del, Home, PgUp and PgDn get their own keys, but End doesn't — check the Fn layer, or use **VIA** to put End (or a layer key) where you want. VIA runs in a browser and works the same on Windows, macOS and Linux, so your layout follows you between machines.\n- **VSDinside K1 Pro:** with no physical navigation block in VSDinside's images, you'd rely on the software. VSDinside shows a sample LCD page called \"Keyboard\" with Ins, Home, PgUp, Del, End and PgDn, and its software can remap keys. The catch: if those keys live on an LCD page, they're only one press away while that page is active.\n\nIf you edit text all day and use Home/End/Delete without thinking, a standard TKL or a 75% you've remapped in VIA is the safer choice."
+    },
+    {
+      "title": "Mouse space: the gaming test",
+      "content": "Every millimeter of keyboard width is a millimeter less for your mouse — and low-sensitivity FPS players sweep the mouse a long way.\n\n- The **RK R75** is 323 mm wide per its Amazon listing.\n- The **VSDinside K1 Pro** is 386 mm wide per its Amazon listing — about **63 mm (2.5 in) wider**, because the LCD panel adds to a TKL-sized body.\n\nOn a small desk, that difference is the main gaming argument for 75%. If your desk is wide enough that the mouse never hits the keyboard, it matters much less. See our [small desk setup guide](/guides/small-desk-setup-for-gaming-and-coding) for freeing up more desk depth."
+    },
+    {
+      "title": "Shortcuts and macros",
+      "content": "- **RK R75:** QMK/VIA lets you build layers and macros on any key and store them on the board, so they work without software running. There's also an aluminum volume knob.\n- **VSDinside K1 Pro:** six LCD keys and three knobs per page, with unlimited pages in VSD Craft. Each LCD key can show an icon or GIF and run an app, a shortcut or a multi-step macro — closer to a built-in Stream Deck than a normal TKL. VSD Craft runs on Windows and macOS; VSDinside doesn't mention VIA/QMK or Elgato plugin support.\n- **Standard TKL:** depends on the model; many rely on vendor software rather than VIA.\n\nFor coding shortcuts that should work everywhere, on-board VIA layers are the most portable. For OBS scenes, app launchers and media controls you want to see at a glance, the K1 Pro's LCD keys are the more visual option."
+    },
+    {
+      "title": "Which should you pick?",
+      "content": "| If you… | Pick |\n|---|---|\n| Code and game on a small desk | A 75% like the RK R75, and remap End in VIA if you need it |\n| Use Home, End, Insert and Delete constantly, on a desk with room | A standard TKL with the full navigation block |\n| Stream or edit video and want icon shortcuts on the keyboard | The VSDinside K1 Pro — accepting it lacks a physical navigation block |\n| Already know you want 75% and need to choose between models | Our [best 75% keyboards for coding and gaming](/guides/best-75-percent-keyboards-for-coding-and-gaming) guide compares three 75% boards |\n\nAll three layouts drop the number pad. If you enter numbers often, consider a separate numpad rather than a full-size board."
+    },
+    {
+      "title": "Common mistakes",
+      "content": "- **Assuming every \"87-key\" keyboard has a full navigation block.** The K1 Pro's listing says 87 keys, but its product images show LCD keys where Home, End and Delete would be. Check the photos, not just the key count.\n- **Ignoring where End lives on a 75%.** It's often on an Fn layer; check the layout or plan to remap.\n- **Forgetting keyboard width on a small desk.** A wider board eats directly into mouse space.\n- **Buying for switches first.** For coding, the navigation layout affects you every minute; switches can often be swapped later on hot-swap boards like both of these."
+    },
+    {
+      "title": "Sources for this guide",
+      "content": "Zero Reviews has **not used** these keyboards in person. This guide summarizes our research reviews of the RK Royal Kludge R75 and VSDinside K1 Pro, which compile manufacturer pages and images, and the Amazon US listings for each keyboard's dimensions, checked December 2026. The layout diagram is an illustration by Zero Reviews, not to scale. Prices change often; warranty varies by region."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a 75% or TKL keyboard better for programming?",
+      "answer": "A standard TKL is easiest if you use Home, End, Insert and Delete constantly, because each has its own key. A 75% like the RK R75 suits most programmers once End is remapped or learned on the Fn layer, and it saves desk space."
+    },
+    {
+      "question": "Is a 75% or TKL keyboard better for gaming?",
+      "answer": "Usually 75%, because the narrower body leaves more room for the mouse. The RK R75 is 323 mm wide versus 386 mm for the VSDinside K1 Pro, per their Amazon listings."
+    },
+    {
+      "question": "Does the RK R75 have Home and End keys?",
+      "answer": "It has a dedicated Home key in its right-hand column along with Del, PgUp and PgDn. End isn't a separate key; check the Fn layer or remap it with VIA."
+    },
+    {
+      "question": "Is the VSDinside K1 Pro a real TKL?",
+      "answer": "It's TKL-sized and its listing says 87 keys, but VSDinside's images show six LCD keys and three knobs where the Ins/Home/PgUp/Del/End/PgDn block would be. Navigation keys can be set on an LCD page or remapped in VSD Craft."
+    },
+    {
+      "question": "Can I remap keys on a 75% keyboard?",
+      "answer": "On the RK R75, yes: QMK/VIA runs in a browser on Windows, macOS and Linux and stores your layout on the keyboard."
+    },
+    {
+      "question": "Which 75% keyboard should I buy?",
+      "answer": "See our best 75% keyboards for coding and gaming guide, which compares the RK R75, Razer BlackWidow V4 75% and Womier S-K80."
+    }
+  ],
+  "relatedPosts": ["royal-kludge-r75", "vsdinside-k1-pro"],
+  "seo": {
+    "metaTitle": "75% vs TKL Keyboard for Coding and Gaming: Which Is Better?",
+    "metaDescription": "75% vs TKL keyboard for coding and gaming: Home, End and Delete, mouse space and shortcuts compared using the RK R75 and VSDinside K1 Pro, with a layout diagram.",
+    "keywords": [
+      "75% vs tkl keyboard for coding and gaming",
+      "75% vs tkl keyboard",
+      "tkl keyboard for programming",
+      "75 percent keyboard home end keys",
+      "keyboard layout for coding"
+    ]
+  }
+}
