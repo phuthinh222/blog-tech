@@ -167,6 +167,11 @@
     ],
     "alternatives": [
       {
+        "name": "AOC Q27G41ZE",
+        "slug": "aoc-q27g41ze",
+        "note": "价格相近的 27 英寸 1440p Fast IPS 240Hz（超频 260Hz）；更清晰更宽敞，但需要更强的显卡，HDMI 仅 144Hz。"
+      },
+      {
         "name": "WALI GSMP001N 显示器支架",
         "slug": "wali-gsmp001n-monitor-arm",
         "note": "平价 VESA 100 气弹簧支架，可为这款仅能俯仰的显示器增加升降、旋转和竖屏。"

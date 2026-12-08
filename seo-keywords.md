@@ -25,7 +25,7 @@ Cập nhật: 2026-11-17. Mỗi URL nhắm **1 keyword chính** (một ý địn
 
 Title danh mục đã đổi theo bảng này (khoá `Categories.<slug>.metaTitle` trong `messages/*.json`).
 
-## 3. Bài review (19 bài)
+## 3. Bài review (20 bài)
 
 Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keyword phụ dùng trong H2/FAQ (đã có sẵn phần lớn).
 
@@ -44,6 +44,7 @@ Keyword chính nên nằm ở đầu `seo_title` + H1 + câu đầu bài. Keywor
 | `edifier-mr3`                           | edifier mr3 review                | edifier mr3 vs mr4, mr3 vs mr5, edifier mr3 bluetooth                                                                                                         | đánh giá loa edifier mr3            | Trung bình     |
 | `logitech-z533`                         | logitech z533 review              | logitech z533 vs z537, logitech z533 bass, 2.1 pc speakers with subwoofer, z533 vs edifier mr3                                                                | đánh giá loa logitech z533          | Trung bình     |
 | `asus-tuf-gaming-vg259qm5a`             | asus vg259qm5a review             | vg259qm5a vs vg259qm, vg259qm5a height adjustable, 240hz ips monitor 1080p                                                                                    | đánh giá asus vg259qm5a             | Thấp–TB        |
+| `aoc-q27g41ze`                          | aoc q27g41ze review               | 27 inch 1440p 240hz monitor, budget 1440p gaming monitor, aoc q27g41ze 260hz overclock, q27g41ze vs vg259qm5a, 1440p monitor for coding                       | đánh giá aoc q27g41ze               | Thấp–TB        |
 | `wali-gsmp001n-monitor-arm`             | wali monitor arm review           | wali gsmp001n, wali single monitor mount, budget gas spring monitor arm, monitor arm 34 inch                                                                  | đánh giá arm màn hình wali          | Thấp           |
 | `nb-smoovex-a5-monitor-arm`             | nb smoovex a5 review              | north bayou a5 monitor arm, mechanical spring monitor arm, smoovex vs gas spring, nb a5 vs wali                                                               | đánh giá arm màn hình nb smoovex a5 | Thấp           |
 | `quntis-screenlinear-monitor-light-bar` | quntis monitor light bar          | quntis screenlinear pro, auto dimming monitor light bar, monitor light bar with remote                                                                        | đèn treo màn hình quntis            | Trung bình     |

@@ -167,6 +167,11 @@
     ],
     "alternatives": [
       {
+        "name": "AOC Q27G41ZE",
+        "slug": "aoc-q27g41ze",
+        "note": "27-inch 1440p Fast IPS 240Hz (260Hz overclock) for about the same price; sharper and roomier, but needs a stronger GPU and only does 144Hz over HDMI."
+      },
+      {
         "name": "WALI GSMP001N monitor arm",
         "slug": "wali-gsmp001n-monitor-arm",
         "note": "A budget VESA 100 gas-spring arm that adds height, swivel and pivot to this tilt-only monitor."
