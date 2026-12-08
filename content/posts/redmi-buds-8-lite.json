@@ -5,6 +5,7 @@
   "category": "audio-video",
   "author": "Zero Reviews",
   "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/redmi-buds-8-lite/cover.jpg",
   "images": [
@@ -36,7 +37,10 @@
       "label": "Củ loa",
       "value": "Driver động 12,4 mm màng phủ titan; dải tần 20Hz–20kHz; trở kháng 32Ω (Xiaomi)"
     },
-    { "label": "Codec", "value": "SBC, AAC (Xiaomi); không có LDAC" },
+    {
+      "label": "Codec",
+      "value": "SBC, AAC (Xiaomi); không có LDAC"
+    },
     {
       "label": "Micro",
       "value": "2 micro, giảm ồn cuộc gọi AI ENC; giảm tiếng gió tới 6 m/s (Xiaomi)"
@@ -53,7 +57,10 @@
       "label": "Sạc",
       "value": "USB-C; sạc nhanh 10 phút nghe khoảng 2 giờ (khi hộp còn từ 20% pin). Xiaomi không ghi có sạc không dây"
     },
-    { "label": "Chống nước", "value": "IP54, chỉ áp dụng cho tai nghe (Xiaomi)" },
+    {
+      "label": "Chống nước",
+      "value": "IP54, chỉ áp dụng cho tai nghe (Xiaomi)"
+    },
     {
       "label": "Điều khiển",
       "value": "Cảm ứng: chạm 2 lần phát/dừng, nghe/tắt cuộc gọi; chạm 3 lần chuyển bài; giữ để đổi chế độ chống ồn"
@@ -70,7 +77,10 @@
       "label": "Trong hộp",
       "value": "Tai nghe, hộp sạc, sách hướng dẫn, nút tai cỡ S và L (Xiaomi). Trang hãng không ghi có cáp USB-C"
     },
-    { "label": "Màu", "value": "Xanh (Blue — link trong bài), Đen, Trắng" },
+    {
+      "label": "Màu",
+      "value": "Xanh (Blue — link trong bài), Đen, Trắng"
+    },
     {
       "label": "Bảo hành",
       "value": "1 năm từ nhà sản xuất theo listing Amazon; tùy khu vực và nơi bán"
@@ -118,8 +128,8 @@
       "content": "Trước khi mua, nên biết listing Amazon (ASIN B0FRSGC73Z) ghi một số thông số không khớp trang chính hãng Xiaomi:\n\n- **Bluetooth:** Amazon ghi \"5\", Xiaomi ghi **5.4**.\n- **Pin:** Amazon có dòng \"Battery Average Life 38 hours\", trong khi tiêu đề listing và Xiaomi đều ghi **36 giờ**.\n- **Trọng lượng:** Amazon ghi 39 g, Xiaomi ghi tổng **45,3 g** (tai nghe và hộp).\n- **Mã chứng nhận:** Amazon ghi chứng nhận ANATEL với \"Modelo: M2349E1\", còn model trên trang Xiaomi là **M2539E1**.\n\nBài này dùng số của Xiaomi. Sau khi nhận hàng, bạn có thể kiểm tra model trên hộp hoặc trong app Xiaomi Earbuds để chắc chắn là Redmi Buds 8 Lite.\n\n**Đừng nhầm tên:** Redmi Buds 8 (không có chữ Lite) là mẫu khác; Redmi Buds 6 Lite và Redmi Buds 6 Play là các đời cũ. **Những gì không có:** LDAC, sạc không dây, tính năng tìm tai nghe trong thông số của Xiaomi; hộp đựng không có chuẩn chống nước (IP54 chỉ áp dụng cho tai nghe), và trang hãng không liệt kê cáp sạc trong hộp."
     },
     {
-      "title": "So sánh với SoundPEATS T3 Pro và Beats Studio Buds+",
-      "content": "- **[SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro)** (khoảng 49 USD trên store SoundPEATS): cũng có ANC (hãng ghi tới 35dB) và xuyên âm, pin 7 giờ/28 giờ, nhưng hỗ trợ AAC chưa rõ và không ghi có kết nối 2 thiết bị. Trên giấy, Buds 8 Lite có ANC sâu hơn, pin dài hơn, multipoint và EQ tùy chỉnh.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** (niêm yết 169,99 USD): có Find My trên iPhone và Android, ANC đã được SoundGuys đánh giá độc lập, nhưng không có EQ và không có kết nối đa điểm.\n\nBuds 8 Lite hợp nhất khi bạn muốn nhiều tính năng nhất với ít tiền nhất và chấp nhận chưa có review độc lập. Nếu bạn cần tính năng tìm tai nghe hoặc thương hiệu có hỗ trợ tốt ở Mỹ, Studio Buds+ an toàn hơn."
+      "title": "So sánh với Moondrop Space Travel 2 và Beats Studio Buds+",
+      "content": "- **[Moondrop Space Travel 2](/reviews/moondrop-space-travel-2)** (khoảng 25–30 USD): cũng có ANC (feedforward) và xuyên âm, app EQ tham số mạnh hơn hẳn và đã có review độc lập, nhưng SoundGuys đo pin chỉ 4 giờ 20 phút khi bật ANC, không có chuẩn chống nước và các nguồn ghi khác nhau về multipoint. Trên giấy, Buds 8 Lite có IP54, pin dài hơn và multipoint rõ ràng hơn.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** (niêm yết 169,99 USD): có Find My trên iPhone và Android, ANC đã được SoundGuys đánh giá độc lập, nhưng không có EQ và không có kết nối đa điểm.\n\nBuds 8 Lite hợp nhất khi bạn muốn nhiều tính năng nhất với ít tiền nhất và chấp nhận chưa có review độc lập. Nếu bạn cần tính năng tìm tai nghe hoặc thương hiệu có hỗ trợ tốt ở Mỹ, Studio Buds+ an toàn hơn."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
@@ -131,7 +141,7 @@
     },
     {
       "title": "Có nên mua Redmi Buds 8 Lite?",
-      "content": "Trên giấy, Redmi Buds 8 Lite là một trong những tai nghe giá rẻ có nhiều tính năng nhất: ANC hybrid tới 42dB, xuyên âm, kết nối 2 thiết bị, EQ tùy chỉnh, Bluetooth 5.4, IP54 và pin 8/36 giờ. Nếu bạn cần tai nghe chống ồn cho đi lại và làm việc với ngân sách thấp, đây là lựa chọn đáng cân nhắc.\n\nĐiểm trừ là chưa có review độc lập, Xiaomi không công bố pin khi bật ANC, 42dB chỉ đạt ở một dải tần, và listing Amazon ghi vài thông số khác trang hãng. Điểm 8,0/10 là nhận định biên tập dựa trên thông số và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nNếu cần Find My và thương hiệu có hỗ trợ mạnh ở Mỹ, hãy xem Beats Studio Buds+; nếu muốn so một mẫu ANC giá rẻ khác, hãy xem SoundPEATS T3 Pro."
+      "content": "Trên giấy, Redmi Buds 8 Lite là một trong những tai nghe giá rẻ có nhiều tính năng nhất: ANC hybrid tới 42dB, xuyên âm, kết nối 2 thiết bị, EQ tùy chỉnh, Bluetooth 5.4, IP54 và pin 8/36 giờ. Nếu bạn cần tai nghe chống ồn cho đi lại và làm việc với ngân sách thấp, đây là lựa chọn đáng cân nhắc.\n\nĐiểm trừ là chưa có review độc lập, Xiaomi không công bố pin khi bật ANC, 42dB chỉ đạt ở một dải tần, và listing Amazon ghi vài thông số khác trang hãng. Điểm 8,0/10 là nhận định biên tập dựa trên thông số và các nguồn dẫn ở trên, không phải kết quả tự đo.\n\nNếu cần Find My và thương hiệu có hỗ trợ mạnh ở Mỹ, hãy xem Beats Studio Buds+; nếu muốn mẫu giá rẻ có EQ chuyên sâu hơn, hãy xem Moondrop Space Travel 2."
     }
   ],
   "faq": [
@@ -156,8 +166,8 @@
       "answer": "Buds 6 Play không có ANC, không có xuyên âm và không có EQ tùy chỉnh, cũng không bán chính thức ở Mỹ. Buds 8 Lite có ANC hybrid tới 42dB, xuyên âm, kết nối 2 thiết bị, EQ tùy chỉnh, IP54 và có listing trên Amazon Mỹ."
     },
     {
-      "question": "Nên chọn Redmi Buds 8 Lite hay SoundPEATS T3 Pro?",
-      "answer": "Theo thông số hãng, Buds 8 Lite có ANC sâu hơn (42dB so với 35dB), pin dài hơn (8/36 giờ so với 7/28 giờ), kết nối 2 thiết bị và EQ tùy chỉnh. T3 Pro có review trải nghiệm từ Sforum, còn Buds 8 Lite chưa có review độc lập."
+      "question": "Nên chọn Redmi Buds 8 Lite hay Moondrop Space Travel 2?",
+      "answer": "Chọn Buds 8 Lite nếu cần chống nước IP54, kết nối 2 thiết bị và pin dài hơn theo thông số Xiaomi. Chọn Space Travel 2 nếu thích tự chỉnh âm bằng EQ tham số và muốn mẫu đã có review độc lập (SoundGuys, AudioReviews)."
     }
   ],
   "verdict": {
@@ -166,13 +176,13 @@
   },
   "seo": {
     "metaTitle": "Tai Nghe Chống Ồn Giá Rẻ Redmi Buds 8 Lite: Có Đáng Mua?",
-    "metaDescription": "Đánh giá Redmi Buds 8 Lite: ANC hybrid 42dB, xuyên âm, kết nối 2 thiết bị, EQ, Bluetooth 5.4, IP54, pin 8/36 giờ. Ưu nhược điểm, so với SoundPEATS T3 Pro, ai nên mua.",
+    "metaDescription": "Đánh giá Redmi Buds 8 Lite: ANC hybrid 42dB, xuyên âm, kết nối 2 thiết bị, EQ, Bluetooth 5.4, IP54, pin 8/36 giờ. Ưu nhược điểm, so với Moondrop Space Travel 2, ai nên mua.",
     "keywords": [
       "Redmi Buds 8 Lite",
       "đánh giá Redmi Buds 8 Lite",
       "tai nghe chống ồn giá rẻ",
       "tai nghe Xiaomi chống ồn",
-      "Redmi Buds 8 Lite vs SoundPEATS T3 Pro",
+      "Redmi Buds 8 Lite vs Moondrop Space Travel 2",
       "Redmi Buds 8 Lite vs Redmi Buds 6 Play"
     ]
   },

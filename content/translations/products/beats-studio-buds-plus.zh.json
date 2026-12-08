@@ -90,12 +90,12 @@
       "content": "很多买家以为 Studio Buds+ 和 AirPods 功能一样，因此有必要说明哪些功能**没有**或**Beats 未标注**：\n\n- **不支持无线充电**——只能用 USB-C 充电。\n- **Beats App 没有 EQ**（SoundGuys）。\n- **Beats 参数中没有多点连接**。安卓的 Audio Switch 可在同一 Google 账户的设备间切换音频，但不是同时连接两台设备。\n- **不支持 LDAC/aptX**——只有 SBC 和 AAC。\n- **没有 Apple H1/H2 芯片**（SoundGuys）；Beats 也未标注入耳检测自动暂停或头部追踪。\n- **充电盒不防水**——只有耳机达到 IPX4。\n\n**颜色：**黑金色（本文链接）、象牙白、透明等，视供货情况而定。各颜色参数相同，选你喜欢的即可。别与初代 **Studio Buds**（没有加号）混淆，它更便宜，但降噪更弱、续航更短。"
     },
     {
-      "title": "与 SoundPEATS T3 Pro 和 Redmi Buds 8 Lite 对比",
-      "content": "本站已评测两款平价真无线耳机可供对比：\n\n- **[SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro)**：SoundPEATS 官方商店约 49 美元，同样有降噪（标称最高 35 dB）和通透模式，关闭降噪续航 7 小时/28 小时，但 AAC 支持不明确，也没有查找或 Fast Pair 功能。如果预算有限、只需要基础降噪，T3 Pro 价格约为三分之一。\n- **[Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite)**：最便宜；小米标称有最高 42dB 混合降噪、通透模式、**双设备连接**、自定义 EQ 和 8/36 小时续航——但暂无独立评测，也没有查找功能。\n\n如果你需要经过独立评测的降噪，以及在 iPhone 和安卓上都能用的查找和快速配对，Studio Buds+ 更值得多花钱。如果你只用 iPhone，并想要无线充电、自动暂停和自动切换设备，也可以考虑 AirPods Pro。"
+      "title": "与 Moondrop Space Travel 2 和 Redmi Buds 8 Lite 对比",
+      "content": "本站已评测两款平价真无线耳机可供对比：\n\n- **[Moondrop Space Travel 2](/reviews/moondrop-space-travel-2)**：约 25–30 美元，同样有降噪和通透模式，还有 Studio Buds+ 没有的参数 EQ App，但 SoundGuys 给的降噪评分更低（7.1/10），实测开降噪续航仅 4 小时 20 分钟，也没有查找功能和防水等级。如果预算很少又喜欢调音，它的价格约为五分之一。\n- **[Redmi Buds 8 Lite](/reviews/redmi-buds-8-lite)**：最便宜；小米标称有最高 42dB 混合降噪、通透模式、**双设备连接**、自定义 EQ 和 8/36 小时续航——但暂无独立评测，也没有查找功能。\n\n如果你需要经过独立评测的降噪，以及在 iPhone 和安卓上都能用的查找和快速配对，Studio Buds+ 更值得多花钱。如果你只用 iPhone，并想要无线充电、自动暂停和自动切换设备，也可以考虑 AirPods Pro。"
     },
     {
       "title": "谁适合买，谁不适合？",
-      "content": "**适合你，如果你：**\n\n- 同时使用 iPhone 和安卓（或家里两种都有），希望在两个系统上都能快速配对和查找耳机。\n- 通勤或在嘈杂办公室需要降噪和通透模式，并看重续航。\n- 喜欢小巧无柄、带实体按键的耳机。\n- 能等到促销价——169.99 美元的标价相对功能偏高。\n\n**不适合你，如果你：**\n\n- 需要无线充电、App 内 EQ 或多点连接。\n- 用安卓并想要 LDAC 或 aptX。\n- 只用 iPhone，想要最无缝的体验（AirPods Pro 更合适）。\n- 预算低于 50 美元——SoundPEATS T3 Pro 以低得多的价格提供降噪。"
+      "content": "**适合你，如果你：**\n\n- 同时使用 iPhone 和安卓（或家里两种都有），希望在两个系统上都能快速配对和查找耳机。\n- 通勤或在嘈杂办公室需要降噪和通透模式，并看重续航。\n- 喜欢小巧无柄、带实体按键的耳机。\n- 能等到促销价——169.99 美元的标价相对功能偏高。\n\n**不适合你，如果你：**\n\n- 需要无线充电、App 内 EQ 或多点连接。\n- 用安卓并想要 LDAC 或 aptX。\n- 只用 iPhone，想要最无缝的体验（AirPods Pro 更合适）。\n- 预算约 30 美元——Moondrop Space Travel 2 以低得多的价格提供降噪和参数 EQ。"
     },
     {
       "title": "本文信息来源",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Beats Studio Buds+ 值得买吗？",
-      "content": "如果你想要一副小巧、续航好、在 iPhone 和安卓上都好用的降噪耳机，并需要查找、Fast Pair 和一键配对，Beats Studio Buds+ 是合理的选择。据 Beats 介绍，降噪和通透模式比初代有所提升，SoundGuys 实测开启降噪的续航也优于官方数字。\n\n另一方面，在 169.99 美元的标价下，它缺少无线充电、EQ、多点连接和高端编码，麦克风也容易收进背景噪音，因此最适合在促销时购买。8.2/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n预算有限可以看 SoundPEATS T3 Pro；如果只用 iPhone 并想要全部便利功能，可以考虑 AirPods Pro。"
+      "content": "如果你想要一副小巧、续航好、在 iPhone 和安卓上都好用的降噪耳机，并需要查找、Fast Pair 和一键配对，Beats Studio Buds+ 是合理的选择。据 Beats 介绍，降噪和通透模式比初代有所提升，SoundGuys 实测开启降噪的续航也优于官方数字。\n\n另一方面，在 169.99 美元的标价下，它缺少无线充电、EQ、多点连接和高端编码，麦克风也容易收进背景噪音，因此最适合在促销时购买。8.2/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n预算有限可以看 Moondrop Space Travel 2 或 Redmi Buds 8 Lite；如果只用 iPhone 并想要全部便利功能，可以考虑 AirPods Pro。"
     }
   ],
   "pros": [
@@ -145,12 +145,12 @@
       "answer": "Beats 未标注多点连接。在 iPhone 上，它可一次配对同一 iCloud 账户下的所有设备；在安卓上，Audio Switch 可在同一 Google 账户的设备间切换音频，但不能同时连接两台设备。"
     },
     {
-      "question": "Beats Studio Buds+ 和 SoundPEATS T3 Pro 选哪个？",
-      "answer": "想要更强的降噪、查找/Fast Pair 和更长续航，选 Studio Buds+。如果预算约 50 美元、只需要基础降噪并能接受较少功能，选 SoundPEATS T3 Pro。"
+      "question": "Beats Studio Buds+ 和 Moondrop Space Travel 2 选哪个？",
+      "answer": "想要更强的降噪、查找/Fast Pair 和更长续航，选 Studio Buds+。如果预算约 30 美元、喜欢用参数 EQ 调音，并能接受开降噪续航短、不防水，选 Moondrop Space Travel 2。"
     }
   ],
   "seo_title": "Beats Studio Buds+ 评测：这款降噪耳机值得买吗？",
-  "seo_description": "Beats Studio Buds+：主动降噪、通透模式、36 小时续航（开降噪 24 小时）、查找和 Fast Pair，标价 169.99 美元。优缺点、与 SoundPEATS T3 Pro 对比及适合人群。",
+  "seo_description": "Beats Studio Buds+：主动降噪、通透模式、36 小时续航（开降噪 24 小时）、查找和 Fast Pair，标价 169.99 美元。优缺点、与 Moondrop Space Travel 2 对比及适合人群。",
   "verdict_summary": "小巧的 Beats 降噪耳机，降噪和通透模式升级，关闭降噪续航最长 36 小时，在 iPhone 和安卓上都有原生功能——但在 169.99 美元的标价下缺少无线充电、EQ、多点连接和高端编码。",
   "extras": {
     "productName": "Beats Studio Buds+ True Wireless Noise Cancelling Earbuds",
@@ -167,9 +167,9 @@
     ],
     "alternatives": [
       {
-        "name": "SoundPEATS T3 Pro",
-        "slug": "soundpeats-t3-pro",
-        "note": "约 49 美元，有降噪和通透模式；功能较少，AAC 支持不明确。"
+        "name": "Moondrop Space Travel 2",
+        "slug": "moondrop-space-travel-2",
+        "note": "约 25–30 美元，有降噪和参数 EQ App；降噪评分更低，开降噪续航短，没有查找功能。"
       },
       {
         "name": "Redmi Buds 8 Lite",

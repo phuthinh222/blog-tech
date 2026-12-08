@@ -3,14 +3,26 @@
   "summary": "Redmi Buds 8 Lite 是小米的平价真无线耳机，具备最高 42dB 的混合主动降噪、通透模式、双设备连接、可自定义 EQ、蓝牙 5.4、IP54 和 8/36 小时续航。代价是暂无独立评测、小米未公布开启降噪时的续航，且亚马逊商品页有几项参数与官网不一致。",
   "description": "## 适合谁？\n\n- 想用最少预算获得降噪、通透模式和 EQ 的人。\n- 需要在笔记本和手机之间切换、想要双设备连接的人。\n- 希望 App 支持 EQ 和手势设置的安卓与 iPhone 用户。\n\n## 为什么值得考虑？\n\n- 最高 42dB 混合主动降噪和通透模式（小米）。\n- 双设备连接、Google Fast Pair、蓝牙 5.4。\n- 8/36 小时续航（关闭降噪），充电 10 分钟听 2 小时，耳机 IP54。",
   "specs": [
-    { "label": "类型", "value": "真无线入耳式，短柄设计；型号 M2539E1（小米）" },
+    {
+      "label": "类型",
+      "value": "真无线入耳式，短柄设计；型号 M2539E1（小米）"
+    },
     {
       "label": "降噪",
       "value": "最高 42dB 混合主动降噪——小米注明仅在特定频段达到 42dB；支持通透模式（小米）"
     },
-    { "label": "发声单元", "value": "12.4 mm 钛镀膜动圈单元；20Hz–20kHz；32Ω（小米）" },
-    { "label": "编码", "value": "SBC、AAC（小米）；不支持 LDAC" },
-    { "label": "麦克风", "value": "双麦克风 AI 通话降噪；抗风噪最高 6 m/s（小米）" },
+    {
+      "label": "发声单元",
+      "value": "12.4 mm 钛镀膜动圈单元；20Hz–20kHz；32Ω（小米）"
+    },
+    {
+      "label": "编码",
+      "value": "SBC、AAC（小米）；不支持 LDAC"
+    },
+    {
+      "label": "麦克风",
+      "value": "双麦克风 AI 通话降噪；抗风噪最高 6 m/s（小米）"
+    },
     {
       "label": "连接",
       "value": "蓝牙 5.4（BLE、HFP、A2DP、AVRCP），10 米范围；双设备连接；Google Fast Pair（小米）"
@@ -23,7 +35,10 @@
       "label": "充电",
       "value": "USB-C；快充 10 分钟可听约 2 小时（充电盒电量至少 20%）。小米未标注无线充电"
     },
-    { "label": "防水", "value": "IP54，仅适用于耳机（小米）" },
+    {
+      "label": "防水",
+      "value": "IP54，仅适用于耳机（小米）"
+    },
     {
       "label": "操控",
       "value": "触控：双击播放/暂停、接听/挂断；三击切歌；长按切换降噪模式"
@@ -40,8 +55,14 @@
       "label": "包装内容",
       "value": "耳机、充电盒、说明书、S 和 L 号耳塞（小米）。官网参数页未列出 USB-C 线"
     },
-    { "label": "颜色", "value": "蓝色（本文链接）、黑色、白色" },
-    { "label": "保修", "value": "据亚马逊商品页为 1 年厂商保修；因地区和卖家而异" },
+    {
+      "label": "颜色",
+      "value": "蓝色（本文链接）、黑色、白色"
+    },
+    {
+      "label": "保修",
+      "value": "据亚马逊商品页为 1 年厂商保修；因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "Redmi Buds 8 系列中最便宜的型号（2026 年 12 月）；小米没有美国官方商店，请点击按钮查看亚马逊当前价格"
@@ -69,8 +90,8 @@
       "content": "购买前请注意，亚马逊商品页（ASIN B0FRSGC73Z）有几处与小米官网参数不一致：\n\n- **蓝牙：**亚马逊写“5”，小米写 **5.4**。\n- **续航：**亚马逊有一行“Battery Average Life 38 hours”，而商品标题和小米都写 **36 小时**。\n- **重量：**亚马逊写 39 g，小米写总重 **45.3 g**（耳机加充电盒）。\n- **认证型号：**亚马逊引用的 ANATEL 认证型号为“Modelo: M2349E1”，而小米官网型号为 **M2539E1**。\n\n本文采用小米的数据。收货后，可以在包装盒或 Xiaomi Earbuds App 中核对型号。\n\n**别搞混名称：**Redmi Buds 8（没有 Lite）是另一款产品，Redmi Buds 6 Lite 和 Buds 6 Play 是更早的型号。**没有的功能：**小米参数中没有 LDAC、无线充电和查找耳机功能；充电盒没有防水等级（IP54 仅适用于耳机），官网包装清单也没有列出充电线。"
     },
     {
-      "title": "与 SoundPEATS T3 Pro 和 Beats Studio Buds+ 对比",
-      "content": "- **[SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro)**（SoundPEATS 官方商店约 49 美元）：同样有降噪（标称最高 35dB）和通透模式，续航 7/28 小时，但 AAC 支持不明确，也未标注多点连接。纸面上，Buds 8 Lite 降噪更深、续航更长，还有多点连接和自定义 EQ。\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)**（标价 169.99 美元）：在 iPhone 和安卓上都支持查找，降噪也有 SoundGuys 的独立评测，但没有 EQ，也没有多点连接。\n\n如果你想用最少的钱获得最多的功能，并能接受暂无独立评测，Buds 8 Lite 最合适。如果你需要查找功能或在美国售后更有保障的品牌，Studio Buds+ 更稳妥。"
+      "title": "与 Moondrop Space Travel 2 和 Beats Studio Buds+ 对比",
+      "content": "- **[Moondrop Space Travel 2](/reviews/moondrop-space-travel-2)**（约 25–30 美元）：同样有（前馈）降噪和通透模式，参数 EQ App 深得多，也有独立评测，但 SoundGuys 实测开降噪续航仅 4 小时 20 分钟，没有防水等级，多点连接说法不一。纸面上，Buds 8 Lite 有 IP54、更长续航和更明确的多点连接。\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)**（标价 169.99 美元）：在 iPhone 和安卓上都支持查找，降噪也有 SoundGuys 的独立评测，但没有 EQ，也没有多点连接。\n\n如果你想用最少的钱获得最多的功能，并能接受暂无独立评测，Buds 8 Lite 最合适。如果你需要查找功能或在美国售后更有保障的品牌，Studio Buds+ 更稳妥。"
     },
     {
       "title": "谁适合买，谁不适合？",
@@ -82,7 +103,7 @@
     },
     {
       "title": "Redmi Buds 8 Lite 值得买吗？",
-      "content": "纸面上，Redmi Buds 8 Lite 是功能最丰富的平价耳机之一：最高 42dB 混合降噪、通透模式、双设备连接、自定义 EQ、蓝牙 5.4、IP54 和 8/36 小时续航。如果你预算有限，需要一副用于通勤和工作的降噪耳机，它值得考虑。\n\n缺点是暂无独立评测、未公布开启降噪时的续航、42dB 仅适用于特定频段，以及亚马逊商品页有部分参数与小米不一致。8.0/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n如果你需要查找功能和在美国售后更有保障的品牌，可以看 Beats Studio Buds+；想对比另一款平价降噪耳机，可以看 SoundPEATS T3 Pro。"
+      "content": "纸面上，Redmi Buds 8 Lite 是功能最丰富的平价耳机之一：最高 42dB 混合降噪、通透模式、双设备连接、自定义 EQ、蓝牙 5.4、IP54 和 8/36 小时续航。如果你预算有限，需要一副用于通勤和工作的降噪耳机，它值得考虑。\n\n缺点是暂无独立评测、未公布开启降噪时的续航、42dB 仅适用于特定频段，以及亚马逊商品页有部分参数与小米不一致。8.0/10 的评分是基于上述参数和来源的编辑判断，而非我们的实测结果。\n\n如果你需要查找功能和在美国售后更有保障的品牌，可以看 Beats Studio Buds+；想要 EQ 更深的平价耳机，可以看 Moondrop Space Travel 2。"
     }
   ],
   "pros": [
@@ -124,12 +145,12 @@
       "answer": "Buds 6 Play 没有主动降噪、通透模式和自定义 EQ，也没有在美国正式销售。Buds 8 Lite 增加了最高 42dB 混合降噪、通透模式、双设备连接、自定义 EQ 和 IP54，并在美国亚马逊有商品页。"
     },
     {
-      "question": "Redmi Buds 8 Lite 和 SoundPEATS T3 Pro 选哪个？",
-      "answer": "按厂商参数，Buds 8 Lite 降噪更深（42dB 对 35dB）、续航更长（8/36 小时对 7/28 小时），还有双设备连接和自定义 EQ。T3 Pro 有 Sforum 的上手评测，而 Buds 8 Lite 暂无独立评测。"
+      "question": "Redmi Buds 8 Lite 和 Moondrop Space Travel 2 选哪个？",
+      "answer": "需要 IP54、双设备连接和小米标称的更长续航，选 Buds 8 Lite。喜欢用参数 EQ 调音、想要有独立评测（SoundGuys、AudioReviews）的产品，选 Space Travel 2。"
     }
   ],
   "seo_title": "Redmi Buds 8 Lite 评测：42dB 降噪平价耳机值得买吗？",
-  "seo_description": "Redmi Buds 8 Lite：最高 42dB 混合降噪、通透模式、双设备连接、EQ、蓝牙 5.4、IP54、8/36 小时续航。优缺点及与 SoundPEATS T3 Pro 对比。",
+  "seo_description": "Redmi Buds 8 Lite：最高 42dB 混合降噪、通透模式、双设备连接、EQ、蓝牙 5.4、IP54、8/36 小时续航。优缺点及与 Moondrop Space Travel 2 对比。",
   "verdict_summary": "小米平价耳机，具备最高 42dB 混合降噪、通透模式、双设备连接、自定义 EQ、蓝牙 5.4、IP54 和 8/36 小时续航——纸面配置丰富，但暂无独立评测，也未公布开启降噪时的续航。",
   "extras": {
     "productName": "Redmi Buds 8 Lite Wireless Earbuds",
@@ -146,9 +167,9 @@
     ],
     "alternatives": [
       {
-        "name": "SoundPEATS T3 Pro",
-        "slug": "soundpeats-t3-pro",
-        "note": "约 49 美元，有降噪和通透模式；续航更短，AAC 支持不明确。"
+        "name": "Moondrop Space Travel 2",
+        "slug": "moondrop-space-travel-2",
+        "note": "约 25–30 美元，前馈降噪和参数 EQ App；据 SoundGuys 开降噪续航短、无 IP 等级。"
       },
       {
         "name": "Beats Studio Buds+",

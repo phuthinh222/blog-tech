@@ -3,7 +3,10 @@
   "summary": "The Redmi Buds 8 Lite are Xiaomi's budget true wireless earbuds with hybrid ANC rated up to 42dB, a transparency mode, dual-device connection, a customizable EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life. The catch: there are no independent reviews yet, Xiaomi doesn't publish ANC-on battery life, and the Amazon listing contradicts a few of Xiaomi's specs.",
   "description": "## Who is it for?\n\n- Buyers who want ANC, transparency and EQ for as little money as possible.\n- People who switch between a laptop and a phone and want dual-device connection.\n- Android and iPhone users who want an app with EQ and gesture controls.\n\n## Why consider it?\n\n- Hybrid ANC rated up to 42dB plus transparency (Xiaomi).\n- Dual-device connection, Google Fast Pair, Bluetooth 5.4.\n- 8 h / 36 h battery (ANC off), 10-minute fast charge for 2 hours, IP54 earbuds.",
   "specs": [
-    { "label": "Type", "value": "True wireless, in-ear with short stems; model M2539E1 (Xiaomi)" },
+    {
+      "label": "Type",
+      "value": "True wireless, in-ear with short stems; model M2539E1 (Xiaomi)"
+    },
     {
       "label": "Noise control",
       "value": "Hybrid ANC up to 42dB — Xiaomi notes 42dB is reached only in a certain frequency range; transparency mode (Xiaomi)"
@@ -12,7 +15,10 @@
       "label": "Driver",
       "value": "12.4 mm titanium-coated dynamic driver; 20Hz–20kHz; 32Ω (Xiaomi)"
     },
-    { "label": "Codecs", "value": "SBC, AAC (Xiaomi); no LDAC" },
+    {
+      "label": "Codecs",
+      "value": "SBC, AAC (Xiaomi); no LDAC"
+    },
     {
       "label": "Microphones",
       "value": "Dual mics with AI call noise reduction; wind-noise reduction up to 6 m/s (Xiaomi)"
@@ -29,7 +35,10 @@
       "label": "Charging",
       "value": "USB-C; 10-minute fast charge for about 2 hours (with at least 20% in the case). Xiaomi doesn't list wireless charging"
     },
-    { "label": "Water resistance", "value": "IP54, earbuds only (Xiaomi)" },
+    {
+      "label": "Water resistance",
+      "value": "IP54, earbuds only (Xiaomi)"
+    },
     {
       "label": "Controls",
       "value": "Touch: double-tap to play/pause or answer/end calls; triple-tap to skip; long-press to change noise control"
@@ -46,7 +55,10 @@
       "label": "In the box",
       "value": "Earbuds, charging case, user manual, S and L ear tips (Xiaomi). Xiaomi's spec page doesn't list a USB-C cable"
     },
-    { "label": "Colors", "value": "Blue (the link on this page), Black, White" },
+    {
+      "label": "Colors",
+      "value": "Blue (the link on this page), Black, White"
+    },
     {
       "label": "Warranty",
       "value": "1-year manufacturer warranty per the Amazon listing; varies by region and seller"
@@ -78,8 +90,8 @@
       "content": "Before you buy, note that the Amazon listing (ASIN B0FRSGC73Z) contradicts Xiaomi's official spec page in a few places:\n\n- **Bluetooth:** Amazon says \"5\"; Xiaomi says **5.4**.\n- **Battery:** Amazon has a \"Battery Average Life 38 hours\" line, while the listing title and Xiaomi both say **36 hours**.\n- **Weight:** Amazon lists 39 g; Xiaomi lists **45.3 g** total (earbuds and case).\n- **Certification model:** Amazon cites an ANATEL certificate for \"Modelo: M2349E1\", while Xiaomi's model number is **M2539E1**.\n\nThis review uses Xiaomi's figures. When your order arrives, you can check the model on the box or in the Xiaomi Earbuds app.\n\n**Don't mix up the names:** the Redmi Buds 8 (no Lite) are a different model, and the Redmi Buds 6 Lite and Buds 6 Play are older generations. **What's missing:** LDAC, wireless charging and a find-my-earbuds feature aren't in Xiaomi's specs; the case has no water-resistance rating (IP54 covers the earbuds only), and Xiaomi's box contents don't list a charging cable."
     },
     {
-      "title": "Compared with the SoundPEATS T3 Pro and Beats Studio Buds+",
-      "content": "- **[SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro)** (about $49 at SoundPEATS' store): also has ANC (rated up to 35dB) and transparency with 7 h / 28 h battery, but AAC support is unclear and multipoint isn't listed. On paper, the Buds 8 Lite offer deeper ANC, longer battery life, multipoint and a custom EQ.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** ($169.99 list): Find My on both iPhone and Android, and ANC that SoundGuys has reviewed independently, but no EQ and no multipoint.\n\nThe Buds 8 Lite make the most sense if you want the most features for the least money and can accept that no independent reviews exist yet. If you want a find-my feature or a brand with strong US support, the Studio Buds+ are the safer pick."
+      "title": "Compared with the Moondrop Space Travel 2 and Beats Studio Buds+",
+      "content": "- **[Moondrop Space Travel 2](/reviews/moondrop-space-travel-2)** (about $25–30): also has (feedforward) ANC and transparency, a much deeper parametric EQ app and independent reviews, but SoundGuys measured only 4 h 20 min with ANC on, there's no water-resistance rating and sources disagree on multipoint. On paper, the Buds 8 Lite offer IP54, longer battery life and clearer multipoint support.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** ($169.99 list): Find My on both iPhone and Android, and ANC that SoundGuys has reviewed independently, but no EQ and no multipoint.\n\nThe Buds 8 Lite make the most sense if you want the most features for the least money and can accept that no independent reviews exist yet. If you want a find-my feature or a brand with strong US support, the Studio Buds+ are the safer pick."
     },
     {
       "title": "Who should buy them — and who shouldn't",
@@ -91,7 +103,7 @@
     },
     {
       "title": "Should you buy the Redmi Buds 8 Lite?",
-      "content": "On paper, the Redmi Buds 8 Lite are one of the most feature-packed budget earbuds around: hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life. If you want noise-cancelling earbuds for commuting and work on a tight budget, they're worth considering.\n\nThe downsides: no independent reviews yet, no published ANC-on battery life, a 42dB figure that applies only to a certain frequency range, and an Amazon listing that contradicts some of Xiaomi's specs. The 8.0/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nIf you want Find My and a brand with strong US support, look at the Beats Studio Buds+; for another budget ANC option, see the SoundPEATS T3 Pro."
+      "content": "On paper, the Redmi Buds 8 Lite are one of the most feature-packed budget earbuds around: hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life. If you want noise-cancelling earbuds for commuting and work on a tight budget, they're worth considering.\n\nThe downsides: no independent reviews yet, no published ANC-on battery life, a 42dB figure that applies only to a certain frequency range, and an Amazon listing that contradicts some of Xiaomi's specs. The 8.0/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nIf you want Find My and a brand with strong US support, look at the Beats Studio Buds+; for a budget pair with deeper EQ, see the Moondrop Space Travel 2."
     }
   ],
   "pros": [
@@ -133,12 +145,12 @@
       "answer": "The Buds 6 Play have no ANC, no transparency mode and no custom EQ, and aren't sold officially in the US. The Buds 8 Lite add hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ and IP54, and have an Amazon US listing."
     },
     {
-      "question": "Redmi Buds 8 Lite or SoundPEATS T3 Pro?",
-      "answer": "On the manufacturers' specs, the Buds 8 Lite offer deeper ANC (42dB vs 35dB), longer battery life (8/36 h vs 7/28 h), dual-device connection and a custom EQ. The T3 Pro have a hands-on review from Sforum, while the Buds 8 Lite have no independent reviews yet."
+      "question": "Redmi Buds 8 Lite or Moondrop Space Travel 2?",
+      "answer": "Pick the Buds 8 Lite for IP54, dual-device connection and longer battery life on Xiaomi's specs. Pick the Space Travel 2 if you like tuning with a parametric EQ and want a pair with independent reviews (SoundGuys, AudioReviews)."
     }
   ],
   "seo_title": "Redmi Buds 8 Lite Review: Budget 42dB ANC Earbuds Worth It?",
-  "seo_description": "Redmi Buds 8 Lite: hybrid ANC up to 42dB, transparency, dual-device connection, EQ, Bluetooth 5.4, IP54, 8/36 h battery. Pros, cons, vs SoundPEATS T3 Pro.",
+  "seo_description": "Redmi Buds 8 Lite: hybrid ANC up to 42dB, transparency, dual-device connection, EQ, Bluetooth 5.4, IP54, 8/36 h battery. Pros, cons, vs Moondrop Space Travel 2.",
   "verdict_summary": "Xiaomi's budget earbuds pack hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life — a lot on paper, but there are no independent reviews yet and no published ANC-on battery life.",
   "extras": {
     "productName": "Redmi Buds 8 Lite Wireless Earbuds",
@@ -155,9 +167,9 @@
     ],
     "alternatives": [
       {
-        "name": "SoundPEATS T3 Pro",
-        "slug": "soundpeats-t3-pro",
-        "note": "About $49 with ANC and transparency; shorter battery and unclear AAC support."
+        "name": "Moondrop Space Travel 2",
+        "slug": "moondrop-space-travel-2",
+        "note": "About $25–30 with feedforward ANC and a parametric EQ app; short ANC-on battery and no IP rating per SoundGuys."
       },
       {
         "name": "Beats Studio Buds+",
