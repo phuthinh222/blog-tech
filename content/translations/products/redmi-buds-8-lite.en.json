@@ -1,0 +1,183 @@
+{
+  "title": "Redmi Buds 8 Lite: What Do These Budget 42dB ANC Earbuds Offer?",
+  "summary": "The Redmi Buds 8 Lite are Xiaomi's budget true wireless earbuds with hybrid ANC rated up to 42dB, a transparency mode, dual-device connection, a customizable EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life. The catch: there are no independent reviews yet, Xiaomi doesn't publish ANC-on battery life, and the Amazon listing contradicts a few of Xiaomi's specs.",
+  "description": "## Who is it for?\n\n- Buyers who want ANC, transparency and EQ for as little money as possible.\n- People who switch between a laptop and a phone and want dual-device connection.\n- Android and iPhone users who want an app with EQ and gesture controls.\n\n## Why consider it?\n\n- Hybrid ANC rated up to 42dB plus transparency (Xiaomi).\n- Dual-device connection, Google Fast Pair, Bluetooth 5.4.\n- 8 h / 36 h battery (ANC off), 10-minute fast charge for 2 hours, IP54 earbuds.",
+  "specs": [
+    { "label": "Type", "value": "True wireless, in-ear with short stems; model M2539E1 (Xiaomi)" },
+    {
+      "label": "Noise control",
+      "value": "Hybrid ANC up to 42dB — Xiaomi notes 42dB is reached only in a certain frequency range; transparency mode (Xiaomi)"
+    },
+    {
+      "label": "Driver",
+      "value": "12.4 mm titanium-coated dynamic driver; 20Hz–20kHz; 32Ω (Xiaomi)"
+    },
+    { "label": "Codecs", "value": "SBC, AAC (Xiaomi); no LDAC" },
+    {
+      "label": "Microphones",
+      "value": "Dual mics with AI call noise reduction; wind-noise reduction up to 6 m/s (Xiaomi)"
+    },
+    {
+      "label": "Connection",
+      "value": "Bluetooth 5.4 (BLE, HFP, A2DP, AVRCP), 10 m range; dual-device connection; Google Fast Pair (Xiaomi)"
+    },
+    {
+      "label": "Battery",
+      "value": "45 mAh per earbud, 475 mAh case. 8 h per charge, 36 h with case — measured with ANC and dual-device connection off (Xiaomi). ANC-on battery life: not published"
+    },
+    {
+      "label": "Charging",
+      "value": "USB-C; 10-minute fast charge for about 2 hours (with at least 20% in the case). Xiaomi doesn't list wireless charging"
+    },
+    { "label": "Water resistance", "value": "IP54, earbuds only (Xiaomi)" },
+    {
+      "label": "Controls",
+      "value": "Touch: double-tap to play/pause or answer/end calls; triple-tap to skip; long-press to change noise control"
+    },
+    {
+      "label": "App",
+      "value": "Xiaomi Earbuds (Android 6.0+, iOS 14.0+): noise-control modes, 5 EQ presets plus custom EQ, gesture remapping, firmware updates"
+    },
+    {
+      "label": "Weight / size",
+      "value": "4.5 g per earbud, 31.02 × 21.45 × 23.48 mm; case 35.2 g, 56.43 × 55.99 × 26.24 mm; 45.3 g total (Xiaomi)"
+    },
+    {
+      "label": "In the box",
+      "value": "Earbuds, charging case, user manual, S and L ear tips (Xiaomi). Xiaomi's spec page doesn't list a USB-C cable"
+    },
+    { "label": "Colors", "value": "Blue (the link on this page), Black, White" },
+    {
+      "label": "Warranty",
+      "value": "1-year manufacturer warranty per the Amazon listing; varies by region and seller"
+    },
+    {
+      "label": "Reference price",
+      "value": "The cheapest model in the Redmi Buds 8 range (December 2026); Xiaomi doesn't sell through a US store, so check the current Amazon price via the button"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What are the Redmi Buds 8 Lite?",
+      "content": "The Redmi Buds 8 Lite (styled **REDMI Buds 8 Lite** by Xiaomi, model M2539E1) are the cheapest true wireless earbuds in the Redmi Buds 8 range. What stands out is a feature list usually found on pricier buds: **hybrid ANC rated up to 42dB**, a transparency mode, **dual-device connection**, a customizable EQ, Bluetooth 5.4 and **IP54** water resistance.\n\nThey come in Blue, Black and White. The link on this page is the **Blue** version on Amazon US, ASIN B0FRSGC73Z. Xiaomi doesn't sell through a US store, so pricing depends on the seller; check the current price via the Amazon button.\n\nThis review replaces our earlier Redmi Buds 6 Play review: the Buds 6 Play had no ANC and weren't sold officially in the US, while the Buds 8 Lite add ANC and have an Amazon US listing."
+    },
+    {
+      "title": "42dB ANC and transparency: how to read the numbers",
+      "content": "Xiaomi uses **hybrid ANC** (inner and outer mics) to reduce low-frequency noise such as subway rumble and air conditioning. The **42dB** figure is the manufacturer's measured noise-cancelling depth, and Xiaomi's own footnote says the earbuds **reach 42dB only in a certain frequency range**. In other words, it's a peak number, not an even reduction across all sounds — voices and higher-pitched noise will get through more.\n\nThere's also a **transparency mode** (Xiaomi's fast-charging footnote mentions disabling both noise cancellation and transparency for the test), switched with a long-press or in the Xiaomi Earbuds app.\n\nZero Reviews has **not used** these earbuds, and we found no independent measurements of the Buds 8 Lite's ANC, so this section is based only on Xiaomi's claims."
+    },
+    {
+      "title": "Sound, EQ and calls",
+      "content": "The Buds 8 Lite use a **12.4 mm titanium-coated dynamic driver** with a 20Hz–20kHz range and support **SBC and AAC** — AAC helps on iPhone, but there's no LDAC for Android users who want higher bitrates.\n\nThe **Xiaomi Earbuds** app (Android 6.0+, iOS 14.0+) offers **5 EQ presets** (Standard, treble boost, bass boost, voice boost, volume boost) plus a **custom EQ**. On Xiaomi phones with HyperOS 3 or later, EQ is also available in the Bluetooth settings. That's an advantage over many budget earbuds — and over the Beats Studio Buds+, whose app has no EQ.\n\nFor calls, Xiaomi lists **dual mics** with AI noise suppression and a T-shaped wind-noise structure rated for wind up to **6 m/s**. Real-world mic quality hasn't been measured independently."
+    },
+    {
+      "title": "Battery, fast charging and dual-device connection",
+      "content": "According to Xiaomi:\n\n- **8 hours** per charge and **36 hours** with the case (45 mAh per earbud, 475 mAh case). Test conditions: AAC, 50% volume, **ANC and dual-device connection off**.\n- Earbud battery life is **14.2%** longer than the Redmi Buds 6 Lite.\n- **Fast charging:** 10 minutes gives about **2 hours** of playback, as long as the case has at least 20% charge.\n- **USB-C** charging; Xiaomi doesn't list wireless charging.\n\nXiaomi **doesn't publish ANC-on battery life**, so if you run noise cancelling all day, expect less than 8 hours.\n\nThe earbuds support **dual-device connection** (say, a laptop and a phone) with automatic switching for incoming calls, plus **Google Fast Pair** for quick pairing on Android. Bluetooth 5.4, 10 m range."
+    },
+    {
+      "title": "Where the Amazon listing differs from Xiaomi's specs",
+      "content": "Before you buy, note that the Amazon listing (ASIN B0FRSGC73Z) contradicts Xiaomi's official spec page in a few places:\n\n- **Bluetooth:** Amazon says \"5\"; Xiaomi says **5.4**.\n- **Battery:** Amazon has a \"Battery Average Life 38 hours\" line, while the listing title and Xiaomi both say **36 hours**.\n- **Weight:** Amazon lists 39 g; Xiaomi lists **45.3 g** total (earbuds and case).\n- **Certification model:** Amazon cites an ANATEL certificate for \"Modelo: M2349E1\", while Xiaomi's model number is **M2539E1**.\n\nThis review uses Xiaomi's figures. When your order arrives, you can check the model on the box or in the Xiaomi Earbuds app.\n\n**Don't mix up the names:** the Redmi Buds 8 (no Lite) are a different model, and the Redmi Buds 6 Lite and Buds 6 Play are older generations. **What's missing:** LDAC, wireless charging and a find-my-earbuds feature aren't in Xiaomi's specs; the case has no water-resistance rating (IP54 covers the earbuds only), and Xiaomi's box contents don't list a charging cable."
+    },
+    {
+      "title": "Compared with the SoundPEATS T3 Pro and Beats Studio Buds+",
+      "content": "- **[SoundPEATS T3 Pro](/reviews/soundpeats-t3-pro)** (about $49 at SoundPEATS' store): also has ANC (rated up to 35dB) and transparency with 7 h / 28 h battery, but AAC support is unclear and multipoint isn't listed. On paper, the Buds 8 Lite offer deeper ANC, longer battery life, multipoint and a custom EQ.\n- **[Beats Studio Buds+](/reviews/beats-studio-buds-plus)** ($169.99 list): Find My on both iPhone and Android, and ANC that SoundGuys has reviewed independently, but no EQ and no multipoint.\n\nThe Buds 8 Lite make the most sense if you want the most features for the least money and can accept that no independent reviews exist yet. If you want a find-my feature or a brand with strong US support, the Studio Buds+ are the safer pick."
+    },
+    {
+      "title": "Who should buy them — and who shouldn't",
+      "content": "**Buy them if you:**\n\n- Want ANC, transparency and EQ on the smallest budget.\n- Use a laptop and a phone side by side and want dual-device connection.\n- Use Android (Fast Pair, HyperOS) or iPhone (AAC and an iOS app).\n- Need sweat- and splash-resistant (IP54) earbuds for commuting.\n\n**Skip them if you:**\n\n- Need flight-grade ANC like premium earbuds.\n- Need LDAC, wireless charging or a find-my feature.\n- Only trust figures verified by third parties — the Buds 8 Lite have no independent reviews yet.\n- Prefer physical buttons over touch controls."
+    },
+    {
+      "title": "Sources for this review",
+      "content": "Zero Reviews has **not used** the Redmi Buds 8 Lite in person. This review is a research roundup based on:\n\n- The REDMI Buds 8 Lite overview and spec pages on mi.com/global: ANC, driver, codecs, EQ, battery, fast charging, connectivity, IP54, dimensions, weight, box contents and test-condition footnotes.\n- The Amazon US listing for the Blue version (ASIN B0FRSGC73Z): product name, color, warranty and the specs that differ from Xiaomi's.\n\nChecked December 2026. We found no independent reviews of the Redmi Buds 8 Lite, so everything about ANC, sound and mics is based on Xiaomi's claims. Images are official Xiaomi product photos."
+    },
+    {
+      "title": "Should you buy the Redmi Buds 8 Lite?",
+      "content": "On paper, the Redmi Buds 8 Lite are one of the most feature-packed budget earbuds around: hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life. If you want noise-cancelling earbuds for commuting and work on a tight budget, they're worth considering.\n\nThe downsides: no independent reviews yet, no published ANC-on battery life, a 42dB figure that applies only to a certain frequency range, and an Amazon listing that contradicts some of Xiaomi's specs. The 8.0/10 score is an editorial judgment based on the specs and sources above, not our own measurements.\n\nIf you want Find My and a brand with strong US support, look at the Beats Studio Buds+; for another budget ANC option, see the SoundPEATS T3 Pro."
+    }
+  ],
+  "pros": [
+    "Hybrid ANC rated up to 42dB plus a transparency mode — rare at Xiaomi's lowest price point.",
+    "Dual-device connection with automatic call switching — something the much pricier Beats Studio Buds+ don't offer.",
+    "Xiaomi Earbuds app with 5 EQ presets, custom EQ, gesture remapping and firmware updates on both Android and iOS.",
+    "8 h / 36 h battery (ANC off), 10-minute fast charge for about 2 hours, USB-C.",
+    "Bluetooth 5.4, Google Fast Pair, SBC and AAC codecs.",
+    "IP54 earbuds, dual AI mics and wind-noise reduction up to 6 m/s, per Xiaomi."
+  ],
+  "cons": [
+    "Xiaomi doesn't publish ANC-on battery life; the 8/36-hour figures are with ANC and dual-device connection off.",
+    "Xiaomi's own footnote says 42dB is reached only in a certain frequency range — don't expect premium-level ANC.",
+    "No independent reviews found yet; every figure comes from Xiaomi.",
+    "No LDAC, wireless charging or find-my feature in Xiaomi's specs.",
+    "The Amazon listing contradicts Xiaomi on some specs (Bluetooth \"5\", \"38 hours\" battery, certificate model M2349E1 vs model M2539E1).",
+    "Touch controls are easier to trigger by accident than buttons; Xiaomi's box contents don't list a charging cable."
+  ],
+  "buying_advice": "Feature-packed budget ANC earbuds, but unreviewed so far",
+  "faq": [
+    {
+      "question": "Do the Redmi Buds 8 Lite have active noise cancellation?",
+      "answer": "Yes. Xiaomi rates the hybrid ANC at up to 42dB and includes a transparency mode. Xiaomi's footnote says 42dB is reached only in a certain frequency range, so expect less reduction for voices and higher-pitched noise."
+    },
+    {
+      "question": "How long does the Redmi Buds 8 Lite battery last?",
+      "answer": "Xiaomi rates 8 hours per charge and 36 hours with the case, measured with ANC and dual-device connection off. ANC-on battery life isn't published. A 10-minute fast charge gives about 2 hours."
+    },
+    {
+      "question": "Can the Redmi Buds 8 Lite connect to two devices at once?",
+      "answer": "Yes. Xiaomi lists dual-device connection with automatic switching for incoming calls, for example between a laptop and a phone. Note that the 8-hour battery figure is measured with this feature turned off."
+    },
+    {
+      "question": "Do the Redmi Buds 8 Lite work with iPhone?",
+      "answer": "Yes. They support AAC, and the Xiaomi Earbuds app is available on iOS (iOS 14.0 or later) for noise control, EQ and gestures. Google Fast Pair and EQ in Bluetooth settings are Android/HyperOS features."
+    },
+    {
+      "question": "How are the Redmi Buds 8 Lite different from the Redmi Buds 6 Play?",
+      "answer": "The Buds 6 Play have no ANC, no transparency mode and no custom EQ, and aren't sold officially in the US. The Buds 8 Lite add hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ and IP54, and have an Amazon US listing."
+    },
+    {
+      "question": "Redmi Buds 8 Lite or SoundPEATS T3 Pro?",
+      "answer": "On the manufacturers' specs, the Buds 8 Lite offer deeper ANC (42dB vs 35dB), longer battery life (8/36 h vs 7/28 h), dual-device connection and a custom EQ. The T3 Pro have a hands-on review from Sforum, while the Buds 8 Lite have no independent reviews yet."
+    }
+  ],
+  "seo_title": "Redmi Buds 8 Lite Review: Budget 42dB ANC Earbuds Worth It?",
+  "seo_description": "Redmi Buds 8 Lite: hybrid ANC up to 42dB, transparency, dual-device connection, EQ, Bluetooth 5.4, IP54, 8/36 h battery. Pros, cons, vs SoundPEATS T3 Pro.",
+  "verdict_summary": "Xiaomi's budget earbuds pack hybrid ANC up to 42dB, transparency, dual-device connection, a custom EQ, Bluetooth 5.4, IP54 and 8/36-hour battery life — a lot on paper, but there are no independent reviews yet and no published ANC-on battery life.",
+  "extras": {
+    "productName": "Redmi Buds 8 Lite Wireless Earbuds",
+    "regionalNote": "Sold as REDMI Buds 8 Lite (model M2539E1) in Blue, Black and White. The Redmi Buds 8 (no Lite) are a different model, and the Buds 6 Lite and Buds 6 Play are older generations.",
+    "bestFor": [
+      "ANC and EQ on the smallest budget",
+      "Laptop-plus-phone users who want dual-device connection",
+      "Android users, especially on Xiaomi phones"
+    ],
+    "notFor": [
+      "Anyone who needs premium-level ANC",
+      "Buyers who need LDAC, wireless charging or find-my",
+      "Shoppers who want independently tested figures"
+    ],
+    "alternatives": [
+      {
+        "name": "SoundPEATS T3 Pro",
+        "slug": "soundpeats-t3-pro",
+        "note": "About $49 with ANC and transparency; shorter battery and unclear AAC support."
+      },
+      {
+        "name": "Beats Studio Buds+",
+        "slug": "beats-studio-buds-plus",
+        "note": "$169.99 list; Find My on iPhone and Android and independently reviewed ANC, but no EQ or multipoint."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xiaomi — REDMI Buds 8 Lite overview",
+        "url": "https://www.mi.com/global/product/redmi-buds-8-lite/"
+      },
+      {
+        "label": "Xiaomi — REDMI Buds 8 Lite specs",
+        "url": "https://www.mi.com/global/product/redmi-buds-8-lite/specs/"
+      },
+      {
+        "label": "Amazon US — Redmi Buds 8 Lite, Blue (B0FRSGC73Z)",
+        "url": "https://www.amazon.com/dp/B0FRSGC73Z"
+      }
+    ]
+  }
+}

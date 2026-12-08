@@ -87,11 +87,11 @@
     },
     {
       "title": "续航：单次 7 小时，共 28 小时",
-      "content": "每只耳机电池 40 mAh，充电盒 450 mAh。SoundPEATS 标称普通模式下单次约 7 小时，配合充电盒共 28 小时；耳机充满约需 1.5 小时。开启 ANC 后续航会更短（官方未单独公布）。与 Redmi Buds 6 Play（36 小时）相比，T3 Pro 续航较短，但你得到了 ANC 和通透模式。每天听 3–4 小时的话，28 小时仍能用大约一周才需要给充电盒充电。"
+      "content": "每只耳机电池 40 mAh，充电盒 450 mAh。SoundPEATS 标称普通模式下单次约 7 小时，配合充电盒共 28 小时；耳机充满约需 1.5 小时。开启 ANC 后续航会更短（官方未单独公布）。与 Redmi Buds 8 Lite（小米标称关闭降噪 8/36 小时）相比，T3 Pro 续航较短；按厂商参数，Buds 8 Lite 也有降噪、通透模式和双设备连接。每天听 3–4 小时的话，28 小时仍能用大约一周才需要给充电盒充电。"
     },
     {
       "title": "谁适合买，谁不适合？",
-      "content": "如果你想在 50 美元以内买到主动降噪耳机，经常坐公交、在嘈杂的咖啡馆或办公室，或喜欢重低音音乐，就适合买。如果你需要超长续航（Redmi Buds 6 Play 有 36 小时）、需要高端耳机级别的 ANC 用于坐飞机、需要确定支持 AAC/LDAC、偏好中性细腻的声音听原声音乐，或对 ANC 的耳压感敏感，就不建议购买。如果预算能提高到 100 美元左右，中端 ANC 耳机的降噪和音质会明显更好。"
+      "content": "如果你想在 50 美元以内买到主动降噪耳机，经常坐公交、在嘈杂的咖啡馆或办公室，或喜欢重低音音乐，就适合买。如果你需要更长续航或双设备连接（小米标称 Redmi Buds 8 Lite 有 36 小时和多点连接）、需要高端耳机级别的 ANC 用于坐飞机、需要确定支持 AAC/LDAC、偏好中性细腻的声音听原声音乐，或对 ANC 的耳压感敏感，就不建议购买。如果预算能提高到 100 美元左右，中端 ANC 耳机的降噪和音质会明显更好。"
     },
     {
       "title": "本文信息来源",
@@ -118,7 +118,7 @@
     "保修政策因地区和卖家而异，请向当地卖家确认。",
     "AAC 支持不明确，各来源参数也不一（蓝牙版本、延迟）——购买前请查看商品页。"
   ],
-  "buying_advice": "非常推荐给预算有限但需要降噪的人；最看重续航的话可以考虑 Redmi Buds 6 Play。",
+  "buying_advice": "非常推荐给预算有限但需要降噪的人；看重续航和多点连接可以考虑 Redmi Buds 8 Lite。",
   "faq": [
     {
       "question": "SoundPEATS T3 Pro 有主动降噪吗？",
@@ -133,8 +133,8 @@
       "answer": "可以正常连接使用，PeatsAudio App 在 iOS 和安卓上都可使用。但 AAC（iPhone 获得最佳蓝牙音质所用的编码）各来源说法不一：有的标注支持，有的标注仅 SBC。如需 AAC，请查看商品页。"
     },
     {
-      "question": "SoundPEATS T3 Pro 和 Redmi Buds 6 Play 选哪个？",
-      "answer": "需要主动降噪和通透模式，选 T3 Pro。更看重长续航（36 小时）、超轻耳机和小米品牌，并能接受没有 ANC，选 Redmi Buds 6 Play。"
+      "question": "SoundPEATS T3 Pro 和 Redmi Buds 8 Lite 选哪个？",
+      "answer": "按厂商参数，Redmi Buds 8 Lite 降噪更深（42dB 对 35dB）、续航更长（8/36 小时对 7/28 小时），还有双设备连接和自定义 EQ。T3 Pro 有 Sforum 的上手评测，而 Buds 8 Lite 暂无独立评测。"
     },
     {
       "question": "开 ANC 会头晕吗？",
@@ -146,6 +146,6 @@
     }
   ],
   "seo_title": "泥炭 SoundPEATS T3 Pro 评测：平价 ANC 降噪耳机值得买吗？",
-  "seo_description": "SoundPEATS T3 Pro 评测：-35dB ANC、通透模式、蓝牙 5.4、12 mm 单元、28 小时续航。优缺点及与 Redmi Buds 6 Play 对比。",
+  "seo_description": "SoundPEATS T3 Pro 评测：-35dB ANC、通透模式、蓝牙 5.4、12 mm 单元、28 小时续航。优缺点及与 Redmi Buds 8 Lite 对比。",
   "verdict_summary": "50 美元以内的主动降噪耳机，具备 -35dB ANC、通透模式、12 mm 单元和自适应 EQ App——想低成本体验降噪的合理之选，但续航一般。"
 }

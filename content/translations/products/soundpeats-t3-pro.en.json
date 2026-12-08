@@ -91,11 +91,11 @@
     },
     {
       "title": "Battery: 7 hours per charge, 28 hours total",
-      "content": "Each earbud has a 40 mAh battery and the case 450 mAh. SoundPEATS rates about 7 hours per charge and 28 hours with the case with ANC off, and about 1.5 hours to fully charge the earbuds; expect less with ANC on (no separate figure is published). The Redmi Buds 6 Play are rated longer (36 hours) but have no ANC, transparency mode or AAC. At 3–4 hours of listening a day, 28 hours is roughly a week between case charges."
+      "content": "Each earbud has a 40 mAh battery and the case 450 mAh. SoundPEATS rates about 7 hours per charge and 28 hours with the case with ANC off, and about 1.5 hours to fully charge the earbuds; expect less with ANC on (no separate figure is published). The Redmi Buds 8 Lite are rated longer (8 h / 36 h with ANC off, per Xiaomi) and also list ANC, transparency and dual-device connection. At 3–4 hours of listening a day, 28 hours is roughly a week between case charges."
     },
     {
       "title": "Who should buy them — and who shouldn't",
-      "content": "**Buy them if you:**\n\n- Want working ANC and transparency on a tight budget.\n- Commute by bus or train, or work in a noisy café or office.\n- Like a bassy sound for EDM, dance or pop.\n\n**Skip them if you:**\n\n- Need flight-grade ANC like premium earbuds.\n- Need guaranteed AAC/LDAC, or multipoint.\n- Want the longest battery life — the Redmi Buds 6 Play last longer but have no ANC.\n- Prefer a neutral, detailed sound or are sensitive to ANC ear pressure.\n\nIf you can spend more, mid-range ANC earbuds offer noticeably better noise cancellation and sound."
+      "content": "**Buy them if you:**\n\n- Want working ANC and transparency on a tight budget.\n- Commute by bus or train, or work in a noisy café or office.\n- Like a bassy sound for EDM, dance or pop.\n\n**Skip them if you:**\n\n- Need flight-grade ANC like premium earbuds.\n- Need guaranteed AAC/LDAC, or multipoint.\n- Want longer battery life or multipoint — Xiaomi rates the Redmi Buds 8 Lite at 36 hours with dual-device connection.\n- Prefer a neutral, detailed sound or are sensitive to ANC ear pressure.\n\nIf you can spend more, mid-range ANC earbuds offer noticeably better noise cancellation and sound."
     },
     {
       "title": "Sources for this review",
@@ -137,8 +137,8 @@
       "answer": "They pair and work with iPhone, and the PeatsAudio app is on iOS and Android. AAC support is less clear: some sources list AAC, others SBC only. If AAC matters to you, check the listing you buy from."
     },
     {
-      "question": "SoundPEATS T3 Pro or Redmi Buds 6 Play?",
-      "answer": "Pick the T3 Pro for ANC and transparency mode. Pick the Redmi Buds 6 Play for longer battery life (Xiaomi rates 36 hours) and a very light design if you don't need ANC."
+      "question": "SoundPEATS T3 Pro or Redmi Buds 8 Lite?",
+      "answer": "On the manufacturers' specs, the Redmi Buds 8 Lite offer deeper ANC (42dB vs 35dB), longer battery life (8/36 h vs 7/28 h), dual-device connection and a custom EQ. The T3 Pro have a hands-on review from Sforum, while the Buds 8 Lite have no independent reviews yet."
     },
     {
       "question": "Can ANC make you dizzy?",
@@ -150,7 +150,7 @@
     }
   ],
   "seo_title": "SoundPEATS T3 Pro Review: Budget ANC Earbuds Worth It?",
-  "seo_description": "SoundPEATS T3 Pro: ANC up to 35 dB, transparency, 12 mm drivers, Bluetooth 5.4, IPX4. Sourced specs, pros and cons, and how they compare with Redmi Buds 6 Play.",
+  "seo_description": "SoundPEATS T3 Pro: ANC up to 35 dB, transparency, 12 mm drivers, Bluetooth 5.4, IPX4. Sourced specs, pros and cons, and how they compare with Redmi Buds 8 Lite.",
   "verdict_summary": "A low-cost way to get working ANC and transparency, with 12 mm drivers and a useful app. Battery life is average and codec support is inconsistently documented.",
   "extras": {
     "productName": "SoundPEATS T3 Pro",
@@ -166,9 +166,9 @@
     ],
     "alternatives": [
       {
-        "name": "Redmi Buds 6 Play",
-        "slug": "redmi-buds-6-play",
-        "note": "Longer battery (36 h rated) and very light, but no ANC."
+        "name": "Redmi Buds 8 Lite",
+        "slug": "redmi-buds-8-lite",
+        "note": "Hybrid ANC up to 42dB, dual-device connection, custom EQ and 36 h battery per Xiaomi; no independent reviews yet."
       },
       {
         "name": "Soundcore Life P3i",

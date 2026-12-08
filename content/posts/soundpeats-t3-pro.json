@@ -125,11 +125,11 @@
     },
     {
       "title": "Pin: 7 giờ mỗi lần sạc, tổng 28 giờ",
-      "content": "Mỗi bên tai nghe có pin 40 mAh, hộp sạc 450 mAh. SoundPEATS công bố khoảng 7 giờ nghe mỗi lần sạc ở chế độ thường và tổng 28 giờ khi dùng hộp sạc; sạc đầy tai nghe mất khoảng 1,5 giờ. Khi bật ANC, thời lượng sẽ ngắn hơn (hãng không công bố con số riêng). So với Redmi Buds 6 Play (36 giờ) thì pin T3 Pro ít hơn, nhưng đổi lại bạn có ANC và chế độ xuyên âm. Với nhu cầu nghe 3–4 giờ mỗi ngày, 28 giờ vẫn đủ dùng khoảng một tuần mới phải sạc hộp."
+      "content": "Mỗi bên tai nghe có pin 40 mAh, hộp sạc 450 mAh. SoundPEATS công bố khoảng 7 giờ nghe mỗi lần sạc ở chế độ thường và tổng 28 giờ khi dùng hộp sạc; sạc đầy tai nghe mất khoảng 1,5 giờ. Khi bật ANC, thời lượng sẽ ngắn hơn (hãng không công bố con số riêng). So với Redmi Buds 8 Lite (Xiaomi ghi 8/36 giờ khi tắt ANC) thì pin T3 Pro ít hơn; theo thông số hãng, Buds 8 Lite cũng có ANC, xuyên âm và kết nối 2 thiết bị. Với nhu cầu nghe 3–4 giờ mỗi ngày, 28 giờ vẫn đủ dùng khoảng một tuần mới phải sạc hộp."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",
-      "content": "Nên mua nếu bạn muốn tai nghe có chống ồn chủ động với ngân sách dưới 400 nghìn; hay đi xe buýt, ngồi quán cà phê, văn phòng ồn; hoặc thích nghe nhạc nhiều bass. Không nên mua nếu bạn cần pin thật lâu (Redmi Buds 6 Play có 36 giờ), cần ANC mạnh như tai nghe cao cấp cho máy bay, cần chắc chắn có AAC/LDAC, thích âm thanh trung tính chi tiết cho acoustic, hoặc nhạy cảm với cảm giác áp lực tai khi dùng ANC. Nếu ngân sách cho phép lên khoảng 1 triệu, các mẫu ANC tầm trung sẽ cho chống ồn và chất âm tốt hơn rõ rệt."
+      "content": "Nên mua nếu bạn muốn tai nghe có chống ồn chủ động với ngân sách dưới 400 nghìn; hay đi xe buýt, ngồi quán cà phê, văn phòng ồn; hoặc thích nghe nhạc nhiều bass. Không nên mua nếu bạn cần pin lâu hơn hoặc kết nối 2 thiết bị (Xiaomi ghi Redmi Buds 8 Lite có 36 giờ và multipoint), cần ANC mạnh như tai nghe cao cấp cho máy bay, cần chắc chắn có AAC/LDAC, thích âm thanh trung tính chi tiết cho acoustic, hoặc nhạy cảm với cảm giác áp lực tai khi dùng ANC. Nếu ngân sách cho phép lên khoảng 1 triệu, các mẫu ANC tầm trung sẽ cho chống ồn và chất âm tốt hơn rõ rệt."
     },
     {
       "title": "Nguồn thông tin của bài viết",
@@ -154,8 +154,8 @@
       "answer": "Kết nối và dùng bình thường với iPhone, app PeatsAudio có trên cả iOS và Android. Riêng codec AAC (codec iPhone dùng cho chất lượng Bluetooth tốt nhất) thì các nguồn ghi chưa thống nhất: có nơi ghi có AAC, có nơi ghi chỉ SBC. Nếu cần AAC, hãy kiểm tra trang bán."
     },
     {
-      "question": "Nên chọn SoundPEATS T3 Pro hay Redmi Buds 6 Play?",
-      "answer": "Chọn T3 Pro nếu bạn cần chống ồn chủ động và chế độ xuyên âm. Chọn Redmi Buds 6 Play nếu ưu tiên pin lâu hơn (36 giờ), tai nghe siêu nhẹ và thương hiệu Xiaomi, chấp nhận không có ANC."
+      "question": "Nên chọn SoundPEATS T3 Pro hay Redmi Buds 8 Lite?",
+      "answer": "Theo thông số hãng, Redmi Buds 8 Lite có ANC sâu hơn (42dB so với 35dB), pin dài hơn (8/36 giờ so với 7/28 giờ), kết nối 2 thiết bị và EQ tùy chỉnh. T3 Pro có review trải nghiệm từ Sforum, còn Buds 8 Lite chưa có review độc lập."
     },
     {
       "question": "Bật ANC có bị chóng mặt không?",
@@ -168,11 +168,11 @@
   ],
   "verdict": {
     "summary": "Tai nghe chống ồn chủ động dưới 400 nghìn với ANC -35dB, xuyên âm, driver 12 mm và app Adaptive EQ — đáng tiền nhất cho người muốn thử ANC giá rẻ, dù pin chỉ ở mức khá.",
-    "recommendation": "Rất đáng mua nếu bạn cần chống ồn với ngân sách thấp; ưu tiên pin lâu thì cân nhắc Redmi Buds 6 Play."
+    "recommendation": "Rất đáng mua nếu bạn cần chống ồn với ngân sách thấp; cần pin lâu hơn và kết nối 2 thiết bị thì cân nhắc Redmi Buds 8 Lite."
   },
   "seo": {
     "metaTitle": "Review SoundPEATS T3 Pro: Tai Nghe Chống Ồn ANC Dưới 400K Đáng Mua?",
-    "metaDescription": "Review SoundPEATS T3 Pro: chống ồn ANC -35dB, xuyên âm, Bluetooth 5.4, driver 12 mm, pin 28 giờ. Ưu nhược điểm, so với Redmi Buds 6 Play và ai nên mua.",
+    "metaDescription": "Review SoundPEATS T3 Pro: chống ồn ANC -35dB, xuyên âm, Bluetooth 5.4, driver 12 mm, pin 28 giờ. Ưu nhược điểm, so với Redmi Buds 8 Lite và ai nên mua.",
     "keywords": [
       "SoundPEATS T3 Pro",
       "review SoundPEATS T3 Pro",
