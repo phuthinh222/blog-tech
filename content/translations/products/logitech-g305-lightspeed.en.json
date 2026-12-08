@@ -7,7 +7,10 @@
       "label": "Regional names",
       "value": "G305 LIGHTSPEED (US, Europe); G304 LIGHTSPEED (Asia) — same specs. Logitech's US page also lists \"G304 Gaming Mouse\" in the box contents"
     },
-    { "label": "Amazon US ASIN (Black)", "value": "B07CMS5Q6N" },
+    {
+      "label": "Amazon US ASIN (Black)",
+      "value": "B07CMS5Q6N"
+    },
     {
       "label": "Sensor",
       "value": "Logitech HERO: 200–12,000 DPI, 400+ IPS, 40G, zero smoothing/acceleration/filtering (Logitech)"
@@ -32,18 +35,42 @@
       "label": "Battery",
       "value": "One AA: up to 250 hours of continuous use; Endurance mode up to 9 months of typical use (Logitech)"
     },
-    { "label": "Onboard memory", "value": "1 profile (Logitech)" },
-    { "label": "Processor", "value": "32-bit ARM (Logitech)" },
-    { "label": "Dimensions", "value": "116.6 mm long × 62.1 mm wide × 38.2 mm high (Logitech)" },
-    { "label": "Weight", "value": "99 g / 3.49 oz (Logitech)" },
-    { "label": "Lighting", "value": "No RGB; a small DPI/battery indicator only" },
-    { "label": "Colors", "value": "Black, white, blue, mint, lilac (varies by region)" },
-    { "label": "Software", "value": "Logitech G HUB (Windows, macOS)" },
+    {
+      "label": "Onboard memory",
+      "value": "1 profile (Logitech)"
+    },
+    {
+      "label": "Processor",
+      "value": "32-bit ARM (Logitech)"
+    },
+    {
+      "label": "Dimensions",
+      "value": "116.6 mm long × 62.1 mm wide × 38.2 mm high (Logitech)"
+    },
+    {
+      "label": "Weight",
+      "value": "99 g / 3.49 oz (Logitech)"
+    },
+    {
+      "label": "Lighting",
+      "value": "No RGB; a small DPI/battery indicator only"
+    },
+    {
+      "label": "Colors",
+      "value": "Black, white, blue, mint, lilac (varies by region)"
+    },
+    {
+      "label": "Software",
+      "value": "Logitech G HUB (Windows, macOS)"
+    },
     {
       "label": "In the box",
       "value": "Mouse, LIGHTSPEED USB receiver, documentation (Logitech)"
     },
-    { "label": "Warranty", "value": "Varies by region; check your local retailer" },
+    {
+      "label": "Warranty",
+      "value": "Varies by region; check your local retailer"
+    },
     {
       "label": "Reference price",
       "value": "About $30–60 — Logitech's US store lists $59.99, on sale for $29.99 (Dec 2026)"
@@ -72,7 +99,7 @@
     },
     {
       "title": "Logitech G305 vs VXE R1 SE vs Logitech G502 X LIGHTSPEED",
-      "content": "We've covered two mice worth comparing:\n\n- **[VXE R1 SE](/reviews/vxe-r1-se)**: also budget-priced and similar in size (about 121 × 64 × 38 mm), but much lighter (51–55 g), tri-mode (2.4 GHz, Bluetooth, wired) and rechargeable. On the other hand, specs vary between listings and warranty depends on the seller. For FPS and a light mouse, the R1 SE fits better; for a big brand and proven wireless, the G305 is the safer choice.\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**: a wireless multi-button mouse (13 controls), right-handed ergonomic shape, rechargeable battery up to 140 hours, 102 g, $159.99 list. Better for MMO/MOBA and palm grip; the G305 is far cheaper and more compact for claw/fingertip.\n\nIf you want a wired ergonomic mouse with lots of buttons, see the [Razer Basilisk V3](/reviews/razer-basilisk-v3)."
+      "content": "Two mice worth comparing (we've reviewed the G502 X LIGHTSPEED):\n\n- **VXE R1 SE**: also budget-priced and similar in size (about 121 × 64 × 38 mm), but much lighter (51–55 g), tri-mode (2.4 GHz, Bluetooth, wired) and rechargeable. On the other hand, specs vary between listings and warranty depends on the seller. For FPS and a light mouse, the R1 SE fits better; for a big brand and proven wireless, the G305 is the safer choice.\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**: a wireless multi-button mouse (13 controls), right-handed ergonomic shape, rechargeable battery up to 140 hours, 102 g, $159.99 list. Better for MMO/MOBA and palm grip; the G305 is far cheaper and more compact for claw/fingertip.\n\nIf you want a wired ergonomic mouse with lots of buttons, see the [Razer Basilisk V3](/reviews/razer-basilisk-v3)."
     },
     {
       "title": "Who should buy it and who shouldn't?",
@@ -149,7 +176,6 @@
     "alternatives": [
       {
         "name": "VXE R1 SE",
-        "slug": "vxe-r1-se",
         "note": "Similar size, 51–55 g, tri-mode and rechargeable for less money, with less consistent specs."
       },
       {

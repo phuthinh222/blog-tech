@@ -1,9 +1,10 @@
 {
   "slug": "what-is-mouse-dpi",
   "title": "鼠标 DPI 是什么？游戏和日常使用的简明指南",
-  "excerpt": "DPI 表示鼠标每移动一英寸，光标移动多远——而不是鼠标有多精准。本文用通俗的方式解释 DPI、CPI 和 eDPI，给出游戏和日常工作的起始设置建议，并介绍我们评测过的三款鼠标——Logitech G502 X LIGHTSPEED、VXE R1 SE 和 Razer Basilisk V3——在 DPI 方面的表现。",
+  "excerpt": "DPI 表示鼠标每移动一英寸，光标移动多远——而不是鼠标有多精准。本文用通俗的方式解释 DPI、CPI 和 eDPI，给出游戏和日常工作的起始设置建议，并介绍三款鼠标——Logitech G502 X LIGHTSPEED、VXE R1 SE 和 Razer Basilisk V3——在 DPI 方面的表现。",
   "category": "gaming-gear",
   "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "hideBestPick": true,
   "sections": [
     {
@@ -24,7 +25,7 @@
     },
     {
       "title": "我们评测过的三款鼠标的 DPI",
-      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | [VXE R1 SE](/reviews/vxe-r1-se) | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| 类型 | 多按键无线全能鼠标 | 超轻无线 FPS 鼠标 | 有线人体工学鼠标 |\n| DPI 范围 | 发布时 100–25,600；2026 年固件更新后 Logitech 现标为 HERO 44K | 最高 18,000（PAW3395 SE，据零售商页面） | 最高 26,000（Focus+，据 Razer） |\n| 调整 DPI 的方式 | G HUB 软件、鼠标上的 DPI 键、拇指下方的 DPI-Shift 键 | 鼠标上的 DPI 键、ATK hub 网页驱动 | Razer Synapse、DPI 键、拇指下方的多功能扳机键 |\n| 适合 | 游戏兼办公，需要很多按键 | 预算有限的竞技 FPS | MMO/MOBA、宏、办公、RGB |\n| 重量 | 102 g（黑色） | 约 51–55 g | 101 g |\n\n三款的最高 DPI 都远超实际使用。真正重要的区别是造型、重量、按键和连接方式：\n\n- **Logitech G502 X LIGHTSPEED**：按住 DPI-Shift 键可临时降低 DPI——适合游戏中狙击或修图时精确选区。\n- **VXE R1 SE**：约 51–55 g，适合低 DPI 下快速甩枪；18,000 的上限低于另两款，但实际使用中没有影响。\n- **Razer Basilisk V3**：拇指扳机键可作为临时降灵敏度键，无极 HyperScroll 滚轮方便浏览长文档。\n\nZero Reviews 没有实际使用过这些鼠标；信息来自厂商参数和各评测中的来源。"
+      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | VXE R1 SE | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| 类型 | 多按键无线全能鼠标 | 超轻无线 FPS 鼠标 | 有线人体工学鼠标 |\n| DPI 范围 | 发布时 100–25,600；2026 年固件更新后 Logitech 现标为 HERO 44K | 最高 18,000（PAW3395 SE，据零售商页面） | 最高 26,000（Focus+，据 Razer） |\n| 调整 DPI 的方式 | G HUB 软件、鼠标上的 DPI 键、拇指下方的 DPI-Shift 键 | 鼠标上的 DPI 键、ATK hub 网页驱动 | Razer Synapse、DPI 键、拇指下方的多功能扳机键 |\n| 适合 | 游戏兼办公，需要很多按键 | 预算有限的竞技 FPS | MMO/MOBA、宏、办公、RGB |\n| 重量 | 102 g（黑色） | 约 51–55 g | 101 g |\n\n三款的最高 DPI 都远超实际使用。真正重要的区别是造型、重量、按键和连接方式：\n\n- **Logitech G502 X LIGHTSPEED**：按住 DPI-Shift 键可临时降低 DPI——适合游戏中狙击或修图时精确选区。\n- **VXE R1 SE**：约 51–55 g，适合低 DPI 下快速甩枪；18,000 的上限低于另两款，但实际使用中没有影响。\n- **Razer Basilisk V3**：拇指扳机键可作为临时降灵敏度键，无极 HyperScroll 滚轮方便浏览长文档。\n\nZero Reviews 没有实际使用过这些鼠标；信息来自厂商参数和各评测中的来源。"
     },
     {
       "title": "如何正确设置 DPI",
@@ -36,7 +37,7 @@
     },
     {
       "title": "本文信息来源",
-      "content": "本文参考了：\n\n- Logitech G502 X LIGHTSPEED（Logitech）、VXE R1 SE（ATK 及零售商页面）和 Razer Basilisk V3（Razer）的厂商参数，已整理在我们的评测中。\n- Logitech 关于在 G HUB 中修改 DPI 的支持文章。\n- PC Gamer、Windows Central 和 ProSettings.net 关于 DPI、CPI 和 eDPI 的解释文章。\n- How-To Geek 和 Microsoft Q&A 关于 Windows\"提高指针精确度\"即鼠标加速的说明。\n\nZero Reviews 没有实际使用过这些鼠标。信息截至 2026 年 11 月。建议的 DPI 范围只是起点，不是硬性规定。"
+      "content": "本文参考了：\n\n- Logitech G502 X LIGHTSPEED（Logitech）、VXE R1 SE（ATK 及零售商页面）和 Razer Basilisk V3（Razer）的厂商参数；G502 X LIGHTSPEED 和 Basilisk V3 的参数已整理在我们的评测中。\n- Logitech 关于在 G HUB 中修改 DPI 的支持文章。\n- PC Gamer、Windows Central 和 ProSettings.net 关于 DPI、CPI 和 eDPI 的解释文章。\n- How-To Geek 和 Microsoft Q&A 关于 Windows\"提高指针精确度\"即鼠标加速的说明。\n\nZero Reviews 没有实际使用过这些鼠标。信息截至 2026 年 11 月。建议的 DPI 范围只是起点，不是硬性规定。"
     }
   ],
   "faq": [
@@ -65,7 +66,7 @@
       "answer": "按用途选，而不是按 DPI。VXE R1 SE 约 51–55 g，适合预算有限的竞技 FPS；Logitech G502 X LIGHTSPEED 是多按键无线全能鼠标；Razer Basilisk V3 是适合 MMO/MOBA、宏和办公的有线人体工学鼠标。"
     }
   ],
-  "relatedPosts": ["logitech-g502-x-lightspeed", "vxe-r1-se", "razer-basilisk-v3"],
+  "relatedPosts": ["logitech-g502-x-lightspeed", "razer-basilisk-v3"],
   "seo": {
     "metaTitle": "鼠标 DPI 是什么？游戏和日常使用指南",
     "metaDescription": "鼠标 DPI 是什么？解释 DPI、CPI 和 eDPI，游戏和日常使用该设多少 DPI，以及 G502 X LIGHTSPEED、VXE R1 SE、Basilisk V3 如何调整 DPI。",

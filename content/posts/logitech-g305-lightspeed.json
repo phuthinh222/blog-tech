@@ -5,6 +5,7 @@
   "category": "gaming-gear",
   "author": "Zero Reviews",
   "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-07",
   "reviewMethod": "compiled",
   "coverImage": "/images/products/logitech-g305-lightspeed/cover.jpg",
   "images": [
@@ -28,7 +29,10 @@
       "label": "Tên theo khu vực",
       "value": "G305 LIGHTSPEED (Mỹ, châu Âu); G304 LIGHTSPEED (châu Á, gồm Việt Nam) — cùng thông số. Trang Logitech Mỹ cũng ghi \"G304 Gaming Mouse\" trong danh sách phụ kiện"
     },
-    { "label": "Mã ASIN (Amazon Mỹ, màu đen)", "value": "B07CMS5Q6N" },
+    {
+      "label": "Mã ASIN (Amazon Mỹ, màu đen)",
+      "value": "B07CMS5Q6N"
+    },
     {
       "label": "Cảm biến",
       "value": "Logitech HERO: 200–12.000 DPI, trên 400 IPS, gia tốc 40G, không smoothing/acceleration/filtering (Logitech)"
@@ -53,21 +57,42 @@
       "label": "Pin",
       "value": "1 pin AA: tới 250 giờ dùng liên tục; chế độ Endurance tới 9 tháng sử dụng thông thường (Logitech)"
     },
-    { "label": "Bộ nhớ onboard", "value": "1 profile (Logitech)" },
-    { "label": "Vi xử lý", "value": "ARM 32-bit (Logitech)" },
-    { "label": "Kích thước", "value": "Dài 116,6 mm × rộng 62,1 mm × cao 38,2 mm (Logitech)" },
-    { "label": "Trọng lượng", "value": "99 g (Logitech)" },
-    { "label": "Đèn", "value": "Không có RGB, chỉ có đèn báo DPI/pin" },
+    {
+      "label": "Bộ nhớ onboard",
+      "value": "1 profile (Logitech)"
+    },
+    {
+      "label": "Vi xử lý",
+      "value": "ARM 32-bit (Logitech)"
+    },
+    {
+      "label": "Kích thước",
+      "value": "Dài 116,6 mm × rộng 62,1 mm × cao 38,2 mm (Logitech)"
+    },
+    {
+      "label": "Trọng lượng",
+      "value": "99 g (Logitech)"
+    },
+    {
+      "label": "Đèn",
+      "value": "Không có RGB, chỉ có đèn báo DPI/pin"
+    },
     {
       "label": "Màu",
       "value": "Đen, trắng, xanh dương, xanh mint, tím lilac (tùy khu vực)"
     },
-    { "label": "Phần mềm", "value": "Logitech G HUB (Windows, macOS)" },
+    {
+      "label": "Phần mềm",
+      "value": "Logitech G HUB (Windows, macOS)"
+    },
     {
       "label": "Trong hộp",
       "value": "Chuột, receiver LIGHTSPEED USB, tài liệu hướng dẫn (Logitech)"
     },
-    { "label": "Bảo hành", "value": "Tùy khu vực và nơi bán" },
+    {
+      "label": "Bảo hành",
+      "value": "Tùy khu vực và nơi bán"
+    },
     {
       "label": "Giá tham khảo",
       "value": "Khoảng 30–60 USD — store Logitech Mỹ niêm yết 59,99 USD, đang giảm còn 29,99 USD (12/2026)"
@@ -112,7 +137,7 @@
     },
     {
       "title": "So sánh với VXE R1 SE và Logitech G502 X LIGHTSPEED",
-      "content": "Trên Zero Reviews đã có hai chuột để so sánh:\n\n- **[VXE R1 SE](/reviews/vxe-r1-se)**: cùng tầm giá rẻ, kích thước gần tương đương (khoảng 121 × 64 × 38 mm) nhưng nhẹ hơn nhiều (51–55 g), có 3 chế độ kết nối (2.4GHz, Bluetooth, có dây) và pin sạc. Đổi lại, thông số giữa các listing không thống nhất và bảo hành phụ thuộc người bán. Nếu chơi FPS và muốn chuột nhẹ, R1 SE hợp hơn; nếu muốn thương hiệu lớn, kết nối ổn định đã được kiểm chứng, G305 an tâm hơn.\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**: không dây nhiều nút (13 điều khiển), dáng công thái học tay phải, pin sạc tới 140 giờ, nặng 102 g, niêm yết 159,99 USD. Hợp MMO/MOBA và palm grip; G305 rẻ hơn nhiều và gọn hơn cho claw/fingertip.\n\nNgười cần chuột công thái học có dây nhiều nút có thể xem thêm [Razer Basilisk V3](/reviews/razer-basilisk-v3)."
+      "content": "Hai chuột để so sánh (G502 X LIGHTSPEED đã có bài trên Zero Reviews):\n\n- **VXE R1 SE**: cùng tầm giá rẻ, kích thước gần tương đương (khoảng 121 × 64 × 38 mm) nhưng nhẹ hơn nhiều (51–55 g), có 3 chế độ kết nối (2.4GHz, Bluetooth, có dây) và pin sạc. Đổi lại, thông số giữa các listing không thống nhất và bảo hành phụ thuộc người bán. Nếu chơi FPS và muốn chuột nhẹ, R1 SE hợp hơn; nếu muốn thương hiệu lớn, kết nối ổn định đã được kiểm chứng, G305 an tâm hơn.\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**: không dây nhiều nút (13 điều khiển), dáng công thái học tay phải, pin sạc tới 140 giờ, nặng 102 g, niêm yết 159,99 USD. Hợp MMO/MOBA và palm grip; G305 rẻ hơn nhiều và gọn hơn cho claw/fingertip.\n\nNgười cần chuột công thái học có dây nhiều nút có thể xem thêm [Razer Basilisk V3](/reviews/razer-basilisk-v3)."
     },
     {
       "title": "Ai nên mua và ai không nên mua?",

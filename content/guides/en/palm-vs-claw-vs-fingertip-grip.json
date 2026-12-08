@@ -16,7 +16,7 @@
     },
     {
       "title": "Claw grip: arched fingers, heel of the palm at the back",
-      "content": "**Contact points:** only the heel of your palm touches the very back of the mouse; your fingers arch up so the fingertips press the buttons; the thumb and ring finger pinch the sides.\n\n**How it feels:** quick and precise. The arched fingers let you click fast and make small corrections with the fingers and wrist, which is why claw grip is common in FPS games. RTINGS notes it often relies on a tenser hand posture, so it can be more tiring than a relaxed palm grip over long sessions.\n\n**What to look for:** a medium-length mouse with a hump toward the back, so the heel of your palm has something to rest against. The Logitech G305 X SUPERLIGHT (about 117 × 64 × 38 mm, 59 g) and the [VXE R1 SE](/reviews/vxe-r1-se) (about 121 × 64 × 38 mm, 51–55 g) both suit claw grips with small to medium hands.\n\n**Watch out for:** very flat mice with no rear hump, which leave the palm with nothing to brace on."
+      "content": "**Contact points:** only the heel of your palm touches the very back of the mouse; your fingers arch up so the fingertips press the buttons; the thumb and ring finger pinch the sides.\n\n**How it feels:** quick and precise. The arched fingers let you click fast and make small corrections with the fingers and wrist, which is why claw grip is common in FPS games. RTINGS notes it often relies on a tenser hand posture, so it can be more tiring than a relaxed palm grip over long sessions.\n\n**What to look for:** a medium-length mouse with a hump toward the back, so the heel of your palm has something to rest against. The Logitech G305 X SUPERLIGHT (about 117 × 64 × 38 mm, 59 g) and the VXE R1 SE (about 121 × 64 × 38 mm, 51–55 g) both suit claw grips with small to medium hands.\n\n**Watch out for:** very flat mice with no rear hump, which leave the palm with nothing to brace on."
     },
     {
       "title": "Fingertip grip: only the fingertips touch",
@@ -32,7 +32,7 @@
     },
     {
       "title": "From grip to mouse: what to read next",
-      "content": "Once you know your grip, the next decisions are weight, connection and budget. Our guide [How to Choose a Gaming Mouse](/guides/how-to-choose-a-gaming-mouse) walks through those steps with a quick-pick table.\n\nIn short:\n\n- **Palm grip, medium to large hands, lots of buttons:** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed).\n- **Claw or fingertip, FPS, big-brand support:** Logitech G305 X SUPERLIGHT.\n- **Claw or fingertip, FPS, tight budget:** [VXE R1 SE](/reviews/vxe-r1-se)."
+      "content": "Once you know your grip, the next decisions are weight, connection and budget. Our guide [How to Choose a Gaming Mouse](/guides/how-to-choose-a-gaming-mouse) walks through those steps with a quick-pick table.\n\nIn short:\n\n- **Palm grip, medium to large hands, lots of buttons:** [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed).\n- **Claw or fingertip, FPS, big-brand support:** Logitech G305 X SUPERLIGHT.\n- **Claw or fingertip, FPS, tight budget:** VXE R1 SE."
     },
     {
       "title": "Sources for this guide",
@@ -65,7 +65,7 @@
       "answer": "You can, but a long palm-grip mouse often pushes your hand back and makes clicking with arched fingers awkward. If you mainly claw grip, a medium-length mouse with a rear hump is a better fit."
     }
   ],
-  "relatedPosts": ["logitech-g305-lightspeed", "vxe-r1-se", "logitech-g502-x-lightspeed"],
+  "relatedPosts": ["logitech-g305-lightspeed", "razer-basilisk-v3", "logitech-g502-x-lightspeed"],
   "seo": {
     "metaTitle": "Palm vs Claw vs Fingertip Grip: Which Is Yours?",
     "metaDescription": "Palm vs claw vs fingertip grip explained by contact points, with a one-minute self-test and the mouse shape, size and weight that suit each grip.",
@@ -77,5 +77,5 @@
       "palm grip mouse"
     ]
   },
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-07"
 }

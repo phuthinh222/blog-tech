@@ -1,9 +1,10 @@
 {
   "slug": "what-is-mouse-dpi",
   "title": "What Is Mouse DPI? A Simple Guide for Gaming and Everyday Use",
-  "excerpt": "DPI tells you how far your cursor moves for each inch you move the mouse — not how accurate the mouse is. This guide explains DPI, CPI and eDPI in plain terms, suggests starting settings for gaming and everyday work, and shows how three mice we've covered — the Logitech G502 X LIGHTSPEED, VXE R1 SE and Razer Basilisk V3 — handle DPI.",
+  "excerpt": "DPI tells you how far your cursor moves for each inch you move the mouse — not how accurate the mouse is. This guide explains DPI, CPI and eDPI in plain terms, suggests starting settings for gaming and everyday work, and shows how three mice — the Logitech G502 X LIGHTSPEED, VXE R1 SE and Razer Basilisk V3 — handle DPI.",
   "category": "gaming-gear",
   "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "hideBestPick": true,
   "sections": [
     {
@@ -24,7 +25,7 @@
     },
     {
       "title": "DPI on three mice we've covered",
-      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | [VXE R1 SE](/reviews/vxe-r1-se) | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| Type | Wireless multi-button all-rounder | Ultralight wireless FPS mouse | Wired ergonomic mouse |\n| DPI range | 100–25,600 at launch; Logitech now lists HERO 44K after a 2026 firmware update | Up to 18,000 (PAW3395 SE, per retailer listing) | Up to 26,000 (Focus+, Razer) |\n| How to change DPI | G HUB software, onboard DPI buttons, DPI-Shift button under the thumb | DPI button on the mouse, ATK hub web driver | Razer Synapse, DPI buttons, multi-function trigger under the thumb |\n| Best for | Mixed gaming and work, lots of buttons | Competitive FPS on a tight budget | MMO/MOBA, macros, productivity, RGB |\n| Weight | 102 g (black) | About 51–55 g | 101 g |\n\nAll three go far beyond the DPI you'll actually use. The differences that matter are shape, weight, buttons and connection:\n\n- **Logitech G502 X LIGHTSPEED**: the DPI-Shift button temporarily drops DPI while held — handy for sniping in games or precise selections in editing apps.\n- **VXE R1 SE**: at about 51–55 g it suits fast flicks at low DPI; its 18,000 DPI ceiling is lower than the others but irrelevant in practice.\n- **Razer Basilisk V3**: the thumb trigger can act as a sensitivity clutch, and the free-spin HyperScroll wheel helps with long documents.\n\nZero Reviews hasn't used these mice; details come from manufacturer specs and the sources in each review."
+      "content": "| | [Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed) | VXE R1 SE | [Razer Basilisk V3](/reviews/razer-basilisk-v3) |\n|---|---|---|---|\n| Type | Wireless multi-button all-rounder | Ultralight wireless FPS mouse | Wired ergonomic mouse |\n| DPI range | 100–25,600 at launch; Logitech now lists HERO 44K after a 2026 firmware update | Up to 18,000 (PAW3395 SE, per retailer listing) | Up to 26,000 (Focus+, Razer) |\n| How to change DPI | G HUB software, onboard DPI buttons, DPI-Shift button under the thumb | DPI button on the mouse, ATK hub web driver | Razer Synapse, DPI buttons, multi-function trigger under the thumb |\n| Best for | Mixed gaming and work, lots of buttons | Competitive FPS on a tight budget | MMO/MOBA, macros, productivity, RGB |\n| Weight | 102 g (black) | About 51–55 g | 101 g |\n\nAll three go far beyond the DPI you'll actually use. The differences that matter are shape, weight, buttons and connection:\n\n- **Logitech G502 X LIGHTSPEED**: the DPI-Shift button temporarily drops DPI while held — handy for sniping in games or precise selections in editing apps.\n- **VXE R1 SE**: at about 51–55 g it suits fast flicks at low DPI; its 18,000 DPI ceiling is lower than the others but irrelevant in practice.\n- **Razer Basilisk V3**: the thumb trigger can act as a sensitivity clutch, and the free-spin HyperScroll wheel helps with long documents.\n\nZero Reviews hasn't used these mice; details come from manufacturer specs and the sources in each review."
     },
     {
       "title": "How to set your DPI correctly",
@@ -36,7 +37,7 @@
     },
     {
       "title": "Sources for this guide",
-      "content": "This guide draws on:\n\n- Manufacturer specs for the Logitech G502 X LIGHTSPEED (Logitech), VXE R1 SE (ATK/retailer listings) and Razer Basilisk V3 (Razer), as compiled in our reviews.\n- Logitech's support article on changing DPI in G HUB.\n- Explainers on DPI vs. CPI and eDPI from PC Gamer, Windows Central and ProSettings.net.\n- Explanations of Windows' \"Enhance pointer precision\" as mouse acceleration from How-To Geek and Microsoft Q&A.\n\nZero Reviews hasn't used these mice. Information is current as of November 2026. Suggested DPI ranges are starting points, not rules."
+      "content": "This guide draws on:\n\n- Manufacturer specs for the Logitech G502 X LIGHTSPEED (Logitech), VXE R1 SE (ATK/retailer listings) and Razer Basilisk V3 (Razer); the G502 X LIGHTSPEED and Basilisk V3 specs are compiled in our reviews.\n- Logitech's support article on changing DPI in G HUB.\n- Explainers on DPI vs. CPI and eDPI from PC Gamer, Windows Central and ProSettings.net.\n- Explanations of Windows' \"Enhance pointer precision\" as mouse acceleration from How-To Geek and Microsoft Q&A.\n\nZero Reviews hasn't used these mice. Information is current as of November 2026. Suggested DPI ranges are starting points, not rules."
     }
   ],
   "faq": [
@@ -65,7 +66,7 @@
       "answer": "Choose by use, not DPI. The VXE R1 SE suits budget competitive FPS thanks to its roughly 51–55 g weight; the Logitech G502 X LIGHTSPEED is a wireless all-rounder with many buttons; the Razer Basilisk V3 is a wired ergonomic mouse for MMO/MOBA, macros and productivity."
     }
   ],
-  "relatedPosts": ["logitech-g502-x-lightspeed", "vxe-r1-se", "razer-basilisk-v3"],
+  "relatedPosts": ["logitech-g502-x-lightspeed", "razer-basilisk-v3"],
   "seo": {
     "metaTitle": "What Is Mouse DPI? Gaming and Everyday Use Guide",
     "metaDescription": "What is mouse DPI? DPI vs CPI and eDPI explained, best DPI for gaming and everyday use, and how the G502 X LIGHTSPEED, VXE R1 SE and Basilisk V3 handle DPI.",

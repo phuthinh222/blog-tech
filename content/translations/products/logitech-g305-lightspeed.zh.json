@@ -7,17 +7,26 @@
       "label": "地区名称",
       "value": "G305 LIGHTSPEED（美国、欧洲）；G304 LIGHTSPEED（亚洲）——参数相同。Logitech 美国页面的包装清单也写作 \"G304 Gaming Mouse\""
     },
-    { "label": "美国亚马逊 ASIN（黑色）", "value": "B07CMS5Q6N" },
+    {
+      "label": "美国亚马逊 ASIN（黑色）",
+      "value": "B07CMS5Q6N"
+    },
     {
       "label": "传感器",
       "value": "Logitech HERO：200–12,000 DPI，400+ IPS，40G，无平滑/加速/过滤（Logitech）"
     },
-    { "label": "回报率", "value": "LIGHTSPEED 1000Hz（1ms）（Logitech）；无 4000/8000Hz 模式" },
+    {
+      "label": "回报率",
+      "value": "LIGHTSPEED 1000Hz（1ms）（Logitech）；无 4000/8000Hz 模式"
+    },
     {
       "label": "连接",
       "value": "仅 LIGHTSPEED 2.4GHz 无线，USB-A 接收器可收纳在鼠标内。无蓝牙、无有线模式"
     },
-    { "label": "按键", "value": "6 个可编程按键：左键、右键、中键、DPI 键和两个侧键（Logitech）" },
+    {
+      "label": "按键",
+      "value": "6 个可编程按键：左键、右键、中键、DPI 键和两个侧键（Logitech）"
+    },
     {
       "label": "微动",
       "value": "机械微动，主键寿命 1000 万次点击，带机械按键张力系统（Logitech）"
@@ -26,15 +35,42 @@
       "label": "电池",
       "value": "一节 AA：连续使用最长 250 小时；Endurance 模式下日常使用最长约 9 个月（Logitech）"
     },
-    { "label": "板载内存", "value": "1 个配置（Logitech）" },
-    { "label": "处理器", "value": "32 位 ARM（Logitech）" },
-    { "label": "尺寸", "value": "长 116.6 mm × 宽 62.1 mm × 高 38.2 mm（Logitech）" },
-    { "label": "重量", "value": "99 g（Logitech）" },
-    { "label": "灯光", "value": "无 RGB，仅有 DPI/电量指示灯" },
-    { "label": "颜色", "value": "黑、白、蓝、薄荷绿、淡紫（因地区而异）" },
-    { "label": "软件", "value": "Logitech G HUB（Windows、macOS）" },
-    { "label": "包装内容", "value": "鼠标、LIGHTSPEED USB 接收器、说明文档（Logitech）" },
-    { "label": "保修", "value": "因地区和卖家而异" },
+    {
+      "label": "板载内存",
+      "value": "1 个配置（Logitech）"
+    },
+    {
+      "label": "处理器",
+      "value": "32 位 ARM（Logitech）"
+    },
+    {
+      "label": "尺寸",
+      "value": "长 116.6 mm × 宽 62.1 mm × 高 38.2 mm（Logitech）"
+    },
+    {
+      "label": "重量",
+      "value": "99 g（Logitech）"
+    },
+    {
+      "label": "灯光",
+      "value": "无 RGB，仅有 DPI/电量指示灯"
+    },
+    {
+      "label": "颜色",
+      "value": "黑、白、蓝、薄荷绿、淡紫（因地区而异）"
+    },
+    {
+      "label": "软件",
+      "value": "Logitech G HUB（Windows、macOS）"
+    },
+    {
+      "label": "包装内容",
+      "value": "鼠标、LIGHTSPEED USB 接收器、说明文档（Logitech）"
+    },
+    {
+      "label": "保修",
+      "value": "因地区和卖家而异"
+    },
     {
       "label": "参考价格",
       "value": "约 30–60 美元——Logitech 美国商店标价 59.99 美元，促销价 29.99 美元（2026 年 12 月）"
@@ -63,7 +99,7 @@
     },
     {
       "title": "Logitech G305 对比 VXE R1 SE 和 Logitech G502 X LIGHTSPEED",
-      "content": "我们评测过两款值得对比的鼠标：\n\n- **[VXE R1 SE](/reviews/vxe-r1-se)**：同样平价、尺寸相近（约 121 × 64 × 38 mm），但轻得多（51–55 g），支持三模（2.4GHz、蓝牙、有线）和充电。不过各商品页参数不一，保修取决于卖家。玩 FPS 想要轻鼠标选 R1 SE；想要大品牌和经过验证的无线连接，G305 更稳妥。\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**：多按键无线鼠标（13 个控件），右手人体工学造型，充电电池最长 140 小时，102 g，标价 159.99 美元。更适合 MMO/MOBA 和趴握；G305 便宜得多，抓握/指握也更小巧。\n\n想要多按键的有线人体工学鼠标，可以看看 [Razer Basilisk V3](/reviews/razer-basilisk-v3)。"
+      "content": "两款值得对比的鼠标（本站已评测 G502 X LIGHTSPEED）：\n\n- **VXE R1 SE**：同样平价、尺寸相近（约 121 × 64 × 38 mm），但轻得多（51–55 g），支持三模（2.4GHz、蓝牙、有线）和充电。不过各商品页参数不一，保修取决于卖家。玩 FPS 想要轻鼠标选 R1 SE；想要大品牌和经过验证的无线连接，G305 更稳妥。\n- **[Logitech G502 X LIGHTSPEED](/reviews/logitech-g502-x-lightspeed)**：多按键无线鼠标（13 个控件），右手人体工学造型，充电电池最长 140 小时，102 g，标价 159.99 美元。更适合 MMO/MOBA 和趴握；G305 便宜得多，抓握/指握也更小巧。\n\n想要多按键的有线人体工学鼠标，可以看看 [Razer Basilisk V3](/reviews/razer-basilisk-v3)。"
     },
     {
       "title": "谁适合买，谁不适合？",
@@ -132,7 +168,6 @@
     "alternatives": [
       {
         "name": "VXE R1 SE",
-        "slug": "vxe-r1-se",
         "note": "尺寸相近，51–55 g，三模、可充电且更便宜，但参数不够一致。"
       },
       {
