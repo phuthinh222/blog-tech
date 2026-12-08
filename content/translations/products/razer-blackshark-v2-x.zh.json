@@ -166,6 +166,11 @@
       {
         "name": "SteelSeries Arctis Nova 1",
         "note": "另一款轻量 3.5 毫米平价耳机；在 PC 上可通过 SteelSeries Sonar 使用空间音频和 EQ。"
+      },
+      {
+        "name": "Logitech G432",
+        "slug": "logitech-g432",
+        "note": "280 克，包装内附 USB DAC 和 DTS Headphone:X 2.0，耳罩可旋转 90°；塑料感强，皮革耳垫闷热。"
       }
     ],
     "sources": [

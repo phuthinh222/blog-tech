@@ -170,6 +170,11 @@
       {
         "name": "SteelSeries Arctis Nova 1",
         "note": "Another light 3.5 mm budget headset; spatial audio and EQ on PC via SteelSeries Sonar."
+      },
+      {
+        "name": "Logitech G432",
+        "slug": "logitech-g432",
+        "note": "280 g with a USB DAC and DTS Headphone:X 2.0 in the box and 90° swiveling ear cups; plasticky, with warm leatherette."
       }
     ],
     "sources": [
